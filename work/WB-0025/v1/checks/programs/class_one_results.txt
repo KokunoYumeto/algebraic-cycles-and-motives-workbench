@@ -1,0 +1,7 @@
+Order discriminant: -503792 = -2^4*23*37^2; involution theta -> 1-theta.
+At 2: norm(theta)=norm(1-theta)=2; 2=u*(theta*(1-theta))^3 with u an integral unit.
+At 3: two distinct irreducible cubic factors; ramification index1 and residue degree3.
+Linear roots modulo primes5..19: {5: [2, 4], 7: [], 11: [], 13: [], 17: [], 19: [6, 14]}.
+Minkowski bound<23; the two primes each over2,5,19 have explicit norm2,5,19 generators.
+pi*conjugate(pi)=3; norm(pi)=27; pi and alpha=3*conjugate(pi) satisfy the stated sextics.
+PASS: all exact identities. Class number, stable CM center and minimum3 follow by the manuscript proofs.
