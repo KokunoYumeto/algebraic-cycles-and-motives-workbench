@@ -1,0 +1,92 @@
+[
+  {
+    "source_id": "ap_monodromy",
+    "requested_url": "https://www.math.colostate.edu/~achter/math/trigonal.pdf",
+    "retrieved_url": "https://www.math.colostate.edu/~achter/math/trigonal.pdf",
+    "local_source_path": "/tmp/integral_duality_blind_sources/ap_monodromy.pdf",
+    "byte_count": 249278,
+    "sha256": "9365c40907e7afd5321b5ba1b659ad92d69f7183a358449300dbd7bb64a5d7b0",
+    "content_type": "application/pdf"
+  },
+  {
+    "source_id": "acv_functor",
+    "requested_url": "https://www.math.uni-bielefeld.de/~vial/algrep-functor.pdf",
+    "retrieved_url": "https://www.math.uni-bielefeld.de/~vial/algrep-functor.pdf",
+    "local_source_path": "/tmp/integral_duality_blind_sources/acv_functor.pdf",
+    "byte_count": 384773,
+    "sha256": "7b0955ec39f832e2a54f9cd189bd56120744a810ffde0bd6a49b5e7737fc39bd",
+    "content_type": "application/pdf"
+  },
+  {
+    "source_id": "acv_asterisque",
+    "requested_url": "https://smf.emath.fr/system/files/filepdf/smf_ast_455.pdf",
+    "retrieved_url": "https://smf.emath.fr/system/files/filepdf/smf_ast_455.pdf",
+    "local_source_path": "/tmp/integral_duality_blind_sources/acv_asterisque.pdf",
+    "byte_count": 2244979,
+    "sha256": "5976fbb2b5f9ea45df90c092c4b2b52e24af18aaa2e505a8e8a67f48107d6e49",
+    "content_type": "application/pdf"
+  },
+  {
+    "source_id": "acv_bloch",
+    "requested_url": "https://www.math.uni-bielefeld.de/~vial/blochmap.pdf",
+    "retrieved_url": "https://www.math.uni-bielefeld.de/~vial/blochmap.pdf",
+    "local_source_path": "/tmp/integral_duality_blind_sources/acv_bloch.pdf",
+    "byte_count": 438791,
+    "sha256": "9b6950b3d8e9010b9a966f58fc221d5f94779a5e9d356cea4dff6f1af43e0dff",
+    "content_type": "application/pdf"
+  },
+  {
+    "source_id": "zarhin",
+    "requested_url": "https://www.numdam.org/item/BSMF_2004__132_4_617_0.pdf",
+    "retrieved_url": "https://www.numdam.org/item/BSMF_2004__132_4_617_0.pdf",
+    "local_source_path": "/tmp/integral_duality_blind_sources/zarhin.pdf",
+    "byte_count": 211585,
+    "sha256": "a104a2e997f127a76be47dc81ea65181555077cc0e593e0115041079ed61f9e5",
+    "content_type": "application/pdf"
+  },
+  {
+    "source_id": "acv_dcg",
+    "requested_url": "https://www.math.colostate.edu/~achter/math/dcg1016.pdf",
+    "retrieved_url": "https://www.math.colostate.edu/~achter/math/dcg1016.pdf",
+    "local_source_path": "/tmp/integral_duality_blind_sources/acv_dcg.pdf",
+    "byte_count": 457037,
+    "sha256": "df1dc9669c847d73ddeb975f93457358d2efa66be04566ddc2f639377bc06a76",
+    "content_type": "application/pdf"
+  },
+  {
+    "source_id": "ap_prank",
+    "requested_url": "https://www.math.colostate.edu/~achter/math/prh0311.pdf",
+    "retrieved_url": "https://www.math.colostate.edu/~achter/math/prh0311.pdf",
+    "local_source_path": "/tmp/integral_duality_blind_sources/ap_prank.pdf",
+    "byte_count": 387358,
+    "sha256": "e25398a62b2e0a320e13f45d5ecad09e1d7bef61c13a79bb10df150c7be625b0",
+    "content_type": "application/pdf"
+  },
+  {
+    "source_id": "harvey_sutherland",
+    "requested_url": "https://math.mit.edu/~drew/conm13352.pdf",
+    "retrieved_url": "https://math.mit.edu/~drew/conm13352.pdf",
+    "local_source_path": "/tmp/integral_duality_blind_sources/harvey_sutherland.pdf",
+    "byte_count": 695819,
+    "sha256": "eb68933a7e4457566ad03343894b105004983c95c2feacff3e35337b7af840b6",
+    "content_type": "application/pdf"
+  },
+  {
+    "source_id": "milne_av",
+    "requested_url": "https://www.jmilne.org/math/CourseNotes/AV.pdf",
+    "retrieved_url": "https://www.jmilne.org/math/CourseNotes/AV.pdf",
+    "local_source_path": "/tmp/integral_duality_blind_sources/milne_av.pdf",
+    "byte_count": 1291594,
+    "sha256": "f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef",
+    "content_type": "application/pdf"
+  },
+  {
+    "source_id": "peters_survey",
+    "requested_url": "https://arxiv.org/pdf/2607.22233",
+    "retrieved_url": "https://arxiv.org/pdf/2607.22233",
+    "local_source_path": "/tmp/integral_duality_blind_sources/peters_survey.pdf",
+    "byte_count": 419954,
+    "sha256": "bf947ec2b1780a79b62eaa6b787ad0dc7f97e7d7adc8a4981c158c44f5851a53",
+    "content_type": "application/pdf"
+  }
+]

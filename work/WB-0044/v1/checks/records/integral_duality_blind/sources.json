@@ -1,0 +1,143 @@
+{
+  "record_date": "2026-11-30",
+  "check_type": "Independent statement-only mathematical reproof with primary-source verification",
+  "source_hash_ledger": "source_byte_hashes.json",
+  "source_scope": "Sources independently opened by this checker; no attached proofs or other workers' proof/source reports were inspected.",
+  "sources": [
+    {
+      "source_id": "acv_functor",
+      "authors": ["Jeffrey D. Achter", "Sebastian Casalaina-Martin", "Charles Vial"],
+      "title": "A functorial approach to regular homomorphisms",
+      "publication": "Algebraic Geometry 10 (2023), 87–129",
+      "url": "https://www.math.uni-bielefeld.de/~vial/algrep-functor.pdf",
+      "opened_refs": ["turn472551880view2", "turn280587636view2", "turn358028128view2", "turn115856017view4", "turn280587636view1"],
+      "locators": [
+        {"locator": "Theorem 1, introductory PDF page 3; Theorem 5.10", "content": "Algebraic representatives commute with separable field extension, with a canonical isomorphism and Galois equivariance."},
+        {"locator": "Lemma 4.7 and Corollary 4.8; Definition 4.2", "content": "A surjective regular homomorphism admits an integral miniversal cycle on its target whose induced map is multiplication by a nonzero integer; normalization can be obtained by subtracting the zero fiber."}
+      ],
+      "role": "Essential input: base change, equivariance, integral miniversal family",
+      "limitations": "No universal cycle of degree one is inferred."
+    },
+    {
+      "source_id": "ap_monodromy",
+      "authors": ["Jeffrey D. Achter", "Rachel Pries"],
+      "title": "The integral monodromy of hyperelliptic and trielliptic curves",
+      "publication": "Mathematische Annalen 338 (2007), 187–206; arXiv math/0608038",
+      "url": "https://www.math.colostate.edu/~achter/math/trigonal.pdf",
+      "opened_refs": ["turn280587636view0", "turn115856017view3", "turn115856017view2"],
+      "locators": [
+        {"locator": "Theorem 3.4, printed page 13", "content": "Full symplectic mod-ell monodromy of hyperelliptic moduli, including the labeled version, when ell is odd and the characteristic is prime to 2ell."},
+        {"locator": "Corollary 3.5, printed page 14", "content": "Full integral ell-adic symplectic monodromy under the same prime restrictions."}
+      ],
+      "role": "Essential input: connected Sp6 monodromy for the generic coefficient family after the explicitly justified field changes",
+      "limitations": "Used with ell=3, not ell=2. Transfer from moduli to the particular coefficient field is supplied in the independent proof."
+    },
+    {
+      "source_id": "acv_asterisque",
+      "authors": ["Jeffrey D. Achter", "Sebastian Casalaina-Martin", "Charles Vial"],
+      "title": "Decomposition of the diagonal, intermediate Jacobians, and universal codimension-2 cycles in positive characteristic",
+      "publication": "Astérisque 455 (2025); DOI 10.24033/ast.1244",
+      "url": "https://smf.emath.fr/system/files/filepdf/smf_ast_455.pdf",
+      "opened_refs": ["turn422267590view2", "turn949375564view0", "turn358028128view1", "turn280587636view3", "turn949375564view1", "turn286154974view3", "turn280587636view4"],
+      "locators": [
+        {"locator": "Definition 10.5 and Remark 10.6, printed page 52, PDF page 76", "content": "The torsion-isomorphism property of the codimension-two algebraic representative is designated the standard assumption; the known cases and expected generality are distinguished."},
+        {"locator": "Section 12.3.1, formula (12.2) and diagram (12.3), printed page 65, PDF page 89", "content": "The homomorphism defined by the incidence of a cycle is computed on Tate modules by composing the cycle's cylinder map, cup product, and the transpose correspondence."},
+        {"locator": "Lemma 12.3 and Theorem 12.12", "content": "Uniqueness/descent discussion and positive autoduality results in the monograph's stated settings; checked for context."}
+      ],
+      "role": "Verifies the projection-formula incidence identity and a crucial limitation on a tempting torsion argument",
+      "limitations": "The standard assumption is not imported into the proof. The positive autoduality results are not asserted to cover the present abelian threefold."
+    },
+    {
+      "source_id": "harvey_sutherland",
+      "authors": ["David Harvey", "Andrew V. Sutherland"],
+      "title": "Computing Hasse–Witt matrices of hyperelliptic curves in average polynomial time, II",
+      "publication": "Contemporary Mathematics 663 (2016), 127–147; DOI 10.1090/conm/663/13352",
+      "url": "https://math.mit.edu/~drew/conm13352.pdf",
+      "opened_refs": ["turn115856017view1", "turn358028128view3"],
+      "locators": [
+        {"locator": "Section 1, first printed page 127", "content": "The Hasse–Witt matrix entry w_ij is the coefficient of x^(pi-j) in f^((p-1)/2)."}
+      ],
+      "role": "Essential computational formula for the explicit ordinary curve y^2=x^7+x+1 in characteristic 5",
+      "limitations": "The smoothness and the determinant 3 mod 5 are calculated independently in the proof."
+    },
+    {
+      "source_id": "milne_av",
+      "authors": ["J. S. Milne"],
+      "title": "Abelian Varieties",
+      "publication": "Course notes, version 2.00 (March 2008)",
+      "url": "https://www.jmilne.org/math/CourseNotes/AV.pdf",
+      "opened_refs": ["turn358028128view0", "turn396267472view2", "turn244721743view3"],
+      "locators": [
+        {"locator": "Chapter I, Section 12", "content": "Etale cohomology of an abelian variety is the exterior algebra on H^1."},
+        {"locator": "Chapter II, Section 1, printed page 75", "content": "The Frobenius characteristic polynomial of an abelian variety over a finite field is monic with integer coefficients."},
+        {"locator": "Chapter III, Section 6, Theorem 6.6, printed page 105; discussion on printed page 108", "content": "The theta divisor of a Jacobian induces its canonical principal polarization."}
+      ],
+      "role": "Standard abelian-variety inputs",
+      "limitations": "The ordinary Newton-slope description and elementary Sp6 representation decomposition are standard background used explicitly; they are not claimed as newly established results of these course notes."
+    },
+    {
+      "source_id": "zarhin",
+      "authors": ["Yuri G. Zarhin"],
+      "title": "Non-supersingular hyperelliptic Jacobians",
+      "publication": "Bulletin de la Société Mathématique de France 132 (2004), 617–634",
+      "url": "https://www.numdam.org/item/BSMF_2004__132_4_617_0.pdf",
+      "opened_refs": ["turn422267590view1", "turn286154974view0"],
+      "locators": [
+        {"locator": "Theorem 2.1, printed page 618", "content": "For a degree-7 or degree-8 hyperelliptic polynomial with symmetric or alternating Galois group in odd positive characteristic, the geometric Jacobian has endomorphism ring Z."}
+      ],
+      "role": "Context and route checking only; not needed for the frozen proof",
+      "limitations": "No unsupported inference from End(A)=Z to a description of B or the degree of A→B is made."
+    },
+    {
+      "source_id": "acv_bloch",
+      "authors": ["Jeffrey D. Achter", "Sebastian Casalaina-Martin", "Charles Vial"],
+      "title": "On the image of the second l-adic Bloch map",
+      "url": "https://www.math.uni-bielefeld.de/~vial/blochmap.pdf",
+      "opened_refs": ["turn472551880view0", "turn493266227view0", "turn493266227view1"],
+      "locators": [
+        {"locator": "Introduction, Theorem 8 and Corollary 9, PDF page 5", "content": "Statements identify hypotheses involving the standard assumption; checked to avoid treating them as unconditional for the current variety."}
+      ],
+      "role": "Caution and source-context verification only",
+      "limitations": "No conclusion requiring an unverified standard assumption is used."
+    },
+    {
+      "source_id": "acv_dcg",
+      "authors": ["Jeffrey D. Achter", "Sebastian Casalaina-Martin", "Charles Vial"],
+      "title": "On descending cohomology geometrically",
+      "publication": "Author manuscript dated October 26, 2016",
+      "url": "https://www.math.colostate.edu/~achter/math/dcg1016.pdf",
+      "opened_refs": ["turn422267590view0", "turn286154974view4"],
+      "locators": [
+        {"locator": "Example 6.5, printed page 26", "content": "Discussion of the dimension of coniveau in an abelian-threefold situation using a characteristic-zero generic fiber and a theorem of Tankeev."}
+      ],
+      "role": "Alternative-route checking only; not used",
+      "limitations": "The characteristic-zero calculation is not silently transferred to the current positive-characteristic field."
+    },
+    {
+      "source_id": "ap_prank",
+      "authors": ["Jeffrey D. Achter", "Rachel Pries"],
+      "title": "The p-rank strata of the moduli space of hyperelliptic curves",
+      "publication": "Author manuscript (2011)",
+      "url": "https://www.math.colostate.edu/~achter/math/prh0311.pdf",
+      "opened_refs": ["turn472551880view1", "turn493266227view3"],
+      "locators": [
+        {"locator": "Introduction and monodromy discussion", "content": "Monodromy and p-rank context for hyperelliptic moduli."}
+      ],
+      "role": "Context only; the older full-monodromy theorem suffices",
+      "limitations": "No additional p-rank-stratum theorem is required by the proof."
+    },
+    {
+      "source_id": "peters_survey",
+      "authors": ["Chris Peters"],
+      "title": "Incidence equivalence, a survey",
+      "publication": "arXiv:2607.22233 (2026)",
+      "url": "https://arxiv.org/pdf/2607.22233",
+      "opened_refs": ["turn396267472view0", "turn244721743view0", "turn244721743view1", "turn244721743view2"],
+      "locators": [
+        {"locator": "Section 5, higher Picard varieties and duality discussion", "content": "Classical incidence-duality context."}
+      ],
+      "role": "Limited novelty/context search only; not a proof premise",
+      "limitations": "No exact containing theorem was identified; this is not an exhaustive priority search."
+    }
+  ]
+}

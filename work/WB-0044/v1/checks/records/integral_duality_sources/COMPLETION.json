@@ -1,0 +1,37 @@
+{
+  "completed_utc": "2026-11-30T05:48:36.316462+00:00",
+  "checker": "GPT-6 Astra Pro (OpenAI)",
+  "mode": "ChatGPT Pro mode",
+  "numerical_effort": "not exposed",
+  "scope": "J2a primary-source and bounded novelty audit; complete newcomer/source read; global literature append",
+  "status": "PASS, complete",
+  "final_manuscript_sha256": "fab241b9e38acfab3d9b7f4c2e3a3dbb8e52643309f5887196abe23b3237921f",
+  "newcomer_report_sha256": "ad10f4783a6e01a95f91f99551b75b548f6ed0bc6f5aaec6a0f906b69c00e54d",
+  "global_literature_sha256": "e4e059ea842367919241d62a67494e8f99139726d8ac78d69734f62869ab319b",
+  "source_worker_queries": 61,
+  "root_query_events": 3,
+  "verified_source_files": 24,
+  "bibliography_keys": [
+    "ACMVBlochIntegral",
+    "ACMVDiagonalIntegral",
+    "ACMVRegularIntegral",
+    "AchterHoweIntegral",
+    "AchterPriesIntegral",
+    "BeauvilleIntegral",
+    "MilneAVIntegral",
+    "MilneJacIntegral",
+    "SaitoIntegral",
+    "StacksIntegral"
+  ],
+  "artifact_hashes": {
+    "SOURCE_AND_NOVELTY_AUDIT.md": "6628c1840f03eee6680ff449c61cda8a773882d08ea0ffab75404b35967fa0ee",
+    "REFERENCES.bib": "fb994e5bf9b15491783b59ceeef8d3c64d59459cf2f3ad2e230570a50c572bdc",
+    "LITERATURE_SEARCHES.tsv": "f2df6409e6ec129021da42cfc346818bf622ca65cecf237b17951d422f6b052d",
+    "VERIFIED_SOURCES.tsv": "9b512bebf253562688c2ba640ba291f39cbcb44b12e46f80e3ae5ee908fe0325",
+    "RETRIEVAL_LIMITS.json": "df870f4b05336b390562f9477d28aabbbb5079536afc51be8ffca8c3a3fea685",
+    "GLOBAL_LITERATURE_APPEND.json": "3640c63494659b329510756be1ac0c99762b9e6d5fbe778a10801d33b4475fc2",
+    "CONTEXT_REFERENCES.bib": "04b01b85aa975b544cc7b8cdf0e9ccbc08831a15f2397a077ecde7652c0c36d9"
+  },
+  "original_sources_outside_deliverables": true,
+  "no_main_manuscript_edits": true
+}

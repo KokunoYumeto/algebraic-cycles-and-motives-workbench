@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "assertions": 13,
+  "checks": [
+    "exact mixed incidence equals minus twice principal pairing",
+    "all translated curve coefficients are integral",
+    "mixed incidence has exactly six terms",
+    "Cartier-Manin matrix entries",
+    "Cartier-Manin determinant is 2 modulo 5",
+    "derivative nonzero at zero",
+    "derivative nonzero at every nonzero geometric root",
+    "even-sum module has dimension six",
+    "transpositions preserve the module",
+    "every nonzero even vector yields a weight-two difference",
+    "weight-two orbit spans the entire even-sum module",
+    "degree-eight equation",
+    "kernel-order contradiction"
+  ],
+  "incidence_terms": [
+    {
+      "indices": [
+        6,
+        13
+      ],
+      "coefficient": -2
+    },
+    {
+      "indices": [
+        7,
+        12
+      ],
+      "coefficient": 2
+    },
+    {
+      "indices": [
+        8,
+        15
+      ],
+      "coefficient": -2
+    },
+    {
+      "indices": [
+        9,
+        14
+      ],
+      "coefficient": 2
+    },
+    {
+      "indices": [
+        10,
+        17
+      ],
+      "coefficient": -2
+    },
+    {
+      "indices": [
+        11,
+        16
+      ],
+      "coefficient": 2
+    }
+  ],
+  "cartier_manin_matrix_mod_5": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      3,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ]
+  ],
+  "cartier_manin_determinant_mod_5": 2,
+  "even_sum_module_order": 64,
+  "scope": "Exact finite arithmetic only; geometric hypotheses require the written proof and opened sources.",
+  "program_sha256": "f89d3d1a1f25d0eee55b7e8dab6da433ebd9354982affa0e09ee29376e3ece3a"
+}

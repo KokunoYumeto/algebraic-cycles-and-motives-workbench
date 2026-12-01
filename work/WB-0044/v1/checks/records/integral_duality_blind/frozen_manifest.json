@@ -1,0 +1,31 @@
+{
+  "frozen_at_utc": "2026-11-30T05:28:36.554278+00:00",
+  "checker": "GPT-6 Astra Pro (OpenAI)",
+  "mode_disclosure": "Parent-supplied ChatGPT Pro label; numerical reasoning effort not exposed",
+  "check_type": "Independent statement-only reproof with primary-source verification",
+  "proof_verdict": "Correct; proved",
+  "remaining_input_gaps": "None identified",
+  "attached_or_other_worker_proofs_inspected": false,
+  "records": [
+    {
+      "file": "independent_check.md",
+      "byte_count": 25826,
+      "sha256": "a3efda8efcbfbc9a2e8d025f557e948ae74661d50efc43f4a0097a9e5cbf1c96"
+    },
+    {
+      "file": "statement_exposure.md",
+      "byte_count": 4430,
+      "sha256": "6f30fbbdf269aecf9483fa42c7feb940ea213b584dba8611c58898a2ba4cc323"
+    },
+    {
+      "file": "sources.json",
+      "byte_count": 10059,
+      "sha256": "9fbfd243f8180de71e1cb843a0a1dfbe9365a32f404f2f7ebb8ddbfe5119fac9"
+    },
+    {
+      "file": "source_byte_hashes.json",
+      "byte_count": 4175,
+      "sha256": "705bec273227fc9135d2630065c910b79d722cece27d0753d7b902c215d1876c"
+    }
+  ]
+}

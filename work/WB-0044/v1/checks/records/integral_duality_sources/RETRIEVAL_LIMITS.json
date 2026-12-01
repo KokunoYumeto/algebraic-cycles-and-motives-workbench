@@ -1,0 +1,57 @@
+[
+  {
+    "id": "MATSUSAKA-FAILED",
+    "local_original": "/tmp/VOL_III_A_MOTIVES_sources/integral_duality/matsusaka1959.failed.html",
+    "sha256": "a0de7007b73a48229cf846e799b4bd120edc1189e83012411fcb231c156fc61d",
+    "bytes": 1163,
+    "status": "failed retrieval",
+    "note": "HTML/security interstitial; no proof support; superseded by integral factor proof."
+  },
+  {
+    "id": "MILNE-LEC-OPTIONAL",
+    "local_original": "/tmp/VOL_III_A_MOTIVES_sources/integral_duality/milne_etale_lectures.pdf",
+    "sha256": "ac4f122f371d38a44c58c296b7dbf88081d89d2de2334070bff3606771c01077",
+    "bytes": 1514442,
+    "status": "retrieved but no theorem used",
+    "note": "Only text search performed; not used to close any source gate."
+  },
+  {
+    "id": "MURRE1973-MISMATCH",
+    "local_original": "/tmp/VOL_III_A_MOTIVES_sources/integral_duality/murre1973.pdf",
+    "sha256": "4ec23cccfe60e1aa2d3ce6fc0948306734780da9c3c8dc12cb66dfdf488b7f26",
+    "bytes": 1564521,
+    "status": "selected mismatch check",
+    "note": "Actual Numdam Murre1973 paper p77 has no purported Remark6.8; not used as input."
+  },
+  {
+    "id": "WELTERS1981-CWI",
+    "local_original": "/tmp/VOL_III_A_MOTIVES_sources/integral_duality/welters1981_cwi13001.pdf",
+    "sha256": "daad5aa17f5d6d15aa4fc253429546808d0a9e5bba435a3baee306e9a3b3abcb",
+    "bytes": 8813725,
+    "status": "bibliographic correction; selected pages read",
+    "note": "Title and Remark6.8 pp77–78 opened; search had misattributed this CWI URL to Murre. No broad positivity claim imported."
+  },
+  {
+    "id": "BEAUVILLE1983-CONTEXT",
+    "local_original": "/tmp/VOL_III_A_MOTIVES_sources/integral_duality/beauville1983_fourier.pdf",
+    "sha256": "ee1717c5adf7f0113cede210744e6488006d02fad17b5bdb1e03cce79d1aa9d8",
+    "bytes": 1011108,
+    "status": "selected contextual passages read",
+    "note": "Section1 pp241–243 on Fourier action/intermediate Jacobians; no exact char5 obstruction identified; not needed by proof."
+  },
+  {
+    "id": "TANKEEV1994-WEB",
+    "url": "https://www.mathnet.ru/php/getFT.phtml?jrnid=im&option_lang=rus&paperid=865&what=fullteng",
+    "status": "primary PDF opened through web retrieval; local download failed HTTP503",
+    "locator": "Introduction pp179–180 and Theorem1 p180; web ref turn640226331view1",
+    "sha256": null,
+    "note": "Over C. No local original hash claimed; not needed as proof input."
+  },
+  {
+    "id": "MURRE1974",
+    "status": "historical credit via opened Beauville1977 only",
+    "locator": "Beauville p347 and bibliography Mu3",
+    "sha256": null,
+    "note": "Original chapter not opened; no direct theorem support claimed."
+  }
+]
