@@ -1,0 +1,167 @@
+{
+  "status": "PASS",
+  "program_sha256": "664aa6b4bf3d0cad9d395fe30049fbec050f06323f49a4c4407db3c782a6d8b5",
+  "assertions": 23,
+  "named_calculation_families": {
+    "partial_F_delta_0": true,
+    "partial_F_delta_1": true,
+    "partial_F_delta_2": true,
+    "partial_F_delta_3": true,
+    "partial_F_delta_4": true,
+    "F_ell_sign_type_1_2": true,
+    "P_ell_Fell_equals_2_Q": true,
+    "delta1_P_c2_equals_3_Q": true,
+    "delta1_c3_equals_Q": true,
+    "surface_mixed_Q_is_positive_identity": true,
+    "P_formula_small_admissible_scalars": true,
+    "mixed_normalization_g1": true,
+    "mixed_normalization_g2": true,
+    "mixed_normalization_g3": true,
+    "mixed_normalization_g4": true,
+    "semihomogeneous_quartic": true,
+    "abP_identity": true,
+    "aP2_identity": true,
+    "bP2_identity": true,
+    "normalized_pairing_determinant": true,
+    "mixed_D3_identity": true,
+    "mixed_HD2_identity": true,
+    "pairing_basis_scaling": true
+  },
+  "utc": "2026-11-30T10:11:42.614710+00:00",
+  "model": "GPT-6 Astra Pro (OpenAI)",
+  "effort": "ChatGPT Pro mode; numerical effort not exposed",
+  "projector_and_parity": {
+    "status": "PASS",
+    "arithmetic": "exact Fraction exterior algebra",
+    "checks": {
+      "partial_F_delta_0": true,
+      "partial_F_delta_1": true,
+      "partial_F_delta_2": true,
+      "partial_F_delta_3": true,
+      "partial_F_delta_4": true,
+      "F_ell_sign_type_1_2": true,
+      "P_ell_Fell_equals_2_Q": true,
+      "delta1_P_c2_equals_3_Q": true,
+      "delta1_c3_equals_Q": true,
+      "surface_mixed_Q_is_positive_identity": true,
+      "P_formula_small_admissible_scalars": true
+    },
+    "mixed_Q_matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "admissible_scalar_triples_checked": 343,
+    "general_dimension_Q_sign_checks": {
+      "1": {
+        "expected_scalar": -1,
+        "passed": true
+      },
+      "2": {
+        "expected_scalar": 1,
+        "passed": true
+      },
+      "3": {
+        "expected_scalar": -1,
+        "passed": true
+      },
+      "4": {
+        "expected_scalar": 1,
+        "passed": true
+      }
+    }
+  },
+  "semihomogeneous": {
+    "quartic_D4_over_24": "4*x**2*y**2 - 4*x*y*z**2 + z**4",
+    "pairing_basis": [
+      "a^2/4",
+      "b^2/4",
+      "aP",
+      "bP",
+      "ab",
+      "P^2/2"
+    ],
+    "pairing_matrix": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        16,
+        -4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        -4,
+        6
+      ]
+    ],
+    "pairing_determinant": 5120,
+    "mixed_D3": "-12*x*y*z + 6*z**3",
+    "mixed_HD2": "-4*A0*y*z - 4*B0*x*z - 4*C0*x*y + 6*C0*z**2",
+    "finite_checks": {
+      "slopes": 6859,
+      "rank_cases": 20577,
+      "status": "passed"
+    },
+    "scope": "Exterior-algebra and illustrative arithmetic verification only; the mathematical proof covers all rational slopes and every rank."
+  },
+  "basis_scaling_determinant": 5242880,
+  "scope": "Exact exterior identities and bounded rational arithmetic; not geometric existence or all-rank certification."
+}

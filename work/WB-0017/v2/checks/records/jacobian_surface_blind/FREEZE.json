@@ -1,0 +1,24 @@
+{
+  "status": "FROZEN_BEFORE_COMPARISON",
+  "frozen_at_utc": "2026-11-30T09:32:08.077454+00:00",
+  "author_model": "GPT-6 Astra Pro (OpenAI)",
+  "mode": "ChatGPT Pro",
+  "numerical_reasoning_effort": "not exposed",
+  "input_packet": "/workspace/scratch/965af167b71f/VOL_III_A_MOTIVES_output/records/jacobian_handoff/STATEMENT_ONLY_ADDITION.md",
+  "input_packet_sha256": "964481c1de30b7e36396ce69200f5acfbf1445502a7f7de03006afa0b54e1555",
+  "manifest_sha256": "30c6158db435625740533b8b6ecb0aa88cd6f72d3c3e5386bd212d7fc8e9cc7a",
+  "manifest_files": [
+    "EXPOSURE_LOG.md",
+    "FROZEN_PROOF.md",
+    "HIGHER_DIMENSION_AUDIT.md",
+    "SELF_AUDIT.md",
+    "exterior_check.py",
+    "exterior_check_results.json"
+  ],
+  "surface_verdict": "S and P proved; granted factor-2 input removed from both",
+  "higher_dimension_extension": "precise argument recorded separately; independent comparison requested",
+  "comparison_exposure_before_freeze": false,
+  "other_local_mathematical_input_before_freeze": false,
+  "external_sources": "enumerated in EXPOSURE_LOG.md",
+  "future_revision_policy": "addenda only; frozen files must not be edited"
+}

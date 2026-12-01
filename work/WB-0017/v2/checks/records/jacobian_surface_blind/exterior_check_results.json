@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact Fraction exterior algebra",
+  "checks": {
+    "partial_F_delta_0": true,
+    "partial_F_delta_1": true,
+    "partial_F_delta_2": true,
+    "partial_F_delta_3": true,
+    "partial_F_delta_4": true,
+    "F_ell_sign_type_1_2": true,
+    "P_ell_Fell_equals_2_Q": true,
+    "delta1_P_c2_equals_3_Q": true,
+    "delta1_c3_equals_Q": true,
+    "surface_mixed_Q_is_positive_identity": true,
+    "P_formula_small_admissible_scalars": true
+  },
+  "mixed_Q_matrix": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "admissible_scalar_triples_checked": 343,
+  "general_dimension_Q_sign_checks": {
+    "1": {
+      "expected_scalar": -1,
+      "passed": true
+    },
+    "2": {
+      "expected_scalar": 1,
+      "passed": true
+    },
+    "3": {
+      "expected_scalar": -1,
+      "passed": true
+    },
+    "4": {
+      "expected_scalar": 1,
+      "passed": true
+    }
+  }
+}

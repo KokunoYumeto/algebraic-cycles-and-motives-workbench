@@ -1,0 +1,22 @@
+{
+  "freeze_utc": "2026-11-30T09:57:45.070733+00:00",
+  "model": "GPT-6 Astra Pro (OpenAI)",
+  "mode": "ChatGPT Pro mode",
+  "numerical_effort": "not exposed",
+  "review_type": "same-model statement-only local-project-source-blind reconstruction; not human or formal verification",
+  "input_packet_sha256": "f60a8c752b9c0e774e7fbd7e46d6eb1bf4bd6fd643c9f3ce09ea63186e55578f",
+  "project_proof_comparison_before_freeze": false,
+  "public_snippet_exposure": "Incidental apparent project-authored snippets disclosed in SOURCES_AND_EXPOSURE.md; zero public-text exposure is not claimed.",
+  "verdicts": {
+    "G": "Proved (2) iff (3), and each implies (1), for every g>=1; (1) implies (2)/(3) remains unproved here; no counterexample asserted.",
+    "H": "Proved for the exact stated ring, including nonsimple bundles and all ranks."
+  },
+  "artifact_sha256": {
+    "PROOF_AND_GAP.md": "81b9a0480d1068f2a4ab00c8e7765c1d807433ac640e963987427cf479b504d2",
+    "SELF_AUDIT.md": "df4f53049c46ac44d8165d89e0599f00692a397a618a7ad0f9ae23b9dd462ae2",
+    "SOURCES_AND_EXPOSURE.md": "1a35890aafbaf648f44ba0851856e7fe1149491a896afd88ca039ffb57648661",
+    "verification.py": "73e7edefba7228a7e94b2d15a71a226bde0ddbf70427bb8c596bf661c9c0fcef",
+    "verification.json": "aefff52e0bc77b1e0e83f283dfbd518716ef5a83f98a701b4a7a2f6dc46d6154"
+  },
+  "post_freeze_rule": "Any later comparison must be recorded separately without overwriting frozen artifacts."
+}
