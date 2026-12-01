@@ -1,0 +1,9 @@
+{
+  "time_utc": "2026-11-30T08:07:26.954830+00:00",
+  "source": "/tmp/VOL_III_A_MOTIVES_base/returns/RESEARCH_SA07/RESEARCH_SA07/code/verify_places.py",
+  "sha256": "9ef42b9fe1bff31c405bdb434c690007532d9bf99e3d518bb8ec8bb7727ebf1b",
+  "output": "/workspace/scratch/965af167b71f/VOL_III_A_MOTIVES_output/records/places_computations/verify_places.stdout.txt",
+  "output_sha256": "a36502118b3f978861abad8e5166ac948f7866706c336f1b30dd6339fe773cbf",
+  "returncode": 0,
+  "scope": "Finite factorial residues n=2..14, scalar subgroup finite enumeration n=2..16, unipotent identities and the elliptic rational-function identity. The infinite path, transport and obstruction proofs are not certified by this computation."
+}

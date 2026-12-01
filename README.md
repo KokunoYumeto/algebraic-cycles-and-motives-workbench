@@ -15,6 +15,7 @@ motives, much of it in answer to questions and programmes of Grothendieck, Weil 
 | [WB-0043](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0043.md) | [Grothendieck's strong transcendence prediction: a dimension formula and elliptic counterexamples](https://hexagonmath.org/2612.00002) | deposited, version 1 | [`work/WB-0043/v1`](work/WB-0043/v1/README.md) |
 | [WB-0044](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0044.md) | [Integral autoduality for Murre's incidence correspondence: a characteristic-five obstruction](https://hexagonmath.org/2612.00003) | deposited, version 1 | [`work/WB-0044/v1`](work/WB-0044/v1/README.md) |
 | [WB-0045](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0045.md) | [The divisor Tate conjecture on simply connected surfaces, after Yuan](https://hexagonmath.org/2612.00004) | deposited, version 1 | [`work/WB-0045/v1`](work/WB-0045/v1/README.md) |
+| [WB-0097](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0097.md) | [Grothendieck's question on integral motives and archimedean places](https://hexagonmath.org/2612.00013) | deposited, version 1 | [`work/WB-0097/v1`](work/WB-0097/v1/README.md) |
 
 ## How this repository works
 

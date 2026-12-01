@@ -1,0 +1,41 @@
+[
+  {
+    "source": "/workspace/scratch/965af167b71f/base/returns/RESEARCH_SA07/RESEARCH_SA07/code/verify_numberfield_descent.py",
+    "sha256": "19f38c249f3f2591b317aee7c0de1e0a448d05ce72061d16442ba962f08194b3",
+    "started_utc": "2026-11-30T07:30:14.549410+00:00",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/965af167b71f/base/returns/RESEARCH_SA07/RESEARCH_SA07/code/verify_numberfield_descent.py"
+    ],
+    "returncode": 0,
+    "output": "records/places_computations/verify_numberfield_descent.stdout.txt",
+    "output_sha256": "918b6c311931e747f51902e7d0c2a189d2f95eec417e3b09e60c8684f106ae5d",
+    "scope": "Exact symbolic matrix identities only; no arithmetic-image, strong-approximation, or inverse-limit assertion is certified by this execution."
+  },
+  {
+    "source": "/workspace/scratch/965af167b71f/base/returns/RESEARCH_SA07/RESEARCH_SA07/code/verify_surface_groups.py",
+    "sha256": "269dbca7f3ec3362dc7358334d026219b3ce0d3293f53b944a630b59bc199f21",
+    "started_utc": "2026-11-30T07:30:15.054741+00:00",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/965af167b71f/base/returns/RESEARCH_SA07/RESEARCH_SA07/code/verify_surface_groups.py"
+    ],
+    "returncode": 0,
+    "output": "records/places_computations/verify_surface_groups.stdout.txt",
+    "output_sha256": "24e255b27b8786ea401f9174b3735bed5cd94292fe41de450c6a0b708aa60c3e",
+    "scope": "Exact symbolic matrix identities only; no arithmetic-image, strong-approximation, or inverse-limit assertion is certified by this execution."
+  },
+  {
+    "source": "/workspace/scratch/965af167b71f/base/returns/RESEARCH_SA07/RESEARCH_SA07/code/verify_threefold_groups.py",
+    "sha256": "970b3ec305ed8be479183e9a8f4604ba3f797db7b54e0adb4167a5f39996639a",
+    "started_utc": "2026-11-30T07:30:15.426766+00:00",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/965af167b71f/base/returns/RESEARCH_SA07/RESEARCH_SA07/code/verify_threefold_groups.py"
+    ],
+    "returncode": 0,
+    "output": "records/places_computations/verify_threefold_groups.stdout.txt",
+    "output_sha256": "1217e3b3185bb02fefb46e08ac6378167bedf72eb5c57a96364daceecf114760",
+    "scope": "Exact symbolic matrix identities only; no arithmetic-image, strong-approximation, or inverse-limit assertion is certified by this execution."
+  }
+]
