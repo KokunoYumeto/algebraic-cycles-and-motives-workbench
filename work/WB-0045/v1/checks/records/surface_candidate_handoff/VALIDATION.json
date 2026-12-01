@@ -1,0 +1,16 @@
+{
+  "result": "PASS",
+  "exact_statement_only": true,
+  "source_lines": "1-28",
+  "statement_sha256": "257f0f2d0d8b8babafb75dea086a36355f710e4f0355dad52891dddd8eb514f3",
+  "source_file_sha256": "ed883ab3e72253030909941c1bf1a1d7793861f384f467ad836edf99138a50fc",
+  "proof_material_included": false,
+  "new_mathematical_checks": 0,
+  "new_independent_attempts": 0,
+  "new_paper_drafts": 0,
+  "inventory_and_overrides_unchanged": true,
+  "protected_hashes": {
+    "VOL_III_A_MOTIVES_inventory.tsv": "5cd4b5629b8074671585d3b08550eefe43d9667ada99a5017cbe1453cda502a5",
+    "records/inventory/inventory_overrides.tsv": "ede17aeaf95ebdc1acd3cadb79a1bad6877d28023d4d3a1b6096106167cf206d"
+  }
+}

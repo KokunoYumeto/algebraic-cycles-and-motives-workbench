@@ -1,0 +1,205 @@
+{
+  "status": "PASS",
+  "assertions": 71,
+  "fermat_assertions": 68,
+  "incidence_pairing": {
+    "before_trace_division": {
+      "C*H": 2,
+      "A*B": 4
+    },
+    "exceptional_before_division": -4,
+    "trace_degree": 2,
+    "pairing_coefficients": {
+      "a^2*H*C": "1",
+      "a^2*A*B": "2",
+      "b^2*C": "-2"
+    },
+    "assertions": 3
+  },
+  "program_sha256": "8f135fcf81de70d074bf93dc72e035e3bfb7e3529194b198d58b855744751c4e",
+  "actions": [
+    {
+      "degree": 5,
+      "power": 1,
+      "exponents": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "degree": 5,
+      "power": 2,
+      "exponents": [
+        0,
+        2,
+        4,
+        1
+      ]
+    },
+    {
+      "degree": 5,
+      "power": 3,
+      "exponents": [
+        0,
+        3,
+        1,
+        4
+      ]
+    },
+    {
+      "degree": 5,
+      "power": 4,
+      "exponents": [
+        0,
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "degree": 7,
+      "power": 1,
+      "exponents": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "degree": 7,
+      "power": 2,
+      "exponents": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "degree": 7,
+      "power": 3,
+      "exponents": [
+        0,
+        3,
+        6,
+        2
+      ]
+    },
+    {
+      "degree": 7,
+      "power": 4,
+      "exponents": [
+        0,
+        4,
+        1,
+        5
+      ]
+    },
+    {
+      "degree": 7,
+      "power": 5,
+      "exponents": [
+        0,
+        5,
+        3,
+        1
+      ]
+    },
+    {
+      "degree": 7,
+      "power": 6,
+      "exponents": [
+        0,
+        6,
+        5,
+        4
+      ]
+    }
+  ],
+  "coordinate_points": [
+    {
+      "degree": 5,
+      "point": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "integer_fermat_value": 1
+    },
+    {
+      "degree": 5,
+      "point": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "integer_fermat_value": 1
+    },
+    {
+      "degree": 5,
+      "point": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "integer_fermat_value": 1
+    },
+    {
+      "degree": 5,
+      "point": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "integer_fermat_value": 1
+    },
+    {
+      "degree": 7,
+      "point": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "integer_fermat_value": 1
+    },
+    {
+      "degree": 7,
+      "point": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "integer_fermat_value": 1
+    },
+    {
+      "degree": 7,
+      "point": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "integer_fermat_value": 1
+    },
+    {
+      "degree": 7,
+      "point": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "integer_fermat_value": 1
+    }
+  ],
+  "scope": "Finite exponent arithmetic and a formal intersection expansion; no geometric formal certificate."
+}

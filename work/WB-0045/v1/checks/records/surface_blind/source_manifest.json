@@ -1,0 +1,130 @@
+{
+  "recorded_utc": "2026-11-30T06:10:15.578493+00:00",
+  "external_originals_root": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources",
+  "source_files_are_outside_output": true,
+  "sources": [
+    {
+      "id": "Yuan2018",
+      "author": "Xinyi Yuan",
+      "title": "Positivity of Hodge bundles of abelian varieties over some function fields",
+      "version": "arXiv:1808.03960v1, 2018-08-12",
+      "url": "https://arxiv.org/abs/1808.03960v1",
+      "download_url": "https://arxiv.org/src/1808.03960",
+      "file": "Yuan_1808.03960_source",
+      "extracted_file": "Yuan_1808.tex",
+      "locators": [
+        "Theorem 1.6, section 1.4",
+        "section 1.6 convention: varieties geometrically integral",
+        "section 4.2 proof of Theorem 1.6"
+      ],
+      "notes": "Only v1 listed on arXiv. Publisher landing page checked separately; proof text used is this arXiv version. Q_p typo in source domain of ell-adic cycle map noted in report.",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Yuan_1808.03960_source",
+      "file_sha256": "0b9d8c2ed2ad39b8402d28b5bf0e0a9a09983898aa4afa964b2d76394acddb19",
+      "file_bytes": 34248,
+      "extracted_file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Yuan_1808.tex",
+      "extracted_file_sha256": "31a35ddec779c0f217fc444e7cf2a2d69b6ba50121ca82e4599eb06649234b2b",
+      "extracted_file_bytes": 116783
+    },
+    {
+      "id": "BiswasHogadi2013",
+      "author": "Indranil Biswas and Amit Hogadi",
+      "title": "On the fundamental group of a variety with quotient singularities",
+      "version": "arXiv:1311.6086v1, 2013-11-24; stated final IMRN version",
+      "url": "https://arxiv.org/abs/1311.6086v1",
+      "download_url": "https://arxiv.org/src/1311.6086v1",
+      "file": "Biswas_Hogadi_1311.6086v1_source",
+      "extracted_file": "Biswas_Hogadi_1311.tex",
+      "locators": [
+        "Theorem 1.1",
+        "Theorem 1.2",
+        "Corollary 1.3"
+      ],
+      "notes": "Corollary 1.3 is the direct Hilbert-scheme fundamental-group result. No characteristic restriction.",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Biswas_Hogadi_1311.6086v1_source",
+      "file_sha256": "443c0a42dc70dd9cbd08b2b971b2b26c6c3524f72455a9c4dd3595e4ad2d29b9",
+      "file_bytes": 16798,
+      "extracted_file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Biswas_Hogadi_1311.tex",
+      "extracted_file_sha256": "0095210f54558f5c484db3185acc6edc40111dcd8cc3a43b0b13defca5cacf14",
+      "extracted_file_bytes": 55339
+    },
+    {
+      "id": "Fogarty1968",
+      "author": "John Fogarty",
+      "title": "Algebraic families on an algebraic surface",
+      "version": "American Journal of Mathematics 90 (1968), 511-521, journal scan",
+      "url": "https://doi.org/10.2307/2373541",
+      "download_url": "https://pi.math.cornell.edu/~mike/7670-fa20/references/fogarty-1968.pdf",
+      "file": "Fogarty_1968.pdf",
+      "extracted_file": "Fogarty_1968.txt",
+      "locators": [
+        "Hilbert-Chow and Chow form construction, printed pp. 516-517",
+        "Proposition 2.3, printed p. 517",
+        "Theorem 2.4, printed p. 517",
+        "Corollary 2.6, printed p. 518"
+      ],
+      "notes": "The statements were checked in the scan text. The special two-point chart is derived explicitly in the report rather than assigned an unverified locator.",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Fogarty_1968.pdf",
+      "file_sha256": "f1a69853b7e20e1d94e62370e6502c72953dc7174e742f3e63346fe0c76b08bf",
+      "file_bytes": 893741,
+      "extracted_file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Fogarty_1968.txt",
+      "extracted_file_sha256": "0053d818f8625aa8f244ec6b20cd05cc4fdeef35ef9c649f669a5cc334440d9b",
+      "extracted_file_bytes": 27714
+    },
+    {
+      "id": "Poonen2002",
+      "author": "Bjorn Poonen",
+      "title": "Bertini theorems over finite fields",
+      "version": "arXiv:math/0204002v1, submitted 2002-03-29; TeX dated 2002-03-01",
+      "url": "https://arxiv.org/abs/math/0204002v1",
+      "download_url": "https://arxiv.org/src/math/0204002",
+      "file": "Poonen_math0204002_source",
+      "extracted_file": "Poonen_math0204002.tex",
+      "locators": [
+        "Theorem 1.1, Bertini over finite fields"
+      ],
+      "notes": "Only v1 listed on arXiv. Positive density in each large degree is the needed existence statement.",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Poonen_math0204002_source",
+      "file_sha256": "107895430ca4c714cff8467994baa0dec5f2dd93f353b24fa057814155e70f8b",
+      "file_bytes": 24509,
+      "extracted_file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Poonen_math0204002.tex",
+      "extracted_file_sha256": "70a29adb1906a06e76fad575ad415c96158fff6f9fe12f1d1eb859ebb103c0e0",
+      "extracted_file_bytes": 81220
+    },
+    {
+      "id": "Poonen2004",
+      "author": "Bjorn Poonen",
+      "title": "Bertini theorems over finite fields",
+      "version": "Author PDF dated 2004-08-31; Annals of Mathematics 160 (2004), 1099-1127",
+      "url": "https://math.mit.edu/~poonen/papers/bertini.pdf",
+      "download_url": "https://math.mit.edu/~poonen/papers/bertini.pdf",
+      "file": "Poonen_2004_author.pdf",
+      "locators": [
+        "Theorem 1.1, PDF p. 2"
+      ],
+      "notes": "Opened using web retrieval and downloaded for byte hash.",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Poonen_2004_author.pdf",
+      "file_sha256": "52bbee7fc56a181b5c745d729a9125e4bfd702a5a860058043874bfba0d17e9d",
+      "file_bytes": 424896
+    },
+    {
+      "id": "SGA2",
+      "author": "Alexander Grothendieck et al.; recomposed and annotated edition edited by Yves Laszlo",
+      "title": "Cohomologie locale des faisceaux coherents et theoremes de Lefschetz locaux et globaux",
+      "version": "SGA 2 recomposed annotated edition hosted by the editor; original volume 1968",
+      "url": "https://www.cmls.polytechnique.fr/perso/laszlo/sga2/sga2-smf.pdf",
+      "download_url": "https://www.cmls.polytechnique.fr/perso/laszlo/sga2/sga2-smf.pdf",
+      "file": "SGA2_Laszlo_reedition.pdf",
+      "extracted_file": "SGA2_Laszlo_reedition.txt",
+      "locators": [
+        "Expose XII, Corollaire 3.5; printed p. 120; marginal original p. 152; PDF p. 128, index 127"
+      ],
+      "notes": "Text and screenshot both checked to distinguish >=3 from OCR >3.",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/SGA2_Laszlo_reedition.pdf",
+      "file_sha256": "1c648d9588367c7ebcaa1b9c7d043642b8ee470e8d4f5e23579448ec3d858da1",
+      "file_bytes": 1792425,
+      "extracted_file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/SGA2_Laszlo_reedition.txt",
+      "extracted_file_sha256": "e832a2e479d1c5469161635bef00c62877d2896a23f529a8bb4822784b884752",
+      "extracted_file_bytes": 600014
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "date_utc": "2026-11-30",
+  "writer": "/root/periods_sources",
+  "target": "VOL_III_A_MOTIVES_output/LITERATURE.md",
+  "preserved_prefix_bytes": 83971,
+  "preserved_prefix_sha256": "e4e059ea842367919241d62a67494e8f99139726d8ac78d69734f62869ab319b",
+  "append_records": 45,
+  "source_worker_queries": 40,
+  "root_queries": 4,
+  "root_primary_openings": 1,
+  "exact_query_strings_already_in_prefix": [],
+  "append_sha256": "5538e58f718544aea3df8dc59afd426516b99a450f97f2c38fc9cf35fd466447",
+  "new_file_bytes": 111271,
+  "new_file_sha256": "81b4f2d9163e4d5c9eb0b993fa6ab667c2545dbc8c758778c8e78a5553206d67",
+  "root_search_record_sha256": "ab71e4e669b183dc205b2a999425dc96d392cfb9d009c01a16de75c0afc882ea",
+  "prefix_byte_equality_verified": true
+}

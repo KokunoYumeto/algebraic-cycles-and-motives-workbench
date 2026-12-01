@@ -1,0 +1,24 @@
+{
+  "item_id": "E:RESEARCH_SA05:thm:B-simply-connected-surface-gate",
+  "source_run": "RESEARCH_SA05",
+  "supplied_source": "returns/RESEARCH_SA05/sections/b3_simply_connected_surface_gate.tex",
+  "exact_source_lines": "1-28",
+  "source_file_sha256": "ed883ab3e72253030909941c1bf1a1d7793861f384f467ad836edf99138a50fc",
+  "statement_sha256": "257f0f2d0d8b8babafb75dea086a36355f710e4f0355dad52891dddd8eb514f3",
+  "statement_bytes": 1229,
+  "statement_lines": 28,
+  "original_producer_credit": "ours: RESEARCH_SA05 final_INCOMPLETE_20261119T0951Z (GPT-6.0 Astra (ChatGPT Pro mode))",
+  "recorded_checks": "VOLUME_ITEMS: producing=13, others=0; 13 historical ledger/staging events; carried-without-fault; computation-or-formal-certificate; other; targeted-proof-check; records/inventory/HISTORICAL_CHECK_INDEX.tsv",
+  "full_historical_records": "records/inventory/HISTORICAL_CHECK_INDEX.tsv (select this exact item_id; original strings retained)",
+  "current_extraction": {
+    "date": "2026-11-30",
+    "worker": "GPT-6 Astra Pro (OpenAI)",
+    "effort": "not exposed",
+    "role": "Verbatim statement extraction and provenance only",
+    "new_proof_check": false
+  },
+  "exposure_limit": "The inventory worker had previously screened the supplied argument for classification. This extraction is not a blinded reproof and newly reads only the statement; no proof outline is included in this handoff.",
+  "status_line_limit": "The status macro is the supplied author status, preserved verbatim. It is not a new current verification.",
+  "unresolved_cross_references": "The final consequence paragraph cites the broad prime-uniform Brauer/torsor equivalence packet and canonical-tail corollary by their original labels. Those references are not expanded and no broader consequence is independently certified by this handoff.",
+  "next_action": "Root has started the separate fresh statement-only reconstruction. No new agent or paper is launched by this extraction."
+}

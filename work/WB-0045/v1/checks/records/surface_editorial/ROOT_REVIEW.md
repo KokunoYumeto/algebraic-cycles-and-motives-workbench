@@ -1,0 +1,40 @@
+# Root mathematical and editorial review — surface criterion
+
+Date: 30 November 2026 UTC. Reviewer: GPT-6 Astra Pro (OpenAI), ChatGPT Pro mode; numerical reasoning effort not exposed. This is an exposed review, not a new statement-only reconstruction, human review or formal certificate.
+
+## Final source and verdict
+
+Final source SHA256: `660f451c7e8c4df62537135d047f48ae0f9f3f6c4819100887d0c53361284540`.
+
+**PASS for all sixteen printed formal statements, the full two proofs, and the source/credit wording.** The separate build and page-visual records govern PDF completion. The first model-route text and the full authored Hilbert-square section were read, then the merged changes and final abstract/contents deltas were read. The new proof does not count as a second main theorem.
+
+## Mathematical checks and repairs
+
+1. Fixed-prime Tate uses the nondegenerate invariant Neron–Severi pairing. Under surjectivity this excludes generalized eigenvalue-one blocks, so the ell-independent Frobenius characteristic polynomial transfers the assertion to every prime without assuming the general semisimplicity conjecture.
+2. The geometric model fundamental group is an abelian quotient of the generic abelian-fiber group. The smooth homotopy sequence is only used right-exactly. The section kills the base contribution; Kummer and finite Neron–Severi torsion bound prime-to-p characters; Artin–Schreier excludes the abelian p-part.
+3. The arithmetic splitting cover is defined over the original k. The whole P1 section lifts, giving a point on the generic cover. Coherent field-extension base change, rather than an inaccurately named proper-smooth theorem for O-cohomology, proves geometric connectedness. Over the imperfect field k(t), the multiplication and inversion descend by their open-and-closed equalizers on the fpqc double overlap. This is written explicitly.
+4. Prime-to-p isogeny maps on Neron invariant differentials have composites [n], with n invertible. Hence the Hodge bundles are isomorphic. Yuan's second regular model recovers coherent H1=0; it is birational to the cover, so purity preserves its trivial geometric fundamental group. No vanishing for the first covered model is assumed.
+5. The fibration-cut proposition retains its generic-fiber hypotheses. The two-density argument imposes total and generic smoothness over k, the divisor sequences give coherent vanishing and generic H1 injectivity, and SGA2 applies to the last threefold-to-surface cut. The fixed threefold's final high-degree cut has the stated two cubic Chern polynomials and Hilbert-polynomial growth of pg.
+6. In the Hilbert-square route, the finite universal family is explicitly identified with Bl_delta(SxS) by integral local coordinates. Quadratic-algebra conjugation gives a coordinate-independent map; invertibility of the pulled-back diagonal ideal gives its canonical factorization through the blowup and the local isomorphisms glue. This includes characteristic two.
+7. The finite-flat correspondence identity is an equality of top-dimensional cycles of B times_M B. Its two generic components have multiplicity one; finite flatness excludes vertical components. Hence it acts on all cohomology, not merely algebraic classes. For the reduced Hilbert–Chow boundary, the characteristic-two exceptional map is purely inseparable of degree two. The uniform class is beta=q_*E, with q*beta=2E; replacing beta by the reduced boundary uniformly would be wrong.
+8. Biswas–Hogadi's theorem supplies pi1(Hilb2(Sbar))=pi1(Sbar)^ab. For q=0 the latter is finite prime to p. A Frobenius lift splits the finite-kernel arithmetic extension of Zhat even without a rational point, giving the cover over unchanged k.
+9. Coherent vanishing on that cover is proved separately. The relative affine invariant algebra gives the projective quotient Q without averaging by a group of order divisible by p. All stabilizers lie in H, so the residual constant group acts freely and Q is the geometric universal etale cover. Blowup cohomology, prime-to-p antidiagonal invariants, and the additive-torsor injection force H1(Q,O)=0. In the injection, fixed-point generators make all translation constants zero; invariant sections descend on affine quotient patches, without assuming quotient flatness.
+10. The integral class A=a0 j(h)-beta is ample for large a0 because its pullback is a0(h1+h2)-2E. Relative blowup ampleness followed by finite descent proves this directly. Scaling makes its pullback to the universal cover very ample. The full pairing is c times the surface intersection form plus 2a^2 times the h-pairing product, with c=a^2 h^2-2 nu^2>0.
+11. The Hilbert-square cover has no given P1 fibration. Its two ample cuts are therefore justified directly, and the first threefold is fixed before the second degree tends to infinity. The lemma's original broad phrase 'all properties' was restricted to geometric and numerical properties so it does not implicitly include the later Tate transfer.
+12. The adjoint correspondence has the correct degrees and Tate twists: codimension-one on Y goes through CH3(Z), CH3(M), CH3(B), then CH1(S). Its composite equals e m d(c alpha+2a^2(alpha.h)h). Every map is defined over k and preserves divisor classes over k. Subtracting the h term and dividing by the nonzero scalar transfers Tate.
+13. The final Hilbert equivalence was rewritten as the second proof of the existing main theorem, using the already printed prime-independence lemma and Yuan's exact fixed-field theorem. A duplicated main-equivalence statement and duplicated known proof were removed.
+14. The Fermat quotient example uses r=5 except in characteristic 5, where r=7. All nontrivial diagonal elements have only the coordinate fixed points, which miss the Fermat surface. Quotient projectivity uses the actual diagonal linearization and descent. The strictness example may extend constants; the main criterion never does.
+
+## Evidence and scope
+
+The source specialist opened the exact primary locators in the thirty-row source packet; these include the machine-readable Yuan/SGA texts, Biswas–Hogadi Corollary1.3 and Fogarty's surface Hilbert theorem. The second proof's positive-characteristic coherent vanishing is proved here and is not attributed to Fogarty. The newly checked Stacks inputs concern blowup relative ampleness and finite descent of ampleness. A bounded novelty search found no exact earlier simply connected criterion; no priority claim is made.
+
+The frozen statement-only report SHA256 `38f7d925d659b2d93a2ca923027ec200d2ef94aa41a47cd3bcd3a68db47cb8ce` predates proof exposure. Its later elaboration, comparison and this review are explicitly exposed checks. The historical Claude readings remain statement-only/targeted and incomplete at their recorded scopes; they are not upgraded to a full reproof.
+
+The original attached Fermat arithmetic program was rerun. The new program passed 71 exact assertions, including the three formal pairing coefficients. This verifies arithmetic only; the geometric arguments are checked above and by the separate expert reader.
+
+The original main/canonical/Yuan inventory rows append broader Brauer/torsor implications, and B.3 is composite. This paper completes only their indicated surface clauses; the whole known prime-independence supporting lemma is completed. No unrelated composite claim is promoted.
+
+## Editorial and final-delta reading
+
+The title names the conjecture and Yuan's contribution. The abstract begins with his actual theorem, states the new simply connected refinement and the simultaneous numerical conditions, and ends with accurate dated model provenance and no-human-verification disclosure. Section1 gives the main theorem, credit, scope and both proof overviews. Later sections print every argument, a concrete small Fermat action, the exact remaining Tate assertion and the CC0/workbench note. The contents was restricted to top-level sections after a one-line spill was seen; this changes no mathematics. The final abstract explicitly distinguishes the 19November original argument from the 30November present text, second proof and checks.

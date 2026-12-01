@@ -1,0 +1,36 @@
+{
+  "at_utc": "2026-11-30T05:56:28.704999+00:00",
+  "model": "GPT-6 Astra Pro (OpenAI); ChatGPT Pro mode; numerical effort not exposed",
+  "state": "Full supplied proof read; exact-source/novelty and separate statement-only checks in progress; no paper drafted",
+  "read_scope": [
+    "Complete229-line simply-connected theorem, proof and strictness example",
+    "Complete272-line irregularity-zero/canonical/prime-comparison file",
+    "Yuan arXiv raw TeX Section4, lines1897-2155: exact model and all four reduction steps"
+  ],
+  "files": [
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/RESEARCH_SA05/sections/b3_simply_connected_surface_gate.tex",
+      "sha256": "ed883ab3e72253030909941c1bf1a1d7793861f384f467ad836edf99138a50fc"
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/RESEARCH_SA05/sections/b3_irregularity_zero_surface_gate.tex",
+      "sha256": "a2b92324500e4a503015ebff5cbe597de43c466f86217fa4a188d370d5695eb9"
+    },
+    {
+      "path": "/tmp/sa05_primary/Yuan2021/Yuan2021.tex",
+      "sha256": "31a35ddec779c0f217fc444e7cf2a2d69b6ba50121ca82e4599eb06649234b2b"
+    }
+  ],
+  "provisional_root_findings": [
+    "Finite geometric pi1 follows from the abelian quotient, H1(O)=0, finite NS torsion and Artin-Schreier.",
+    "Rational section yields arithmetic complement over unchanged k; cover generic fiber is pointed and geometrically connected.",
+    "Rebuilding after prime-to-p isogeny repairs coherent H1 without claiming its invariance under the cover.",
+    "Adjunction and Hilbert polynomial give all simultaneous numerical thresholds in one high-degree cut.",
+    "Fixed-ell Tate equivalence argument does not assume general Frobenius semisimplicity."
+  ],
+  "remaining": [
+    "Independent statement-only verdict",
+    "Final primary-source versions/locators and novelty screen",
+    "Then strongest publication scope, whole readers/build/visual/registration"
+  ]
+}

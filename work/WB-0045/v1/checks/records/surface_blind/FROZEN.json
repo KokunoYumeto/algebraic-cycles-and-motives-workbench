@@ -1,0 +1,11 @@
+{
+  "agent": "/root/surface_blind",
+  "frozen_utc": "2026-11-30T06:10:35.830722+00:00",
+  "phase": "statement-only, before any attached-proof/root-proof/other-worker-proof exposure",
+  "verdict": "proved as stated; no hypothesis correction identified",
+  "files": {
+    "independent_check.md": "38f7d925d659b2d93a2ca923027ec200d2ef94aa41a47cd3bcd3a68db47cb8ce",
+    "source_manifest.json": "15c63171a9df26f36f57f75d6caf54a9eef589112b8f8f5ac2fba7f73b99a9a4",
+    "exposure_log.md": "d015f60edf818c08ab164398870bff42834fa5c7f2022483cd6194361649a8c7"
+  }
+}

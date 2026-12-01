@@ -1,0 +1,63 @@
+{
+  "date_utc": "2026-11-30",
+  "checker": "GPT-6 Astra Pro (OpenAI), ChatGPT Pro mode",
+  "numerical_effort": "not exposed",
+  "external_originals_copied_into_output": false,
+  "limits": [
+    {
+      "source": "Yuan published article",
+      "status": "publisher metadata opened; access page only",
+      "replacement": "author PDF plus primary arXiv TeX, exact author-page locators",
+      "supports": "named author-version theorems and compared proof, not new journal-page matching"
+    },
+    {
+      "source": "Yuan raw source",
+      "status": "arXiv v1 submitted12August2018; cache name Yuan2021 does not date source",
+      "supports": "exact opened labels and full Section4.2"
+    },
+    {
+      "source": "BLR Neron Models",
+      "status": "publisher metadata only; exact theorem not retrieved",
+      "replacement": "SGA7I IX1.1,3.5,3.5.1 primary machine source and scans",
+      "supports": "metadata alone supports no theorem"
+    },
+    {
+      "source": "Poonen source archive",
+      "status": "initial tar extraction failed; gzip single TeX decoded successfully",
+      "supports": "Theorem1.1 source matched to author PDF"
+    },
+    {
+      "source": "SGA translations",
+      "status": "attached English also read; primary French TeX and PDFs opened",
+      "supports": "not verified solely from translation"
+    },
+    {
+      "source": "Biswas–Hogadi journal",
+      "status": "direct publisher open redirected to inaccessible Silverchair CDN",
+      "replacement": "primary arXivv1 TeX and HTML; publisher search result metadata",
+      "supports": "Cor1.3 verified in arXiv, not journalPDF"
+    },
+    {
+      "source": "Hilbert-square characteristic2 local geometry",
+      "status": "No exact published locator was identified; the final merged manuscript prints the full local-coordinate, gluing and multiplicity calculation.",
+      "replacement": "Printed calculation read in the full manuscript; separate mathematical checks recorded by root and statement-only worker.",
+      "supports": "Source gate closed without attributing this calculation to Fogarty or Biswas–Hogadi."
+    },
+    {
+      "source": "Forward citations Qin and Ambrosi",
+      "status": "abstract/version metadata only",
+      "supports": "neighboring context, not full-paper negative exclusion"
+    },
+    {
+      "source": "Searches",
+      "status": "bounded; mixed/batched output recorded explicitly",
+      "supports": "no exact theorem identified in results; never proof of priority or absence"
+    },
+    {
+      "source": "Nguyen, Kunnemann, Faltings–Chai",
+      "status": "not independently reopened in full for this audit",
+      "replacement": "use Yuan named theorem directly",
+      "supports": "no new full-proof claim for its antecedent literature"
+    }
+  ]
+}

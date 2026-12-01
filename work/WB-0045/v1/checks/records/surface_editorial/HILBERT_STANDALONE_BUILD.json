@@ -1,0 +1,20 @@
+{
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 / LaTeX2e 2024-11-01 patch level 2",
+  "passes": 3,
+  "command": [
+    "pdflatex",
+    "-fmt=/tmp/VOL_III_A_MOTIVES_tex/pdflatex.fmt",
+    "-output-format=pdf",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "hilbert_second_proof_check.tex"
+  ],
+  "tex_sha256": "de7276ae84b00510beddc949c476ac9ddf9d9386f0bf9516ce7fbc1e9991759a",
+  "pdf_sha256": "22f4fe630be0d5864653514dd8e00ce133df4b9456a745e0e0a06f6ed9bc0813",
+  "pages": 10,
+  "overfull_boxes": [],
+  "overfull_over_2pt": 0,
+  "undefined_references": [],
+  "missing_glyphs": [],
+  "status": "PASS"
+}

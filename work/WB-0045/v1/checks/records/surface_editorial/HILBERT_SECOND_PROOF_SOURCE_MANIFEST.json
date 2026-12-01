@@ -1,0 +1,281 @@
+{
+  "recorded_utc": "2026-11-30T06:39:47.532064+00:00",
+  "phase": "post-freeze elaboration; not an independent attempt",
+  "section_sha256": "8cae4fd234d248052241a7f746b8c1e4478102f8518a123251b084e05d23239b",
+  "external_originals_root": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources",
+  "source_files_are_outside_output": true,
+  "sources": [
+    {
+      "id": "Yuan2018",
+      "author": "Xinyi Yuan",
+      "title": "Positivity of Hodge bundles of abelian varieties over some function fields",
+      "version": "arXiv:1808.03960v1, 2018-08-12",
+      "url": "https://arxiv.org/abs/1808.03960v1",
+      "download_url": "https://arxiv.org/src/1808.03960",
+      "file": "Yuan_1808.03960_source",
+      "extracted_file": "Yuan_1808.tex",
+      "locators": [
+        "Theorem 1.6, section 1.4",
+        "section 1.6 convention: varieties geometrically integral",
+        "section 4.2 proof of Theorem 1.6"
+      ],
+      "notes": "Only v1 listed on arXiv. Publisher landing page checked separately; proof text used is this arXiv version. Q_p typo in source domain of ell-adic cycle map noted in report.",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Yuan_1808.03960_source",
+      "file_sha256": "0b9d8c2ed2ad39b8402d28b5bf0e0a9a09983898aa4afa964b2d76394acddb19",
+      "file_bytes": 34248,
+      "extracted_file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Yuan_1808.tex",
+      "extracted_file_sha256": "31a35ddec779c0f217fc444e7cf2a2d69b6ba50121ca82e4599eb06649234b2b",
+      "extracted_file_bytes": 116783
+    },
+    {
+      "id": "BiswasHogadi2013",
+      "author": "Indranil Biswas and Amit Hogadi",
+      "title": "On the fundamental group of a variety with quotient singularities",
+      "version": "arXiv:1311.6086v1, 2013-11-24; stated final IMRN version",
+      "url": "https://arxiv.org/abs/1311.6086v1",
+      "download_url": "https://arxiv.org/src/1311.6086v1",
+      "file": "Biswas_Hogadi_1311.6086v1_source",
+      "extracted_file": "Biswas_Hogadi_1311.tex",
+      "locators": [
+        "Theorem 1.1",
+        "Theorem 1.2",
+        "Corollary 1.3"
+      ],
+      "notes": "Corollary 1.3 is the direct Hilbert-scheme fundamental-group result. No characteristic restriction.",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Biswas_Hogadi_1311.6086v1_source",
+      "file_sha256": "443c0a42dc70dd9cbd08b2b971b2b26c6c3524f72455a9c4dd3595e4ad2d29b9",
+      "file_bytes": 16798,
+      "extracted_file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Biswas_Hogadi_1311.tex",
+      "extracted_file_sha256": "0095210f54558f5c484db3185acc6edc40111dcd8cc3a43b0b13defca5cacf14",
+      "extracted_file_bytes": 55339
+    },
+    {
+      "id": "Fogarty1968",
+      "author": "John Fogarty",
+      "title": "Algebraic families on an algebraic surface",
+      "version": "American Journal of Mathematics 90 (1968), 511-521, journal scan",
+      "url": "https://doi.org/10.2307/2373541",
+      "download_url": "https://pi.math.cornell.edu/~mike/7670-fa20/references/fogarty-1968.pdf",
+      "file": "Fogarty_1968.pdf",
+      "extracted_file": "Fogarty_1968.txt",
+      "locators": [
+        "Hilbert-Chow and Chow form construction, printed pp. 516-517",
+        "Proposition 2.3, printed p. 517",
+        "Theorem 2.4, printed p. 517",
+        "Corollary 2.6, printed p. 518"
+      ],
+      "notes": "The statements were checked in the scan text. The special two-point chart is derived explicitly in the report rather than assigned an unverified locator.",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Fogarty_1968.pdf",
+      "file_sha256": "f1a69853b7e20e1d94e62370e6502c72953dc7174e742f3e63346fe0c76b08bf",
+      "file_bytes": 893741,
+      "extracted_file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Fogarty_1968.txt",
+      "extracted_file_sha256": "0053d818f8625aa8f244ec6b20cd05cc4fdeef35ef9c649f669a5cc334440d9b",
+      "extracted_file_bytes": 27714
+    },
+    {
+      "id": "Poonen2002",
+      "author": "Bjorn Poonen",
+      "title": "Bertini theorems over finite fields",
+      "version": "arXiv:math/0204002v1, submitted 2002-03-29; TeX dated 2002-03-01",
+      "url": "https://arxiv.org/abs/math/0204002v1",
+      "download_url": "https://arxiv.org/src/math/0204002",
+      "file": "Poonen_math0204002_source",
+      "extracted_file": "Poonen_math0204002.tex",
+      "locators": [
+        "Theorem 1.1, Bertini over finite fields"
+      ],
+      "notes": "Only v1 listed on arXiv. Positive density in each large degree is the needed existence statement.",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Poonen_math0204002_source",
+      "file_sha256": "107895430ca4c714cff8467994baa0dec5f2dd93f353b24fa057814155e70f8b",
+      "file_bytes": 24509,
+      "extracted_file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Poonen_math0204002.tex",
+      "extracted_file_sha256": "70a29adb1906a06e76fad575ad415c96158fff6f9fe12f1d1eb859ebb103c0e0",
+      "extracted_file_bytes": 81220
+    },
+    {
+      "id": "Poonen2004",
+      "author": "Bjorn Poonen",
+      "title": "Bertini theorems over finite fields",
+      "version": "Author PDF dated 2004-08-31; Annals of Mathematics 160 (2004), 1099-1127",
+      "url": "https://math.mit.edu/~poonen/papers/bertini.pdf",
+      "download_url": "https://math.mit.edu/~poonen/papers/bertini.pdf",
+      "file": "Poonen_2004_author.pdf",
+      "locators": [
+        "Theorem 1.1, PDF p. 2"
+      ],
+      "notes": "Opened using web retrieval and downloaded for byte hash.",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Poonen_2004_author.pdf",
+      "file_sha256": "52bbee7fc56a181b5c745d729a9125e4bfd702a5a860058043874bfba0d17e9d",
+      "file_bytes": 424896
+    },
+    {
+      "id": "SGA2",
+      "author": "Alexander Grothendieck et al.; recomposed and annotated edition edited by Yves Laszlo",
+      "title": "Cohomologie locale des faisceaux coherents et theoremes de Lefschetz locaux et globaux",
+      "version": "SGA 2 recomposed annotated edition hosted by the editor; original volume 1968",
+      "url": "https://www.cmls.polytechnique.fr/perso/laszlo/sga2/sga2-smf.pdf",
+      "download_url": "https://www.cmls.polytechnique.fr/perso/laszlo/sga2/sga2-smf.pdf",
+      "file": "SGA2_Laszlo_reedition.pdf",
+      "extracted_file": "SGA2_Laszlo_reedition.txt",
+      "locators": [
+        "Expose XII, Corollaire 3.5; printed p. 120; marginal original p. 152; PDF p. 128, index 127"
+      ],
+      "notes": "Text and screenshot both checked to distinguish >=3 from OCR >3.",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/SGA2_Laszlo_reedition.pdf",
+      "file_sha256": "1c648d9588367c7ebcaa1b9c7d043642b8ee470e8d4f5e23579448ec3d858da1",
+      "file_bytes": 1792425,
+      "extracted_file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/SGA2_Laszlo_reedition.txt",
+      "extracted_file_sha256": "e832a2e479d1c5469161635bef00c62877d2896a23f529a8bb4822784b884752",
+      "extracted_file_bytes": 600014
+    },
+    {
+      "id": "SGA1Corrected2003",
+      "author": "Alexander Grothendieck et al.",
+      "title": "Revetements etales et groupe fondamental (SGA 1)",
+      "version": "Corrected recomposed edition, Documents Mathematiques 3, SMF 2003; PDF at unversioned arXiv URL retrieved 2026-11-30, identified by exact byte hash; no unverified arXiv version suffix asserted",
+      "url": "https://arxiv.org/pdf/math/0206203",
+      "source_url": "https://arxiv.org/src/math/0206203",
+      "locators": [
+        "Expose V, Corollaire 1.5, corrected p. 89 / PDF p. 105 / original marginal p. 108",
+        "Expose V, the repeated-number Corollaire 1.8 immediately following Proposition 1.8, corrected p. 90 / PDF p. 106 / original marginal p. 109"
+      ],
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/SGA1_2003_corrected.pdf",
+      "file_bytes": 2566756,
+      "file_sha256": "8e64218d356456c534eebf996940f0f957e43b54f1a080241debe12cbaf60d3c",
+      "source_tex": {
+        "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/SGA1_2003_smf_doc-math_3_01.tex",
+        "file_bytes": 1094587,
+        "file_sha256": "754e9fd6bc04ba52359d0cf4102aa01d2805a00b0e3e298ccd7396564cc7702d"
+      },
+      "locator_extract": {
+        "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/SGA1_2003_quotient_extract.txt",
+        "file_bytes": 6178,
+        "file_sha256": "06d73587b90a8907858b35fcc3f7b24df8d8549865608ccadd3872375794a67f"
+      },
+      "notes": "Original files supplied from external primary-source cache; copied byte-for-byte outside output; exact cited PDF pages read directly."
+    },
+    {
+      "id": "Stacks0BTX",
+      "author": "The Stacks Project Authors",
+      "title": "The Stacks Project, Tag 0BTX",
+      "version": "HTML retrieved 2026-11-30; exact stored bytes hashed",
+      "url": "https://stacks.math.columbia.edu/tag/0BTX",
+      "locators": [
+        "Lemma 58.14.3"
+      ],
+      "use": "Arithmetic fundamental-group exact sequence",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Stacks_0BTX_20261130.html",
+      "file_bytes": 17895,
+      "file_sha256": "6c59bd06256dfee05fdcd9ee7c1bfcedc18b80a78e6d7d228d703f273a92480b"
+    },
+    {
+      "id": "Stacks07S7",
+      "author": "The Stacks Project Authors",
+      "title": "The Stacks Project, Tag 07S7",
+      "version": "HTML retrieved 2026-11-30; exact stored bytes hashed",
+      "url": "https://stacks.math.columbia.edu/tag/07S7",
+      "locators": [
+        "Lemma 66.14.2"
+      ],
+      "use": "Free finite locally free group action on a projective scheme gives a scheme quotient and fppf torsor",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Stacks_07S7_20261130.html",
+      "file_bytes": 17458,
+      "file_sha256": "c3e944469210e81ba1d58e07e91f76dcb64b459b91160a22849b9679aa6b8a05"
+    },
+    {
+      "id": "Stacks0B87",
+      "author": "The Stacks Project Authors",
+      "title": "The Stacks Project, Tag 0B87",
+      "version": "HTML retrieved 2026-11-30; exact stored bytes hashed",
+      "url": "https://stacks.math.columbia.edu/tag/0B87",
+      "locators": [
+        "Lemma 72.10.4"
+      ],
+      "use": "Free finite constant-group quotient is finite etale",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Stacks_0B87_20261130.html",
+      "file_bytes": 14370,
+      "file_sha256": "6edacade884a005d8e8f698598f6f4d56bce5733b86bbe40a2b044425b0f8638"
+    },
+    {
+      "id": "Stacks02OS",
+      "author": "The Stacks Project Authors",
+      "title": "The Stacks Project, Tag 02OS",
+      "version": "HTML retrieved 2026-11-30; exact stored bytes hashed",
+      "url": "https://stacks.math.columbia.edu/tag/02OS",
+      "locators": [
+        "Lemma 31.33.4"
+      ],
+      "use": "Blowup exceptional invertible sheaf O(-E)=O(1)",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Stacks_02OS_20261130.html",
+      "file_bytes": 15913,
+      "file_sha256": "662c3ec74e800c90cac065421339cf462a25c8ed2cc0cd25ec4fc6cfaf5a3443"
+    },
+    {
+      "id": "Stacks02NS",
+      "author": "The Stacks Project Authors",
+      "title": "The Stacks Project, Tag 02NS",
+      "version": "HTML retrieved 2026-11-30; exact stored bytes hashed",
+      "url": "https://stacks.math.columbia.edu/tag/02NS",
+      "locators": [
+        "Lemma 31.33.13"
+      ],
+      "use": "Blowup is projective and O(1) is relatively ample",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Stacks_02NS_20261130.html",
+      "file_bytes": 14849,
+      "file_sha256": "4c0caecbbad4af37a85a806089ac6f33b5ab44aa3974ba5e4bffa934149547e3"
+    },
+    {
+      "id": "Stacks0892",
+      "author": "The Stacks Project Authors",
+      "title": "The Stacks Project, Tag 0892",
+      "version": "HTML retrieved 2026-11-30; exact stored bytes hashed",
+      "url": "https://stacks.math.columbia.edu/tag/0892",
+      "locators": [
+        "Lemma 29.38.7(1)"
+      ],
+      "use": "Relative ample sheaf tensored with a sufficiently high power of the pullback of an ample sheaf is ample",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Stacks_0892_20261130.html",
+      "file_bytes": 16564,
+      "file_sha256": "e3f876a9219fe22371d04c1373ef07f3663aa736ddf37dc1297c4cff02dd3be0"
+    },
+    {
+      "id": "Stacks0B5V",
+      "author": "The Stacks Project Authors",
+      "title": "The Stacks Project, Tag 0B5V",
+      "version": "HTML retrieved 2026-11-30; exact stored bytes hashed",
+      "url": "https://stacks.math.columbia.edu/tag/0B5V",
+      "locators": [
+        "Lemma 30.17.2"
+      ],
+      "use": "Finite surjective pullback detects ampleness on schemes proper over a noetherian ring",
+      "file_path": "/tmp/VOL_III_A_MOTIVES_surface_blind_sources/Stacks_0B5V_20261130.html",
+      "file_bytes": 17949,
+      "file_sha256": "4827b1a58c6a55cfa091f6f8ddfc40a8f756eea9eb4e9ce0e80398b0b8f33a4c"
+    }
+  ],
+  "new_derivations_not_assigned_unverified_source_locators": [
+    "Characteristic-two Hilbert-square universal-family blowup charts and canonical-conjugation gluing",
+    "Integral q^*q_*=id+swap via the flat fibre-product correspondence",
+    "Characteristic-two reduced-boundary degree and multiplicity",
+    "Ga-torsor injectivity through invariant affine quotient patches without assuming flatness",
+    "Finite relative-affine quotient, residual freeness, and vanishing of H1 of the geometric universal cover",
+    "Finite-pullback ampleness and explicit incidence-pairing computation",
+    "Arithmetic section of the finite-kernel fundamental-group extension over the fixed finite field",
+    "Direct ordinary two-cut Chern formulas and simultaneous numerical tail"
+  ],
+  "post_freeze_source_coordination": {
+    "SGA1": "Source URL, corrected-edition locators, external cache path, and byte hash supplied by sourceworker; primary PDF pp. 105–106 directly read by this worker."
+  },
+  "frozen_file_hashes_rechecked_unchanged": {
+    "independent_check.md": "38f7d925d659b2d93a2ca923027ec200d2ef94aa41a47cd3bcd3a68db47cb8ce",
+    "source_manifest.json": "15c63171a9df26f36f57f75d6caf54a9eef589112b8f8f5ac2fba7f73b99a9a4",
+    "exposure_log.md": "d015f60edf818c08ab164398870bff42834fa5c7f2022483cd6194361649a8c7",
+    "FROZEN.json": "6b41eee601146bbe96c6f55e6fe9715d93c9ddae28be3e7983c084a5fc8d2532"
+  },
+  "exploratory_source_not_used": {
+    "title": "Galkin–Shinder, The Fano variety of lines and rationality problem for a cubic hypersurface",
+    "url": "https://arxiv.org/abs/1405.5154",
+    "version": "arXiv:1405.5154v2; section 3 opened after freeze",
+    "note": "No result from this source is used or cited in the second proof; no external original retained in this worker cache."
+  }
+}
