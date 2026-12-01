@@ -1,0 +1,32 @@
+date	engine	query	outcome
+2026-11-30	system1	"""Grothendieck"" ""strong transcendence"" ""conjugate"" periods"	No exact dimension-table antecedent found; general period-conjecture results returned.
+2026-11-30	system1	"""Pour une théorie inconditionnelle des motifs"" ""0.4"""	André primary paper located and opened.
+2026-11-30	system1	"""Bost"" ""Charles"" ""Corollary 2.11"" periods"	Exact inclusion-chain primary source found.
+2026-11-30	system2	"site:arxiv.org ""strong transcendence"" Grothendieck"	No matching six-entry table found in returned results.
+2026-11-30	system2	"site:hexagonmath.org ""Grothendieck"" ""transcendence"""	Montpellier modernized edition and repository search pages returned; no exact table found.
+2026-11-30	system2	"site:eccc.weizmann.ac.il ""Hodge"" ""periods"""	No relevant mathematical result returned.
+2026-11-30	system2	"""Some remarks concerning the Grothendieck period conjecture"" arxiv"	arXiv1307.1045 found; v2 TeX downloaded and matched.
+2026-11-30	system1	"site:eccc.weizmann.ac.il (""period"" OR ""periods"") (""motivic"" OR ""Hodge"")"	ECCC home and unrelated complexity reports; no relevant result found.
+2026-11-30	system1	"site:arxiv.org ""single-valued integration and double copy"" Brown Dupont"	arXiv1810.07682 found, v3 source downloaded.
+2026-11-30	system1	site:hexagonmath.org/2611.01067	Published note located; versioned page and source downloaded.
+2026-11-30	system2	"""Brown Dupont"" ""single-valued"" ""Definition 2.6"""	Single-valued real-Frobenius construction verified in source.
+2026-11-30	system2	"""Mumford Tate group"" ""elliptic curve"" ""GL2"" Milne"	Huber–Müller-Stach book and several secondary explanations returned; primary book opened.
+2026-11-30	system2	"""strong transcendence"" ""Grothendieck"" ""Hodge splitting"""	No exact predecessor returned.
+2026-11-30	system2	"""conjugate"" ""motivated"" ""period torsor"""	No exact joint-motive image table returned.
+2026-11-30	system1	"""Brown"" ""Dupont"" ""Hodge splitting"" periods"	Related period/integration works; no exact normalized-splitting dimension table returned.
+2026-11-30	system1	"""Grothendieck"" ""strong transcendence conjecture"" -site:proofatlas.ai"	Modern genericity statements, distinct from manuscript question; no exact predecessor returned.
+2026-11-30	system1	"""conjugate Hodge filtrations"" periods dimensions"	No exact predecessor returned.
+2026-11-30	system2	"""Single-valued integration and double copy"" ""Hodge"" ""filtration"""	Forward citation to Fonseca, Poincaré series/single-valued periods, identified.
+2026-11-30	system2	"""Bost Charles"" ""periods"" ""conjugate"""	No exact six-entry table; period-theoretic works identified.
+2026-11-30	system2	"""Pour une théorie inconditionnelle des motifs"" ""period"" ""conjugation"""	No exact table; ordinary motivic background found.
+2026-11-30	system2	"site:hexagonmath.org ""strong transcendence"""	No exact predecessor returned.
+2026-11-30	system1	motivic periods conjugation Hodge splitting dimension transcendence [recency730]	Bakker–Tsimerman functional theorem, Brown–Dupont single-valued framework; no exact table found.
+2026-11-30	system1	"""single-valued periods"" ""dimension"" ""Mumford"""	Brown–Dupont Remark2.14 discovered as close orbit-method precedent; inspected in source.
+2026-11-30	system1	"""periods"" ""conjugate motive"" ""dimension"""	No exact table returned.
+2026-11-30	system2	"""Bakker"" ""Tsimerman"" ""Functional Transcendence of Periods"" arxiv"	arXiv2208.05182v2 and published2025 article identified.
+2026-11-30	system2	"""Fonseca"" ""On coefficients of Poincaré series"" arxiv"	arXiv1912.02277v2 and journal article identified; primary journal HTML opened.
+2026-11-30	system2	"""Grothendieck"" ""g+u"" transcendence"	No exact predecessor returned.
+2026-11-30	system2	"""Grothendieck"" ""conjecture de transcendance forte"""	No exact predecessor returned.
+2026-11-30	system1+system2	Schneider1937 Arithmetische Untersuchungen elliptischer Integrale; IIc; BF01571618	OriginalGöttingen PDF retrieved at historicalpublicdownloadURL; exactprintedp.5/PDFp.6 visuallyverified.
+2026-11-30	system1	Milne Abelian Varieties origin-preserving morphism homomorphism rigidity	Corrected2022typescript Corollary2.2 p.3 opened and read.
+2026-11-30	system2	Single-valued integration and double copy775145	Oxford deposited versionofrecord verifies journalpages and DOI10.1515/crelle-2020-0042.

@@ -1,0 +1,5 @@
+UTC time: 2026-11-30T02:19:18.734742+00:00
+E: y^2=x^3-x+1
+Delta=-368
+j=-6912/23
+j integral: False

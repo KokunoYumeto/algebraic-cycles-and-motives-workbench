@@ -12,6 +12,7 @@ motives, much of it in answer to questions and programmes of Grothendieck, Weil 
 | [WB-0001](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0001.md) | [A short proof of Deligne's bound for Frobenius eigenvalues, after Alpöge](https://hexagonmath.org/2611.00789) | deposited, version 1 | [`work/WB-0001/v1`](work/WB-0001/v1/README.md) |
 | [WB-0017](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0017.md) | [Multiplication by 2 and by 6 through products of Jacobians, and the Jacobian index of a very general abelian variety of dimension 4, 5 and 6](https://hexagonmath.org/2611.01067) | deposited, version 1 | [`work/WB-0017/v1`](work/WB-0017/v1/README.md) |
 | [WB-0025](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0025.md) | [Thakur's descent bound and the minimum field of a geometric isogeny class](https://hexagonmath.org/2611.01439) | deposited, version 1 | [`work/WB-0025/v1`](work/WB-0025/v1/README.md) |
+| [WB-0043](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0043.md) | [Grothendieck's strong transcendence prediction: a dimension formula and elliptic counterexamples](https://hexagonmath.org/2612.00002) | deposited, version 1 | [`work/WB-0043/v1`](work/WB-0043/v1/README.md) |
 
 ## How this repository works
 

@@ -1,0 +1,9 @@
+E7 Delta=40 + 80*I
+E7 j=-56512/25 + 38144*I/25
+E7 norm=929714176/125
+isogeny equation residual=0
+translation x residual=0
+translation y residual=0
+S times opposite vector=Matrix([[0], [2*c*d/(a*d - b*c)]])
+SA=Matrix([[(a*d - b*c)/(2*d), (-a*d + b*c)/(2*c)], [c, d]])
+SA relation residual=0

@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "rank_two_splitter": true,
+    "gamma_image_relation": true,
+    "opposite_line_sent_to_second_axis": true,
+    "rational_curve_invariants": true,
+    "nonreal_two_isogeny": true,
+    "nonreal_j": true,
+    "nonreal_j_norm": true
+  },
+  "passed": true,
+  "scope": "exact symbolic identities only"
+}
