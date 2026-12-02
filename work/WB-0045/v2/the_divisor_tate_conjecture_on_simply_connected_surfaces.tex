@@ -1,0 +1,1059 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{2em}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{maincor}[mainthm]{Corollary}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\theoremstyle{plain}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\F}{\mathbf F}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\NS}{\operatorname{NS}}
+\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\BSD}{\operatorname{BSD}}
+\newcommand{\et}{\mathrm{\acute et}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/algebraic-cycles-and-motives-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\hypersetup{pdftitle={The divisor Tate conjecture on simply connected surfaces, after Yuan},pdfauthor={}}
+\title{The divisor Tate conjecture on simply connected surfaces,\\
+after Yuan\thanks{Version~2 (the earlier reductions to surfaces are cited and Corollary~B is added). AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{1 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Yuan proved that the divisor Tate conjecture for surfaces over a fixed finite field reduces to surfaces with vanishing coherent irregularity. We show that the test surfaces can also be required to be geometrically simply connected. The reduction keeps the original finite field. The canonical bundle can simultaneously be made very ample, the canonical self-intersection and geometric genus arbitrarily large, and the ratio of the two Chern numbers arbitrarily close to one. The new step kills the finite geometric fundamental group of a regular model of an abelian variety, then rebuilds the model to recover coherent irregularity zero. A prime-to-characteristic isogeny preserves the Hodge bundle needed for this reconstruction. A second proof uses the Hilbert square, its geometric fundamental group computed by Biswas and Hogadi, and an explicit incidence correspondence; the quotient and coherent-cohomology arguments also cover characteristic two. Cyclic quotients of Fermat surfaces show that simple connectedness strictly narrows the former test class, after a finite constant extension when necessary. Together with theorems of de Jong, Morrow and Ambrosi, the conjecture for divisors on all smooth proper varieties over finitely generated fields of positive characteristic reduces to these surfaces.
+\end{abstract}
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\section{The test class and the result}
+This paper belongs to the series \emph{Cohomology and motives, I: motives, algebraic cycles and periods}. It refines Yuan's reduction of the divisor Tate conjecture to surfaces with $H^1(\OO)=0$ \cite[Theorem~1.6 and \S4.2]{YuanSurface} by imposing geometric simple connectedness over the same finite field.
+
+Let $k$ be a finite field of characteristic $p$, let $\overline k$ be an algebraic closure, and fix a prime $\ell\ne p$. For a smooth projective geometrically integral surface $X/k$, write $T^1_\ell(X)$ for surjectivity of the divisor cycle-class map
+\begin{equation}\label{eq-surface-tate}
+ \Pic(X)\otimes_{\Z}\Q_\ell\longrightarrow
+ H^2_{\et}(X_{\overline k},\Q_\ell(1))^{\Gal(\overline k/k)}.
+\end{equation}
+Thus the assertion concerns divisors defined over $k$, and the invariants are for the full Galois group of that field. A surface is \emph{geometrically simply connected} here if $\pi_1^{\et}(X_{\overline k})=1$, or equivalently every connected finite \'etale cover of $X_{\overline k}$ has degree one. We put
+\[
+ p_g(X)=\dim_k H^0(X,\omega_X),\qquad
+ K_X^2=\deg c_1(\omega_X)^2,\qquad c_2(X)=\deg c_2(T_X).
+\]
+The coherent irregularity is $\dim_k H^1(X,\OO_X)$; its vanishing is retained separately from simple connectedness in positive characteristic.
+
+\begin{mainthm}[Simply connected surface criterion]\label{thm-surface-criterion}
+Fix $k$, $\ell$, an integer $N\ge1$, and a real number $\varepsilon>0$. The following assertions are equivalent.
+\begin{enumerate}
+\item $T^1_\ell(X)$ holds for every smooth projective geometrically integral surface $X/k$.
+\item $T^1_\ell(Y)$ holds for every such surface $Y/k$ satisfying, simultaneously,
+\[
+ \pi_1^{\et}(Y_{\overline k})=1,\qquad
+ H^1(Y,\OO_Y)=0,\qquad \omega_Y\ \text{very ample},
+\]
+and
+\[
+ K_Y^2\ge N,\qquad p_g(Y)\ge N,\qquad c_2(Y)>0,\qquad
+ \left|\frac{K_Y^2}{c_2(Y)}-1\right|<\varepsilon.
+\]
+\end{enumerate}
+The implication from the second assertion to the first uses surfaces over the original field $k$, without extending its constants.
+\end{mainthm}
+
+\begin{maincor}[All divisors in positive characteristic]\label{cor-surface-all-divisors}
+Let $p$ be a prime and $\ell\ne p$. Suppose that, for one $N$ and one $\varepsilon$, $T^1_\ell(Y)$ holds for every finite field $k$ of characteristic $p$ and every surface $Y/k$ as in the second assertion of Theorem~\ref{thm-surface-criterion}. Then, for every finitely generated field $K$ of characteristic $p$ and every smooth proper variety $Z/K$, the cycle-class map
+\[
+ \Pic(Z_{\overline K})\otimes\Q_\ell\longrightarrow\bigcup_{K'/K}H^2_{\et}(Z_{\overline K},\Q_\ell(1))^{\Gal(\overline K/K')}
+\]
+($K'$ running through the finite separable extensions of $K$ in $\overline K$) is surjective.
+\end{maincor}
+\begin{proof}
+By Theorem~\ref{thm-surface-criterion} and Lemma~\ref{lem-surface-prime}, the conjecture holds for all smooth projective geometrically integral surfaces over all finite fields of characteristic $p$; a smooth projective connected surface is geometrically integral over its field of constants, which is all that is needed in what follows. The second corollary of ``The case of divisors'' in the introduction of \cite{AmbrosiSurface} gives the assertion. It combines Ambrosi's theorem on finitely generated extensions with a theorem of de Jong, proved by Morrow \cite[Theorem~4.3]{MorrowSurface}: over a finite field the conjecture for divisors on all smooth projective varieties follows from the case of surfaces.
+\end{proof}
+
+The theorem identifies a smaller intrinsic class on which the full surface conjecture can be tested. Its hypotheses describe $Y$ itself; no original surface, covering map or pencil is included as additional test data. It does not prove the conjecture on this class. The arbitrary thresholds belong to one construction, so their variation gives no succession of independent reductions.
+
+\subsection{What is known and what is added}
+Yuan's Theorem~1.6 already gives the fixed-field reduction with $H^1(\OO)=0$. His proof passes from a surface to a semistable abelian variety over $k(t)$ with ample Hodge bundle, uses a regular projective model of its dual, and takes a surface section. The inputs are his Hodge-bundle theorem, the Artin--Tate comparison with the rank form of the Birch--Swinnerton-Dyer conjecture, the regular-model theorem, and Poonen's finite-field Bertini theorem \cite[Theorem~1.1; Lemmas~4.2 and~4.4; Theorems~4.3 and~4.5; \S4.2]{YuanSurface}\cite[Theorem~1.1]{PoonenSurface}.
+
+That surfaces suffice for divisors at all is older: over finite fields it is a theorem of de Jong (unpublished), with a proof by Morrow \cite[Theorem~4.3]{MorrowSurface}, and Ambrosi \cite{AmbrosiSurface} passes from finite fields to finitely generated fields of positive characteristic. Kahn \cite[Theorem~1.1]{KahnSurface} reformulates the conjecture for one surface over a finite field by the vanishing of $H^3(U,\Q_\ell/\Z_\ell(1))$ for affine opens $U$ with $\Pic(U)=0$. None of these restricts the class of surfaces; version~1 of this paper did not mention them. The cases proved most recently are surfaces of geometric genus one, by Hamacher, Yang and Zhao \cite{HYZSurface} and by Guo and Yang \cite{GuoYangSurface}; the test surfaces here have arbitrarily large geometric genus.
+
+The recent comparison of Tate conjectures by Ertl, Keller and Qin still records Yuan's irregularity-zero reduction in this form \cite[Remark~4.13, p.~56]{EKQSurface}. That remark does not add a simple-connectedness hypothesis.
+
+The additional construction here concerns the geometric fundamental group of that model. It is finite abelian of order prime to $p$. A rational section permits its universal geometric cover to be defined over $k$, with a pointed generic fiber. That fiber is an abelian variety isogenous to the former one. Applying Yuan's model theorem again restores $H^1(\OO)=0$ while birational invariance retains simple connectedness. This gives the first proof of Theorem~\ref{thm-surface-criterion}.
+
+A second proof begins with Yuan's irregularity-zero surface itself. Fogarty proves smoothness of its Hilbert square \cite[Proposition~2.3 and Theorem~2.4]{FogartySurface}, and Biswas and Hogadi identify the latter's geometric fundamental group with the abelianization of the surface group \cite[Corollary~1.3]{BiswasHogadiSurface}. We prove that the geometric universal cover descends to the original finite field and still has $H^1(\OO)=0$. An explicit incidence pairing then transfers divisor Tate from a surface cut of that cover to the original surface. The coherent vanishing and the correspondence calculation, including the multiplicities in characteristic two, are proved in Section~\ref{sec-surface-hilbert-section}.
+
+The fundamental-group exact sequences, the pointed-cover theorem for abelian varieties, purity and the Lefschetz theorem are classical SGA results \cite[Expos\'es~IX--XI]{SGAOneSurface}\cite[Expos\'e~XII, Corollary~3.5]{SGATwoSurface}. The canonical and numerical refinements follow from high-degree cuts, adjunction and the Hilbert polynomial. They are supporting geometry, not new positivity or Chern-number theorems. The Fermat-quotient example in Section~\ref{sec-surface-strictness} distinguishes the two intrinsic test classes; it is not a new theorem on the Tate conjecture for Fermat surfaces.
+
+\subsection{Proof overview}
+Yuan's reduction associates to an arbitrary surface either a case where Tate is already known or a positive-dimensional semistable abelian variety $A/k(t)$ with ample Hodge bundle. Tate for the original surface follows from the rank equality $\BSD(A)$. His regular model $P$ of $A^\vee$ has $H^1(P,\OO_P)=0$ and a section over $\PP^1_k$.
+
+The section kills the geometric base fundamental group in the total space. Consequently $\pi_1(P_{\overline k})$ is a quotient of the abelian fundamental group of the geometric generic fiber. Coherent irregularity zero, the Kummer sequence and the Artin--Schreier sequence then make this quotient finite of order prime to $p$. The same section splits the arithmetic fundamental-group sequence and selects the required cover over $k$.
+
+Taking the cover can destroy coherent irregularity zero. Rebuilding the model recovers that vanishing. The covered generic fiber is a prime-to-$p$ isogenous abelian variety. The N\'eron mapping property shows that its dual has the same Hodge bundle as $A$. Yuan's regular-model theorem applies again. The new model has coherent irregularity zero and is birational to the cover, hence remains geometrically simply connected.
+
+Finally, smooth high-degree cuts preserve the geometric fundamental group and the injection on generic-fiber $H^1(\OO)$. The last surface cut has very ample canonical bundle and the prescribed numerical bounds. Its generic Jacobian contains the required abelian variety up to isogeny. The Artin--Tate comparison carries Tate for this surface back to the original one. The rational base, the section, and the prime-to-$p$ degree are used at the respective steps just described.
+
+The second proof starts after Yuan's reduction to a surface with $H^1(\OO)=0$. Its Hilbert square has finite geometric fundamental group of order prime to $p$. A lift of Frobenius defines the geometric universal cover over $k$. Coherent irregularity zero on this cover requires a separate argument: a quotient of a blowup of the product cover is controlled by additive torsors and by involutions with fixed points. This argument remains valid in characteristic two. Two ample cuts give a simply connected surface, and the incidence correspondence has an adjoint composite equal to a nonzero scalar times the identity plus a divisor-valued operator. Hence every invariant class becomes a divisor class when Tate holds on the cut. Fixing the first cut and increasing the degree of the second imposes the same canonical and numerical conditions.
+
+\section{The fixed-prime convention and Yuan's inputs}
+This section makes the conjectural assertion and the known reduction precise before constructing the extra cover.
+
+\begin{lemma}[Independence of the auxiliary prime]\label{lem-surface-prime}
+For a smooth projective geometrically integral surface $X/k$, surjectivity in \eqref{eq-surface-tate} for one prime $\ell\ne p$ is equivalent to surjectivity for every such prime. It is also equivalent to the multiplicity of $1$ as a Frobenius eigenvalue on $H^2_{\et}(X_{\overline k},\Q_\ell(1))$ being $\operatorname{rank}\NS(X_{\overline k})^{\Gal(\overline k/k)}$.
+\end{lemma}
+\begin{proof}
+Put $M=\NS(X_{\overline k})\otimes\Q$. Its intersection pairing is nondegenerate by the surface Hodge index theorem in arbitrary characteristic \cite[\S5, p.~17]{KleimanSurface}. Galois acts through a finite group and preserves this pairing, so the restriction to the invariant subspace $M^{\Gal(\overline k/k)}$ is nondegenerate: pair an invariant vector with the average of any other vector. Norms of divisors show that the image of $\Pic(X)\otimes\Q$ is exactly this invariant subspace.
+
+Suppose surjectivity holds for one $\ell$. The Frobenius-fixed subspace of $V=H^2_{\et}(X_{\overline k},\Q_\ell(1))$ is then the nondegenerate algebraic invariant subspace. Its orthogonal complement is Frobenius-stable and has no fixed vector. Hence Frobenius minus one is invertible on that complement, so the generalized $1$-eigenspace equals the fixed subspace. The characteristic polynomial on degree-two cohomology is independent of $\ell$ \cite[Theorem~(1.6), p.~276]{DeligneSurface}. For another prime, the algebraic invariant subspace therefore already has the full dimension of the generalized $1$-eigenspace and equals the fixed subspace. The same argument proves the stated multiplicity criterion. This uses the usual surface intersection and Frobenius facts underlying the divisor Tate formulation in \cite[Conjecture~1.5 and \S4.1]{YuanSurface}; it assumes no general semisimplicity conjecture.
+\end{proof}
+
+Write $K=k(t)$ and $S=\PP^1_k$. For an abelian variety $A/K$, its \emph{Hodge bundle} on $S$ is $e^*\Omega^1_{\mathcal A/S}$, where $\mathcal A$ is its N\'eron model and $e$ its identity section. We use $\BSD(A)$ only for the equality between the order of vanishing of its $L$-function at $s=1$ and the Mordell--Weil rank. No leading-coefficient formula is required.
+
+We use the following exact consequences of Yuan's construction. For every surface $X/k$ as in Theorem~\ref{thm-surface-criterion}, either $T^1_\ell(X)$ is already known, or there is a positive-dimensional $A/K$ with everywhere semi-abelian reduction and ample Hodge bundle, for which
+\begin{equation}\label{eq-surface-first-transfer}
+                   \BSD(A)\ \Longrightarrow\ T^1_\ell(X).
+\end{equation}
+These are Steps~1--2 of \cite[\S4.2]{YuanSurface}: a finite-field Lefschetz pencil gives a semistable curve fibration, and the generic Jacobian is isogenous to $A$ times a constant abelian variety by his Theorem~1.1. The constant factor over $k(t)$ has rank and analytic rank zero. His Lemma~4.2 gives the isogeny and product properties of the rank equality; Lemma~\ref{lem-surface-prime} reconciles the fixed-prime notation.
+
+For every semistable abelian variety $D/K$, Yuan's Theorem~4.5 provides a projective flat regular model $\psi:P\to S$ of the \emph{same} generic variety $D$, with
+\begin{equation}\label{eq-surface-model}
+        R^1\psi_*\OO_P\simeq\Lie(\mathcal D^\vee/S).
+\end{equation}
+No extension of $k$ or replacement of $D$ occurs in this conclusion. Since $k$ is perfect, $P$ is smooth over $k$. The connected geometric generic fiber and normality of $S$ give $\psi_*\OO_P=\OO_S$. In particular, applying \eqref{eq-surface-model} to $D=A^\vee$ gives
+\begin{equation}\label{eq-surface-irregularity}
+                         H^1(P,\OO_P)=0:
+\end{equation}
+the bundle on the right of \eqref{eq-surface-model} is dual to the ample Hodge bundle of $A$, and therefore has no global sections on $\PP^1_k$; Leray and $H^1(S,\OO_S)=0$ give the assertion. This is Yuan's Step~3.
+
+Finally, if $Y/k$ is a smooth projective surface with a morphism to $S$ whose geometric generic fiber is a smooth connected curve with Jacobian $J/K$, the rank-form Artin--Tate theorem gives
+\begin{equation}\label{eq-surface-artin-tate}
+                        T^1_\ell(Y)\ \Longleftrightarrow\ \BSD(J)
+\end{equation}
+\cite[Theorem~4.3]{YuanSurface}. These known inputs are used with their original fixed field.
+
+\section{Removing the geometric fundamental group}
+This section constructs a simply connected regular model without losing the ample Hodge bundle.
+
+\begin{lemma}[Finite fundamental group of the first model]\label{lem-surface-finite-pi}
+Let $P$ be smooth projective and geometrically integral over $k$, with a morphism $\psi:P\to\PP^1_k$ admitting a section. Suppose its generic fiber is an abelian variety and $H^1(P,\OO_P)=0$. Then $\pi_1^{\et}(P_{\overline k})$ is finite abelian of order prime to $p$.
+\end{lemma}
+\begin{proof}
+Take a nonempty open $U\subset\PP^1_k$ on which the family is an abelian scheme. The smooth proper homotopy sequence is right exact and split by the section:
+\[
+ \pi_1(P_{\overline\eta})\longrightarrow
+ \pi_1(P_{U,\overline k})\longrightarrow
+ \pi_1(U_{\overline k})\longrightarrow1
+\]
+\cite[Expos\'e~X, Theorem~1.3 and Corollary~1.4]{SGAOneSurface}. No left injectivity is needed. Normality gives a surjection $\pi_1(P_{U,\overline k})\to\pi_1(P_{\overline k})$. The image of the section subgroup becomes trivial, since the section extends over $\PP^1_{\overline k}$, which has trivial fundamental group. Therefore $G=\pi_1(P_{\overline k})$ is a quotient of $\pi_1(P_{\overline\eta})$. The latter is abelian because $P_{\overline\eta}$ is an abelian variety \cite[Expos\'e~XI, \S2 and Theorem~2.1]{SGAOneSurface}. Thus $G$ is abelian.
+
+By coherent base change, $H^1(P_{\overline k},\OO)=0$. The tangent space of the connected Picard scheme is this group, so that connected Picard scheme is trivial. For every positive integer $m$ prime to $p$, Kummer gives
+\[
+ \operatorname{Hom}_{\mathrm{cont}}(G,\mu_m)
+       =H^1(P_{\overline k},\mu_m)
+       \simeq\Pic(P_{\overline k})[m]
+       =\NS(P_{\overline k})[m].
+\]
+The N\'eron--Severi group is finitely generated, so its torsion subgroup is finite. Passing over all such $m$ shows that the prime-to-$p$ character group of $G$ is finite. On the other hand the Artin--Schreier sequence gives $H^1(P_{\overline k},\Z/p)=0$: the map $a\mapsto a^p-a$ on $\overline k$ is onto, and $H^1(\OO)=0$. Hence the abelian pro-$p$ part of $G$ has no quotient $\Z/p$ and is zero. Finite characters separate points of an abelian profinite group, proving the result. These are the Picard and fundamental-group relations of \cite[Expos\'e~XI, Propositions~6.4 and~6.7--6.8, Corollaries~6.6 and~6.10]{SGAOneSurface}.
+\end{proof}
+
+\begin{proposition}[A simply connected model over the same field]\label{prop-surface-rebuilt-model}
+Let $A/K$ be positive-dimensional, have everywhere semi-abelian reduction on $\PP^1_k$, and have ample Hodge bundle. There are an abelian variety $A_1/K$, prime-to-$p$ isogenous to $A$, and a smooth projective geometrically integral model $P_1\to\PP^1_k$ of $A_1^\vee$ such that
+\[
+              \pi_1^{\et}(P_{1,\overline k})=1,
+              \qquad H^1(P_1,\OO_{P_1})=0.
+\]
+All these objects and morphisms are defined over the original fields.
+\end{proposition}
+\begin{proof}
+Let $P\to S$ be Yuan's model of $A^\vee$ in \eqref{eq-surface-model}. The generic zero section extends over the regular curve $S$ by properness, giving a section $s:S\to P$. In particular $P$ has a $k$-rational point. Equations~\eqref{eq-surface-model}--\eqref{eq-surface-irregularity} and Lemma~\ref{lem-surface-finite-pi} show that $G=\pi_1(P_{\overline k})$ is finite of prime-to-$p$ order $n$.
+
+The rational point splits the arithmetic exact sequence
+\[
+ 1\longrightarrow G\longrightarrow\pi_1(P)
+ \longrightarrow\Gal(\overline k/k)\longrightarrow1
+\]
+\cite[Expos\'e~IX, Theorem~6.1]{SGAOneSurface}. Its splitting image is closed and has index $n$, hence is open. The corresponding connected finite \'etale cover $P'\to P$ is defined over $k$, has degree $n$, and has geometrically connected simply connected base change. Indeed its geometric subgroup is the intersection of the splitting image with $G$, which is trivial, and its arithmetic image is all of $\Gal(\overline k/k)$. The entire section $s$ lifts: its fundamental-group image is precisely this splitting subgroup, since $\pi_1(S)=\Gal(\overline k/k)$.
+
+The generic fiber $D=P'_K$ is integral and is a finite \'etale cover of $A^\vee$. The lifted section gives a $K$-point over zero. Its finite algebra of global functions is a field and injects into $K$ by evaluation at this point, so it equals $K$. Coherent cohomology commutes with field extension, so $H^0(D_{\overline K},\OO)=\overline K$ and $D$ is geometrically connected. A pointed connected finite \'etale cover of an abelian variety has a unique abelian-variety structure for which the cover is an isogeny \cite[Expos\'e~XI, \S2]{SGAOneSurface}. This structure descends even though $K$ is imperfect. After $\overline K/K$, addition and inversion are the unique pointed lifts of the corresponding maps on $A^\vee$. Over $\overline K\otimes_K\overline K$, the two pullbacks of each lift have an open-and-closed equalizer, since $D\to A^\vee$ is \'etale. Each geometric source fiber is connected and the equalizer contains its identity point, so the pullbacks agree everywhere. Fpqc descent of morphisms gives the two maps over $K$, and their group identities descend as well \cite[Tag~023Q]{StacksSurface}. Thus $D\to A^\vee$ is an isogeny of degree $n$.
+
+Put $A_1=D^\vee$. Dualizing gives a prime-to-$p$ isogeny $f:A\to A_1$. There is a homomorphism $g:A_1\to A$ with $gf=[n]$ and $fg=[n]$. Both maps extend to the N\'eron models by the mapping property \cite[Expos\'e~IX, \S1.1, formulas~(1.1.1)--(1.1.3)]{SGASevenSurface}. Their pullbacks on invariant differentials have composites multiplication by $n$. Because $n$ is invertible on $S$, these are inverse isomorphisms after multiplying one by $n^{-1}$. The Hodge bundle of $A_1$ is therefore isomorphic to that of $A$, and is ample. Semi-abelian reduction is preserved by isogeny \cite[Expos\'e~IX, Proposition~3.5 and Remark~3.5.1]{SGASevenSurface}.
+
+Apply Yuan's model theorem again, now to the identical generic abelian variety $D=A_1^\vee$. It gives a model $P_1\to S$ with $H^1(P_1,\OO_{P_1})=0$ by the same Leray argument. We have not asserted this vanishing for $P'$ itself. The smooth proper $k$-varieties $P'$ and $P_1$ have the same function field, since both model $D/K$. They are birational. Purity and birational invariance of the fundamental group for smooth proper varieties give
+\[
+                    \pi_1(P_{1,\overline k})=
+                    \pi_1(P'_{\overline k})=1
+\]
+\cite[Expos\'e~X, Corollaries~3.3--3.4]{SGAOneSurface}. This proves all the assertions, including the unchanged field of constants.
+\end{proof}
+
+\section{Surface sections and their numerical invariants}\label{sec-surface-cuts}
+This section makes all of the remaining conditions in Theorem~\ref{thm-surface-criterion} hold in the same final surface section.
+
+\begin{proposition}[High-degree surface sections]\label{prop-surface-cuts}
+Let $P/k$ be smooth projective and geometrically integral of dimension at least two, with $H^1(P,\OO_P)=0$. Suppose $P\to\PP^1_k$ has smooth geometrically integral generic fiber. Given $N$ and $\varepsilon$ as in Theorem~\ref{thm-surface-criterion}, there is a smooth projective geometrically integral surface $Y/k$ mapping to $\PP^1_k$, with smooth geometrically integral generic fiber, such that
+\[
+ H^1(Y,\OO_Y)=0,\qquad
+ \pi_1(Y_{\overline k})\simeq\pi_1(P_{\overline k}),
+\]
+the canonical bundle and numerical invariants satisfy all the conditions of that theorem, and pullback induces an injection
+\[
+                 H^1(P_K,\OO_{P_K})\longrightarrow H^1(Y_K,\OO_{Y_K}).
+\]
+If $\dim P=2$, the pullback uses first the projection $P\times_k\PP^1_k\to P$.
+\end{proposition}
+\begin{proof}
+In dimension two replace $P$ by $P\times_k\PP^1_k$, retaining the original morphism to the base. This preserves $H^1(\OO)$, the geometric fundamental group and the generic-fiber $H^1(\OO)$. We can thus start in dimension at least three.
+
+We recall precisely how the smooth cuts can be chosen over $k$. For a current smooth projective ambient variety $V$ of dimension $m\ge3$, choose a very ample embedding and a smooth closed fiber $V_s$ over a point $s$ of sufficiently large residue degree. Poonen's theorem gives limiting densities
+\[
+ \delta_V=\zeta_V(m+1)^{-1}>0,\qquad
+ \delta_s=\zeta_{V_s}(m)^{-1}
+\]
+for an ambient homogeneous equation to cut a smooth hypersurface on $V$ and on $V_s$, respectively \cite[Theorem~1.1]{PoonenSurface}. On the smooth proper locus of the family, the Weil bounds and trace formula \cite[\S1.5 and Theorem~(1.6), pp.~275--276]{DeligneSurface}, with fixed Betti numbers, show that $\delta_s\to1$ as $[k(s):k]\to\infty$. Choose $s$ so that $\delta_V+\delta_s>1$. The intersection of the two sets of equations then has positive lower density. In particular equations satisfying both conditions exist in arbitrarily large degree. This is the two-density argument of \cite[\S4.2, Step~4]{YuanSurface}. Smoothness of the chosen closed-fiber section gives smoothness of the generic-fiber section by openness and properness.
+
+For a sufficiently large degree $d$, write the cut as $V'\in|L^d|$. Serre duality and Serre vanishing \cite[Tags~0B5U, 0FVV and~0FVZ]{StacksSurface} give
+\[
+ H^2(V,L^{-d})=0,\qquad
+ H^1(V_K,L^{-d}|_{V_K})=0.
+\]
+The first uses $m\ge3$, and the second uses $\dim V_K\ge2$. The divisor sequences show that $H^1(V',\OO_{V'})=0$ and that the generic $H^1(\OO)$ map is injective. The analogous $H^1$ vanishing over geometric fields shows connectedness of each section and its generic fiber; smoothness then gives geometric integrality. The Lefschetz theorem gives an isomorphism
+\[
+                     \pi_1(V'_{\overline k})\simeq\pi_1(V_{\overline k})
+\]
+at every cut, including the last cut from dimension three to dimension two \cite[Expos\'e~XII, Corollary~3.5]{SGATwoSurface}. Repeating gives a smooth projective threefold $W$ with the required coherent and fundamental-group properties.
+
+For the last cut choose a very ample $L$ on $W$, put $H=c_1(L)$ and $K_W=c_1(\omega_W)$, and take a sufficiently large degree $d$ satisfying all the preceding smoothness and vanishing conditions. The bundle $\omega_W\otimes L^d$ is very ample for all sufficiently large $d$ \cite[Tag~0FVC]{StacksSurface}. Adjunction, from the conormal exact sequence \cite[Tag~06BB]{StacksSurface}, gives
+\[
+                  \omega_Y=(\omega_W\otimes L^d)|_Y,
+\]
+so $\omega_Y$ is very ample. From the conormal and normal-bundle sequences and multiplicativity of Chern classes \cite[Tag~02UI]{StacksSurface} one obtains
+\begin{align}
+ K_Y^2&=d^3H^3+2d^2K_WH^2+dK_W^2H,\label{eq-surface-k-square}\\
+ c_2(Y)&=d^3H^3+d^2K_WH^2+d\,c_2(W)H.\label{eq-surface-c-two}
+\end{align}
+For example, $c(T_Y)=c(T_W)|_Y/(1+dH)|_Y$; its degree-two term is $c_2(W)+dK_WH+d^2H^2$, which gives \eqref{eq-surface-c-two} after intersecting with $dH$. The common leading coefficient is $H^3>0$. Thus $K_Y^2\to\infty$, $c_2(Y)>0$ eventually, and $K_Y^2/c_2(Y)\to1$.
+
+The divisor sequence and the Hilbert polynomial \cite[Tags~0BEM and~0BJ8]{StacksSurface} give
+\[
+ \chi(\OO_Y)=\chi(\OO_W)-\chi(L^{-d})
+             =\frac{H^3}{6}d^3+O(d^2).
+\]
+Since $Y$ is geometrically connected and $H^1(Y,\OO_Y)=0$, Serre duality gives $p_g(Y)=\chi(\OO_Y)-1\to\infty$. One common degree threshold therefore imposes all the numerical conditions, with the positive-density choice still available. All cuts and morphisms are over $k$.
+\end{proof}
+
+\section{Proof of the criterion}
+This section transfers the Tate assertion from the constructed surface to the original one.
+
+\begin{proof}[Proof of Theorem~\ref{thm-surface-criterion}]
+The first assertion implies the second by restriction. Conversely suppose the second assertion, and fix any smooth projective geometrically integral surface $X/k$. Apply the known Yuan reduction \eqref{eq-surface-first-transfer}. If it already proves $T^1_\ell(X)$, there is nothing to do. Otherwise it supplies a positive-dimensional semistable $A/K$ with ample Hodge bundle.
+
+Proposition~\ref{prop-surface-rebuilt-model} gives a prime-to-$p$ isogenous $A_1$ and a simply connected smooth projective model $P_1$ of $A_1^\vee$ with coherent irregularity zero. Proposition~\ref{prop-surface-cuts} supplies a surface $Y/k$ with every required intrinsic and numerical property. Let $J/K$ be the Jacobian of its smooth geometrically integral generic curve. Pullback of line bundles defines
+\[
+                              A_1\longrightarrow J.
+\]
+Indeed the identity component of the generic Picard variety of $P_1$ is $A_1$; if the padding by $\PP^1$ was used, it does not change that identity component. The map on tangent spaces is the composite injection on $H^1(\OO)$ of Proposition~\ref{prop-surface-cuts}. Its kernel is therefore finite. Poincar\'e reducibility makes $A_1$ an isogeny factor of $J$, as in Yuan's Step~4.
+
+By hypothesis $T^1_\ell(Y)$ holds. Equations~\eqref{eq-surface-artin-tate} and \eqref{eq-surface-first-transfer}, and Yuan's isogeny and product lemma, now give
+\[
+ T^1_\ell(Y)\ \Longrightarrow\ \BSD(J)
+ \ \Longrightarrow\ \BSD(A_1)
+ \ \Longrightarrow\ \BSD(A)
+ \ \Longrightarrow\ T^1_\ell(X).
+\]
+The product implication uses nonnegativity of the analytic-rank defect for each abelian factor, as in \cite[\S4.1 and Lemma~4.2]{YuanSurface}. There has been no extension of $k$ at any step. Since $X$ was arbitrary, the first assertion follows.
+\end{proof}
+
+\section{A second surface reduction through the Hilbert square}
+\label{sec-surface-hilbert-section}
+
+This section proves the same criterion by passing through the Hilbert square and an explicit divisor correspondence.
+Throughout the section, $k$ is a finite field of characteristic $p$,
+$\ell\ne p$ is a prime, and
+\[
+ V_\ell(X)=H^2_{\mathrm{\acute et}}
+       (X_{\overline k},\mathbf Q_\ell(1))
+\]
+for a smooth projective $k$-variety $X$.  Divisor Tate for $X$ means the
+surjectivity of
+\[
+ \operatorname{Pic}(X)\otimes_{\mathbf Z}\mathbf Q_\ell
+       \longrightarrow V_\ell(X)^{\operatorname{Gal}(\overline k/k)}.
+\]
+All constructions below are over $k$ unless an algebraic closure is
+explicitly specified.  Intersection products on a smooth projective variety
+are followed by its degree map when an integral sign is used.
+
+\begin{proposition}\label{prop-surface-hilbert-reduction}
+Let $S/k$ be a smooth projective geometrically integral surface with
+$H^1(S,\mathcal O_S)=0$.  Given an integer $N\geq1$ and a real number
+$\epsilon>0$, there is a smooth projective geometrically integral surface
+$Y/k$ such that
+\[
+ \pi_1^{\mathrm{\acute et}}(Y_{\overline k})=1,
+ \qquad H^1(Y,\mathcal O_Y)=0,
+ \qquad \omega_Y\text{ is very ample},
+\]
+\[
+ K_Y^2\geq N,\qquad p_g(Y)\geq N,\qquad c_2(Y)>0,
+ \qquad \left|\frac{K_Y^2}{c_2(Y)}-1\right|<\epsilon,
+\]
+and divisor Tate for $Y$ at $\ell$ implies divisor Tate for $S$ at $\ell$.
+The surface $Y$ and the correspondences giving this implication are
+defined over the original field $k$.
+\end{proposition}
+
+The proof occupies the following lemmas.  The Hilbert square both abelianizes
+the geometric fundamental group and supplies an explicit correspondence
+whose self-pairing can be computed on a blowup.  In particular, no assertion
+about Tate classes on a fourfold is needed.
+
+\subsection{The universal family and its integral trace identities}
+
+\begin{lemma}\label{lem-surface-hilbert-universal}
+Let $S$ be a smooth projective geometrically integral surface over a field.
+Put
+\[
+ M=\operatorname{Hilb}^2(S),\qquad
+ B=\operatorname{Bl}_{\Delta}(S\times S),\qquad
+ b:B\longrightarrow S\times S,
+\]
+write $E$ for the exceptional divisor, and put $r_i=p_i b$.  The universal
+family of length-two subschemes is canonically isomorphic to $B$.  Its
+structure morphism
+\[
+ q:B\longrightarrow M
+\]
+is finite locally free of degree two, and the involution $\sigma$ interchanging
+the two factors of $S\times S$ lifts to $B$ and gives $M=B/\langle\sigma\rangle$.
+The variety $M$ is smooth, projective, and geometrically integral of
+dimension four.  These statements include characteristic two.
+\end{lemma}
+
+\begin{proof}
+The asserted properties of $M$ are Fogarty's surface theorem: see
+\cite[Proposition 2.3 and Theorem 2.4, p.~517]{FogartySurface}; its
+Hilbert--Chow interpretation is
+\cite[Corollary 2.6, p.~518]{FogartySurface}.  We give the universal-family
+description explicitly, since it is important here in characteristic two.
+
+Let $U\subset S\times M$ be the universal family.  The map $U\to M$ is finite
+locally free of rank two by the definition of the Hilbert functor.  Every
+quadratic locally free algebra $\mathcal A$ has a canonical conjugation
+\[
+ a\longmapsto \operatorname{Tr}_{\mathcal A/\mathcal O}(a)-a.
+\]
+Locally, with a basis $1,z$ and a relation $z^2-sz+n=0$, this sends $z$ to
+$s-z$ and is an algebra involution.  This description proves both that the
+construction is independent of the basis and that it commutes with base
+change.  It therefore defines an involution on $U$.  If $r_1:U\to S$ is
+the universal evaluation map, its conjugate $r_2$ defines a canonical map
+$(r_1,r_2):U\to S\times S$.
+
+The computation is local near the support of a length-two subscheme.  On
+the chart of $\operatorname{Hilb}^2(\mathbf A^2)$ where $1,x$ is a basis of
+the quotient algebra, the ideal is uniquely of the form
+\begin{equation}\label{eq-surface-hilbert-chart-ideal}
+ (y-cx-d,\ x^2+sx+t).
+\end{equation}
+The chart has coordinates $(s,t,c,d)$, and its universal family has
+coordinates $(u,s,c,d)$, where $u$ is the chosen root and
+$t=-u^2-su$.  The other root is $-s-u$.  The chart of the blowup in which
+$x_2-x_1$ generates the diagonal ideal has coordinates
+$(x_1,y_1,\eta,c)$ with
+\[
+ x_2=x_1+\eta,\qquad y_2=y_1+c\eta.
+\]
+The two charts are identified by
+\begin{equation}\label{eq-surface-hilbert-chart-map}
+ s=-2x_1-\eta,\qquad t=x_1(x_1+\eta),\qquad
+ d=y_1-cx_1,\qquad u=x_1.
+\end{equation}
+The inverse is
+$x_1=u$, $\eta=-s-2u$, $y_1=cu+d$.  These are polynomial formulas over
+$\mathbf Z$ and require no division by two.  Interchanging $x$ and $y$
+gives the other blowup chart.  Together they cover every nonreduced
+length-two subscheme; the distinct-point locus gives the usual ordered
+pair cover.
+
+For a smooth surface one uses an \emph{\'etale} coordinate map to
+$\mathbf A^2$ near a support point.  The coordinate calculation applies
+\'etale locally: a finite subscheme supported at the chosen point, together
+with any infinitesimal deformation of it, has a unique lift through an
+\'etale map once its special-fibre lift is fixed.  Equivalently, the induced
+map of the corresponding open Hilbert functors is \'etale.
+On the product, one first takes the neighbourhood of the diagonal on which
+the inverse image of the coordinate diagonal is the actual diagonal;
+the other components of the \'etale fibre product are
+removed.  Blowup commutes with this flat base change.
+
+Consequently the inverse image of the diagonal ideal under
+$(r_1,r_2):U\to S^2$ is invertible, locally generated by $\eta$.  The
+universal property of the blowup gives a \emph{canonical} map $U\to B$.
+The displayed charts show that it is an isomorphism.  This also proves
+gluing: the map was defined before coordinates were chosen, and being an
+isomorphism is local for a faithfully flat \'etale cover.
+In these coordinates the conjugation is
+\begin{equation}\label{eq-surface-hilbert-chart-involution}
+ (x_1,y_1,\eta,c)\longmapsto
+ (x_1+\eta,y_1+c\eta,-\eta,c).
+\end{equation}
+It is the lift of interchanging the two factors and fixes $E$ pointwise.
+
+The finite map $q$ is generically the separable ordered-pair cover of
+degree two.  On any affine open of the normal variety $M$, the invariant
+subalgebra of $q_*\mathcal O_B$ is integral over $\mathcal O_M$ and has
+the same fraction field as $\mathcal O_M$.  Normality gives
+$(q_*\mathcal O_B)^{\langle\sigma\rangle}=\mathcal O_M$.
+This proves the asserted quotient description, including in characteristic
+two.
+\end{proof}
+
+\begin{lemma}\label{lem-surface-hilbert-trace}
+For the maps in Lemma~\ref{lem-surface-hilbert-universal}, one has the
+integral Chow-correspondence identities
+\begin{equation}\label{eq-surface-hilbert-trace-identities}
+ q^*q_* =1+\sigma_*,\qquad q_*q^*=2.
+\end{equation}
+They hold on Chow groups and on \'etale cohomology with
+$\mathbf Q_\ell$ coefficients, including when $\ell=2$.
+If
+\[
+ j=q_*r_1^*,\qquad \beta=q_*[E]\in\operatorname{CH}^1(M),
+\]
+then
+\begin{equation}\label{eq-surface-hilbert-pullback-identities}
+ q^*j(\alpha)=r_1^*\alpha+r_2^*\alpha,
+ \qquad q^*\beta=2[E].
+\end{equation}
+For the blowup $b$,
+\begin{equation}\label{eq-surface-hilbert-blowup-identities}
+ b_*[B]=[S^2],\qquad b_*[E]=0,\qquad b_*[E]^2=-[\Delta].
+\end{equation}
+In the last expression $[E]^2$ denotes the self-intersection class.
+\end{lemma}
+
+\begin{proof}
+The fibre product $B\times_M B$ is finite flat over either copy of $B$.
+Its top-dimensional cycle has no component supported over a proper closed
+subset of $B$: the minimal primes in a finite flat algebra lie over minimal
+primes of the base.  Over the distinct-point locus, this fibre product is
+the disjoint union of the diagonal and the graph of $\sigma$, both with
+multiplicity one.  Hence
+\[
+ [B\times_M B]=[\Delta_B]+[\Gamma_\sigma]
+       \quad\hbox{in }\operatorname{CH}^4(B\times B).
+\]
+Flatness makes the graph composition Tor-independent, so this is exactly
+the correspondence representing $q^*q_*$.  In particular it proves the
+identity on the entire cohomology group, rather than just on algebraic
+classes.  The other identity follows from the degree-two flat pullback
+and the projection formula.  Applying the first identity to $r_1^*\alpha$
+and to $[E]$ gives
+\eqref{eq-surface-hilbert-pullback-identities}.
+
+The first two blowup identities follow from birationality and the dimension
+of $b(E)$.  For the third, write $E=\mathbf P(N_{\Delta/S^2})$ and let
+$\xi=c_1(\mathcal O_E(1))$.  One has
+$\mathcal O_E(E)=\mathcal O_E(-1)$, and the pushforward of $\xi$ along
+the rank-two projective bundle $E\to\Delta$ is $1$.
+Thus $b_*[E]^2=-[\Delta]$.  All these are integral intersection identities.
+\end{proof}
+
+\begin{remark}\label{rem-surface-hilbert-boundary-two}
+The multiplicity in $\beta$ must not be suppressed in characteristic two.
+In the chart \eqref{eq-surface-hilbert-chart-ideal}, let $D$ be the reduced
+divisor of nonreduced subschemes.  If the characteristic is not two, its
+equation is $s^2-4t=0$; its pullback is $\eta^2=0$, and $E\to D$ is
+generically of degree one.  Thus $\beta=[D]$ and $q^*[D]=2[E]$.
+In characteristic two, $D$ has equation $s=0$.  Its pullback has equation
+$\eta=0$, while on $E$ one has $t=x_1^2$.  The map $E\to D$ is generically
+purely inseparable of degree two; hence $\beta=2[D]$ and $q^*[D]=[E]$.
+The uniform identity is $q^*\beta=2[E]$.  The argument below uses this
+identity and never requires a reduced scheme structure on a Hilbert--Chow
+fibre.
+\end{remark}
+
+\subsection{A simply connected cover with vanishing coherent first cohomology}
+
+\begin{lemma}\label{lem-surface-hilbert-finite-abelian}
+If $S/k$ is as in Proposition~\ref{prop-surface-hilbert-reduction}, then
+\[
+ G=\pi_1^{\mathrm{\acute et}}(S_{\overline k})^{\mathrm{ab}}
+\]
+is finite and has order prime to $p$.  Moreover
+$\pi_1^{\mathrm{\acute et}}(M_{\overline k})\simeq G$.
+\end{lemma}
+
+\begin{proof}
+Put $F=\overline k$.  Coherent base change gives $H^1(S_F,\mathcal O)=0$.
+The tangent space of the identity component of the Picard scheme is this
+group.  The identity component is therefore trivial, including its possible
+nonreduced structure, so $\operatorname{Pic}(S_F)=\operatorname{NS}(S_F)$
+is a finitely generated abelian group.  For every prime $r\ne p$, the Kummer
+sequence identifies
+\[
+ H^1_{\mathrm{\acute et}}(S_F,\mu_{r^n})
+       =\operatorname{Pic}(S_F)[r^n].
+\]
+These character groups are bounded by the fixed finite torsion subgroup
+of $\operatorname{NS}(S_F)$.  They imply that the maximal prime-to-$p$
+abelian quotient of $\pi_1(S_F)$ is finite.  The Artin--Schreier sequence,
+using surjectivity of $a\mapsto a^p-a$ on $F$, gives
+\[
+ H^1_{\mathrm{\acute et}}(S_F,\mathbf F_p)
+       \hookrightarrow H^1(S_F,\mathcal O)=0.
+\]
+A nonzero abelian pro-$p$ quotient would have a quotient of order $p$,
+so the abelian pro-$p$ quotient is trivial.  This proves the first assertion.
+The second is precisely
+\cite[Corollary 1.3]{BiswasHogadiSurface}, applied with $n=2$;
+that result has no restriction on the characteristic.
+\end{proof}
+
+\begin{lemma}\label{lem-surface-hilbert-arithmetic-cover}
+There exists a finite \'etale map $f:Z\to M$ over $k$
+of degree $e=|G|$, with $Z$ smooth projective and geometrically integral,
+such that $\pi_1^{\mathrm{\acute et}}(Z_{\overline k})=1$.
+\end{lemma}
+
+\begin{proof}
+The arithmetic fundamental group sequence
+\cite[Expos\'e IX, Theorem 6.1]{SGAOneSurface} is
+\[
+ 1\longrightarrow G\longrightarrow\pi_1(M)
+      \longrightarrow\operatorname{Gal}(\overline k/k)
+      \simeq\widehat{\mathbf Z}\longrightarrow1.
+\]
+Choose an element $\gamma\in\pi_1(M)$ above a topological generator $1$
+of $\widehat{\mathbf Z}$.  The homomorphism $n\mapsto\gamma^n$ from
+$\mathbf Z$ extends continuously to $\widehat{\mathbf Z}$, since its
+composition with every finite quotient has finite image.  Its composition
+with the displayed projection is the identity on the dense subgroup
+$\mathbf Z$, hence on $\widehat{\mathbf Z}$.  The image $C$ of this section
+is compact and closed, has $C\cap G=1$, and has index $|G|$.  It is
+therefore open.  The corresponding connected finite \'etale
+cover $Z\to M$ has degree $e$.
+
+The image of $C$ in the arithmetic quotient is all of
+$\widehat{\mathbf Z}$, so $Z$ is geometrically connected; its geometric
+fundamental group is $C\cap G=1$.  Smoothness and projectivity follow
+from the finite \'etale map to $M$.  A smooth geometrically
+connected variety is geometrically integral here: its irreducible
+components are disjoint open-and-closed components.  This construction
+uses no rational point of $M$ and no extension of its field of constants.
+\end{proof}
+
+The remaining coherent-cohomology assertion is not a formal consequence
+of simple connectedness in positive characteristic.  We prove it separately.
+
+\begin{lemma}\label{lem-surface-hilbert-ga-injection}
+Let $F$ be algebraically closed, let $V/F$ be a proper integral variety,
+and let a finite constant group $H$ act on $V$.  Suppose that its finite
+quotient $\rho:V\to Q$ exists as a scheme and that $H$ is generated by
+elements having a fixed geometric point on $V$.  Then
+\[
+ H^1(Q,\mathcal O_Q)\longrightarrow H^1(V,\mathcal O_V)
+\]
+is injective.  No flatness assumption on $\rho$ is required.
+\end{lemma}
+
+\begin{proof}
+Represent a class in the kernel by a $\mathbf G_a$-torsor $P\to Q$.
+Its pullback to $V$ is trivial, so choose a section $s$ of that pullback.
+For $h\in H$, the difference between $h(s)$ and $s$ is a global regular
+function on $V$, hence a constant $c_h\in F$.  The constants form a
+homomorphism from $H$ to the additive group of $F$ (up to the harmless
+choice of left-action convention).  If $h$ fixes $v\in V(F)$, its canonical
+action on the fibre of the pulled-back torsor at $v$ is the identity;
+therefore $c_h=0$.  The generating hypothesis implies $c_h=0$ for every
+$h$, so $s$ is invariant.
+
+Here invariant sections really do descend even if $\rho$ is not flat.
+On an affine quotient patch $U=\operatorname{Spec}A\subset Q$, write
+$\rho^{-1}U=\operatorname{Spec}B$, where $A=B^H$.  A $\mathbf G_a$-torsor
+on an affine scheme is trivial.  After choosing a trivialization of
+$P|_U$, the section $s$ is an element of $B$; its invariance says it lies
+in $B^H=A$.  Thus it descends to a section over $U$.  These descended
+sections agree on overlaps, as can be checked after the surjective map
+$\rho$.  They trivialize $P$ and prove the assertion.
+\end{proof}
+
+\begin{lemma}\label{lem-surface-hilbert-coherent-cover}
+The cover $Z$ in Lemma~\ref{lem-surface-hilbert-arithmetic-cover} satisfies
+$H^1(Z,\mathcal O_Z)=0$.
+\end{lemma}
+
+\begin{proof}
+Work first over $F=\overline k$.  Let $T\to S_F$ be the connected maximal
+abelian finite \'etale cover, with group $G$.  The inverse
+image of the diagonal under $T^2\to S_F^2$ is the disjoint union of the
+graphs
+\[
+ \Gamma_g=\{(gx,x):x\in T\},\qquad g\in G.
+\]
+Consequently flat base change for the blowup gives
+\[
+ B'=B_F\times_{S_F^2}T^2
+    =\operatorname{Bl}_{\coprod_{g\in G}\Gamma_g}(T^2).
+\]
+The map $B'\to B_F$ is a finite \'etale $G^2$-torsor.
+The group
+\[
+ W=(G\times G)\rtimes\langle\sigma\rangle
+\]
+acts on $B'$, where $\sigma$ interchanges the factors.  Since $G$ is
+abelian, multiplication defines a homomorphism
+\[
+ W\longrightarrow G,\qquad
+ (g_1,g_2)\sigma^a\longmapsto g_1g_2.
+\]
+Let $H$ be its kernel, generated by the anti-diagonal copy of $G$ and
+$\sigma$.
+
+We construct the quotient even when $p=2$ divides $|H|$.  The composite
+$g:B'\to B_F\to M_F$ is finite.  Set
+\begin{equation}\label{eq-surface-hilbert-relative-quotient}
+ Q=\operatorname{Spec}_{M_F}\bigl((g_*\mathcal O_{B'})^H\bigr).
+\end{equation}
+The invariant algebra is a coherent $\mathcal O_{M_F}$-submodule of a
+finite algebra, since $M_F$ is noetherian.  Thus $Q\to M_F$ is finite,
+and $Q$ is projective.  On an affine patch this is the ordinary finite-group
+invariant-ring quotient.  Its geometric fibres on points are the group
+orbits: distinct orbits can be separated by an invariant function, obtained
+by taking the product of the translates of a function that is zero on one
+orbit and one on the other.  This argument works in every characteristic.
+It also shows directly why taking this quotient does not require exactness
+of the invariants functor.  The finite affine quotient construction is the
+one in \cite[Expos\'e V, \S1, Corollary 1.5 and the Corollary 1.8 following
+Proposition 1.8]{SGAOneSurface}.
+
+The invariants for $G^2$ give $B_F$ by torsor descent, and their remaining
+$\sigma$-invariants give $M_F$ by
+Lemma~\ref{lem-surface-hilbert-universal}.  Hence
+$(g_*\mathcal O_{B'})^W=\mathcal O_{M_F}$.  Taking invariants in stages
+gives $Q/(W/H)=M_F$.
+
+Every geometric stabilizer for the $W$-action on $B'$ is contained in
+$H$.  Indeed, a nonidentity element of $G^2$ cannot fix a point, since
+its image on $T^2$ has no fixed point.  If $(g_1,g_2)\sigma$ fixes a point,
+then its image $(x,y)\in T^2$ satisfies $x=g_1y$ and $y=g_2x$.
+Freeness of the $G$-action on $T$ forces $g_1g_2=1$.
+If an element of $W/H$ fixes a geometric point of $Q$, choose a lift to
+$B'$; the orbit description supplies an element of $H$ making its lift
+fix that point of $B'$.  The stabilizer assertion then makes the original
+element of $W/H$ trivial.  Thus the residual $G=W/H$-action on $Q$ is free.
+For a finite constant group, emptiness of all nonidentity fixed-point
+schemes is exactly freeness; here it follows from the absence of geometric
+fixed points.  A free finite constant-group quotient of a projective
+scheme is a finite \'etale torsor
+\cite[Tag 07S7]{StacksSurface}.
+It follows that
+\[
+ Q\longrightarrow M_F
+\]
+is finite \'etale of degree $|G|$.  It is connected
+because $B'$ is integral and maps onto it.  Since
+$\pi_1(M_F)=G$, this is a geometric universal cover and is isomorphic
+over $M_F$ to $Z_F$.
+
+For completeness, blowing up the smooth codimension-two centres in
+$T^2$ preserves $H^1(\mathcal O)$.  One can see the required
+$R^i b'_*\mathcal O_{B'}=0$ for $i>0$ locally without a characteristic
+assumption.  If a centre is defined by a regular sequence $(a,b)$ on
+$\operatorname{Spec}A$, the blowup is covered by
+\[
+ \operatorname{Spec} A[z]/(az-b),\qquad
+ \operatorname{Spec} A[w]/(bw-a).
+\]
+On their intersection $w=z^{-1}$.  Every Laurent polynomial is a sum
+of one with nonnegative powers of $z$ and one with nonnegative powers
+of $w$, so the degree-one Cech cokernel is zero; the two-affine cover
+has no higher Cech cohomology.  The direct image of $\mathcal O$ is
+$\mathcal O$ by proper birationality and normality of the base.
+The centres are disjoint, so this proves the assertion for $b':B'\to T^2$.
+The resulting identifications are equivariant.  K\"unneth therefore gives
+\begin{equation}\label{eq-surface-hilbert-h1-blowup}
+ H^1(B',\mathcal O)=H^1(T^2,\mathcal O)
+       =H^1(T,\mathcal O)\oplus H^1(T,\mathcal O).
+\end{equation}
+Because $|G|$ is prime to $p$, taking $G$-invariants is exact, by averaging.
+Finite \'etale descent and cohomology then give
+\[
+ H^1(T,\mathcal O)^G=H^1(S_F,\mathcal O)=0.
+\]
+The anti-diagonal $G\subset H$ projects onto $G$ in both factors of
+\eqref{eq-surface-hilbert-h1-blowup}; hence
+\begin{equation}\label{eq-surface-hilbert-h1-invariants}
+ H^1(B',\mathcal O)^H=0.
+\end{equation}
+
+To apply Lemma~\ref{lem-surface-hilbert-ga-injection}, put
+$\tau_g=(g,g^{-1})\sigma$.  This involution fixes $\Gamma_g$ pointwise.
+On its normal bundle it acts by the scalar $-1$: in tangent coordinates,
+the normal vector is represented by $v_1-dg(v_2)$, and its image is the
+negative of that expression.  Thus $\tau_g$ fixes the entire exceptional
+projective bundle over $\Gamma_g$ pointwise, also in characteristic two.
+The elements $\tau_g$ generate $H$, since $\tau_1=\sigma$ and
+$\tau_g\tau_1=(g,g^{-1})$.  The lemma injects $H^1(Q,\mathcal O)$ into
+$H^1(B',\mathcal O)$, and its image is invariant.  Equation
+\eqref{eq-surface-hilbert-h1-invariants} therefore gives
+$H^1(Q,\mathcal O)=0$.  Since $Q\simeq Z_F$, coherent flat base change
+implies $H^1(Z,\mathcal O_Z)=0$.
+\end{proof}
+
+\subsection{An ample class and the pairing it induces}
+
+\begin{lemma}\label{lem-surface-hilbert-ample-pairing}
+Choose a very ample divisor $h$ on $S$ over $k$.  There is an ample
+integral divisor class $A$ on $M$, defined over $k$, such that $L=f^*A$
+is very ample on $Z$ and
+\begin{equation}\label{eq-surface-hilbert-A-pullback}
+ q^*A=a(r_1^*h+r_2^*h)-\nu[E]
+\end{equation}
+for positive integers $a,\nu$ satisfying
+\begin{equation}\label{eq-surface-hilbert-positive-c}
+ c=a^2(h^2)-2\nu^2>0.
+\end{equation}
+For all $\alpha,\gamma\in V_\ell(S)$,
+\begin{equation}\label{eq-surface-hilbert-pairing}
+ \int_M j(\alpha)j(\gamma)A^2
+   =c\int_S\alpha\gamma
+          +2a^2\left(\int_S\alpha h\right)
+                  \left(\int_S\gamma h\right).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Since $M$ is smooth, $\operatorname{CH}^1(M)=\operatorname{Pic}(M)$.
+In particular, both $j(h)=q_*r_1^*h$ and $\beta=q_*[E]$ are
+integral Cartier divisor classes over $k$.  Put
+\[
+ A_0=a_0j(h)-\beta.
+\]
+The integral identities of Lemma~\ref{lem-surface-hilbert-trace} give
+\[
+ q^*A_0=a_0b^*(p_1^*h+p_2^*h)-2E.
+\]
+The line bundle $\mathcal O_B(-E)=\mathcal O_B(1)$ is relatively ample
+for the blowup, while $\mathcal O_{S^2}(p_1^*h+p_2^*h)$ is ample.
+Thus $q^*A_0$ is ample for every sufficiently large $a_0$; see
+\cite[Lemmas 31.33.4 and 31.33.13, Tags 02OS and 02NS;
+Lemma 29.38.7(1), Tag 0892]{StacksSurface}.  Since $q$ is finite and
+surjective, ampleness descends, so $A_0$ is ample
+\cite[Lemma 30.17.2, Tag 0B5V]{StacksSurface}.
+Increase $a_0$ so that $a_0^2h^2>8$.  For a sufficiently large positive
+integer $r$, $A=rA_0$ and $L=f^*A$ are very ample.  Set $a=ra_0$ and
+$\nu=2r$.  This proves \eqref{eq-surface-hilbert-A-pullback} and
+\eqref{eq-surface-hilbert-positive-c}.  The integral pushforward class $\beta$ makes the construction uniform in the characteristic.
+
+For the pairing, abbreviate $h_i=r_i^*h$, $\alpha_i=r_i^*\alpha$, and
+$\gamma_i=r_i^*\gamma$.  Since $q$ has degree two,
+\begin{align*}
+ \int_M j(\alpha)j(\gamma)A^2
+ &=\frac12\int_B
+     (\alpha_1+\alpha_2)(\gamma_1+\gamma_2)
+     \bigl(a(h_1+h_2)-\nu E\bigr)^2.
+\end{align*}
+The terms linear in $E$ vanish after $b_*$, by
+\eqref{eq-surface-hilbert-blowup-identities}.  The nonexceptional term is
+\[
+ a^2\left(2(h^2)\int_S\alpha\gamma
+           +4\left(\int_S\alpha h\right)
+              \left(\int_S\gamma h\right)\right).
+\]
+For the $E^2$ term, restriction to the diagonal sends each sum of the
+two pullbacks to twice the original class.  The same blowup formula gives
+\[
+ \int_B(\alpha_1+\alpha_2)(\gamma_1+\gamma_2)E^2
+       =-4\int_S\alpha\gamma.
+\]
+Dividing their sum by two proves
+\eqref{eq-surface-hilbert-pairing}.  The calculation is an integral
+Chow-correspondence calculation followed by realization, so it applies
+to arbitrary cohomology classes and in every characteristic.
+\end{proof}
+
+\subsection{Two ordinary ample cuts and their numerical invariants}
+
+\begin{lemma}\label{lem-surface-hilbert-two-cuts}
+Let $Z/k$ be a smooth projective geometrically integral fourfold with
+$\pi_1^{\mathrm{\acute et}}(Z_{\overline k})=1$ and
+$H^1(Z,\mathcal O_Z)=0$, and let $L$ be a very ample divisor over $k$.
+For every $N\geq1$ and $\epsilon>0$ there are integers $m,d>0$ and
+smooth geometrically integral divisors
+\[
+ V\in|mL|,\qquad Y\in|dD|\quad(D=L|_V)
+\]
+defined over $k$, such that $Y$ has all the geometric and numerical properties listed for it in
+Proposition~\ref{prop-surface-hilbert-reduction}.  For $i:Y\hookrightarrow Z$,
+\begin{equation}\label{eq-surface-hilbert-Y-class}
+ i_*[Y]=mdL^2\quad\hbox{in }\operatorname{CH}^2(Z).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Embed $Z$ by $L$.  Poonen's finite-field Bertini theorem supplies a smooth
+divisor $V\in|mL|$ for every sufficiently large degree $m$:
+\cite[Theorem 1.1]{PoonenSurface}.  Here the positive limiting density
+implies existence in each sufficiently large degree, which allows all
+the following lower bounds on $m$ to be imposed simultaneously.  Serre
+duality and Serre vanishing give
+\[
+ H^1(Z_{\overline k},\mathcal O(-mL))=
+ H^2(Z_{\overline k},\mathcal O(-mL))=0
+\]
+for sufficiently large $m$.  The first vanishing, together with
+$H^0(Z_{\overline k},\mathcal O)=\overline k$, proves
+$H^0(V_{\overline k},\mathcal O)=\overline k$ from the divisor exact
+sequence.  Thus $V$ is geometrically connected and, being smooth,
+geometrically integral.  The second vanishing and $H^1(Z,\mathcal O)=0$
+give $H^1(V,\mathcal O)=0$.
+
+The \'etale Lefschetz theorem for an ample effective
+divisor in a smooth projective variety of dimension at least three gives
+\[
+ \pi_1(V_{\overline k})\simeq\pi_1(Z_{\overline k})=1;
+\]
+the applicable statement is
+\cite[Expos\'e XII, Corollary 3.5]{SGATwoSurface}, with its depth-at-least-three
+condition satisfied by smoothness of $Z$.  Fix one such $V$.
+
+Apply Poonen's theorem to the embedding of $V$ by $D=L|_V$ and choose
+a smooth $Y\in|dD|$ for a sufficiently large $d$.  On the threefold $V$,
+Serre duality and Serre vanishing give
+\[
+ H^1(V_{\overline k},\mathcal O(-dD))=
+ H^2(V_{\overline k},\mathcal O(-dD))=0.
+\]
+The same divisor exact sequence proves that $Y$ is geometrically integral
+and $H^1(Y,\mathcal O_Y)=0$.  The same Lefschetz theorem now gives
+$\pi_1(Y_{\overline k})\simeq\pi_1(V_{\overline k})=1$.  Intersection
+of the two divisor classes gives \eqref{eq-surface-hilbert-Y-class}.
+
+We record the numerical calculation to make the simultaneous nature of
+the requirements explicit.  Adjunction and the tangent exact sequence
+give, with all intersections on $V$,
+\begin{align}
+ K_Y^2
+   &=d^3D^3+2d^2K_VD^2+dK_V^2D,
+       \label{eq-surface-hilbert-K-square}\\
+ c_2(Y)
+   &=d^3D^3+d^2K_VD^2+d\,c_2(V)D.
+       \label{eq-surface-hilbert-c-two}
+\end{align}
+Indeed, $K_Y=(K_V+dD)|_Y$ and
+$c(T_Y)=c(T_V|_Y)/(1+dD|_Y)$, while $[Y]=dD$ on $V$.
+Since $D$ is ample, $D^3>0$.  Consequently $K_Y^2\to\infty$,
+$c_2(Y)>0$ for all sufficiently large $d$, and
+$K_Y^2/c_2(Y)\to1$.
+
+For sufficiently large $d$, $\omega_V\otimes\mathcal O_V(dD)$ is very
+ample; its restriction is $\omega_Y$ by adjunction.  Finally the
+divisor sequence and the Hilbert polynomial give
+\[
+ \chi(\mathcal O_Y)=\chi(\mathcal O_V)-\chi(\mathcal O_V(-dD))
+     =\frac{D^3}{6}d^3+O(d^2)
+\]
+\cite[Tags~0BEM and~0BJ8]{StacksSurface}. Serre duality and
+$H^1(Y,\mathcal O_Y)=0$ therefore give
+\begin{equation}\label{eq-surface-hilbert-pg}
+ p_g(Y)=\chi(\mathcal O_Y)-1
+       =\frac{D^3}{6}d^3+O(d^2).
+\end{equation}
+It tends to infinity.  Choosing one sufficiently large degree $d$ now
+imposes the canonical, numerical, and cohomological requirements
+simultaneously.  Both Bertini choices were made over $k$.
+\end{proof}
+
+\subsection{The incidence correspondence and descent of divisor Tate}
+
+\begin{proof}[Proof of Proposition~\ref{prop-surface-hilbert-reduction}]
+Construct $M$, $f:Z\to M$, and $A$ as above and apply
+Lemma~\ref{lem-surface-hilbert-two-cuts} with $L=f^*A$.  The resulting
+$Y$ has the required geometric and numerical properties.  Define
+\begin{equation}\label{eq-surface-hilbert-u-v}
+ u=i^*f^*q_*r_1^*:V_\ell(S)\longrightarrow V_\ell(Y),
+ \qquad
+ v=r_{1*}q^*f_*i_*:V_\ell(Y)\longrightarrow V_\ell(S).
+\end{equation}
+For the second map, the Gysin map $i_*$ first lands in
+$H^6(Z_{\overline k},\mathbf Q_\ell(3))$; $f_*$ and $q^*$ preserve this
+degree and twist, and $r_{1*}$ lowers them to degree two and twist one.
+Thus all the displayed maps have the stated source and target.  They
+are induced by algebraic correspondences over $k$ and commute with its
+Galois group.
+
+They also carry divisor classes to divisor classes.  More explicitly, the
+cycle operations for $v$ are
+\[
+ \operatorname{CH}^1(Y)\xrightarrow{i_*}\operatorname{CH}^3(Z)
+ \xrightarrow{f_*}\operatorname{CH}^3(M)
+ \xrightarrow{q^*}\operatorname{CH}^3(B)
+ \xrightarrow{r_{1*}}\operatorname{CH}^1(S).
+\]
+The pullback $q^*$ exists as a flat pullback by
+Lemma~\ref{lem-surface-hilbert-universal}; all the other pushforwards
+are proper.  For $u$, pullback of a divisor is pullback of a line bundle,
+and $q_*$ is divisor pushforward to the smooth variety $M$.
+Consequently these maps preserve divisor cycle classes \emph{defined
+over $k$}, rather than merely geometric algebraic classes.
+
+Projection formulas, \eqref{eq-surface-hilbert-Y-class}, and
+\eqref{eq-surface-hilbert-pairing} give, for every
+$\alpha,\gamma\in V_\ell(S)$,
+\begin{align*}
+ \int_S(vu\alpha)\gamma
+  &=\int_Y u(\alpha)u(\gamma)\\
+  &=e\,md\int_M j(\alpha)j(\gamma)A^2\\
+  &=e\,md\left(c\int_S\alpha\gamma
+       +2a^2\left(\int_S\alpha h\right)
+              \left(\int_S\gamma h\right)\right).
+\end{align*}
+Poincar\'e duality on $S$ therefore yields the operator identity
+\begin{equation}\label{eq-surface-hilbert-vu}
+ vu(\alpha)=e\,md\left(c\alpha
+                 +2a^2\left(\int_S\alpha h\right)h\right).
+\end{equation}
+Its coefficient $c$ is positive by
+\eqref{eq-surface-hilbert-positive-c}, hence nonzero in $\mathbf Q_\ell$.
+
+Assume divisor Tate for $Y$ and let $\alpha\in V_\ell(S)$ be Galois
+invariant.  Then $u(\alpha)$ is the class of an element of
+$\operatorname{Pic}(Y)\otimes\mathbf Q_\ell$.  Applying $v$ shows that
+$vu(\alpha)$ is a divisor class on $S$ over $k$.  The class $h$ is also
+such a class.  Subtracting the second term of
+\eqref{eq-surface-hilbert-vu} and dividing by the nonzero scalar
+$e\,mdc$ proves that $\alpha$ is a divisor class over $k$.  This proves
+the proposition.
+\end{proof}
+
+\subsection{The second proof of the fixed-field criterion}
+The construction now gives the reverse implication of the main theorem directly from Yuan's irregularity-zero reduction.
+
+\begin{proof}[Second proof of Theorem~\ref{thm-surface-criterion}]
+Assume divisor Tate at $\ell$ on the stated simply connected test class.
+Proposition~\ref{prop-surface-hilbert-reduction} proves it for every smooth
+projective geometrically integral surface $S/k$ with $H^1(S,\mathcal O_S)=0$.
+Lemma~\ref{lem-surface-prime} upgrades this conclusion to every auxiliary
+prime for each such $S$. Yuan's fixed-field reduction
+\cite[Theorem~1.6; proof in \S4.2]{YuanSurface} therefore applies and gives
+divisor Tate for every smooth projective geometrically integral surface
+over the same $k$, in particular at the chosen $\ell$. The converse is
+restriction to a subclass. All covers, correspondences and cuts used in
+Proposition~\ref{prop-surface-hilbert-reduction} were defined over $k$.
+\end{proof}
+
+\section{Strictness of the geometric restriction}\label{sec-surface-strictness}
+This section gives explicit surfaces satisfying the former conditions but excluded by simple connectedness.
+
+\begin{proposition}[Cyclic quotient examples]\label{prop-surface-strictness}
+For every characteristic $p$, every $N\ge1$ and every $\varepsilon>0$, there is a finite field $k$ of characteristic $p$ and a smooth projective geometrically integral surface $Y/k$ with $H^1(Y,\OO_Y)=0$, very ample $\omega_Y$, and all the numerical conditions of Theorem~\ref{thm-surface-criterion}, but with nontrivial finite geometric fundamental group.
+\end{proposition}
+\begin{proof}
+Let $r=5$ if $p\ne5$, and $r=7$ if $p=5$. Choose a finite field $k$ containing the $r$th roots of unity, and a primitive root $\zeta$. The Fermat surface
+\[
+ F_r:\quad x_0^r+x_1^r+x_2^r+x_3^r=0\quad\subset\PP^3_k
+\]
+is smooth because $p\nmid r$. Let the generator of a cyclic group $C_r$ act by
+\[
+       [x_0:x_1:x_2:x_3]\longmapsto
+       [x_0:\zeta x_1:\zeta^2x_2:\zeta^3x_3].
+\]
+For every nonzero $a\bmod r$, the four exponents $0,a,2a,3a$ are distinct modulo $r$. Each nonidentity element therefore has as projective fixed locus just the four coordinate points. None is on $F_r$, since its Fermat polynomial value is $1$. Thus the action is free. For the smallest choice $r=5$, the generator has eigenvalue exponents $0,1,2,3$ and its square has $0,2,4,1$, illustrating the same distinctness calculation.
+
+The free finite-group quotient $Z=F_r/C_r$ exists as a scheme, and $F_r\to Z$ is a finite \'etale torsor of degree $r$ \cite[Tag~07S7]{StacksSurface}. Smoothness and properness descend along this cover. The diagonal action linearizes $\OO_{F_r}(1)$; this line bundle descends along the torsor, and its descent is ample \cite[Tags~023T and~0B5V]{StacksSurface}. Thus $Z$ is projective. Lefschetz gives $\pi_1(F_{r,\overline k})=1$, and hence $\pi_1(Z_{\overline k})\simeq C_r$. The hypersurface sequence on $\PP^3$ gives $H^1(F_r,\OO_{F_r})=0$. The trace splitting, with $r$ invertible in $k$, then gives $H^1(Z,\OO_Z)=0$.
+
+Apply Proposition~\ref{prop-surface-cuts} to $Z\times_k\PP^1_k$ with its projection to the second factor. The resulting surface has all the coherent, canonical and numerical properties and retains the geometric fundamental group $C_r$. This proves the assertion. For a concrete field one may take $k=\F_{p^f}$, where $f$ is the multiplicative order of $p$ modulo $r$.
+\end{proof}
+
+The proposition proves strictness in every characteristic after allowing a finite constant field large enough to contain these roots of unity. It makes no assertion of strictness over every smallest finite field. This qualification concerns the example only: Theorem~\ref{thm-surface-criterion} keeps each originally fixed field without extension.
+
+\section{Remaining question and method}
+The remaining conjectural assertion is exactly divisor Tate on the simply connected surfaces in Theorem~\ref{thm-surface-criterion}. The argument supplies no proof of that assertion, no bound on the degrees of cuts needed for a given input surface, and no uniform classification of the resulting surfaces. It does show that coherent irregularity zero and a trivial geometric \'etale fundamental group can be imposed together without weakening the universal surface conjecture over a fixed finite field.
+
+The mathematics and text are AI-produced. The original argument was produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 19 November 2026. Claude Opus 5.5 (Anthropic), effort max, read the main statement on 21 November 2026 and gave a targeted reading of the finite-fundamental-group step on 22 November 2026; the recorded continuation is incomplete and is not counted as a full independent proof. The present manuscript and renewed checks were produced by the same model in the same mode on 30 November 2026. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, recomputed the Hilbert-square charts, the pairing and the Chern numbers, and opened the cited places of Yuan, Biswas--Hogadi and the Stacks Project. For version~2, on 1 December 2026, the same model searched the literature again (arXiv, the web, Hexagon), added the references to de Jong, Morrow, Ambrosi and Kahn and Corollary~\ref{cor-surface-all-divisors}, and changed nothing else in the mathematics. No human has checked the mathematics or text. A separate instance of the same model reconstructed the main theorem from its statement alone before seeing the first proof. Its Hilbert-square construction is developed here as the second proof; the two constructions establish one main theorem. That reconstruction and the exact scope of earlier readings are recorded in the \href{\workbenchurl}{workbench}; the permanent records address is \url{\recordurl}. These are same-model AI checks, not human verification. The program \emph{Surface incidence and Fermat checks}, available through the workbench, verifies the finite exponent arithmetic and the three incidence-pairing coefficients; the geometric proofs are printed here. The text is dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0~1.0}.
+
+\begin{thebibliography}{99}
+\bibitem{YuanSurface}
+X.~Yuan, \emph{Positivity of Hodge bundles of abelian varieties over some function fields}, Compos. Math. \textbf{157} (2021), 1964--2000.
+\url{https://doi.org/10.1112/S0010437X21007430}.
+Theorem~1.1, Theorem~1.6, Lemmas~4.2 and~4.4, Theorems~4.3 and~4.5, and the four steps of \S4.2; arXiv:1808.03960.
+\bibitem{PoonenSurface}
+B.~Poonen, \emph{Bertini theorems over finite fields}, Ann. of Math. (2) \textbf{160} (2004), 1099--1127.
+\url{https://doi.org/10.4007/annals.2004.160.1099}.
+Theorem~1.1; its simultaneous-use argument is Yuan's \S4.2, Step~4.
+\bibitem{SGAOneSurface}
+A.~Grothendieck et al., \emph{Rev\^etements \'etales et groupe fondamental (SGA~1)}, corrected edition, Documents Math\'ematiques~3, Soci\'et\'e Math\'ematique de France, 2003.
+Expos\'e~V, Corollary~1.5 and the Corollary~1.8 following Proposition~1.8, corrected pp.~89--90; Expos\'e~IX, Theorem~6.1; Expos\'e~X, Theorem~1.3, Corollaries~1.4 and~3.3--3.4; Expos\'e~XI, Proposition~1.1, \S2, Theorem~2.1, Proposition~6.4, Corollary~6.6, Propositions~6.7--6.8 and Corollary~6.10.
+\bibitem{SGATwoSurface}
+A.~Grothendieck et al., \emph{Cohomologie locale des faisceaux coh\'erents et th\'eor\`emes de Lefschetz locaux et globaux (SGA~2)}, corrected edition, Documents Math\'ematiques~4, Soci\'et\'e Math\'ematique de France, 2005.
+Expos\'e~XII, Corollary~3.5, corrected p.~120, original p.~152.
+\bibitem{SGASevenSurface}
+A.~Grothendieck et al., \emph{Groupes de monodromie en g\'eom\'etrie alg\'ebrique (SGA~7~I)}, Lecture Notes in Mathematics~288, Springer, 1972.
+Expos\'e~IX, \S1.1, formulas~(1.1.1)--(1.1.3), p.~321; Proposition~3.5 and Remark~3.5.1, pp.~350--351.
+
+\bibitem{KleimanSurface}
+S.~L.~Kleiman, \emph{The standard conjectures}, in \emph{Motives}, Proc. Sympos. Pure Math. \textbf{55}, Part~1, American Mathematical Society, 1994, 3--20.
+\S5, especially p.~17, for the surface Hodge index theorem in arbitrary characteristic.
+\bibitem{DeligneSurface}
+P.~Deligne, \emph{La conjecture de Weil.~I}, Publ. Math. IH\'ES \textbf{43} (1974), 273--307.
+\url{https://www.numdam.org/item/PMIHES_1974__43__273_0/}.
+trace formula~(1.5.1), p.~275, and Theorem~(1.6), p.~276, for Frobenius polynomials and weights.
+\bibitem{EKQSurface}
+V.~Ertl, T.~Keller and Y.~Qin, \emph{Comparison of different Tate conjectures}, arXiv:2012.01337v4, 1 August 2025.
+\url{https://arxiv.org/abs/2012.01337v4}.
+Remark~4.13, author p.~56; cited for its description of Yuan's reduction.
+\bibitem{StacksSurface}
+The Stacks Project Authors, \emph{The Stacks Project}.
+\url{https://stacks.math.columbia.edu/}.
+Tags~023Q (fpqc descent of morphisms), 0B5U (Serre vanishing), 0FVV and~0FVZ (duality), 0FVC (eventual very ampleness), 06BB (conormal sequence), 02UI (Chern multiplicativity), 0BEM and~0BJ8 (Euler polynomial and leading term), 07S7 (free finite-group quotient), 023T (descent of line bundles), 0B5V (ampleness after finite pullback), 02OS and~02NS (the blowup exceptional bundle and relative ampleness), and~0892 (relative ampleness with an ample base).
+\bibitem{MorrowSurface}
+M.~Morrow, \emph{A variational Tate conjecture in crystalline cohomology}, J. Eur. Math. Soc. \textbf{21} (2019), no.~11, 3467--3511.
+\url{https://doi.org/10.4171/JEMS/907}; arXiv:1408.6783.
+Theorem~4.3, with the history of the statement (de Jong, \emph{Tate conjecture for divisors}, unpublished note).
+\bibitem{AmbrosiSurface}
+E.~Ambrosi, \emph{A note on the behaviour of the Tate conjecture under finitely generated field extensions}, Pure Appl. Math. Q. \textbf{14} (2018), no.~3--4, 515--527.
+arXiv:1810.06480; the corollaries of ``The case of divisors'' in the introduction.
+\bibitem{HYZSurface}
+P.~Hamacher, Z.~Yang, and X.~Zhao, \emph{On the Tate conjecture for divisors on varieties with $h^{2,0}=1$ in positive characteristics}, arXiv:2207.11904; to appear in J. reine angew. Math.
+\bibitem{GuoYangSurface}
+H.~Guo and Z.~Yang, \emph{The Tate conjecture for surfaces of geometric genus one --- embracing singularities}, arXiv:2501.18541.
+\bibitem{KahnSurface}
+B.~Kahn, \emph{An approach to the Tate conjecture for surfaces over a finite field}, arXiv:2505.07337v1, 12 May 2025.
+Theorem~1.1.
+\bibitem{BiswasHogadiSurface}
+I.~Biswas and A.~Hogadi,
+\emph{On the fundamental group of a variety with quotient singularities},
+International Mathematics Research Notices 2015, no.~5, 1421--1444.
+\newblock DOI: \url{https://doi.org/10.1093/imrn/rnt261}.
+\newblock \url{https://arxiv.org/abs/1311.6086v1}, Corollary~1.3.
+
+\bibitem{FogartySurface}
+J.~Fogarty,
+\emph{Algebraic families on an algebraic surface},
+American Journal of Mathematics \textbf{90} (1968), no.~2, 511--521.
+\newblock DOI: \url{https://doi.org/10.2307/2373541}.
+\newblock Proposition~2.3 and Theorem~2.4, p.~517; Corollary~2.6, p.~518.
+
+\end{thebibliography}
+\end{document}
