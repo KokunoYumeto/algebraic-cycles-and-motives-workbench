@@ -1,0 +1,1176 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=27mm]{geometry}
+\usepackage[authoryear,round]{natbib}
+\usepackage{xurl,enumitem,needspace}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/algebraic-cycles-and-motives-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newcommand{\Q}{\mathbf Q}\newcommand{\Z}{\mathbf Z}\newcommand{\F}{\mathbf F}
+\newcommand{\C}{\mathbf C}
+\newcommand{\OO}{\mathcal O}\newcommand{\pp}{\mathfrak p}
+\DeclareMathOperator{\End}{End}\DeclareMathOperator{\ind}{ind}
+\DeclareMathOperator{\inv}{inv}\DeclareMathOperator{\Nrd}{Nrd}
+\DeclareMathOperator{\ord}{ord}\DeclareMathOperator{\Cl}{Cl}
+\DeclareMathOperator{\den}{den}\DeclareMathOperator{\lcm}{lcm}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}\newtheorem{remark}[theorem]{Remark}
+\setlist[enumerate]{leftmargin=*,itemsep=3pt}
+\setlength{\emergencystretch}{2em}
+\title{Thakur's descent bound and the minimum field\protect\\
+of a geometric isogeny class\thanks{AI-produced.
+The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the
+closing paragraph for who proved, wrote and checked what. No human has checked this text.
+To the extent that any rights exist in it, they are dedicated to the public domain under
+CC0~1.0.}}
+\author{}
+\date{30 November 2026; version~2, 2 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Thakur's Proposition 2.9 proposes a class-number bound for the field of
+an abelian variety with imaginary quadratic endomorphism center.
+The Weil number $12-4\sqrt{-23}$ contradicts that bound: its
+geometrically simple threefold has minimum exponent nine, although
+the center has class number three. We give the complete calculation,
+and an exact formula that also allows noncentral Frobenius for every
+geometrically simple class with CM center. First compute the minimum
+central exponent from an ideal class and a unit norm. The unrestricted
+minimum divides it, and the quotient divides the degree of the
+geometric division algebra. The admissible quotients are determined
+by factors of explicit radical polynomials and their local Brauer
+indices. A threefold over $\F_3$ attains the largest possible lowering
+factor. This finite divisor formula does not give a sharp bound in
+class numbers and Brauer indices alone; we show that Stark's
+class-number conjecture implies existence of such a bound. For an
+abelian CM center, the central minimum divides twice the class number
+times the division index. A primitive sextic CM center of class number
+one has a commutative geometric endomorphism algebra and minimum
+exponent three, so that particular bound does not extend to all CM centers.
+A uniform bound at division index one would also bound prime
+half-degrees of CM centers without an imaginary quadratic subfield.
+\end{abstract}
+
+\section{The descent problem and the results}
+
+For a geometrically simple abelian variety $A/\overline{\F}_p$, a
+\emph{model of its geometric isogeny class over $\F_{p^n}$} is an
+abelian variety over that field whose base change is isogenous to
+$A$. We do not prescribe a polarization or an isogeny over an earlier
+field of definition. The least positive such $n$ is denoted by
+$n_{\min}$.
+
+Suppose the geometric rational endomorphism algebra
+$D=\End^0(A)$ has center a CM field $K$, and write
+$d^2=[D:K]$. Since $A$ is geometrically simple, $D$ is a division
+algebra. After a finite extension all its endomorphisms are defined,
+and Frobenius belongs to $K$. Let $n_0$ be the least exponent of a
+model whose Frobenius is central in $D$, and fix such a Frobenius
+$\alpha\in K$ over $\F_{p^{n_0}}$. The choice of an identification
+of endomorphism algebras is understood throughout. Every positive
+power of $\alpha$ generates $K$ over $\Q$.
+
+The number $n_0$ has an explicit ideal-theoretic formula in
+Proposition~\ref{prop:central-cm}. The first theorem controls exactly
+how much noncentral Frobenius can reduce it.
+
+\begin{theorem}[Divisor reduction]\label{thm:divisor}
+With the preceding hypotheses, if the geometric isogeny class has a
+model over $\F_{p^n}$, it has a model over
+$\F_{p^{\gcd(n,n_0)}}$. Consequently
+\begin{equation}\label{eq:divisor}
+ n_{\min}\mid n_0,\qquad \frac{n_0}{n_{\min}}\mid d,
+ \qquad \frac{n_0}{d}\le n_{\min}\le n_0.
+\end{equation}
+\end{theorem}
+
+Thus the search for the least field takes place among a finite set of
+divisors, whose lowering factors divide the Brauer index. This
+assertion concerns the minimum; it does not assert that every
+admissible exponent is a multiple of that minimum.
+
+Here is an exact arithmetic test for those divisors. Put
+\[
+ M=[K:\Q]d=2\dim A,\qquad
+ b=\lcm\{m\ge1:\varphi(m)\le M\},
+\]
+where $\varphi$ is Euler's totient. For each positive divisor
+$t$ of $\gcd(n_0,d)$, factor
+\begin{equation}\label{eq:radical}
+                         X^{tb}-\alpha^b
+\end{equation}
+over $K$. If $f$ is one of its monic irreducible factors, write
+$L_f=K[X]/(f)$, $r_f=\deg f$, and
+$c_f=\ind(D\otimes_K L_f)$. Define
+\[
+ \mathcal T=\{t\mid\gcd(n_0,d):
+       r_f c_f=d\text{ for some factor }f\text{ of \eqref{eq:radical}}\}.
+\]
+
+\begin{theorem}[The minimum with noncentral Frobenius]\label{thm:radical}
+The set $\mathcal T$ contains $1$, and
+\begin{equation}\label{eq:minimum}
+                          n_{\min}=\frac{n_0}{\max\mathcal T}.
+\end{equation}
+Each index $c_f$ is the least common multiple of the denominators
+of
+\begin{equation}\label{eq:index-test}
+                 [L_{f,w}:K_v]\inv_v(D)\quad\text{in }\Q/\Z,
+                 \qquad v\mid p,\quad w\mid v.
+\end{equation}
+The expression $\alpha^b$, and hence the test, is independent of
+which central Frobenius at exponent $n_0$ was chosen compatibly with
+$D$. Formula~\eqref{eq:minimum} is a finite formula in ideal classes,
+unit norms, radical factors, and local degrees; it does not require
+enumeration of all Weil polynomials over candidate finite fields.
+\end{theorem}
+
+The local index condition preserves the dimension of the geometric
+simple factor. Merely finding a root of a Frobenius number is
+insufficient: a root can define a different-dimensional Honda--Tate
+class. This is also the defect in the proposed class-number bound.
+
+\begin{theorem}[The threefold of minimum exponent nine]\label{thm:nine}
+Let $K=\Q(\sqrt{-23})$ and $\gamma=12-4\sqrt{-23}$.
+The simple Honda--Tate variety of $\gamma$ over $\F_{512}$ is a
+geometrically simple threefold with characteristic polynomial
+$(T^2-24T+512)^3$. Its geometric division algebra has degree three
+over $K$, with invariants $2/3$ and $1/3$ at the two places above
+$2$, and zero elsewhere. The class number of $K$ is three. Its
+geometric isogeny class has a model over $\F_{2^e}$ if and only if
+$9\mid e$.
+\end{theorem}
+
+This contradicts \citet[Definition 2.3 and Proposition 2.9,
+p.~6]{Thakur2020}, even if his model requirement is weakened to a
+geometric isogeny. His Proposition 2.4, pp.~4--5, constructs
+Frobenius numbers by principalizing prime ideals and combining a
+generator with its conjugate. That construction gives the sufficient
+bound $h_Kd$ for the imaginary quadratic case. Theorem
+\ref{thm:nine} shows that bound can be attained. The central formula
+and the threefold calculation first appeared in the records of an
+earlier run of the same model (23 November 2026, unpublished); their
+proofs are included here so that the descent argument is self-contained.
+
+\begin{proposition}[A noncentral Frobenius that lowers the field]
+\label{prop:lowering}
+The polynomial $T^6-6T^3+27$ is the Frobenius polynomial of a
+geometrically simple abelian threefold over $\F_3$. Its geometric
+endomorphism algebra has degree three over $\Q(\sqrt{-2})$, and
+its central minimum exponent is three. Its unrestricted minimum
+exponent is one. Thus the first inequality in
+\eqref{eq:divisor} can be an equality with $d>1$ and CM center.
+\end{proposition}
+
+\begin{proposition}[A class-number-one nonabelian center]
+\label{prop:class-one-nonabelian}
+Let $\theta$ be a root of
+\[
+ F(T)=T^6-3T^5+9T^4-13T^3+14T^2-8T+2.
+\]
+Then $K=\Q(\theta)$ is a CM field of degree six and class number
+one, with complex conjugation $\bar\theta=1-\theta$, and has no
+imaginary quadratic subfield. Put
+\[
+ \pi=-\theta^5+3\theta^4-9\theta^3+12\theta^2-13\theta+5,
+ \qquad \alpha=3\bar\pi.
+\]
+The Honda--Tate variety of $\alpha$ over $\F_{27}$ is a
+geometrically simple threefold with geometric rational endomorphism
+algebra $K$ and minimum exponent $n_{\min}=3$. Its Frobenius polynomial is
+\[
+ T^6-6T^5+45T^4-216T^3+1215T^2-4374T+19683.
+\]
+In particular $h_K=d=1$ and $n_{\min}>2h_Kd$.
+\end{proposition}
+
+\paragraph{Context and scope.}
+Honda--Tate theory, in the form of \citet[Theorem~1 and Remark~2,
+p.~96]{Tate1971}, supplies the existence, dimensions, and local
+endomorphism invariants. The embedding test is an elementary
+consequence of the centralizer theorem for division algebras
+\citep[Theorem~11.7.1 and Lemma~11.7.4]{Stacks}. Enumeration of
+Weil polynomials and comparison after extension are established
+computational methods; see \citet[\S\S3.1 and 3.4]{DKRV2020}.
+Theorems~\ref{thm:divisor}--\ref{thm:radical} use the known
+central Frobenius to replace unrestricted enumeration by a divisor
+and field-embedding problem.
+
+Two neighbouring questions have been studied. For an irreducible ordinary
+Weil polynomial over a given finite field, \citet[section ``Field of
+definition'']{Marseglia2022} lists the Weil polynomials over subfields that
+extend to it and decides, by Deligne's modules, over which subfields a given
+abelian variety of the class can be defined; the variety and its field are
+fixed there and the endomorphism algebra is commutative, while here only the
+geometric isogeny class is given. \citet{SilverbergZarhin2015} give conditions
+on level structures under which abelian varieties over a finite field that are
+isogenous over an extension are already isogenous over the field itself.
+
+In cote 15, scan 100 of his Montpellier notes, Grothendieck asks for
+geometric realizations of Frobenius numbers satisfying specified
+arithmetic conditions \citep{GrothendieckND}. The present problem is
+the weight-one, fixed-geometric-isogeny-class refinement. It does not
+decide his wider realization question. The exact formula here is for
+geometrically simple classes with CM center; it does not include
+products of different simple factors or the rational center of a
+supersingular elliptic curve.
+
+If $K/\Q$ is abelian, the characteristic splits completely in $K$
+and $n_{\min}\mid n_0\mid2h_Kd$; see
+Proposition~\ref{prop:abelian-center}. Proposition
+\ref{prop:class-one-nonabelian} shows that the same numerical bound
+fails for a nonabelian CM center. For arbitrary CM centers,
+a uniform sharp estimate using only $h_K$ and $d$, with no dependence
+on the degree or splitting of $K$, remains unproved here. Section
+\ref{sec:stark} explains its relation to Stark's class-number
+conjecture. It also makes precise why a family disproving every such
+bound would have consequences beyond the descent problem.
+Precisely, if all CM fields of class number $H$ have degree at most
+$C(H)$, then every class considered here with $h_K=H$ satisfies
+\[
+                 n_{\min}\le 2Hd\,\lcm(1,2,\ldots,C(H)).
+\]
+Stark's conjecture that there are finitely many CM fields of each
+fixed class number implies this bounded-degree hypothesis. Neither
+the hypothesis nor sharpness of the displayed bound is asserted
+unconditionally.
+\Needspace{10\baselineskip}
+\begin{proposition}[Prime half-degrees test a uniform bound]
+\label{prop:prime-half-degree}
+Let $\ell$ be an odd prime and let $K$ be a CM field of degree
+$2\ell$ with no imaginary quadratic subfield. For infinitely many
+rational primes $p$, there is a geometrically simple abelian variety
+over $\overline{\F}_p$ of dimension $\ell$, with geometric rational
+endomorphism algebra $K$, whose minimum exponent satisfies
+\[
+                         \ell\mid n_{\min}\mid2\ell h_K.
+\]
+Consequently a uniform bound $B(H,1)$ for minima with class number
+$H$ and geometric division index one would bound the prime
+half-degrees of all such fields $K$ of class number $H$.
+\end{proposition}
+
+\section{Proof overview}
+
+The stable central Frobenius records the slopes and the eventual
+center. A compatible algebraic element of the geometric division
+algebra gives the same geometric class exactly because its
+centralizer has the Honda--Tate invariants and the correct dimension.
+This principle lets us work inside one division algebra.
+
+A noncentral Frobenius commutes with the chosen central one.
+B\'ezout's identity therefore combines them into a Frobenius at the
+greatest common divisor of their exponents. A suitable positive power
+of the resulting element is a positive power of the central
+Frobenius, which proves its integrality even though B\'ezout's
+coefficients may be negative. Applying reduced norm gives the
+additional divisibility by the degree of the division algebra.
+
+At a divisor $n_0/t$, the ratio of the $t$th power of a candidate
+Frobenius to $\alpha$ is a root of unity in a subfield of $D$.
+A uniform cyclotomic exponent kills it. The candidates consequently
+occur among the roots of \eqref{eq:radical}. Their fields embed in
+$D$ precisely when the degree times the scalar-extension index is
+$d$. The Brauer--Hasse--Noether theorem turns this index into the
+local calculation \eqref{eq:index-test}.
+
+The explicit threefolds show why both the ideal class and the
+local extension matter. Over $\F_{512}$ a local cube obstruction
+forces all proposed Frobenius elements to be central. Over $\F_3$
+a cubic radical is totally ramified at both relevant places, splits
+the division algebra there, and gives a smaller field. The
+class-number-one example over $\F_{27}$ has residue degrees three;
+these cancel its nonintegral slopes in the Brauer invariants without
+removing the denominator obstruction to a smaller field.
+
+\section{Honda--Tate theory and compatible elements}
+
+This section identifies the algebraic elements that yield the same
+geometrically simple class. We use the following standard
+Honda--Tate formulas. For a Weil $q=p^a$ number $\pi$, let
+$E=\Q(\pi)$ and let $D_\pi$ be the division algebra of its
+simple isogeny class. At $v\mid p$,
+\begin{equation}\label{eq:ht}
+ \inv_v(D_\pi)=[E_v:\Q_p]\frac{v(\pi)}{v(q)}\pmod\Z,
+ \qquad 2\dim A_\pi=[E:\Q]\ind(D_\pi).
+\end{equation}
+The finite invariants away from $p$ are zero; at a real place the
+invariant is $1/2$. The characteristic polynomial is the minimal
+polynomial of $\pi$ raised to $\ind(D_\pi)$
+\citep[Theorem~1 and Remark~2, p.~96]{Tate1971}. We use the
+positive sign convention of that reference.
+
+All geometric endomorphisms of $A$ are defined over some finite
+field: choose finitely many generators of its endomorphism ring and
+a common field of definition. Over such a field the Frobenius is
+central. A sufficiently divisible power of any central Frobenius
+therefore generates $K$ by \eqref{eq:ht}, and the same is true
+after every further extension. For each $j>0$, such a power of
+$\alpha^j$ generates $K$, whereas $\alpha^j$ already belongs
+to $K$. Thus $\Q(\alpha^j)=K$ for every $j>0$.
+
+\begin{lemma}[Compatible elements]\label{lem:compatible}
+Suppose $x\in D$ and there are positive integers $u,v,n$ such
+that
+\[
+                       x^u=\alpha^v,\qquad nu=n_0v.
+\]
+Then $x$ is the Frobenius of a model of the geometric isogeny
+class over $\F_{p^n}$. More precisely, put $L=K(x)$ and
+$r=[L:K]$. Then $L=\Q(x)$, $r\mid d$, and the finite-field
+endomorphism division algebra is the centralizer $C_D(L)$,
+which has degree $d/r$ over $L$.
+\end{lemma}
+\begin{proof}
+The algebra $K[x]$ is a field because it is a finite-dimensional
+commutative subalgebra of a division algebra. The relation gives
+$K=\Q(\alpha^v)\subseteq\Q(x)$, so $L=\Q(x)$.
+Since $\alpha$ is integral, $x$ is integral. Every embedding of
+$L$ in $\C$ sends $x$ to a number of absolute value
+$p^{n_0v/(2u)}=p^{n/2}$. Thus $x$ is a Weil $p^n$ number.
+
+The centralizer theorem makes $C=C_D(L)$ a division algebra of
+center $L$ and degree $d/r$, and identifies the Brauer class of
+$C$ with the restriction of that of $D$ to $L$. In particular
+$r\mid d$. These assertions also follow from the simple-module
+calculation in Lemma~\ref{lem:embedding} below.
+
+For a place $w$ of $L$ above $v\mid p$, the power relation says
+that the normalized slope of $x$ at $w$ is the slope of $\alpha$
+at $v$. Formula~\eqref{eq:ht} consequently gives
+\[
+ \inv_w(D_x)=[L_w:K_v]\inv_v(D)=\inv_w(C).
+\]
+The other finite invariants are zero. There are no real places,
+since $L$ contains the CM field $K$. The local invariant
+classification therefore identifies $D_x$ with $C$
+\citep[IV, Remark~4.4; VIII, Theorems~2.6 and 4.2]{MilneCFT2020}. The
+Honda--Tate variety of $x$ has dimension
+\[
+             \frac{[L:\Q]}2\frac dr
+             =\frac{[K:\Q]d}2=\dim A.
+\]
+Over $\F_{p^{nu}}=\F_{p^{n_0v}}$ its Frobenius is
+$\alpha^v$. Its dimension agrees with that of the simple variety
+of $\alpha^v$, so their characteristic polynomials agree.
+Tate's isogeny theorem gives an isogeny over that field, proving
+the assertion.
+\end{proof}
+
+The converse is the elementary compatibility that will be used
+repeatedly. If $B/\F_{p^n}$ is geometrically isogenous to $A$,
+transport Frobenius through a geometric quasi-isogeny to obtain
+$\beta\in D$. The quasi-isogeny is defined over a finite common
+extension. Taking its exponent to be $nn_0k$ gives
+\begin{equation}\label{eq:compatibility}
+                      \beta^{n_0k}=\alpha^{nk}
+                      \quad\text{for some }k>0.
+\end{equation}
+This is equality of elements, not only equality of their valuations.
+
+\section{The central exponent from ideals and units}
+
+This section computes $n_0$ before noncentral Frobenius is allowed.
+Choose any central model over $\F_{p^N}$, with Frobenius
+$\pi_0\in K$. For $v\mid p$ write
+$e_v=\ord_v(p)$ and let $f_v$ be the residue degree. Put
+\[
+ \lambda_v=\frac{\ord_v(\pi_0)}{Ne_v},\qquad
+ a=\lcm_{v\mid p}\den(e_v\lambda_v),\qquad
+ I=\prod_{v\mid p}\pp_v^{ae_v\lambda_v}.
+\]
+Let $t$ be the order of $[I]$ in the ideal class group $\Cl(K)$,
+choose a generator $(\eta)=I^t$, and let $K^+$ denote the
+maximal totally real subfield of $K$. The quotient
+\[
+ u=\frac{\eta\bar\eta}{p^{at}}
+\]
+is a totally positive unit of $K^+$.
+
+\begin{proposition}[Central minimum]\label{prop:central-cm}
+Let $s$ be the order of the class of $u$ in
+\[
+ \OO_{K^+}^{\times,+}/N_{K/K^+}(\OO_K^\times).
+\]
+Then $s\in\{1,2\}$ and is independent of the chosen generator
+$\eta$. The central model exponents are exactly the positive
+multiples of
+\begin{equation}\label{eq:central}
+                                n_0=ats.
+\end{equation}
+Moreover
+\begin{equation}\label{eq:central-bound}
+ a\mid d\lcm_{v\mid p}f_v,\qquad
+ n_0\mid 2h_Ka\mid 2h_Kd\lcm_{v\mid p}f_v.
+\end{equation}
+If $D=K$, then $n_{\min}=n_0$.
+\end{proposition}
+\begin{proof}
+The Weil identity gives $\lambda_v+\lambda_{\bar v}=1$,
+including at primes fixed by conjugation, and hence
+$I\bar I=(p)^a$. This proves the assertion about $u$.
+Changing $\eta$ multiplies $u$ by the norm of a unit. For a
+totally positive real unit $z$, $N_{K/K^+}(z)=z^2$;
+therefore the indicated quotient has exponent at most two.
+
+If $\rho\in K$ is a central Frobenius at exponent $n$, then
+compatibility over a common finite field forces
+$\ord_v(\rho)=ne_v\lambda_v$. Thus $a\mid n$.
+Writing $n=am$, the ideal of $\rho$ is $I^m$, so $t\mid m$.
+Write $m=tr$. Then $\rho=\eta^r\varepsilon$ for a unit
+$\varepsilon$, and the Weil condition is
+\[
+      \rho\bar\rho=p^{atr}
+       \quad\Longleftrightarrow\quad
+      u^rN_{K/K^+}(\varepsilon)=1.
+\]
+This is possible exactly when $s\mid r$.
+
+Conversely choose $\varepsilon$ with norm $u^{-s}$ and put
+$\rho=\eta^s\varepsilon$. Its ideal is integral and
+$\rho\bar\rho=p^{ats}$, so it is a Weil number. The quotient
+$\rho^N/\pi_0^{ats}$ is a unit at every finite place and has
+absolute value one under every complex embedding. By Kronecker's
+theorem it is a root of unity. After raising to its order, the two
+powers agree. Lemma~\ref{lem:compatible}, applied with the original
+central model in place of $\alpha$, supplies the required model
+at exponent $ats$. Its base extensions give every positive
+multiple. This proves \eqref{eq:central}.
+
+For completeness, the instance of Kronecker's theorem just used has
+an elementary proof. If an algebraic integer and all its conjugates
+have absolute value one, the monic polynomials of its positive
+powers have bounded integral coefficients and bounded degree.
+Only finitely many such polynomials occur, so their roots form a
+finite set. Two positive powers agree, and the integer is a root
+of unity.
+
+The local invariant of $D$ is $e_v f_v\lambda_v$ modulo
+$\Z$, and its denominator divides $d$. Consequently
+$\den(e_v\lambda_v)\mid df_v$. Taking least common multiples,
+and using $t\mid h_K$ and $s\mid2$, gives
+\eqref{eq:central-bound}. When $D=K$, every transported Frobenius
+is central.
+\end{proof}
+
+The unit quotient is the one appearing in polarized ideal-class
+theory; compare \citet[Lemma~5.5 and \S5.3]{BrooksEtAl2017}.
+Here it measures exactly the correction from a principal ideal to
+a generator with the required Weil norm.
+
+\begin{corollary}[Imaginary quadratic center]\label{cor:quadratic}
+Suppose $K$ is imaginary quadratic, $p$ splits as
+$\pp\bar\pp$, and $D$ has degree $d>1$ with local invariants
+$j/d$ and $(d-j)/d$, where $0<j<d$ and $\gcd(j,d)=1$.
+Let $t=\ord_{\Cl(K)}[\pp]$. Then
+\[
+                 n_0=\frac{dt}{\gcd(t,2j-d)}.
+\]
+In particular $n_{\min}\le h_Kd$.
+\end{corollary}
+\begin{proof}
+The slopes equal $j/d$ and $(d-j)/d$, because they lie in
+$[0,1]$ and their residues modulo $\Z$ are nonzero. Therefore
+$a=d$ and $I=\pp^j\bar\pp^{d-j}$. Its class has order
+$t/\gcd(t,2j-d)$. The positive unit group of $\Q$ is trivial,
+so $s=1$. Proposition~\ref{prop:central-cm} gives the result.
+The case $2j=d$ cannot occur with geometric center $K$: the
+slopes would both be $1/2$, forcing a power of Frobenius to be
+rational and contradicting stability of the center.
+\end{proof}
+
+\section{Divisors and the radical factor formula}
+
+We now prove Theorems~\ref{thm:divisor} and
+\ref{thm:radical}. The essential field-embedding criterion is
+included to expose the dimension condition.
+
+\begin{lemma}[Embedding criterion]\label{lem:embedding}
+Let $D$ be a central division algebra of degree $d$ over a
+characteristic-zero field $K$, and let $L/K$ be finite of degree
+$r$. Put $c=\ind(D\otimes_K L)$. Then $L$ embeds as a
+$K$-subfield of $D$ if and only if $rc=d$. Under such an
+embedding, $C_D(L)$ is a division algebra of center $L$,
+degree $d/r$, and Brauer class $[D\otimes_K L]$.
+\end{lemma}
+\begin{proof}
+Write $D\otimes_K L=M_s(C)$, where $C$ is a division algebra
+of degree $c$ over $L$ and $sc=d$. Its simple left module
+$C^s$ has dimension $sc^2=dc$ over $L$, hence dimension
+$rdc$ over $K$. Restricted to $D$, it is a free left
+$D$-module, so $d\mid rc$.
+
+If $L$ embeds in $D$, left multiplication by $D$ and right
+multiplication by $L$ make $D$ a module for $D\otimes_K L$.
+Its dimension is $d^2$ over $K$. Every finite module for the
+matrix algebra is a direct sum of simple modules, so $rc\mid d$.
+Together these divisibilities force $rc=d$.
+
+Conversely, if $rc=d$, a simple module for $D\otimes_K L$
+has dimension $d^2$ over $K$ and is free of rank one over
+$D$. The commuting action of $L$ embeds it in
+$\End_D(D)\simeq D^{\mathrm{op}}$, hence also in $D$, because
+$L$ is commutative. The centralizer theorem gives center $L$ and
+degree $d/r$ for $C_D(L)$. The same module calculation identifies
+its Brauer class with the scalar extension of $D$; equivalently,
+$D\otimes_K L\simeq M_r(C_D(L))$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:divisor}]
+Take the transported Frobenius $\beta$ of a model at exponent
+$n$, so \eqref{eq:compatibility} holds. Let
+$h=\gcd(n,n_0)$, and choose integers $a_1,a_2$ with
+$a_1n+a_2n_0=h$. Since $\alpha$ is central,
+$x=\beta^{a_1}\alpha^{a_2}$ is a well-defined nonzero element
+of $D$, and
+\[
+                         x^{n_0k}=\alpha^{hk}.
+\]
+Both exponents on the right and on the left are positive.
+Lemma~\ref{lem:compatible} gives a model at exponent $h$.
+Taking $n=n_{\min}$ forces $h=n_{\min}$, proving
+$n_{\min}\mid n_0$.
+
+Let $\nu=\Nrd_{D/K}(\beta)$. Reduced norm of a central
+scalar $z$ is $z^d$, so
+\[
+                       \nu^{n_0k}=\alpha^{dnk}.
+\]
+Lemma~\ref{lem:compatible} gives a central model at exponent
+$dn$. Proposition~\ref{prop:central-cm} now gives $n_0\mid dn$.
+With $n=n_{\min}$ and the first divisibility already proved,
+this says $n_0/n_{\min}\mid d$ and proves the bounds.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:radical}]
+The cyclotomic exponent $b$ is finite. Indeed,
+$\varphi(m)^2/m\ge1/2$: for a prime power $\ell^a$ the
+factor is $\ell^{a-2}(\ell-1)^2$, and only the factor at
+$\ell=2,a=1$ can be less than one. Thus
+$\varphi(m)\le M$ implies $m\le2M^2$.
+
+Suppose a model exists at exponent $n=n_0/t$. Transport its
+Frobenius to $\beta\in D$, and put $L=K(\beta)$.
+Compatibility gives that $\zeta=\beta^t\alpha^{-1}$ is a
+root of unity. Every subfield of $D$ has degree at most $d$
+over $K$, so $[L:\Q]\le M$. If $\zeta$ has order $m$,
+then $\varphi(m)\le[L:\Q]\le M$, hence $m\mid b$.
+Therefore
+\[
+                          \beta^{tb}=\alpha^b.
+\]
+The minimal polynomial of $\beta$ over $K$ is a factor $f$
+of \eqref{eq:radical}. Since $L$ embeds in $D$,
+Lemma~\ref{lem:embedding} gives $r_fc_f=d$.
+
+Conversely, take a factor $f$ with $r_fc_f=d$. The embedding
+criterion places $L_f$ inside $D$. Its distinguished root
+$\beta$ satisfies $\beta^{tb}=\alpha^b$; applying
+Lemma~\ref{lem:compatible} gives a model at exponent $n_0/t$.
+Theorem~\ref{thm:divisor} says that the minimum is among these
+exponents with $t\mid\gcd(n_0,d)$, proving
+\eqref{eq:minimum}. The linear factor $X-\alpha$ works at
+$t=1$, so the maximum exists.
+
+The division algebra $D$ is split at every finite place away
+from $p$, and $L_f$ has no real places. Scalar extension
+multiplies a local Brauer invariant by the local degree. Over a
+number field the index equals the order of the Brauer class and
+hence the least common multiple of the local denominators
+\citep[IV, Remark~4.4(b)--(c), p.~141; VIII, Theorem~2.6,
+p.~233, and Theorem~4.2, p.~241]{MilneCFT2020}.
+This is \eqref{eq:index-test}.
+
+Finally, any two compatible central Frobenius numbers at exponent
+$n_0$ have a root-of-unity ratio in $K$ by
+\eqref{eq:compatibility}. Its order divides $b$, so their
+$b$th powers agree.
+\end{proof}
+
+\section{Two threefolds}
+
+This section checks both ends of the bound
+$n_0/d\le n_{\min}\le n_0$ by explicit arithmetic.
+
+\subsection{The maximum lowering factor}
+\begin{proof}[Proof of Proposition~\ref{prop:lowering}]
+Put $s^2=-2$, $K=\Q(s)$, and $\eta=1+s$.
+Since $N_{K/\Q}(\eta)=3$ and $(3)=\pp\bar\pp$,
+where $\pp=(\eta)$, the element
+\[
+                  \alpha=3\eta=3+3s
+\]
+has ideal $\pp^2\bar\pp$, norm $27$, and minimal polynomial
+$T^2-6T+27$. Its Honda--Tate algebra has invariants $2/3$
+and $1/3$, so its simple variety over $\F_{27}$ has dimension
+three. Unequal valuations keep $\Q(\alpha^m)=K$ and the
+index three for every $m>0$, proving geometric simplicity.
+Integer valuations force central exponents to be multiples of
+three, and $\alpha$ realizes exponent three.
+
+Choose $\beta$ with $\beta^3=\alpha$. At either prime above
+$3$, the valuation of $\alpha$ is $1$ or $2$, prime to three.
+In an extension containing $\beta$, its valuation has denominator
+three, so the ramification index is divisible by three. Since the
+polynomial has degree three, it is irreducible over each completion
+and the resulting extension has local degree three. Thus
+$L=K(\beta)$ has degree three over $K$ and splits the degree-three
+algebra at both nonsplit places. It splits it everywhere, so
+Lemma~\ref{lem:embedding} embeds $L$ in $D$.
+Lemma~\ref{lem:compatible} supplies a geometrically isogenous
+threefold over $\F_3$ with Frobenius $\beta$. Its finite-field
+endomorphism algebra is the field $L$, and
+\[
+ (T^3-\alpha)(T^3-\bar\alpha)=T^6-6T^3+27
+\]
+is its characteristic polynomial. Exponent one is the smallest
+positive exponent, completing the proof.
+\end{proof}
+
+\subsection{The class-number counterexample}
+
+Put $s^2=-23$ and $\omega=(1+s)/2$. Then
+\[
+ \OO_K=\Z[\omega],\quad \omega^2-\omega+6=0,\quad
+ \pp=(2,\omega),\quad \bar\pp=(2,\omega-1).
+\]
+The prime $2$ splits, with both completions equal to $\Q_2$.
+Since
+\[
+ (2-\omega)(1+\omega)=8,\qquad
+ \gamma=8(2-\omega),
+\]
+we obtain
+\begin{equation}\label{eq:gamma}
+ (2-\omega)=\pp^3,\qquad
+ (\gamma)=\pp^6\bar\pp^3,\qquad
+ \gamma\bar\gamma=512,\qquad\gamma+\bar\gamma=24.
+\end{equation}
+
+\begin{lemma}\label{lem:class}
+The prime ideal $\pp$ has order three in $\Cl(K)$, and $h_K=3$.
+\end{lemma}
+\begin{proof}
+The norm of $(a+bs)/2$ is $(a^2+23b^2)/4$, with $a,b$
+integers of the same parity. Norm two would require
+$a^2+23b^2=8$, which is impossible. Thus $\pp$ is not
+principal, while \eqref{eq:gamma} makes $\pp^3$ principal.
+The imaginary quadratic Minkowski bound is
+$2\sqrt{23}/\pi<4$ \citep[Theorem~4.3, p.~70]{Milne2020}.
+Every class has a representative of norm one, two, or three.
+The primes above three are $\mathfrak q=(3,\omega)$ and its
+conjugate, and $(\omega)=\pp\mathfrak q$. Hence their
+classes are $[\pp]^{-1}$ and $[\pp]$. These exhaust the
+possible classes, proving the assertion.
+\end{proof}
+
+The number $\gamma$ is Weil of weight one over $\F_{512}$.
+By \eqref{eq:ht}, its two invariants are $2/3$ and $1/3$,
+and its simple variety has dimension three and the asserted
+characteristic polynomial. Every power of $\gamma$ has unequal
+valuations at the two primes above two. Its field remains $K$
+and its division index remains three after every extension.
+Thus the variety is geometrically simple. The endomorphism algebra
+has dimension eighteen over $\Q$ after every extension, so its
+geometric algebra is exactly $D$.
+
+\begin{lemma}\label{lem:torsion}
+A subfield $L\subseteq D$ containing $K$ has degree one or
+three over $K$, and its roots of unity are $\{1,-1\}$.
+\end{lemma}
+\begin{proof}
+A maximal subfield of a division algebra of degree three has
+degree three over its center \citep[Lemma~11.7.4]{Stacks}.
+Thus $[L:\Q]$ is two or six. If a primitive $m$th root of
+unity lies in $L$, then $\varphi(m)$ divides six, leaving
+$m=1,2,3,4,6,7,9,14,18$. Orders divisible by three or four
+would put $\Q(\sqrt{-3})$ or $\Q(i)$ in $L$; its
+compositum with $K$ has degree four and cannot lie in $L$.
+For orders seven or fourteen, $L$ would be $\Q(\zeta_7)$,
+whose unique quadratic subfield is $\Q(\sqrt{-7})$, not
+$K$. To see that identification directly,
+$z=\zeta_7+\zeta_7^2+\zeta_7^4$ satisfies $z^2+z+2=0$.
+Only orders one and two remain.
+\end{proof}
+
+\begin{lemma}\label{lem:local}
+If $D_2$ is a division algebra of degree three over $\Q_2$
+and $x^3=c^3$ with $c\in\Q_2^\times$, then $x=c$.
+\end{lemma}
+\begin{proof}
+The factorization $(x-c)(x^2+cx+c^2)=0$ holds because $c$
+is central. If $x\ne c$, absence of zero divisors gives
+$(x/c)^2+x/c+1=0$. This polynomial is irreducible over
+$\Q_2$ by reduction modulo two. It would give a quadratic
+subfield of a degree-three division algebra, contrary to the
+maximal-subfield degree formula.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:nine}]
+It remains to determine all model exponents. Suppose a model exists
+at $e$, and transport its Frobenius to $\beta\in D$.
+Compatibility gives $\beta^{9m}=\gamma^{em}$ for some
+$m>0$. Its reduced norm $z=\Nrd(\beta)\in K$ satisfies
+$(z^3\gamma^{-e})^{3m}=1$. The only roots of unity in $K$
+are $\pm1$, so $z^3=\pm\gamma^e$ and
+\[
+                          (z)=(2)^e\pp^e.
+\]
+The order-three class of $\pp$ forces $3\mid e$.
+Write $e=3k$. In $L=K(\beta)$ the element
+$\beta^3\gamma^{-k}$ is a root of unity. Lemma
+\ref{lem:torsion} gives $\beta^3=\pm\gamma^k$.
+At either completion above two its right side has valuation
+$6k$ or $3k$. Every $2$-adic unit is a cube by Hensel's lemma,
+since $T^3-u$ has the simple root one modulo two. Thus
+$\pm\gamma^k=c^3$ in $\Q_2$.
+
+The completion of $D$ is a division algebra of degree three,
+so Lemma~\ref{lem:local} makes the image of $\beta$ central
+there. For every $y\in D$, the commutator $\beta y-y\beta$
+becomes zero in that completion. Faithfulness of scalar extension
+shows it was zero already. Hence $\beta\in K$. Now
+$\beta^3=\pm\gamma^k$ gives $(\beta)=(2)^k\pp^k$,
+so $3\mid k$ and $9\mid e$. Conversely, every multiple of
+nine is available by base extension of the Honda--Tate variety.
+The other assertions were established above.
+\end{proof}
+
+The failure in the class-number-only argument can be seen without
+any abstract comparison. The generator
+$\eta=2-\omega=(3-s)/2$ of $\pp^3$ is Weil of norm eight,
+but its slopes are one and zero. Its Honda--Tate variety is an
+ordinary elliptic curve with polynomial $T^2-3T+8$, not the
+threefold with slopes $2/3$ and $1/3$. Principalizing the ideal
+has not preserved the division algebra or the dimension.
+
+\section{Bounds depending only on class number and index}
+\label{sec:stark}
+
+This section separates the exact minimum formula from uniform
+bounds that omit the CM center's degree. The ideal-stabilizer and
+root-of-unity argument used below also appears in the proof of
+\citet[Lemma~5.3]{Thakur2018}. Here it is applied to the geometric
+center, with the explicit condition $\Q(\alpha^r)=K$ for every $r>0$.
+
+\begin{proposition}[Abelian geometric center]
+\label{prop:abelian-center}
+In the setting of Section~1, suppose that $K/\Q$ is abelian.
+Then $p$ splits completely in $K$, and
+\[
+                         n_{\min}\mid n_0\mid2h_Kd.
+\]
+\end{proposition}
+\begin{proof}
+Let $H$ be the decomposition subgroup of a prime of $K$ above $p$.
+Since $\operatorname{Gal}(K/\Q)$ is abelian, the decomposition
+subgroup at every prime above $p$ is $H$. Thus each $\sigma\in H$
+fixes all those primes. The ideal of $\alpha$ is supported above $p$,
+so $\sigma(\alpha)/\alpha$ is an algebraic unit. Under every complex
+embedding its absolute value is one, because both numerator and
+denominator are conjugates of the Weil number $\alpha$. Kronecker's
+argument, recalled in Section~4, makes this quotient a root of unity.
+For some $r>0$, therefore, $\sigma(\alpha^r)=\alpha^r$. But
+$\Q(\alpha^r)=K$, so $\sigma=1$. This proves $H=1$ and complete
+splitting of $p$, including the absence of ramification.
+
+Now $e_v=f_v=1$ at every prime above $p$. The Honda--Tate invariant
+is $\lambda_v$ modulo $\Z$, so the least common denominator of the
+slopes is the division index $d$. In the notation of
+Proposition~\ref{prop:central-cm}, this gives $a=d$.
+The ideal-class order $t$ divides $h_K$, and the unit-norm order
+$s$ divides two. Hence $n_0=ats\mid2h_Kd$.
+The first divisibility is Theorem~\ref{thm:divisor}.
+\end{proof}
+
+\subsection{The residue-degree obstruction at class number one}
+
+Non-normal sextic CM fields of class number one are studied by
+\citet[Corollary~17 and Tables~4--6]{BoutteauxLouboutin2002}.
+The following particular computation includes its own class-number
+proof; no classification or class-group output is assumed.
+
+\begin{proof}[Proof of Proposition~\ref{prop:class-one-nonabelian}]
+Put $z=\theta(1-\theta)$ and
+$G(Z)=Z^3-6Z^2+8Z-2$. Then $F(T)=-G(T-T^2)$.
+The cubic $G$ has no rational root and has one real root in each of
+$(1/4,1/2)$, $(1,2)$ and $(4,5)$, as its endpoint signs show.
+For each such root, the quadratic $T^2-T+z$ has negative
+discriminant. Thus $F$ is irreducible, $K$ is a totally imaginary
+quadratic extension of the totally real cubic $\Q(z)$, and
+complex conjugation sends $\theta$ to $1-\theta$.
+
+A direct discriminant calculation gives
+\begin{equation}\label{eq:classone-discriminant}
+ \operatorname{disc}(\Z[\theta])=-503792=-2^4\cdot23\cdot37^2.
+\end{equation}
+We need only that the field discriminant divides this order
+discriminant; no maximal-order computation is required. If a
+quadratic field $J$ were contained in $K$, discriminant
+transitivity would imply
+$|\operatorname{disc}(J)|^3\mid503792$. The prime exponents
+in \eqref{eq:classone-discriminant} would then force
+$|\operatorname{disc}(J)|\mid2$, impossible for a quadratic field.
+In particular, $K$ has no imaginary quadratic subfield.
+It is not normal over $\Q$: a Galois group of order six with
+central complex conjugation must be cyclic, and its quadratic
+subfield would then be imaginary.
+
+Minkowski's bound \citep[Theorem~4.3, p.~70]{Milne2020} gives an
+integral ideal in each ideal class of norm at most
+\[
+ \left(\frac4\pi\right)^3\frac{6!}{6^6}
+       \sqrt{|\operatorname{disc}(K)|}
+ \le \left(\frac4\pi\right)^3\frac5{324}\sqrt{503792}<23.
+\]
+It suffices to principalize every prime ideal of norm at most $22$.
+For primes $3,5,7,11,13,17,19$, none divides the order
+discriminant. Factorization modulo the prime therefore computes
+the prime ideals, by \citet[Theorem~3.41 and Remark~3.43,
+pp.~62--63]{Milne2020}. At $3$ one has
+\[
+ F(T)\equiv(T^3+T^2+T+2)(T^3+2T^2+1)\pmod3.
+\]
+Both cubics have no root in $\F_3$, so both are irreducible.
+There are consequently two primes of norm $27$ and none of
+smaller norm over $3$. For the other primes the complete sets
+of linear roots are
+\[
+\begin{array}{c|rrrrrr}
+ p&5&7&11&13&17&19\\ \hline
+ \{a:F(a)=0\text{ in }\F_p\}&\{2,4\}&\varnothing&
+ \varnothing&\varnothing&\varnothing&\{6,14\}.
+\end{array}
+\]
+Any higher residue degree over these primes has norm at least
+$5^2>22$. Hence only the two primes each of norms $5$ and $19$
+need to be considered.
+
+The prime $2$ can be handled without knowing the index of
+$\Z[\theta]$. Set $u=13z^2-74z+81$. Polynomial reduction gives
+\[
+ u z^3=2,\qquad u^3-59u^2+39u-1=0.
+\]
+Thus $u$ is an algebraic unit. Since
+$N_{K/\Q}(\theta)=N_{K/\Q}(1-\theta)=2$ and
+$\theta+(1-\theta)=1$, these two principal ideals are distinct
+prime ideals, and
+$(2)=(\theta)^3(1-\theta)^3$ is the entire factorization of $2$.
+
+For the other small primes put
+\[
+ a_5=\theta^5-3\theta^4+8\theta^3-11\theta^2+9\theta-3,
+ \qquad a_{19}=-\theta^3+2\theta^2-5\theta+3.
+\]
+Their norms are respectively $5$ and $19$. Modulo $5$, the
+polynomial for $a_5$ is zero at $4$ and is $4$ at $2$.
+Modulo $19$, that for $a_{19}$ is zero at $6$ and is $13$ at
+$14$. Conjugation interchanges each pair of roots. Therefore
+$a_5,\bar a_5$ and $a_{19},\bar a_{19}$ generate all four
+remaining prime ideals. This proves $h_K=1$.
+All displayed norms, discriminants, reductions and finite root
+checks are verified by the accompanying integer-arithmetic program;
+the preceding argument explains why those finite checks suffice.
+
+Direct reduction also gives
+\[
+ \pi\bar\pi=3,\qquad N_{K/\Q}(\pi)=27,
+\]
+and $\pi$ satisfies
+$T^6-2T^5+5T^4-8T^3+15T^2-18T+27$.
+Thus $\pi$ is a Weil $3$-number and $(\pi)$ is one of the two
+primes over $3$, since both have norm $27$. Consequently
+$\alpha=3\bar\pi$ is a Weil $27$-number with valuations $1,2$
+at those two unramified primes. Its slopes are $1/3,2/3$.
+The two local Honda--Tate invariants are therefore
+$3(1/3)$ and $3(2/3)$ modulo $\Z$, both zero.
+
+Every positive power of $\alpha$ generates $K$. Indeed its field
+is either totally real or CM: complex conjugation acts on it by
+$\alpha^r\mapsto27^r/\alpha^r$, and this agrees with ordinary
+conjugation under every embedding. It cannot be totally real,
+because a real Weil number has square equal to its field size,
+which would force both slopes to be $1/2$. A proper CM subfield
+of this degree-six field would be imaginary quadratic, already
+excluded. Honda--Tate theory now shows that $\alpha$ and all its
+positive powers define simple threefolds with endomorphism algebra
+$K$. The variety is geometrically simple and its geometric
+endomorphism algebra is $K$.
+
+Every Frobenius of a geometric isogeny model is therefore central.
+Compatibility forces its valuations at the two primes over $3$
+to be $n/3,2n/3$ at exponent $n$. Integrality requires $3\mid n$,
+whereas $\alpha$ gives exponent three. Thus $n_{\min}=3$.
+Substitution $T\mapsto T/3$ in the polynomial of $\bar\pi$
+gives the stated Frobenius polynomial of $\alpha$.
+\end{proof}
+
+The example disproves the numerical bound $2h_Kd$ for arbitrary
+CM centers. It does not give unbounded minima with fixed
+$(h_K,d)$ and does not disprove existence of another bound in
+those two invariants.
+
+For an integer $C>0$ put $L(C)=\lcm(1,2,\ldots,C)$.
+
+\begin{proposition}[A consequence of Stark's conjecture]
+\label{prop:stark}
+Suppose the degrees of CM fields of class number $H$ are bounded
+by a finite integer $C(H)$. Every geometrically simple class with
+CM geometric center $K$ of class number $H$ and geometric division
+index $d$ then satisfies
+\[
+                        n_{\min}\le2HdL(C(H)).
+\]
+In particular, Stark's conjecture that there are only finitely
+many CM fields of each fixed class number implies existence of a
+bound depending only on $(h_K,d)$. A sequence with fixed
+$(h_K,d)$ and unbounded minimum exponents would contradict that
+conjecture.
+\end{proposition}
+\begin{proof}
+Each residue degree $f_v$ is at most $[K:\Q]\le C(H)$,
+so $\lcm_{v\mid p}f_v$ divides $L(C(H))$.
+Proposition~\ref{prop:central-cm} and $n_{\min}\le n_0$
+give the estimate. A finite set of CM fields has bounded degree.
+Conversely the displayed estimate prevents unbounded minima when
+the degrees are bounded; any counterexample sequence must therefore
+contain infinitely many distinct CM fields of the same class number.
+\end{proof}
+
+The formulation of Stark's conjecture and its proof for broad
+classes of fields are discussed by \citet[\S1, pp.~288--290]{Wong2022}.
+The implication just proved requires only bounded degree, a weaker
+hypothesis than the full finiteness assertion. It supplies neither
+a sharp function of $H,d$ nor an equivalence with Stark's conjecture.
+In particular, the appearance of residue degrees in
+\eqref{eq:central-bound} is not by itself evidence that no bound
+in class number and Brauer index can exist.
+More recent Brauer--Siegel descent results also retain hypotheses:
+\citet[Theorem~1.4]{Dixit2026} passes the property from an almost
+$S_n$ base family to quadratic extensions under additional
+discriminant and disjointness conditions. Those conditions do not
+provide a degree bound for arbitrary CM centers here.
+
+\subsection{Prime half-degrees}
+
+\begin{proof}[Proof of Proposition~\ref{prop:prime-half-degree}]
+Let $L$ be the normal closure of $K$, and let $G=\operatorname{Gal}(L/\Q)$.
+Its action on the $2\ell$ embeddings of $K$ is faithful and transitive.
+Complex conjugation $c$ is central in $G$ and acts without fixed
+points on these embeddings. Indeed the embedded copies of $K$
+generate $L$, and conjugation commutes with every embedding of a
+CM field. Since $\ell\mid|G|$, Cauchy's theorem supplies an
+element $s$ of order $\ell$. It has a nontrivial orbit of length
+$\ell$. Conjugation must send that orbit to a second orbit:
+otherwise it would give a fixed-point-free involution of an
+odd-cardinality set. Thus $s$ has two $\ell$-cycles, interchanged
+by $c$.
+
+Chebotarev's theorem \citep[Theorem~8.31, p.~147]{Milne2020}
+supplies infinitely many rational primes, unramified in $L$, with
+Frobenius conjugate to $s$. The corresponding splitting in $K$ is
+\[
+ p\OO_K=\pp\bar\pp,\qquad
+ e_{\pp}=e_{\bar\pp}=1,\qquad
+ f_{\pp}=f_{\bar\pp}=\ell.
+\]
+Fix such a prime. Let $t$ be the order of $[\pp]$ in $\Cl(K)$,
+and choose $(\eta)=\pp^t$. The element
+\[
+ \beta=p^t\eta/\bar\eta
+\]
+has ideal $\pp^{2t}$, so is integral, and satisfies
+$\beta\bar\beta=p^{2t}$. Put
+\[
+ \alpha=p^{2t}\beta^{\ell-2},\qquad N=2t\ell.
+\]
+Then $\alpha$ is a Weil $p^N$-number with ideal
+$\pp^{2t(\ell-1)}\bar\pp^{2t}$ and slopes
+$(\ell-1)/\ell,1/\ell$.
+
+Every positive power of $\alpha$ generates $K$. Its generated
+field is stable under conjugation and is nonreal, since its two
+conjugate-prime valuations differ. It is therefore a CM subfield
+whose degree is an even divisor of $2\ell$. The only proper
+possibility is imaginary quadratic, excluded by hypothesis.
+The two Honda--Tate invariants are
+$\ell(\ell-1)/\ell$ and $\ell/\ell$ modulo $\Z$, both zero.
+Thus the associated endomorphism algebra is $K$ and the dimension
+is $\ell$. The same field and invariants persist after every finite
+extension, proving geometric simplicity and geometric
+endomorphism algebra $K$.
+
+Any model Frobenius belongs to this field. At exponent $n$ its
+valuations at the two unramified primes are
+$n/\ell,n(\ell-1)/\ell$, possibly interchanged. Their integrality
+forces $\ell\mid n$. Since all model Frobenius elements are central,
+Proposition~\ref{prop:central-cm} says that the minimum divides the
+constructed model exponent $N=2t\ell$. Finally $t\mid h_K$,
+which gives the other divisibility. Applying a proposed $B(H,1)$
+to these classes gives $\ell\le n_{\min}\le B(H,1)$.
+\end{proof}
+
+This necessary condition does not assert that fields in the indicated
+subclass exist in unbounded degree at a fixed class number. It is
+neither an unbounded-minimum family nor an equivalence with the
+full Stark conjecture.
+
+\section{What remains open}
+
+Formula~\eqref{eq:minimum} determines the minimum from central
+arithmetic and a finite list of explicit field-embedding tests.
+Its remaining computational cost is factorization of radical
+polynomials and calculation of their local degrees. A more compact
+formula removing those tests has not been proved here. The sharp
+uniform bound in class numbers and Brauer indices alone is also
+undetermined; the class-number-one example excludes the unchanged
+abelian-center bound $2h_Kd$. Proposition~\ref{prop:stark} constrains the proposed
+alternative of an unbounded family: such a family with fixed
+invariants would refute Stark's conjecture. No such family is
+constructed.
+
+For a product of geometric simple factors, noncentral Frobenius
+may permute isogenous factors. The division-algebra argument here
+would need to be replaced by a matrix-algebra descent calculation
+with multiplicities. This lies outside the geometrically simple
+hypothesis of the present statements.
+
+\paragraph{Method and availability.}
+This paper is AI-produced. The mathematics and text were produced by a run of
+GPT-6 Astra (OpenAI, ChatGPT Pro mode) on 26 and 27 November 2026.
+The author checks include reconstruction of the central ideal and
+unit-norm formula, the complete arithmetic of the three explicit threefolds,
+and the compatible-element and field-embedding arguments.
+One separate worker reconstructed the four principal deductions
+before reading their full proofs, with preliminary author sketches
+available. A second worker reconstructed those deductions and the
+abelian-center assertion from their statements alone, without
+consulting either the proofs or the first reconstruction. That worker
+also separately reconstructed the class-number-one sextic example
+from its statement alone. The second worker checked the Honda--Tate formulas in
+\citet[Chapter~2, pp.~526--527]{Waterhouse1969}; the primary inputs
+used in the paper are cited
+at their exact statements. The first worker also separately
+reconstructed the prime-half-degree assertion from its statement
+alone, before opening its proof. These are same-model checks, not
+human review or formal verification, and do not supply new proofs
+of the expressly cited classical inputs. No human has checked
+this paper.
+Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max
+read every proof and every page, recomputed the arithmetic of the three
+examples independently, reran both programs, and read the cited
+statements of \citet{Thakur2020} and \citet{Thakur2018} in their arXiv sources.
+Version~2 (2 December 2026) adds the paragraph on \citet{Marseglia2022} and \citet{SilverbergZarhin2015}
+in Section~1, written by Claude Opus~5.5 at effort max after opening both in their arXiv sources and after a search of the
+web, arXiv and Hexagon on 1~December 2026. No statement or proof is changed.
+The text is dedicated to the public domain under
+\href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0}.
+Editable sources, computations, and statement checks are associated
+with the \href{\workbenchurl}{algebraic-cycles-and-motives workbench};
+the permanent address of its records is
+\href{\recordurl}{mathematics-workbenches}.
+
+\begin{thebibliography}{99}
+\bibitem[Boutteaux and Louboutin(2002)]{BoutteauxLouboutin2002}
+Boutteaux, G., \& Louboutin, S. (2002).
+The class number one problem for the non-normal sextic CM-fields.
+Part 2. \emph{Acta Mathematica et Informatica Universitatis
+Ostraviensis, 10}(1), 3--23.
+\url{https://dml.cz/dmlcz/120573}.
+
+\bibitem[Brooks et al.(2017)]{BrooksEtAl2017}
+Brooks, E. H., Jetchev, D., \& Wesolowski, B. (2017).
+Isogeny graphs of ordinary abelian varieties.
+\emph{Research in Number Theory, 3}, Article 28.
+Lemma 5.5 and \S5.3.
+\url{https://doi.org/10.1007/s40993-017-0087-5}
+
+\bibitem[Dixit(2026)]{Dixit2026}
+Dixit, A. B. (2026). \emph{Brauer--Siegel theorem for families of
+number fields over almost $S_n$ fields} (arXiv:2601.18408v1,
+January 26). Definition 1.3 and Theorem 1.4.
+\url{https://arxiv.org/abs/2601.18408v1}
+
+\bibitem[Dupuy et al.(2020)]{DKRV2020}
+Dupuy, T., Kedlaya, K. S., Roe, D., \& Vincent, C. (2020).
+\emph{Isogeny classes of abelian varieties over finite fields in the
+LMFDB} (arXiv:2003.05380v2). \S3.1, pp.~12--13;
+\S3.4, pp.~14--15.
+\url{https://arxiv.org/abs/2003.05380v2}
+
+\bibitem[Grothendieck(n.d.)]{GrothendieckND}
+Grothendieck, A. (n.d.).
+\emph{Notes on motives over finite fields} [Unpublished manuscript].
+Archives Grothendieck, Universit\'e de Montpellier, cote 15,
+scan 100 (manuscript footer 99).
+\url{https://grothendieck.umontpellier.fr/}
+
+\bibitem[Marseglia(2022)]{Marseglia2022}
+Marseglia, S. (2022). Computing base extensions of ordinary abelian
+varieties over finite fields. \emph{International Journal of Number
+Theory, 18}(9), 1957--1974. Read in the version arXiv:2003.09977.
+\url{https://doi.org/10.1142/S1793042122501007}
+
+\bibitem[Milne(2020a)]{Milne2020}
+Milne, J. S. (2020a). \emph{Algebraic number theory}
+(Version 3.08). Theorem 3.41 and Remark 3.43, pp.~62--63;
+Theorem 4.3, p.~70; Theorem 8.31, p.~147.
+\url{https://www.jmilne.org/math/CourseNotes/ANT.pdf}
+
+\bibitem[Milne(2020b)]{MilneCFT2020}
+Milne, J. S. (2020b). \emph{Class field theory}
+(Version 4.03). IV, Proposition 4.3 and Remark 4.4, p.~141;
+VIII, Theorem 2.6, p.~233, and Theorem 4.2, p.~241.
+\url{https://www.jmilne.org/math/CourseNotes/CFT.pdf}
+
+\bibitem[Silverberg and Zarhin(2015)]{SilverbergZarhin2015}
+Silverberg, A., \& Zarhin, Yu. G. (2015). Isogenies of abelian varieties
+over finite fields. \emph{Designs, Codes and Cryptography, 77}(2--3),
+427--439. Read in the version arXiv:1409.0592.
+\url{https://doi.org/10.1007/s10623-015-0078-2}
+
+\bibitem[The Stacks Project Authors(2026)]{Stacks}
+The Stacks Project Authors. (2026).
+\emph{The Stacks Project}. Theorem 11.7.1 and Lemma 11.7.4.
+\url{https://stacks.math.columbia.edu/tag/074W}
+
+\bibitem[Tate(1971)]{Tate1971}
+Tate, J. (1971). Classes d'isog\'enie des vari\'et\'es ab\'eliennes
+sur un corps fini (d'apr\`es T. Honda).
+In \emph{S\'eminaire Bourbaki, 1968/69}, expos\'e 352
+(pp.~95--110). Springer. Theorem 1 and Remark 2, p.~96.
+\url{https://numdam.org/item/SB_1968-1969__11__95_0/}
+
+\bibitem[Thakur(2018)]{Thakur2018}
+Thakur, S. (2018). \emph{On some abelian varieties of type IV}
+(arXiv:1803.05954v2, August 15). Lemma 5.3, ideal-stabilizer argument.
+\url{https://arxiv.org/abs/1803.05954v2}
+
+\bibitem[Thakur(2020)]{Thakur2020}
+Thakur, S. (2020).
+\emph{Isogenies of certain abelian varieties over finite fields with
+$p$-ranks zero} (arXiv:2001.00210v1, January 1).
+Definition 2.1, p.~3; Proposition 2.4, pp.~4--5;
+Definition 2.3 and Proposition 2.9, p.~6.
+\url{https://arxiv.org/abs/2001.00210v1}
+
+\bibitem[Waterhouse(1969)]{Waterhouse1969}
+Waterhouse, W. C. (1969). Abelian varieties over finite fields.
+\emph{Annales scientifiques de l'\'Ecole Normale Sup\'erieure,
+4e s\'erie, 2}(4), 521--560. Chapter 2, pp.~526--527.
+\url{https://doi.org/10.24033/asens.1183}
+
+\bibitem[Wong(2022)]{Wong2022}
+Wong, P.-J. (2022). On Stark's class number conjecture and the
+generalised Brauer--Siegel conjecture.
+\emph{Bulletin of the Australian Mathematical Society, 106}(2),
+288--300. \S1.
+\url{https://doi.org/10.1017/S0004972721001076}
+\end{thebibliography}
+\end{document}
