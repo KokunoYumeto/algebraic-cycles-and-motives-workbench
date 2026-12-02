@@ -1,0 +1,1004 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{2em}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\C}{\mathbf C}
+\newcommand{\R}{\mathbf R}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\NS}{\operatorname{NS}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\CH}{\operatorname{CH}}
+\newcommand{\ch}{\operatorname{ch}}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\sJ}{s_J}
+\newcommand{\JacIdeal}{I_J}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/algebraic-cycles-and-motives-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\hypersetup{pdftitle={Voisin's splitting question for abelian varieties and Grothendieck's integral inverses},pdfauthor={}}
+\title{Voisin's splitting question for abelian varieties\protect\\ and Grothendieck's integral inverses\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and by Claude Opus~5.5 (Anthropic) at effort max and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing section for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{30 November 2026; version 3 of 1 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Voisin introduced split abelian varieties by requiring an integral algebraic first K\"unneth projector, and proved that every direct summand of a product of Jacobians is split. We prove the converse over the complex numbers. The argument turns a cycle representing the projector into an integral virtual bundle and uses its top relevant Chern class to obtain a curve giving a retraction through Jacobians. We also study the least integer whose multiplication map factors through Jacobians. In every characteristic it divides two for surfaces and six for threefolds, with sharper bounds from the Euler characteristics of line bundles. For complex principally polarized varieties it has the same prime divisors as the index of the minimal curve class, and takes the values two, two and six in very general dimensions four, five and six. This integer measures exactly the obstruction in the abelian-variety case of Grothendieck's question about an integral inverse to the Picard correspondence. Further criteria and construction obstructions describe the remaining nonprincipal cases.
+Together with theorems of Voisin and of Engel, de Gaay Fortman and Schreieder, the first theorem implies that a very general cubic threefold $X$ has no universal codimension-two cycle, so that, by equivalences of Colliot-Th\'el\`ene, its Fano surface of lines has no universal zero-cycle and, over the function field $F$ of its intermediate Jacobian, the unramified cohomology group $H^3_{\mathrm{nr}}(F(X)/F,\Q/\Z(2))$ is larger than $H^3(F,\Q/\Z(2))$; and that some Brauer--Severi variety over a very general principally polarized variety of even dimension at least four has no universal zero-cycle.
+\end{abstract}
+\setcounter{tocdepth}{1}
+\begingroup
+\small
+\tableofcontents
+\endgroup
+
+\section{The questions and the results}
+This paper belongs to the series \emph{Cohomology and motives, I: motives, algebraic cycles and periods}. Its two questions concern integral correspondences: Voisin's comparison between an algebraic first K\"unneth projector and a Jacobian retraction, and Grothendieck's request for an integral inverse to the Picard correspondence. The first question is answered by Theorem~\ref{thm-jac-split}; the second is measured by an explicit integer in Theorem~\ref{thm-jac-inverse}.
+
+Unless the base is specified as $\C$, an abelian variety is defined over an algebraically closed field $k$. A curve is smooth, projective and connected. A \emph{product of Jacobians} is a finite product $J=\prod_i J(C_i)$. A direct summand means homomorphisms $A\xrightarrow{u}J\xrightarrow{v}A$ with $vu=\id_A$, with integral homomorphisms throughout.
+
+\begin{definition}[The Jacobian and polarization indices]\label{def-jac-indices}
+For an abelian variety $A$, put
+\[
+ \JacIdeal(A)=\{n\in\Z:[n]_A=vu\text{ for some } A\xrightarrow{u}J\xrightarrow{v}A\}.
+\]
+This is a nonzero ideal; its positive generator is the \emph{Jacobian index} $\sJ(A)$. Put
+\[
+ \delta(A)=\gcd\{\chi(A,L):L\in\Pic(A)\}>0.
+\]
+For a complex principally polarized $(A,\theta)$ of positive dimension $g$, its minimal curve class and its algebraic index are
+\[
+ \gamma_A=\frac{\theta^{g-1}}{(g-1)!}\in H^{2g-2}(A,\Z),\qquad
+ M(A)=\{n\in\Z:n\gamma_A\in\cl(\CH_1(A))\}=m(A)\Z,
+\]
+where $m(A)>0$ and cycles have arbitrary integer coefficients.
+\end{definition}
+
+The sum of two factorizations uses the product of their Jacobians; changing the sign of one map gives negatives. Nonzeroness follows from the classical fact that an abelian variety is an isogeny factor of a Jacobian. Also $(g-1)!\in M(A)$. The equality $\sJ(A)=1$ is precisely the direct-summand property.
+
+For complex $A$ of dimension $g\ge1$, we let $\delta_1\in H^{2g}(A\times A,\Z)$ denote the class whose action
+\[
+ Z^*\alpha=(p_1)_*\bigl(\cl(Z)\smile p_2^*\alpha\bigr)
+\]
+is the projector onto $H^1(A,\Z)$. Thus $\delta_1$ has K\"unneth bidegree $(1,2g-1)$. Voisin's definition uses the homological projector onto $H_1$; transposition converts that convention to this one and preserves integral algebraicity \cite[Definition~1.9, p.~2473]{VoisinJac}. We use ordinary integral Chow groups, so algebraicity means equality with the integral Betti class of an integral cycle.
+
+\begin{mainthm}[Voisin's splitting criterion]\label{thm-jac-split}
+For every complex abelian variety $A$ of positive dimension, the following conditions are equivalent:
+\begin{enumerate}
+\item the first K\"unneth projector $\delta_1$ is the class of an integral cycle in $\CH^{\dim A}(A\times A)$;
+\item $A$ is a direct summand of a product of Jacobians;
+\item for the normalized Poincar\'e bundle $\mathcal P_A$ on $A\times\widehat A$, the integral cohomology class
+\[
+ \mathcal R_A=\frac{c_1(\mathcal P_A)^{2\dim A-1}}{(2\dim A-1)!}
+\]
+is the class of an integral algebraic curve cycle.
+\end{enumerate}
+No polarization type, N\'eron--Severi rank, simplicity or endomorphism hypothesis is required.
+\end{mainthm}
+
+The implication from the second condition to the first is Voisin's Proposition~2.8(ii). Her discussion after Remark~1.12 asks for the converse in the comparison with universal zero-cycles \cite[p.~2473]{VoisinJac}. Corollary~\ref{cor-jac-universal} draws the consequences for universal zero-cycles and universal codimension-two cycles. The new implication here starts only with the first projector. It does not assert that all abelian varieties have such a projector. Indeed the known nonsplitting results discussed below give examples where it is not algebraic.
+
+\begin{mainthm}[Small-dimensional bounds]\label{thm-jac-bounds}
+Over every algebraically closed field, including positive characteristic, the following hold.
+\begin{enumerate}
+\item A principally polarized abelian variety of dimension $1\le g\le5$ has $2\in\JacIdeal(A)$; one of dimension six has $6\in\JacIdeal(A)$. Its corresponding multiple $2\gamma_A$, respectively $6\gamma_A$, is represented by an integral curve cycle in prime-to-characteristic integral cohomology.
+\item If $\dim A=2$, then $\sJ(A)\mid\gcd(2,\delta(A))$. If $\dim A=3$, then $\sJ(A)\mid\gcd(6,\delta(A))$.
+\end{enumerate}
+In particular, odd $\delta(A)$ suffices for a surface to be a direct summand, and $\gcd(\delta(A),6)=1$ suffices for a threefold.
+\end{mainthm}
+
+The bounds use Beauville's generalized Prym construction and the six-dimensional Prym--Tyurin construction of Alexeev, Donagi, Farkas, Izadi and Ortega. Their geometric theorems produce the small curve multiples. Polarization descent and specialization give the unpolarized and positive-characteristic conclusions. These bounds and the next two theorems were recorded in \cite{HexagonJac}; their proofs are included here in full.
+
+\begin{mainthm}[Minimal curve classes and exact indices]\label{thm-jac-minimal-index}
+For every complex principally polarized abelian variety $A$,
+\[
+ \sJ(A)\mid m(A)\mid\sJ(A)^2.
+\]
+Consequently $\rad\sJ(A)=\rad m(A)$, and $\sJ(A)=m(A)$ when $m(A)$ is squarefree. For a very general complex principally polarized variety of dimension $g$, one has
+\[
+ \sJ(A)=2\quad(g=4,5),\qquad \sJ(A)=6\quad(g=6).
+\]
+For $g\ge4$, every prime $p\le g/2$ divides $\sJ(A)$, and
+\[
+ \sJ(A)\mid m(A)\mid(g-1)!.
+\]
+\end{mainthm}
+
+The very-general assertions use the algebraic curve-class indices proved by Engel, de Gaay Fortman and Schreieder, and the prime divisibility proved by Engel and Schreieder \cite[Corollary~1.2]{EGFSJac}, \cite[Theorem~1.2]{EGFSSixJac}, \cite[Theorem~1.1 and Corollary~1.2]{ESJac}. The index comparison is the additional step. No very-general positive-characteristic assertion is intended.
+
+For a $g$-dimensional abelian variety, $g\ge1$, and $\ell\ne\operatorname{char}k$, let
+\[
+ \psi_A:H^{2g-1}(A,\Z_\ell)(g-1)\xrightarrow{\sim}H^1(\widehat A,\Z_\ell)
+\]
+be Poincar\'e duality $H^{2g-1}(A,\Z_\ell)(g)\cong T_\ell A$ followed by the Weil pairing $T_\ell A(-1)\cong H^1(\widehat A,\Z_\ell)$. Fix a consistent universal sign. A curve cycle $Z$ on $\widehat A\times A$ acts from $H^1(\widehat A,\Z_\ell)$ to $H^{2g-1}(A,\Z_\ell)(g-1)$.
+
+\begin{mainthm}[Grothendieck's integral inverse]\label{thm-jac-inverse}
+For every integer $n$, there is an integral algebraic curve cycle $Z$ on $\widehat A\times A$ with $Z_*=n\psi_A^{-1}$ if and only if $n\in\JacIdeal(A)$. Thus the least positive multiplier of the inverse that is induced by an integral cycle is $\sJ(A)$. The same statement holds in integral Betti cohomology over $\C$.
+\end{mainthm}
+
+Grothendieck's Proposition~2.7 constructs rational inverse correspondences for the Picard and Albanese maps. On the following sheet he asks whether the two inverses can be represented by integral cycles. The second is the inverse of $H^{2n-1}(X)(n-1)\to H^1(B_X)$, with $B_X$ the Picard variety; he observes a conditional reduction to abelian varieties. These are cote~14, scans~68--70, Proposition~2.7, and scan~71, manuscript sheet~70, Question~2 \cite{GrothJac}. Theorem~\ref{thm-jac-inverse} identifies its exact obstruction for abelian varieties. Theorem~\ref{thm-jac-minimal-index} gives negative answers in very general principally polarized dimension at least four. The first question, about universal zero-cycles on a general variety, is a different question. Voisin has constructed a smooth projective complex threefold with representable $\CH_0$ but no normalized universal zero-cycle \cite[Definition~1.1, p.~888, and Theorem~1.4, p.~889]{VoisinCHZeroJac}. Its Albanese variety is nevertheless a Jacobian \cite[Lemma~1.5, p.~889]{VoisinCHZeroJac}. Thus the first question already has a negative answer even when the Albanese variety has the summand property studied here.
+
+There is also an explicit correspondence criterion for a remaining surface case. For a primitive type-$(1,2)$ polarization $\ell$ on a complex surface, put $T(A)_\Q=\ell^\perp\subset H^2(A,\Q)$.
+
+\begin{mainthm}[A surface correspondence criterion]\label{thm-jac-parity}
+Let $A$ be a complex abelian surface with
+\[
+ \NS(A)=\Z\ell,\qquad
+ \End_{\mathrm{HS}}H^1(A,\Q)=\Q,\qquad
+ \End_{\mathrm{HS}}T(A)_\Q=\Q,
+\]
+where $\ell$ has type $(1,2)$. For every $Z\in\CH^2(A\times A)$, its scalar actions on $H^1$, $T(A)_\Q$ and $\Q\ell$ are integers $t,s,n$, and $4\mid n-s$. There is an integral curve cycle on $A\times\widehat A$ whose mixed homomorphism is
+\[
+ \left(3(t^2-s)-\frac{n-s}{2}\right)\id_A.
+\]
+The scalar is congruent to $t-s$ modulo two. In particular, $A$ is a direct summand of a product of Jacobians if and only if such a correspondence exists with $t-s$ odd.
+\end{mainthm}
+
+The mixed homomorphism of a curve is defined in Section~\ref{sec-jac-mixed}; its normalization sends the class $P^3/6$ to $\id_A$, where $P=c_1(\mathcal P_A)$. The criterion does not construct a correspondence of odd difference. Sections~\ref{sec-jac-proper}--\ref{sec-jac-parity-proof} compute what can be obtained from curves in proper abelian subvarieties, from semihomogeneous bundles, and from certain residual correspondences. The existence of the necessary cycle remains undecided for the general nonprincipal examples in the final section.
+
+\subsection{What is known and what is added}
+Voisin's splitness definition and her Jacobian-summand implication are the starting point of Theorem~\ref{thm-jac-split}. Beckmann and de Gaay Fortman give the integral Fourier and Poincar\'e-class criteria, including the integral Hodge conjecture for curves on products of Jacobians \cite[Theorems~1.1--1.2]{BdGFJac}. Scavia and Suzuki give the corresponding summand criteria over arbitrary fields, with the characteristic-prime realization stated separately \cite[Theorems~1.1--1.2]{SSJac}. Those theorems use the Poincar\'e Chern character or its curve component. Theorem~\ref{thm-jac-split} obtains that curve component from a single first K\"unneth projector.
+
+Mukai's integral Fourier--Mukai functor and relative Riemann--Roch supply the integral $K$-class used in this implication \cite[\S1, (1.4), and Theorem~2.2]{MukaiJac}, \cite[Theorem~15.2 and Example~15.2.8]{FultonJac}. Yoshioka records the surface formula \cite[\S2.1, (2.6)--(2.8)]{YoshiokaJac}. The new extraction uses the bidegrees of its higher Chern-character terms and the ordinary integral Chern class $c_{2g-1}$. It neither divides a Chow class by a factorial nor assumes that the transform is a vector bundle. Suh's integral K\"unneth results concern Jacobians and the stated low-dimensional principally polarized cases \cite[\S4.2, Theorem~4.2.3 and Corollaries~4.2.4, 4.2.6]{SuhJac}; they do not give this reverse implication. Kahn's \emph{\'etale}-motivic divided powers concern a different integral cycle theory \cite[Theorem~1.7 and Question~1.11]{KahnJac}.
+
+For the numerical bounds, the classical Matsusaka construction is used in the precise numerical form of Scavia--Suzuki Proposition~3.4. Beauville supplies the factor two and Alexeev--Donagi--Farkas--Izadi--Ortega the factor six. Oort's lifting theorem and Mumford's polarization descent account for the characteristic and polarization issues. The very-general dimensions four and five also follow from Engel--de Gaay Fortman--Schreieder's existing nonsplitting theorem and their curve-class index two; they are consequences, not a new counterexample construction.
+
+The subsidiary results separate integral arithmetic from rational realization. The real-multiplication consequences use Seveso's full-order polarization theorem, Dwork--Ogus canonical lifting and Yu's characteristic-$p$ polarization criteria. The proper-subvariety calculation uses the integral curve theorem in dimensions at most three, with Grabowski's exact threefold statement. The semihomogeneous obstruction uses Mukai's structure theory in the form recorded by Gross, Kaur, Ulirsch and Werner. Every restriction in those statements is kept in its application.
+
+\subsection{Proof overview}
+Suppose first that the first projector is represented by an integral cycle. Its structure sheaf gives an integral $K$-class whose first nonzero Chern character is the projector. Fourier transformation in the second factor carries that term to the Poincar\'e divisor. Every higher term has its first cohomological degree strictly greater than its second. In the formula for the total Chern class, such terms cannot contribute to equal bidegrees. The equal-bidegree component of $c_{2g-1}$ is therefore precisely $P^{2g-1}/(2g-1)!$. This is a curve class; its remaining components are supported in the two factor directions and can be removed by projection and inclusion of curves. A normalized curve on $A\times\widehat A$ gives a homomorphism through its Jacobian, so this integral class gives the identity of $A$.
+
+The bounds begin with small multiples of minimal curve classes on principally polarized varieties. They give scalar factorizations by Matsusaka's construction. The gcd of ample Euler characteristics equals the gcd over all line bundles, by a finite-difference identity. Descending an ample line bundle along a maximal isotropic finite subgroup transfers a uniform principally polarized bound to an arbitrary abelian variety. Apply this to $A\times\widehat A$, whose Poincar\'e bundle has Euler characteristic of absolute value one, and then project to $A$. This gives the factors two and six for all surfaces and threefolds.
+
+For the index comparison, push the minimal integral Hodge class into a product of Jacobians through a scalar factorization. It is algebraic there. Pushing it back multiplies a homology class of degree two by the square of that scalar. The reverse divisibility is Matsusaka's construction. The inverse-correspondence theorem reads an arbitrary integral curve cycle on $\widehat A\times A$ as a sum of maps through Jacobians, and uses faithfulness of the Tate module to recover equality of homomorphisms.
+
+Finally, for the surface criterion, the primitive norm-four polarization in the unimodular $H^2$ lattice forces $4\mid n-s$. The same partial Fourier construction, now using $c_2$ and intersecting with $P$, yields the displayed scalar. Its parity detects a retraction. The construction restrictions are exact lattice and Chern-class computations; they do not restrict an arbitrary integral cycle without their stated support or bundle hypotheses.
+
+\section{Curve correspondences and integral scalars}\label{sec-jac-mixed}
+This section fixes the integral normalization that links all the criteria to the same ideal.
+
+\begin{lemma}[Mixed curve homomorphisms]\label{lem-jac-mixed}
+An integral curve cycle on $\widehat A\times A$ defines a homomorphism $A\to A$ factoring through a product of Jacobians. Under Poincar\'e duality and the Weil pairing, its realization is its correspondence action, up to one universal sign. Over $\C$, the mixed K\"unneth component of $P^{2g-1}/(2g-1)!$ on $A\times\widehat A$ corresponds to $\id_A$, after fixing that sign.
+\end{lemma}
+\begin{proof}
+Normalize each irreducible curve component. Its maps to the two factors are $p:C\to\widehat A$ and $q:C\to A$, and it contributes
+\[
+ A=\Pic^0(\widehat A)\xrightarrow{p^*}\Pic^0(C)=J(C)
+ \xrightarrow{q_*}A.
+\]
+Translations in $p$ and $q$ do not change these homomorphisms. Include the integer coefficient of the component in its second map, and sum by taking a product of Jacobians. Pullback on $H^1$ and the Gysin map for $q$ identify the realization with $q_*p^*$; the autoduality of the Jacobian accounts for the universal sign \cite[Lemma~6.9]{MilneJac}.
+
+For the last assertion take an oriented integral basis $a_1,\ldots,a_{2g}$ of $H^1(A,\Z)$ and its Poincar\'e-dual basis $b_1,\ldots,b_{2g}$ on $\widehat A$, so $P=\sum_i a_i b_i$. The divided power $P^{2g-1}/(2g-1)!$ is the signed sum of the products omitting one pair $a_i b_i$. Pairing against the omitted basis elements gives the identity matrix, with the same sign for every index. This is the identity homomorphism in the convention fixed above. Pure factor components have zero mixed map.
+\end{proof}
+
+We also use the following known numerical version, which does not require the line bundle to be ample.
+
+\begin{lemma}[Matsusaka's scalar formula]\label{lem-jac-matsusaka}
+Let $B$ have dimension $h$ and let $L$ be a line bundle. If an integral curve cycle has numerical class $n\,c_1(L)^{h-1}/(h-1)!$, its Matsusaka construction gives $n\chi(L)\in\JacIdeal(B)$. In particular $n\in\JacIdeal(B)$ for a unimodular $L$, after a possible sign change.
+\end{lemma}
+
+This is Scavia--Suzuki \cite[Proposition~3.4 and (3.1)--(3.3)]{SSJac}. The curve components give the Jacobian factors, and the displayed scalar is the composite with the homomorphism associated to $L$. The formula depends only on the numerical class, because the resulting Fourier class is a divisor class and a numerically trivial divisor has zero associated homomorphism. We invoke this known formula in that exact scope.
+
+\begin{lemma}[Elementary properties of the index]\label{lem-jac-index-properties}
+For abelian varieties $A$ and $B$,
+\[
+ \sJ(\widehat A)=\sJ(A),\qquad
+ \sJ(A\times B)=\operatorname{lcm}(\sJ(A),\sJ(B)).
+\]
+If an isogeny $f:A\to B$ has kernel killed by $e$, then
+\[
+ e\JacIdeal(A)\subset\JacIdeal(B),\qquad
+ e\JacIdeal(B)\subset\JacIdeal(A).
+\]
+Thus the $\ell$-adic valuation of the index is unchanged when $\ell\nmid e$.
+\end{lemma}
+\begin{proof}
+Dualize a scalar factorization and use the canonical principal polarizations of its Jacobian factors. Dualizing twice gives equality of the two ideals. A scalar factorization on $A\times B$ restricts to each factor by inclusion and projection. Conversely, two factorizations of the same scalar on $A$ and $B$ combine by taking their product. Hence the ideal for the product is the intersection of the two ideals, giving the least common multiple.
+
+Since $\ker f$ is killed by $e$, multiplication by $e$ descends through the quotient $f$ to a homomorphism $f':B\to A$ with $f'f=[e]_A$ and $ff'=[e]_B$. Composing a factorization on either variety with $f$ and $f'$ proves the two inclusions. Their valuations give equality at every prime not dividing $e$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-jac-inverse}]
+For $Z=\sum_i n_i(p_i,q_i)_*[C_i]$, Lemma~\ref{lem-jac-mixed} gives
+\[
+ \varphi_Z=\sum_i n_i q_{i*}p_i^*:A\longrightarrow A.
+\]
+If $Z_*=n\psi_A^{-1}$, then $T_\ell\varphi_Z=\pm n\id$. The map from homomorphisms of abelian varieties to homomorphisms of their prime-to-characteristic Tate modules is injective \cite[\S19, Theorem~3, pp.~176--177]{MumfordJac}, hence $\varphi_Z=\pm[n]$. This is a factorization through a product of Jacobians, so $n\in\JacIdeal(A)$. The identical argument uses integral $H_1$ over $\C$.
+
+Conversely, write $[n]=\sum_i v_i u_i$ with $u_i:A\to J(C_i)$ and $v_i:J(C_i)\to A$. Choose Abel maps $\alpha_i:C_i\to J(C_i)$ and let $\lambda_i$ be the canonical principal polarizations. The maps
+\[
+ f_i=(\widehat u_i\lambda_i\alpha_i,\ v_i\alpha_i):C_i\longrightarrow\widehat A\times A
+\]
+define an integral cycle $Z=\sum_i f_{i*}[C_i]$. On Picard varieties one has $\alpha_i^*=-\lambda_i^{-1}$ in the convention of \cite[Lemma~6.9]{MilneJac}. Therefore
+\[
+ \varphi_Z=-\sum_i v_i u_i=-[n].
+\]
+Changing the sign of $Z$ when needed gives $Z_*=n\psi_A^{-1}$. All maps and cycles are integral. In particular, an equality at one auxiliary prime produces a homomorphism factorization, which gives the corresponding equalities at every auxiliary prime.
+\end{proof}
+
+\section{From the first projector to a Jacobian retraction}\label{sec-jac-projector}
+The key point in this section is that the integral Chern class used after Fourier transformation has exactly the required mixed curve component.
+
+\begin{lemma}[The bidegree extraction]\label{lem-jac-chern-extraction}
+Let $A$ be a complex abelian variety of dimension $g\ge1$. If $Z\in\CH^g(A\times A)$ has class $\delta_1$, there is an integral class $E\in K_0(A\times\widehat A)$ such that, writing $P=c_1(\mathcal P_A)$,
+\[
+ \ch(E)=P+\eta,
+\]
+where every K\"unneth component of $\eta$ has bidegree $(a,b)$ with $a>b$. Consequently the equal-bidegree component of $c_{2g-1}(E)$ is $P^{2g-1}/(2g-1)!$.
+\end{lemma}
+\begin{proof}
+Write $Z=\sum_i n_i Z_i$ with integral subvarieties of codimension $g$. Since $A\times A$ is smooth, the coherent sheaves $\OO_{Z_i}$ define classes in its integral $K_0$. Put $K=\sum_i n_i[\OO_{Z_i}]$. The leading Chern-character formula gives
+\[
+ \ch_j(K)=0\quad(j<g),\qquad \ch_g(K)=\cl(Z)=\delta_1
+\]
+in rational cohomology \cite[Example~15.2.16(a), p.~294]{FultonJac}. The equality with the integral projector is literal; only the bookkeeping of the Chern character uses rational coefficients.
+
+On $A_a\times A_x\times\widehat A_y$, transform in the second factor:
+\[
+ E=R(q_{a,y})_*\bigl(p_{a,x}^*K\otimes\mathcal P_{x,y}\bigr)
+       \in K_0(A_a\times\widehat A_y).
+\]
+This is an integral pushforward of a perfect complex. The tangent bundle of an abelian variety is trivial, so Riemann--Roch gives the cohomological transform
+\[
+ \mathcal F_x(u)=(q_{a,y})_*\bigl(p_{a,x}^*u\exp(P_{x,y})\bigr).
+\]
+The integral functor is that of \cite[\S1, (1.4)]{MukaiJac}. The relative Riemann--Roch formula in every dimension is \cite[Theorem~15.2, p.~286, and Example~15.2.8, pp.~291--292]{FultonJac}; the surface formula is also written in \cite[\S2.1, (2.6)--(2.8)]{YoshiokaJac}.
+
+The transform sends bidegree $(a,b)$ to $(a,2g-b)$. A component from $\ch_j(K)$ has $a+b=2j$. For $j>g$, its transformed first degree minus its second degree is $2(j-g)>0$. There are no contributions from $j<g$. The sole contribution from $j=g$ is $\delta_1$, which transforms to $P$.
+
+For completeness, this last normalization follows directly from the diagonal. With integral exterior generators $a_i,x_i,y_i$, the diagonal class is $\prod_{i=1}^{2g}(x_i-a_i)$ and the kernel is $\exp(\sum_i x_i y_i)$. Integrating out the $x_i$ gives $\exp(\sum_i a_i y_i)$. Its component with one $a_i$ and one $y_i$ proves $\mathcal F_x(\delta_1)=P$. This also fixes all signs independently of a choice of polarization.
+
+For a virtual class, the total Chern class is integral and satisfies
+\[
+ c_t(E)=\exp\left(\sum_{j\ge1}(-1)^{j-1}(j-1)!\ch_j(E)t^j\right)
+\]
+in rational cohomology \cite[Example~15.1.2(d), p.~284]{FultonJac}. Bidegree differences add under products. Every term other than $P$ has strictly positive difference, whereas $P$ has difference zero. Thus the entire equal-bidegree part of $c_t(E)$ is $\exp(Pt)$. Its coefficient of $t^{2g-1}$ is the asserted divided power.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-jac-split}]
+Suppose the first condition holds and choose $E$ from Lemma~\ref{lem-jac-chern-extraction}. The integral Chow class $z=c_{2g-1}(E)$ is a curve cycle on $X=A\times\widehat A$. In degree $4g-2$, the only possible K\"unneth bidegrees are
+\[
+ (2g-2,2g),\quad(2g-1,2g-1),\quad(2g,2g-2).
+\]
+Its middle component is $\mathcal R_A$. Let $p:X\to A$ and $q:X\to\widehat A$ be the projections, and let $i:A\to X$, $j:\widehat A\to X$ be the inclusions at zero. The integral cycle
+\[
+ z'=z-i_*p_*z-j_*q_*z
+\]
+has the same mixed component and zero pure factor components. Indeed $p_*i_*$ and $q_*j_*$ act as the identity on curve classes, while the cross composites push a curve to a point and are zero in the one-cycle group. The K\"unneth formula gives $\cl(z')=\mathcal R_A$. This proves the third condition.
+
+By Lemma~\ref{lem-jac-mixed}, the curve $z'$ gives a sum of homomorphisms through Jacobians equal to $\id_A$. Faithfulness of integral $H_1$ identifies the resulting homomorphism with the identity. Thus the third condition implies the second.
+
+The second condition implies the first by Voisin's Proposition~2.8(ii) \cite[pp.~2479--2480]{VoisinJac}. Its integral construction can also be specified in our convention. Write $\sum_i v_i u_i=\id_A$ through Jacobians and pull the normalized Poincar\'e divisor on $J(C_i)\times C_i$ back to $A\times C_i$ by $u_i\times\id$. Push it forward by $\id_A\times(v_i\alpha_i)$. Each class has only bidegree $(1,2g-1)$, and their sum acts as $\id$ on $H^1(A,\Z)$, after the consistent sign choice. It therefore has exactly the class $\delta_1$.
+\end{proof}
+
+\begin{remark}[What the integral construction does]\label{rem-jac-ordinary-chow}
+The proof constructs an ordinary integral curve cycle, even though it computes its class through the rational Chern character. No factorial is divided in the Chow group: $c_{2g-1}(E)$ is integral before its mixed component is identified. Nor is it necessary that $E$ be a vector bundle or satisfy a cohomological concentration condition. This is distinct from asserting integral projectors in an \emph{\'etale} Chow theory, as in \cite[Theorem~1.7, Question~1.11 and Appendix~B.6]{KahnJac}.
+\end{remark}
+
+\begin{corollary}[Voisin's three statements and universal cycles]\label{cor-jac-universal}
+\begin{enumerate}
+\item Let $A$ be a Mumford--Tate general complex abelian variety of Picard number one, let $L$ be an ample generator of $\NS(A)$ and $\gamma_{\min}$ a generator of the integral Hodge classes in $H_2(A,\Z)$, and suppose that $c_1(L)\cdot\gamma_{\min}$ is even. Then the following are equivalent: every Brauer--Severi variety over $A$ has a universal zero-cycle; $A$ is split; $A$ is a direct summand of a product of Jacobians.
+\item If $A$ is a very general complex principally polarized abelian variety of even dimension at least four, some Brauer--Severi variety over $A$ has no universal zero-cycle.
+\item Let $X$ be a Mumford--Tate general smooth cubic threefold over $\C$, with intermediate Jacobian $(J,\theta)$. Then $X$ admits a universal codimension-two cycle if and only if $\theta^4/4!$ is algebraic. A very general cubic threefold admits no universal codimension-two cycle.
+\end{enumerate}
+\end{corollary}
+\begin{proof}
+The definitions are Voisin's \cite[\S1]{VoisinJac}. In the first assertion, a direct summand of a product of Jacobians gives universal zero-cycles on all fibrations with rationally connected general fibre \cite[Proposition~1.8]{VoisinJac}; universal zero-cycles on all Brauer--Severi varieties over $A$ make $A$ split under the stated hypotheses \cite[Theorem~1.11]{VoisinJac}; and a split $A$ is a direct summand by Theorem~\ref{thm-jac-split}.
+
+A very general principally polarized abelian variety is Mumford--Tate general of Picard number one, and $\theta\cdot\gamma_{\min}=g$. For even $g\ge4$ it is not a direct summand of a product of Jacobians, since $2$ divides $\sJ(A)$ by Theorem~\ref{thm-jac-minimal-index}; see also \cite[Corollary~1.5]{EGFSJac}. The first assertion gives the second.
+
+For the third, algebraicity of $\theta^4/4!$ gives a universal codimension-two cycle \cite[Theorem~1.15]{VoisinJac}. Conversely, such a cycle makes $J$ split \cite[Theorem~1.16]{VoisinJac}. Theorem~\ref{thm-jac-split} then gives $\sJ(J)=1$, and Theorem~\ref{thm-jac-minimal-index} gives $m(J)=1$, so $\theta^4/4!$ is algebraic. The intermediate Jacobian of a very general cubic threefold is Mumford--Tate general, and its minimal class is not algebraic \cite[Theorem~1.3]{EGFSJac}.
+\end{proof}
+
+Whether a split abelian variety is a direct summand, so that the three statements of the first assertion are equivalent, is the question that Voisin states as open after her Remark~1.12. The second assertion concerns her Question~1.5(i), which she attributes to Colliot-Th\'el\`ene (his notes \cite{CTNotesJac} record the question whether every abelian variety is a direct summand of a product of Jacobians as open, Remarque~3.15), and the third her Question~1.13. That a very general cubic threefold has no universal codimension-two cycle is also claimed in a preprint of Banerjee \cite{BanerjeeJac}. The proof of Corollary~\ref{cor-jac-universal} does not use that preprint: it rests on the theorems of Voisin and of Engel, de Gaay Fortman and Schreieder cited above and on Theorem~\ref{thm-jac-split}.
+
+The question on cubic threefolds has equivalent forms, due to Colliot-Th\'el\`ene; that the corollary answers them, for a suitable field, was pointed out to us by him after version~2. For a field $F\supseteq\C$ with algebraic closure $\overline F$ and $G=\operatorname{Aut}(\overline F/F)$, let $A^2(X_F)\subseteq\CH^2(X_F)$ be the group of the classes that are algebraically trivial over $\overline F$, and $A_0(S_F)$ the group of the classes of zero-cycles of degree zero.
+
+\begin{corollary}[Colliot-Th\'el\`ene's equivalent forms]\label{cor-jac-ct}
+Let $X\subset\PP^4_{\C}$ be a very general cubic threefold, $S$ its Fano surface of lines, $J$ its intermediate Jacobian, and $F=\C(J)$.
+\begin{enumerate}
+\item The generic point of $J\cong\operatorname{Alb}_S$, an element of $\operatorname{Alb}_S(F)$, is not in the image of $A_0(S_F)\to\operatorname{Alb}_S(F)$. In particular $S$ has no universal zero-cycle.
+\item Neither $A^2(X_F)\to A^2(X_{\overline F})^G$ nor $\CH^2(X_F)\to\CH^2(X_{\overline F})^G$ is surjective.
+\item $H^3_{\mathrm{nr}}(F(X)/F,\Q/\Z(2))\ne H^3(F,\Q/\Z(2))$.
+\end{enumerate}
+\end{corollary}
+\begin{proof}
+For every field $F\supseteq\C$ the incidence correspondence and the Abel--Jacobi map give $G$-equivariant isomorphisms $A^2(X_{\overline F})\cong\operatorname{Alb}_S(\overline F)=J(\overline F)$, and the composition $A_0(S_F)\to A^2(X_F)\to\operatorname{Alb}_S(F)$ is the Albanese map \cite[Th\'eor\`eme~4.1 and the proof of Th\'eor\`eme~4.6]{CTNotesJac}. Let $F=\C(J)$ and suppose that the generic point of $J$ is the image of some $z\in A^2(X_F)$. Let $Z\in\CH^2(J\times X)$ restrict to $z$. The classes $Z_t$, $t\in J(\C)$, are homologous to zero, since $z$ is algebraically trivial over $\overline F$ and the class of $Z_t$ in $H^4(X,\Z)$ does not depend on $t$; and $t\mapsto\Phi_X(Z_t)$ is a morphism $J\to J$: over a finite extension of $F$ the class $z$ is the image of a zero-cycle $w$ of degree zero of $S$, with Abel--Jacobi image $\operatorname{alb}(w)$; spreading $w$ out over a finite cover of $J$ gives $\Phi_X(Z_t)=\operatorname{alb}(w_\tau)$ for $\tau$ over a general $t$, and this is the specialization of the generic point. So it is a morphism agreeing with the identity at the generic point, hence is the identity. So $Z$ is a universal codimension-two cycle, against Corollary~\ref{cor-jac-universal}. Hence the map $A^2(X_F)\to\operatorname{Alb}_S(F)$ is not surjective. This is the failure of statement (B) of \cite[Th\'eor\`eme~4.6]{CTNotesJac} for this $F$. The theorem says that (B) is equivalent to each of (A) to (E). In (C) and (D) the maps of the second assertion are injective, since $\operatorname{Br}(X)=0$ \cite[Th\'eor\`eme~4.2]{CTNotesJac}, and the statements say that they are isomorphisms. The failure of (A), (C), (D) and (E) are the three assertions; the generic point itself is not in the image of $A_0(S_F)$, since it is not in the image of $A^2(X_F)$.
+\end{proof}
+
+Colliot-Th\'el\`ene notes \cite[Remarque~4.9]{CTNotesJac} that no smooth cubic threefold was known for which these statements fail. For function fields $F$ of one variable they hold for every smooth cubic threefold \cite[Corollaire~4.7]{CTNotesJac}; here $F$ has transcendence degree five over $\C$. They hold for every $F$ when $X$ is universally $\CH_0$-trivial, for example for the Fermat cubic \cite[Remarque~4.9]{CTNotesJac}. Rationally connected threefolds without a universal codimension-two cycle are due to Voisin; a surface with representable $\CH_0$ and without a universal zero-cycle is due to Alexandrou \cite{AlexandrouJac}.
+
+\section{Polarizations, Prym varieties and the bounds}\label{sec-jac-bounds-proof}
+This section transfers the known small curve multiples on principally polarized varieties to uniform integral factorizations.
+
+\begin{lemma}[The polarization gcd]\label{lem-jac-delta}
+For every abelian variety $A$, the gcd defining $\delta(A)$ is unchanged if only ample line bundles are used. If $n\in\JacIdeal(B)$ for every principally polarized $B$ of dimension $\dim A$, then $n\delta(A)\in\JacIdeal(A)$. In dimensions at most three, $\delta(A)\in\JacIdeal(A)$.
+\end{lemma}
+\begin{proof}
+Fix a line bundle $L$ and an ample bundle $H$, and put $g=\dim A$. Riemann--Roch makes $p(t)=\chi(L\otimes H^t)$ a polynomial of degree at most $g$. The $(g+1)$st finite difference of $p(Tt)$ is zero, giving
+\[
+ \chi(L)=\sum_{j=1}^{g+1}(-1)^{j+1}\binom{g+1}{j}\chi(L\otimes H^{jT}).
+\]
+For sufficiently large $T$, all the bundles on the right are ample. Thus every Euler characteristic lies in the ideal generated by the ample ones, proving the gcd equality.
+
+For ample $L$, Mumford's polarization descent gives a maximal isotropic finite subgroup scheme $H\subset K(L)$ and a quotient $f:A\to B=A/H$ with a principal polarization $M$ such that $f^*M\cong L$ \cite[\S23, Theorem~4 and Corollary~1, pp.~233--234]{MumfordJac}. Its degree is $d=\chi(L)$. The kernel is killed by $d$, so there is a homomorphism $f':B\to A$ with $f'f=[d]$. If $[n]_B=vu$ through Jacobians, then
+\[
+ [nd]_A=(f'v)(uf).
+\]
+Taking the gcd over ample $L$ proves the second assertion. Finally, every principally polarized variety of dimension at most three is a product of Jacobians by Oort--Ueno \cite[Theorem~4]{OortUenoJac}; use $n=1$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-jac-bounds}]
+First work over $\C$. For a principally polarized $(B,\Xi)$ of dimension $h\le5$, Beauville's generalized Prym theorems give either a product of Jacobians or a homomorphism $j:B\to J$ to such a product with
+\[
+ j^*\Theta_J\equiv2\Xi
+\]
+\cite[Proposition~2.2, Theorems~5.4 and~6.5(i)]{BeauvillePrymJac}. Here the normalization in the generalized Prym construction matters. Beauville's Theorem~6.5(i), p.~178, realizes every such principally polarized variety as a generalized Prym satisfying his condition $(**)$. It is the connected norm kernel in the generalized Jacobian of the covering curve. The restriction of that curve's theta divisor is $2\Xi$, by Theorem~5.4, pp.~175--176. If $\nu:N\to\widetilde C$ is the normalization, Proposition~2.2, p.~155, identifies this theta divisor with the pullback of the product theta divisor on $J(N)$. Restricting $\nu^*$ to the Prym gives the required homomorphism $j$ and the displayed factor two. Put $q=\lambda_B^{-1}j^\vee\lambda_J:J\to B$. Then
+\[
+ qj=\lambda_B^{-1}\varphi_{j^*\Theta_J}=[2]_B.
+\]
+Push the Abel curves of the factors of $J$ forward by $q$. Their sum has associated homomorphism
+\[
+ q\lambda_J^{-1}q^\vee
+   =\lambda_B^{-1}(j^\vee\lambda_Jj)\lambda_B^{-1}
+   =2\lambda_B^{-1},
+\]
+so its curve class is $2\Xi^{h-1}/(h-1)!$. In the product-of-Jacobians case, twice the sum of the factor Abel curves gives the same statement. If $h=6$, Alexeev--Donagi--Farkas--Izadi--Ortega provide an effective curve of class $6\Xi^5/5!$ \cite[Corollary~2, p.~165]{ADFIOJac}; Lemma~\ref{lem-jac-matsusaka} gives the factorization.
+
+The same characteristic-zero assertions hold over any algebraically closed field of characteristic zero. Define the polarized variety over a finitely generated subfield and embed that field into $\C$. The finitely many curve components and their data spread over a scheme of finite type over this subfield. After restricting to a suitable open subset, a closed point gives the same cycle-class equality over a finite field extension. Embedding that extension in the original algebraically closed field gives the desired cycle there. Equivalently the corresponding homomorphism identities descend in this way.
+
+In characteristic $p>0$, the principally polarized variety lifts to a principally polarized abelian scheme over $W(k)$, because a principal polarization is separable \cite[Corollary~2.4.2 and proof, p.~287]{OortLiftJac}. On the geometric generic fibre the required curve exists by the characteristic-zero case. It is defined over a finite extension of the fraction field. After the resulting finite extension of discrete valuation rings, take its closure and specialize. Specialization preserves integral coefficients and the cycle class, by \cite[\S20.3, pp.~399--400, especially Example~20.3.5]{FultonJac} and smooth proper base change. This gives the required curve on $B$ in every prime-to-$p$ integral realization. Lemma~\ref{lem-jac-matsusaka} then gives $2\in\JacIdeal(B)$ or $6\in\JacIdeal(B)$.
+
+Now let $A$ have dimension $g=2$ or $3$ and set $X=A\times\widehat A$. The homomorphism of its Poincar\'e bundle is the factor interchange $X\to\widehat X$, up to sign. Hence it is an isomorphism and
+\[
+ \chi(\mathcal P_A)^2=\deg\varphi_{\mathcal P_A}=1
+\]
+by abelian Riemann--Roch \cite[\S16]{MumfordJac}. In particular $\delta(X)=1$. The principally polarized bound in dimension $2g$ is $c=2$ for $g=2$ and $c=6$ for $g=3$. Lemma~\ref{lem-jac-delta} gives $c\delta(X)=c\in\JacIdeal(X)$. Compose with the inclusion and projection of $A$ to obtain $c\in\JacIdeal(A)$. The same lemma gives $\delta(A)\in\JacIdeal(A)$. Their gcd is in the ideal, proving the theorem.
+\end{proof}
+
+\begin{proposition}[Finite computation of the polarization index]\label{prop-jac-delta-polynomial}
+Choose line bundles representing a basis of $\NS(A)$ and write their first Chern classes as $D_1,\ldots,D_\rho$. The integer-valued polynomial
+\[
+ F(x_1,\ldots,x_\rho)=\frac{1}{g!}\deg\left(\sum_i x_iD_i\right)^g
+\]
+computes $\delta(A)$ as the gcd of its values on $\{0,1,\ldots,g\}^\rho$. For a surface this is
+\[
+ \delta(A)=\gcd\left(\frac{D_i^2}{2},\ D_iD_j\ (i<j)\right).
+\]
+In any dimension, if $\NS(A)=\Z[L]$ for an ample generator $L$, then $\delta(A)=\chi(L)$. A prime-to-$\ell$ isogeny $f:A\to B$ with $B$ principally polarized exists if and only if $\ell\nmid\delta(A)$.
+\end{proposition}
+\begin{proof}
+Euler characteristic depends only on the N\'eron--Severi class and equals $F$ by Riemann--Roch. In each variable its degree is at most $g$. Newton interpolation expresses $F$ as an integral linear combination of products of binomial polynomials, whose coefficients are iterated finite differences at zero. Those coefficients are integral combinations of the displayed finite grid values. Conversely the coefficients generate all integral values because every binomial polynomial is integer-valued on $\Z$. Thus the ideal of all values is generated by this grid.
+
+For a surface, expand the quadratic polynomial: its coefficients are $D_i^2/2$ and $D_iD_j$. These are recovered from its values at the basis vectors and their pairwise sums, so they generate the same ideal of values. In rank one the polynomial is $x^g\chi(L)$, whose values generate $\chi(L)\Z$.
+
+If $\ell\nmid\delta(A)$, Lemma~\ref{lem-jac-delta} supplies an ample $L$ with $\ell\nmid\chi(L)$, and its principalization has degree $\chi(L)$ prime to $\ell$. Conversely the pullback of a principal polarization along a prime-to-$\ell$ isogeny has Euler characteristic equal to its degree. This makes $\ell\nmid\delta(A)$.
+\end{proof}
+
+\section{Minimal curve classes and very general varieties}\label{sec-jac-index-proof}
+The integral Hodge theorem on a product of Jacobians gives the upper divisibility in the index comparison.
+
+\begin{proof}[Proof of Theorem~\ref{thm-jac-minimal-index}]
+Matsusaka's formula gives $M(A)\subset\JacIdeal(A)$, hence $\sJ(A)\mid m(A)$. Put $n=\sJ(A)$ and choose $A\xrightarrow{u}J\xrightarrow{v}A$ with $vu=[n]$. Regard $\gamma_A$ as a class in $H_2(A,\Z)$. Its pushforward $u_*\gamma_A$ is an integral Hodge class on $J$. Beckmann--de Gaay Fortman's theorem for products of Jacobians gives an integral cycle $z$ with
+\[
+ \cl(z)=u_*\gamma_A
+\]
+\cite[Theorem~1.2]{BdGFJac}. Its pushforward to $A$ has class
+\[
+ v_*\cl(z)=[n]_*\gamma_A=n^2\gamma_A,
+\]
+since $[n]$ acts by $n^2$ on $H_2(A,\Z)=\bigwedge^2H_1(A,\Z)$. Thus $m(A)\mid n^2$. The assertions about radicals and squarefree $m(A)$ follow prime by prime from these two divisibilities.
+
+For very general principally polarized varieties, Engel--de Gaay Fortman--Schreieder prove $m(A)=2$ in dimensions four and five \cite[Corollary~1.2]{EGFSJac}, and $m(A)=6$ in dimension six \cite[Theorem~1.2]{EGFSSixJac}. These are squarefree, so the equality of indices follows. Engel--Schreieder prove the stated divisibility of $m(A)$ by every prime $p\le g/2$ \cite[Theorem~1.1 and Corollary~1.2]{ESJac}. Equality of radicals transfers it to $\sJ(A)$. The remaining upper bound is $\theta^{g-1}=(g-1)!\gamma_A$, an integral intersection cycle.
+\end{proof}
+
+\begin{remark}[The previously known evenness]\label{rem-jac-evenness}
+The evenness in very general dimension at least four also follows directly from \cite[Corollary~1.5]{EGFSJac}. Indeed if $vu=[n]$ with $n$ odd, then
+\[
+ A\times(\ker v)^0\longrightarrow J,\qquad (a,b)\longmapsto u(a)+b
+\]
+is an isogeny. Its kernel injects into $A[n]$, so it has odd order. The cited theorem excludes such an odd-degree isogeny. This proves the dimension-four and dimension-five conclusions together with $m(A)=2$, independently of the upper square divisibility. In dimension six it only leaves the possibilities two and six; the prime three is supplied by Theorem~\ref{thm-jac-minimal-index}.
+\end{remark}
+
+\section{A single numerical cycle in dimensions two and three}\label{sec-jac-numerical}
+The general Poincar\'e-character criterion becomes a one-class numerical criterion in these dimensions because of the coprime bounds already proved.
+
+For a smooth projective variety $X$, write $N^r(X)=\CH^r(X)/{\equiv_{\rm num}}$ with integral coefficients. This torsion-free group is regarded as a subgroup of its rationalization.
+
+\begin{proposition}[The numerical surface-class criterion]\label{prop-jac-numerical}
+Let $A$ have dimension $g\in\{2,3\}$ over an algebraically closed field of arbitrary characteristic. Put $X=A\times\widehat A$ and $P=c_1(\mathcal P_A)$. Then $A$ is a direct summand of a product of Jacobians if and only if
+\[
+ \frac{P^{2g-2}}{(2g-2)!}\in N^{2g-2}(X)
+\]
+inside $N^{2g-2}(X)_\Q$. Over $\C$ these conditions are also equivalent to integral algebraicity of the corresponding Betti class. The classes in question are $P^2/2$ for a surface and $P^4/24$ for a threefold.
+\end{proposition}
+\begin{proof}
+First, $N^r(X)$ is a finite free abelian group. Its rationalization is finite-dimensional because numerical equivalence is coarser than any Weil-cohomological equivalence. Choose finitely many integral complementary cycles $b_1,\ldots,b_t$ whose intersection functionals span the rational dual. The map
+\[
+ N^r(X)\longrightarrow\Z^t,\qquad z\longmapsto(\deg(zb_j))_j
+\]
+is injective. A subgroup of $\Z^t$ is finite free, proving the assertion.
+
+Suppose $A$ is a summand. Scavia--Suzuki's Poincar\'e-character criterion makes every component of $\ch(\mathcal P_A)$ algebraic with $\Z_\ell$ coefficients for every prime $\ell$ \cite[Theorem~1.2 and the following paragraph]{SSJac}. In characteristic $p$, their cycle map (1.2) explicitly includes the crystalline map from $\CH^r(X)\otimes\Z_p$. Apply this to $r=2g-2$. Pairing a representative with every $b_j$ agrees with pairing the rational numerical class $\gamma=P^r/r!$. The injectivity of the displayed intersection map after extension of scalars therefore gives
+\[
+ \gamma\in N^r(X)\otimes\Z_\ell\quad\text{for every prime }\ell.
+\]
+For $\ell=p$, compare the intersection values in the fraction field of $W(k)$; the cycle coefficients themselves already lie in $\Z_p$. A rational vector in a finite free lattice belongs to that lattice if and only if it belongs to every $\ell$-adic local lattice. Hence $\gamma\in N^r(X)$.
+
+Conversely, let an integral cycle represent this numerical class. Intersect with $P$ to obtain an integral curve cycle of numerical class
+\[
+ (2g-1)\frac{P^{2g-1}}{(2g-1)!}.
+\]
+The Poincar\'e bundle on $X$ is unimodular. Lemma~\ref{lem-jac-matsusaka} gives $2g-1\in\JacIdeal(X)$ and hence in $\JacIdeal(A)$. Theorem~\ref{thm-jac-bounds} gives $2\in\JacIdeal(A)$ for $g=2$, or $6\in\JacIdeal(A)$ for $g=3$. Since $\gcd(3,2)=\gcd(5,6)=1$, these factorizations combine to factor the identity.
+
+Over $\C$, a summand makes the whole Poincar\'e Chern character integrally algebraic by \cite[Theorem~1.1]{BdGFJac} and \cite[Theorem~1.4]{VoisinJac}. The reverse implication follows from the numerical implication just proved. No equality of numerical and homological equivalence for arbitrary cycles, nor a Tate conjecture, is used in the local-lattice argument.
+\end{proof}
+
+\section{Polarization arithmetic and special classes of varieties}\label{sec-jac-rm}
+The uniform small-dimensional bounds turn prime-by-prime polarization constructions into retractions. This section keeps the local order and characteristic hypotheses explicit.
+
+\begin{proposition}[Real multiplication and the polarization gcd]\label{prop-jac-rm}
+Let $A$ have dimension $g$ over an algebraically closed field of characteristic zero. Suppose an order $\mathcal O$ in a totally real field $F$ of degree $g$ acts on $A$, and a polarization has Rosati involution fixing $F$ pointwise. Put $c=[\mathcal O_F:\mathcal O]$. Every prime dividing $\delta(A)$ divides $c$. In particular the full-order case gives $\delta(A)=1$.
+
+The same assertions hold for ordinary abelian varieties in positive characteristic, including characteristic two. They also pass to any good reduction of the characteristic-zero variety, with the given order hypotheses at the primes being considered. Consequently an odd $c$ suffices for a surface to be a Jacobian-product summand, and $\gcd(c,6)=1$ suffices for a threefold.
+\end{proposition}
+\begin{proof}
+The full-order characteristic-zero polarization assertion is already contained in Seveso's Theorem~A.11 \cite[p.~38]{SevesoJac}. We give the local form needed for the order refinement.
+
+First work over $\C$, and put $\Lambda=H_1(A,\Z)$. Let $\mathcal P_{\mathcal O}$ be the lattice of integral alternating forms $E$ on $\Lambda$ satisfying
+\[
+ E(ax,y)=E(x,ay)\quad(a\in\mathcal O).
+\]
+These are finitely many integral linear equations, using an integral basis of the order, so localization identifies $\mathcal P_{\mathcal O}\otimes\Z_\ell$ with the lattice of locally balanced forms. Fix $\ell\nmid c$. Then $\mathcal O\otimes\Z_\ell=\mathcal O_F\otimes\Z_\ell$, a product of discrete valuation rings, and $\Lambda\otimes\Z_\ell$ is free of rank two over each factor. The balanced alternating forms identify with
+\[
+ \Hom_{\mathcal O_F\otimes\Z_\ell}
+ \left(\bigwedge^2_{\mathcal O_F\otimes\Z_\ell}(\Lambda\otimes\Z_\ell),
+       \mathfrak D_F^{-1}\otimes\Z_\ell\right),
+\]
+where $\mathfrak D_F^{-1}$ is the codifferent. A generator of this rank-one module gives a perfect $\Z_\ell$-pairing by the trace. In a basis it is
+\[
+ ((x_1,x_2),(y_1,y_2))\longmapsto
+  \operatorname{Tr}_{F\otimes\Q_\ell/\Q_\ell}
+       \bigl(b(x_1y_2-x_2y_1)\bigr),
+\]
+where $b$ generates the local codifferent. Its perfection is exactly trace duality.
+
+Lift the reduction modulo $\ell$ of this form to some $E_1\in\mathcal P_{\mathcal O}$. Every real balanced form has Hodge type $(1,1)$: the real homology decomposes into the two-dimensional real spaces indexed by embeddings $F\hookrightarrow\R$, the complex structure preserves each space, and its determinant there is one. Let $E_0$ be the positive Riemann form of the given Rosati-compatible polarization. For a sufficiently large positive integer $N$, the form
+\[
+ E_1+\ell N E_0
+\]
+is positive and remains perfect modulo $\ell$. The Appell--Humbert theorem and positivity criterion produce an ample line bundle $L_\ell$ with this form \cite[Proposition~6.1 and proof, pp.~46--47]{MilneCMJac}. Its degree is prime to $\ell$, and $\deg\varphi_{L_\ell}=\chi(L_\ell)^2$ gives $\ell\nmid\chi(L_\ell)$. Thus no prime outside $c$ divides $\delta(A)$. This argument constructs a different polarization for each prime; it makes no simultaneous principal-polarization assertion.
+
+Over an arbitrary algebraically closed characteristic-zero field, descend the variety, the finite set of endomorphisms and the polarization to a finitely generated subfield and embed it into $\C$. Each $L_\ell$ spreads over a scheme of finite type. A closed point of a suitable nonempty open subset preserves ampleness and Euler characteristic and has residue field finite over the subfield. Embedding it into the original algebraically closed field proves the same conclusion.
+
+For good reduction, take finitely many line bundles needed for the claimed gcd, or one for each of the finitely many obstruction primes. After a finite extension of the discrete valuation ring, all are defined on the generic fibre of the abelian scheme. The total space is regular and hence locally factorial. The closure of a divisor representing a generic-fibre line bundle is therefore Cartier and extends the line bundle \cite[Tags 0AG0 and 0AGA]{StacksJac}. Euler characteristic is constant in a proper flat family \cite[Tag 0B9T]{StacksJac}. Their specializations need not be ample, but the definition of $\delta$ uses all line bundles and Lemma~\ref{lem-jac-delta} equates that gcd with the ample one. Thus the prime exclusions specialize.
+
+If $A$ is ordinary in characteristic $p$, use the canonical lift over $W(k)$. Dwork--Ogus prove that homomorphisms lift uniquely, duality is preserved and every polarization lifts \cite[Theorem~1.4 and the following paragraphs, p.~115]{DworkOgusJac}. These statements include characteristic two; their odd-characteristic caveat concerns a converse crystalline characterization that is not used. Uniqueness preserves the order relations and $\lambda a=a^\vee\lambda$. The geometric generic fibre satisfies the characteristic-zero hypotheses. Specialization of the line bundles just constructed proves the ordinary assertion. Finally combine the prime support of $\delta(A)$ with Theorem~\ref{thm-jac-bounds}.
+\end{proof}
+
+\begin{corollary}[Complex multiplication]\label{cor-jac-cm}
+A simple abelian surface or threefold in characteristic zero with endomorphism ring the full ring of integers of a CM field of degree $2\dim A$ is a direct summand of a product of Jacobians. The same conclusion holds for an endomorphism order locally maximal at two for a surface, or at two and three for a threefold, and for good reductions of these varieties.
+\end{corollary}
+\begin{proof}
+A positive involution on the CM field is complex conjugation \cite[Proposition~1.39 and Corollary~1.40, pp.~20--21]{MilneCMJac}. Its real subfield is fixed by the Rosati involution. In the full-order case its integer ring acts, so Proposition~\ref{prop-jac-rm} applies. Local maximality of a CM order at a given rational prime implies local maximality of its intersection with the real subfield there. Apply the local version at the indicated primes and the good-reduction assertion.
+\end{proof}
+
+\begin{proposition}[Real multiplication in characteristic $p$]\label{prop-jac-rm-positive}
+Let $A$ have dimension $g$ over an algebraically closed field of characteristic $p>0$. Suppose $\mathcal O_F$ acts, where $F$ is totally real of degree $g$, and a polarization is $\mathcal O_F$-linear. Then $\delta(A)$ is a power of $p$. If
+\begin{equation}\label{eq-jac-lie-condition}
+ [\Lie(A)]=[\mathcal O_F\otimes_\Z k]
+       \quad\text{in }G_0(\mathcal O_F\otimes_\Z k),
+\end{equation}
+then $\delta(A)=1$. This condition is automatic when $p$ is totally ramified in $F$.
+
+For $g=2$ one has $\sJ(A)\mid p^{v_p(2)}$, and for $g=3$ one has $\sJ(A)\mid p^{v_p(6)}$. In particular these varieties split in the respective characteristics different from two and at least five. Under \eqref{eq-jac-lie-condition}, they split in every characteristic.
+\end{proposition}
+\begin{proof}
+Yu proves that for every $\ell\ne p$ an abelian $\mathcal O_F$-variety has an $\mathcal O_F$-linear polarization of degree prime to $\ell$ \cite[Lemma~2.7, pp.~2117--2118]{YuHBJac}. Such a polarization has $\ell$-prime Euler characteristic, so no prime other than $p$ divides $\delta(A)$. Yu's Proposition~2.8, p.~2118, identifies \eqref{eq-jac-lie-condition} with existence of a compatible polarization of degree prime to $p$. The local-component reduction in that paper, p.~2109 and \S2.1, p.~2114, permits arbitrary splitting of $p$ in $F$. Thus the additional condition also excludes $p$ from $\delta(A)$.
+
+If $p\mathcal O_F=\mathfrak p^g$, the algebra $R=\mathcal O_F\otimes k$ is Artinian local of length $g$ and residue field $k$. Every finite $R$-module has a composition series with factors $k$, so its class in $G_0(R)\cong\Z$ is its $k$-dimension. Both $R$ and $\Lie(A)$ have dimension $g$, proving the condition without assuming that the Lie module is free. The index conclusions now follow from Theorem~\ref{thm-jac-bounds} and $\sJ(A)\mid\delta(A)$ in dimensions at most three. Failure of \eqref{eq-jac-lie-condition} is not asserted to obstruct splitting.
+\end{proof}
+
+\begin{proposition}[Supersingular varieties]\label{prop-jac-supersingular}
+For a supersingular abelian variety $A$ of dimension $g\ge1$ in characteristic $p$, one has
+\[
+ \sJ(A)\mid p^{v_p((2g-1)!)}.
+\]
+Every supersingular surface is a direct summand of a product of Jacobians. Every supersingular threefold in characteristic at least five is such a summand; in characteristics two and three its index divides two and three, respectively.
+\end{proposition}
+\begin{proof}
+The unimodular Poincar\'e bundle on $A\times\widehat A$ and its integral intersection curve $P^{2g-1}$ give $(2g-1)!\in\JacIdeal(A)$ by Lemma~\ref{lem-jac-matsusaka}. This is the general factorial bound.
+
+Yu's superspecial overmodule construction gives an isogeny $\varphi:A\to B$ with $B$ superspecial and kernel killed by a power $p^a$ \cite[Lemma~3.2 and proof, author p.~7, using Lemma~2.4, p.~5]{YuSuperJac}. Indeed the finite-length quotient of the corresponding Dieudonn\'e lattices is killed by such a power. Over an algebraically closed field $B$ is a product of supersingular elliptic curves, hence a product of Jacobians. Since $\varphi$ is a quotient by its kernel, there is $h:B\to A$ with $h\varphi=[p^a]$. Thus $p^a\in\JacIdeal(A)$, and the factorial bound proves the prime-support assertion.
+
+For surfaces, Fu--Li's principal-polarization theorem includes characteristic two \cite[Proposition~6.1 and Lemma~6.2, pp.~184--185]{FuLiJac}; Oort--Ueno then gives a Jacobian or a product of elliptic curves. For threefolds, combine $p^a\in\JacIdeal(A)$ with $6\in\JacIdeal(A)$ from Theorem~\ref{thm-jac-bounds}. Their gcd is one for $p\ge5$ and divides the stated small prime otherwise. B\'ezout combines the two finite factorizations into the identity when the gcd is one. No descent of $A$ to a finite field, and no principal polarizability of every supersingular threefold, is assumed.
+\end{proof}
+
+\section{Curves in proper abelian subvarieties}\label{sec-jac-proper}
+This section computes an exact subgroup of curve classes; the support condition is essential to the conclusion.
+
+Let $A$ be simple over $\C$, of dimension $g=2$ or $3$, with $\End(A)=\Z$ and $\NS(A)=\Z\theta$. Suppose the primitive ample class has type $(1,d_2,\ldots,d_g)$, put $e=d_g$, and write
+\[
+ e=uv^2\quad(u\text{ squarefree}),\qquad
+ \kappa(e)=uv=\prod_{\ell\mid e}\ell^{\lceil v_\ell(e)/2\rceil}.
+\]
+On $X=A\times\widehat A$, let $D,\widehat D$ be the primitive ample classes pulled back from the two factors, and let $P=c_1(\mathcal P_A)$. Let $\mathcal C_{\rm prop}(X)$ be the subgroup of $H^{4g-2}(X,\Z)$ generated by classes of curves contained in translates of proper abelian subvarieties. Write $\mathcal F_X$ for the integral cohomological Fourier isomorphism, followed by factor interchange $\widehat X=\widehat A\times A\cong X$.
+
+\begin{proposition}[The exact proper-support lattice]\label{prop-jac-proper-lattice}
+With these hypotheses and conventions,
+\[
+ \mathcal F_X\bigl(\mathcal C_{\rm prop}(X)\bigr)
+   =\Z D\oplus\kappa(e)\Z P\oplus\Z\widehat D.
+\]
+The least positive $n$ with $n\mathcal R_A\in\mathcal C_{\rm prop}(X)$ is $\kappa(e)$.
+\end{proposition}
+\begin{proof}
+Put $\lambda=\varphi_\theta$. The primitive dual polarization has homomorphism $\widehat\lambda=e\lambda^{-1}$: its elementary divisors are $(e/d_g,\ldots,e/d_1)$, and $d_1=1$. The product description of the N\'eron--Severi group gives
+\[
+ \NS(X)=\Z D\oplus\Z P\oplus\Z\widehat D.
+\]
+The homomorphism associated to $aD+bP+c\widehat D$ is
+\[
+ \begin{pmatrix}a\lambda&b\id_{\widehat A}\\
+ b\id_A&c\widehat\lambda\end{pmatrix}.
+\]
+After a rational identification of the two factors, its scalar block determinant is $eac-b^2$. A nonzero class of homomorphism rank $g$ therefore satisfies
+\begin{equation}\label{eq-jac-rank-one}
+ eac=b^2.
+\end{equation}
+
+The integral cohomological Fourier isomorphism preserves the relevant integral Hodge classes \cite[Proposition~1, p.~241]{BeauvilleFourierJac}. For an abelian subvariety $i:B\hookrightarrow X$, the identity of Poincar\'e bundles
+\[
+ (i\times\id_{\widehat X})^*\mathcal P_X
+   =(\id_B\times\widehat i)^*\mathcal P_B
+\]
+and the projection formula give $\mathcal F_X(i_*\alpha)=\widehat i^{\,*}\mathcal F_B(\alpha)$ before the factor interchange. This derivation applies to the inclusion itself, with no isogeny hypothesis. Translations act trivially on cohomology.
+
+Because $A$ is simple and $X$ is isogenous to $A^2$, every positive-dimensional proper abelian subvariety of $X$ has dimension $g$. The Fourier transform of a curve on such a $B$ is an integral Hodge divisor class on $\widehat B$, hence algebraic by Lefschetz $(1,1)$. Its pullback has homomorphism rank at most $g$. A nonzero such class satisfies \eqref{eq-jac-rank-one}, which forces
+\[
+ 2v_\ell(b)\ge v_\ell(e)
+\]
+at every prime dividing $e$; if $ac=0$, then $b=0$. Thus $\kappa(e)\mid b$. This proves the inclusion in the stated lattice.
+
+For the opposite inclusion use the integral Hodge conjecture for curve classes on complex abelian varieties of dimension at most three. In dimension two it is Lefschetz $(1,1)$; in dimension three it is Grabowski's Corollary~3.1.9, with the principal-polarization reduction in Proposition~3.1.8 \cite[pp.~28--30]{GrabowskiJac}. Accordingly, every integral divisor class on the dual of such a variety is the Fourier transform of an integral curve cycle. Curves in the two factors of $X$ give the two diagonal generators.
+
+The divisor class
+\[
+ E=D+\kappa(e)P+u\widehat D
+\]
+has a positive semidefinite Hermitian form of rank $g$, because $e\cdot u=\kappa(e)^2$. Let $q:X\to Y$ be the quotient by its connected kernel. Its alternating form has rational radical. On a complex torus $V/\Lambda$, quotienting $\Lambda$ by its intersection with this radical gives the quotient lattice; the integral alternating form descends to that lattice and becomes positive. Appell--Humbert gives an integral ample class $\eta$ on $Y$ with $E=q^*\eta$. In particular no isogeny degree is divided in this step.
+
+Choose an integral curve cycle on $\widehat Y$ whose Fourier transform is $\eta$. The dual map $\widehat q:\widehat Y\hookrightarrow\widehat X$ is an inclusion. The same compatibility formula shows that its pushforward, after interchange, has Fourier class $E$, up to a sign absorbed in the cycle. Every component lies in a proper abelian subvariety. Subtract the two diagonal generators to obtain $\kappa(e)P$. This proves equality of the lattices. Finally
+\[
+ \mathcal F_X(\mathcal R_A)=(-1)^{g+1}P
+\]
+by \cite[Lemma~3.4, (6)]{BdGFJac}, so the least multiplier is exactly $\kappa(e)$.
+\end{proof}
+
+For example, $\kappa(2)=2$, $\kappa(3)=3$ and $\kappa(4)=2$. In the type-$(1,2)$ surface case, curves confined to proper abelian subvarieties therefore cannot supply an odd mixed scalar. This is a limitation on their support. Curves spanning $A\times\widehat A$ are outside the proposition. Likewise the integral curve theorem on an abelian threefold does not give the needed curve theorem on the sixfold $A\times\widehat A$.
+
+\section{Divisors and semihomogeneous Chern classes}\label{sec-jac-semihom}
+Here the restriction is on how a cycle is constructed, and the calculation takes place in a specified subring of numerical cycles.
+
+\begin{proposition}[Divisor products on a surface product]\label{prop-jac-divisor-products}
+Let $A/\C$ be an abelian surface with $\End(A)=\Z$ and primitive polarization type $(1,d)$. On $A\times\widehat A$, the mixed scalars of integral combinations of products of three divisors form precisely $\gcd(6,d)\Z$.
+\end{proposition}
+\begin{proof}
+The N\'eron--Severi group is generated by the two primitive polarization classes $D,\widehat D$ and $P$. In an integral exterior basis take
+\[
+ D=a_1a_2+d a_3a_4,\qquad
+ \widehat D=d b_1b_2+b_3b_4,\qquad
+ P=\sum_{i=1}^4 a_i b_i.
+\]
+Here products are exterior products. The only cubic monomials with bidegree $(3,3)$ are $P^3$ and $D\widehat D P$. Direct expansion gives
+\[
+ D\widehat D P=-d\frac{P^3}{6}.
+\]
+The normalized mixed coefficients are therefore $6$ and $-d$. All other cubic monomials have zero mixed coefficient, and these two monomials themselves are integral products of divisors. Their integer span is exactly the claimed ideal.
+\end{proof}
+
+A vector bundle $E$ on an abelian variety $X$ is \emph{semihomogeneous} if for every $x\in X$ there is $L_x\in\Pic^0(X)$ with $t_x^*E\cong E\otimes L_x$. Let $R_{\rm sh}$ denote the integral graded subring of the numerical Chow ring generated by the Chern classes of all such bundles.
+
+\begin{proposition}[The semihomogeneous obstruction]\label{prop-jac-semihom}
+Let $A/\C$ be an abelian surface with $\End(A)=\Z$ and a primitive type-$(1,2)$ polarization. On $X=A\times\widehat A$ one has $P^2/2\notin R_{\rm sh}^2$. Every class in $R_{\rm sh}^3$ has even mixed scalar. These assertions allow all ranks and semihomogeneous bundles that are not simple.
+\end{proposition}
+\begin{proof}
+Write $\ell_1,\ell_2$ for the two primitive polarization classes. The exterior forms in Proposition~\ref{prop-jac-divisor-products}, with $d=2$, give
+\begin{equation}\label{eq-jac-chi-form}
+ \chi(a\ell_1+bP+c\ell_2)=(2ac-b^2)^2,\qquad
+ P^3=-3\ell_1\ell_2P.
+\end{equation}
+The six degree-two monomials are numerically independent. In the order
+\[
+ (\ell_1^2,\ell_1P,\ell_1\ell_2,P^2,P\ell_2,\ell_2^2),
+\]
+their intersection matrix is
+\[
+ \begin{pmatrix}
+ 0&0&0&0&0&16\\
+ 0&0&0&0&-8&0\\
+ 0&0&16&-8&0&0\\
+ 0&0&-8&24&0&0\\
+ 0&-8&0&0&0&0\\
+ 16&0&0&0&0&0
+ \end{pmatrix},
+\]
+whose determinant is $5\,242\,880\ne0$. Thus extracting the coefficient of $P^2$ is legitimate on their rational span, without a theorem identifying numerical and homological equivalence on all cycles.
+
+For a semihomogeneous bundle of rank $r>0$, put $D=c_1(E)=a\ell_1+bP+c\ell_2$. Mukai's structure theorem gives
+\begin{equation}\label{eq-jac-sh-chern}
+ \ch(E)=r\exp(D/r),\quad
+ c_2(E)=\frac{r-1}{2r}D^2,\quad
+ c_3(E)=\frac{(r-1)(r-2)}{6r^2}D^3.
+\end{equation}
+The precise full-bundle form is \cite[Theorems~2.4 and~2.6, Lemma~2.9, pp.~6--7]{GKUWJac}. A simple semihomogeneous bundle is an isogeny pushforward of a line bundle, whose pullback is a sum of translates with the same rational Chern class. A general bundle is a sum of simple bundles of the same slope tensored with unipotent bundles. The latter have trivial successive line quotients, so they multiply the Chern character by their rank. These statements give \eqref{eq-jac-sh-chern} for every bundle being used.
+
+Restrictions of $c_2(E)$ to the two factors and Riemann--Roch give three integers:
+\begin{equation}\label{eq-jac-sh-integrality}
+ \frac{2(r-1)a^2}{r},\qquad
+ \frac{2(r-1)c^2}{r},\qquad
+ \chi(E)=\frac{(2ac-b^2)^2}{r^3}.
+\end{equation}
+Let $\Z_{(2)}$ be the rationals with odd denominator. If $r$ is odd, the coefficients of $P^2,\ell_1P,P\ell_2,\ell_1\ell_2$ in $c_2(E)$ already lie in $\Z_{(2)}$.
+
+For even $r$, put $s=v_2(r)>0$, $u=v_2(a)$, $v=v_2(b)$ and $w=v_2(c)$, with value $+\infty$ for a zero coefficient. The first two integrality conditions give $2u+1\ge s$ and $2w+1\ge s$. If $2v\le s$, these inequalities give $v_2(2ac)>2v$: for even $s$ use $u,w\ge s/2$, and for odd $s$ use $1+u+w\ge s>2v$. Thus $v_2(2ac-b^2)=2v$, contradicting the last condition in \eqref{eq-jac-sh-integrality}, whose valuation would be $4v-3s<0$. Therefore
+\begin{equation}\label{eq-jac-sh-v}
+ 2v>s.
+\end{equation}
+It follows that $(r-1)b^2/(2r)$, the coefficient of $P^2$, is in $\Z_{(2)}$. Also $u+v,w+v\ge s$, giving the same conclusion for the coefficients of $\ell_1P$ and $P\ell_2$. Finally $u+w\ge s$. The only possible failure allowed by the restriction bounds would have odd $s$ and $u=w=(s-1)/2$; then \eqref{eq-jac-sh-v} makes $v_2(2ac-b^2)=s$, again contradicting the Euler-characteristic condition. This proves the claim for the coefficient of $\ell_1\ell_2$ as well.
+
+Every degree-two element of $R_{\rm sh}$ is a sum of second Chern classes and products of first Chern classes. Its $P^2$ coefficient lies in $\Z_{(2)}$, whereas that of $P^2/2$ is $1/2$. Numerical independence of the monomials proves the first assertion.
+
+For degree three, the mixed part of $D^3$ is
+\[
+ b^3P^3+6abc\ell_1\ell_2P=-b(2ac-b^2)P^3.
+\]
+Hence the normalized mixed scalar of $c_3(E)$ is
+\begin{equation}\label{eq-jac-sh-third}
+ -\frac{(r-1)(r-2)b(2ac-b^2)}{r^2}.
+\end{equation}
+For odd $r$ this lies in $2\Z_{(2)}$. For even $r$, put $h=v_2(2ac-b^2)$, ignoring a zero numerator. The Euler-characteristic condition gives $h\ge\lceil3s/2\rceil$, while \eqref{eq-jac-sh-v} gives $v\ge\lfloor s/2\rfloor+1$. If $s\ge2$, the valuation in \eqref{eq-jac-sh-third} is at least
+\[
+ 1+\lfloor s/2\rfloor+1+\lceil3s/2\rceil-2s=2.
+\]
+If $s=1$, then either $r=2$ and $c_3(E)=0$, or $v_2(r-2)\ge2$, again giving positive valuation.
+
+For a product of $c_2(E)$ with an integral divisor, the mixed scalar is an integral combination of $6\kappa$ and $-2\tau$, where $\kappa$ is its $P^2$ coefficient and $\tau$ is one of the three other coefficients just proved to be in $\Z_{(2)}$. It is therefore in $2\Z_{(2)}$. Products of three divisors have the same property by Proposition~\ref{prop-jac-divisor-products}. These three types generate $R_{\rm sh}^3$. Finally every integral curve cycle gives an integral homomorphism of $A$, which is an integer scalar because $\End(A)=\Z$. An integer in $2\Z_{(2)}$ is even, proving the assertion.
+\end{proof}
+
+There is a second proof of Proposition~\ref{prop-jac-semihom} using integral topological $K$-theory. It gives an integral parity constraint on one coordinate, rather than only a constraint on its denominator.
+
+\begin{lemma}[The Chern character on a torus]\label{lem-jac-torus-character}
+For the real torus $T^n=(S^1)^n$, the topological Chern character identifies $K^0(T^n)$ with $H^{\mathrm{even}}(T^n,\Z)$ inside rational cohomology. In particular the Betti Chern character of a vector bundle on a complex abelian variety is integral.
+\end{lemma}
+\begin{proof}
+Bott periodicity gives $K^0(S^1)=\Z$ and $K^1(S^1)=\Z u$, where $u$ is represented by the degree-one map to $U(1)$. Its odd Chern character is the positive generator $\eta\in H^1(S^1,\Z)$: the degree-one component is $(2\pi i)^{-1}z^{-1}dz$, which integrates to one, and there are no higher components on the circle. The torsion-free product theorem \cite[Theorem~2.7.15 and its K\"unneth corollary, pp.~112--113]{AtiyahJac}, applied successively to the circles, gives
+\[
+ K^*(T^n)=\bigwedge\nolimits_{\Z}(u_1,\ldots,u_n).
+\]
+Multiplicativity sends this integral exterior basis to the integral exterior basis in the $\eta_i$. Restricting to even degree proves the assertion. Forgetting the algebraic structure of a vector bundle preserves its rational Chern character, so the last assertion follows. This does not assert that each Chern-character component is an integral algebraic cycle class.
+\end{proof}
+
+\begin{proof}[Second proof of Proposition~\ref{prop-jac-semihom}]
+Write the rational slope as $D=c_1(E)/r=x\ell_1+y\ell_2+zP$, so \eqref{eq-jac-sh-chern} gives $\ch(E)=r\exp(D)$ and $c_j(E)=\binom rjD^j$. Use the integral exterior basis of Proposition~\ref{prop-jac-divisor-products} with $d=2$. Split its eight generators into the two blocks $(a_1,a_2,b_1,b_2)$ and $(a_3,a_4,b_3,b_4)$. The two parts of $D$ have coefficient patterns
+\[
+ (x,2y,z,z),\qquad(2x,y,z,z).
+\]
+Each block has top divided-square coefficient $q=2xy-z^2$. Thus its exponential has coefficient types $1,x,2y,z,q$ for the first block and $1,2x,y,z,q$ for the second. The blocks have disjoint variables, so every product of a coefficient of one block and a coefficient of the other is an exterior coefficient, with no cancellation. Lemma~\ref{lem-jac-torus-character} consequently gives
+\begin{equation}\label{eq-jac-torus-coefficients}
+ rxy,\quad rxz,\quad ryz,\quad rz^2,\quad rzq\in\Z.
+\end{equation}
+
+Suppose $v_2(z)=w<0$, and put $u=v_2(x)$, $v=v_2(y)$, $t=v_2(q)$, allowing $+\infty$ for a zero. The two smallest coefficient valuations are
+\[
+ m_1=\min(0,u,v+1,w,t),\qquad
+ m_2=\min(0,u+1,v,w,t).
+\]
+They satisfy $m_i\le w$. If both equalled $w$, then $u,v\ge w$ and $t\ge w$. But $v_2(2xy)\ge2w+1$ and $v_2(z^2)=2w$, so $t=2w<w$, a contradiction. Hence $m_1+m_2\le2w-1$. A product of coefficients attaining these minima occurs in $\exp(D)$. Its integrality after multiplication by $r$ forces
+\[
+ v_2(r)\ge-2w+1.
+\]
+Together with \eqref{eq-jac-torus-coefficients}, this proves
+\begin{equation}\label{eq-jac-torus-even}
+ r(r-1)z^2\in2\Z.
+\end{equation}
+Indeed odd $r$ supplies the factor two through $r-1$; even $r$ with $v_2(z)\ge0$ supplies it through $r$; the remaining case is the inequality just proved.
+
+The coefficient of $P^2/2$ in $c_2(E)$ is $r(r-1)z^2$, and that coordinate in a product of integral divisors is twice an integer. The numerical independence already proved in the first proof makes this coordinate well defined. Equation~\eqref{eq-jac-torus-even} excludes $P^2/2$ from the ring.
+
+Write $m$ for the mixed scalar of a curve class. The exterior calculation gives $m(\gamma)=\frac14\int_X\gamma P$, since $\int_XP^4=24$ and the pure components pair trivially with $P$. Consequently
+\[
+ m(c_3(E))=-r(r-1)(r-2)zq
+\]
+is even, by \eqref{eq-jac-torus-coefficients}. For an integral divisor $H=A\ell_1+B\ell_2+CP$, the same calculation gives
+\[
+ m(Hc_2(E))=(r-1)\bigl[-2A(ryz)-2B(rxz)
+                 +C(3rz^2-2rxy)\bigr].
+\]
+Every term is even by \eqref{eq-jac-torus-coefficients} and \eqref{eq-jac-torus-even}. Products of three divisors have even mixed scalar by Proposition~\ref{prop-jac-divisor-products}. These exhaust the generators in degree three and complete the second proof. The argument includes every rank and $q=0$; it uses only the exponential Chern-character identity for the bundle.
+\end{proof}
+
+\begin{corollary}[Virtual semihomogeneous constructions]\label{cor-jac-virtual-sh}
+The same restrictions apply to Chern polynomials of virtual classes generated additively by semihomogeneous bundles. In particular they apply to the partial Fourier transform of $I_\Delta\otimes p_2^*L$ for an ample line bundle $L$ on $A$, where $p_2$ is the projection to the transformed factor.
+\end{corollary}
+\begin{proof}
+The inverse of a total Chern class has components that are integral polynomials in its components. Therefore every Chern class of an integral virtual combination lies in the same ring. The ideal-sheaf exact sequence gives, in integral $K_0(A\times\widehat A)$,
+\[
+ [\Phi_x(I_\Delta\otimes L_x)]
+   =[p_{\widehat A}^*\Phi(L)]-[p_A^*L\otimes\mathcal P_A].
+\]
+The second term is a line bundle. The Fourier transform of ample $L$ is a vector bundle and its pullback along $\lambda_L$ is $H^0(A,L)\otimes L^{-1}$, by the theorem of the square and the vanishing of the higher cohomology of $L\otimes\xi$. It is consequently semihomogeneous, as is its pullback from $\widehat A$. Proposition~\ref{prop-jac-semihom} applies. This argument does not place an arbitrary Fourier--Mukai kernel in the semihomogeneous subring.
+\end{proof}
+
+\section{The surface correspondence formula}\label{sec-jac-parity-proof}
+This section proves Theorem~\ref{thm-jac-parity} and identifies a geometric construction on which its parity test vanishes.
+
+\begin{proof}[Proof of Theorem~\ref{thm-jac-parity}]
+The scalar $t$ is a rational eigenvalue of an integral endomorphism of $H^1(A,\Z)$, so it is an integer. The same reasoning makes $s$ an integer on the transcendental part. The scalar $n$ is integral because the correspondence preserves the integral lattice and $\ell$ is primitive. There are no rational Hodge maps between $T(A)_\Q$ and $\Q\ell$: one direction would supply a rational Hodge class in $T(A)$, contrary to $\NS(A)=\Z\ell$, and the other follows by polarized duality.
+
+The lattice $H^2(A,\Z)$ is unimodular and $\ell^2=4$. Choose $w$ with $(w,\ell)=1$. The rational eigenspace decomposition gives
+\[
+ Z^*w-sw=\frac{n-s}{4}\ell.
+\]
+The left side is integral, so primitivity of $\ell$ proves $4\mid n-s$. If $\Delta_{22}$ denotes the middle component of the diagonal, the corresponding cohomological components are
+\begin{equation}\label{eq-jac-parity-components}
+ [Z]_{22}=s\Delta_{22}+\frac{n-s}{4}\ell\boxtimes\ell,
+ \qquad [Z]_{13}=t\Delta_{13}.
+\end{equation}
+This identity does not assert separate algebraicity of either projector.
+
+Use the integral $K$-class of the sum of structure sheaves of a representative of $Z$, and partially transform it as in Lemma~\ref{lem-jac-chern-extraction}. Write its transform as $E_Z$. The Chern character of the initial class vanishes in degrees zero and one and has degree-two term $[Z]$. The transform sends $(a,b)$ to $(a,4-b)$, so its first Chern class has the form
+\[
+ c_1(E_Z)=a\ell_1+tP\quad(a\in\Z).
+\]
+In particular it has no term from the second factor. The normalized Fourier identities are
+\[
+ \mathcal F_x(\Delta_{13})=P,
+ \quad \mathcal F_x(\Delta_{22})=P^2/2,
+ \quad \mathcal F_x(\ell)=-\widehat\ell.
+\]
+The first two follow from the diagonal calculation in Lemma~\ref{lem-jac-chern-extraction}; the last follows by integrating the elementary exterior form of type $(1,2)$. Hence \eqref{eq-jac-parity-components} gives
+\[
+ \bigl(\ch_2(E_Z)\bigr)_{22}
+  =s\frac{P^2}{2}-\frac{n-s}{4}\ell_1\ell_2.
+\]
+Using $c_2=(c_1^2-2\ch_2)/2$, we obtain
+\begin{equation}\label{eq-jac-parity-c2}
+ \bigl(c_2(E_Z)\bigr)_{22}
+   =\frac{t^2-s}{2}P^2+\frac{n-s}{4}\ell_1\ell_2.
+\end{equation}
+All omitted components have unequal factor degrees. Intersecting them with $P$ cannot create degree $(3,3)$.
+
+The integral curve cycle $z_Z=c_2(E_Z)P$ therefore has mixed component
+\[
+ \frac{t^2-s}{2}P^3+\frac{n-s}{4}\ell_1\ell_2P
+ =\left(3(t^2-s)-\frac{n-s}{2}\right)\frac{P^3}{6},
+\]
+where \eqref{eq-jac-chi-form} was used. Lemma~\ref{lem-jac-mixed} gives the stated integral homomorphism. Since $4\mid n-s$ and $t^2\equiv t\pmod2$, its scalar has parity $t-s$.
+
+For the existence criterion, the same formula produces the necessary factor two internally: for $Z_0=\ell\boxtimes\ell$, one has $(t,s,n)=(0,0,4)$ and $m_{Z_0}=-2$. An odd $m_Z$, together with this even factorization, gives $1\in\JacIdeal(A)$ by B\'ezout. Conversely a summand has an integral first projector by Theorem~\ref{thm-jac-split}; it has $(t,s,n)=(1,0,0)$ and the required odd difference. This proves every assertion without assuming the bound of Theorem~\ref{thm-jac-bounds} in this restricted type.
+\end{proof}
+
+The examples $Z=\Delta$, $Z=-\Delta$ and $Z=\ell\boxtimes\ell$ give respectively $m_Z=0,6,-2$. The first example reflects $c_2(\mathcal P_A)=0$. The second reflects the nonzero higher Chern classes of the negative of a line-bundle class in $K_0$. For the first-projector class, this $Pc_2$ construction gives scalar three, whereas $c_3$ gives scalar one in the proof of Theorem~\ref{thm-jac-split}. These examples distinguish the two integral constructions.
+
+\begin{proposition}[Residual correspondences over a rational surface]\label{prop-jac-residual}
+In the hypotheses of Theorem~\ref{thm-jac-parity}, let $\pi:S\to A$ be a composition of blowups and let $\gamma:S\to Y$ be a finite generically separable morphism to a smooth projective surface with $H^1(Y,\Q)=0$ and divisor-generated $H^2(Y,\Q)$. Let $W$ be the residual cycle in
+\[
+ [S\times_Y S]=[\Delta_S]+[W],
+\]
+with its cycle multiplicities. The pushforward of $W$ to $A\times A$ has $t=s=-1$. Its partial-Fourier curve in Theorem~\ref{thm-jac-parity} has even scalar. The same parity conclusion holds for integral sums of such correspondences, graphs of multiplication maps and exterior products of divisors.
+\end{proposition}
+\begin{proof}
+The fibre-product correspondence acts by $\gamma^*\gamma_*$. The residual cycle therefore acts by $\gamma^*\gamma_*-\id$. On $H^1(S)$ the first term vanishes because $H^1(Y)=0$. On the transcendental part of $H^2(S)$ it also vanishes: the pushforward is a Hodge morphism to a divisor-generated Hodge structure, while the transcendental part has no rational $(1,1)$ quotient. Blowups preserve $H^1$ and the transcendental part, and $\pi_*\pi^*$ is the identity there. Thus the pushed correspondence has the claimed scalars.
+
+The difference $t-s$ is additive. For multiplication by an integer $a$, its graph in either correspondence convention has the relevant scalar powers of $a$ in degrees one and two; these have the same parity. Exterior divisor products have $t=s=0$. Every listed generator therefore has even difference, and Theorem~\ref{thm-jac-parity} gives the conclusion.
+\end{proof}
+
+Bastianelli, Pirola and Stoppino's construction has exactly this residual description: their resolved abelian surface maps with degree three to the rational ruled surface $\mathbb F_3$ \cite[Proposition~4.5 and \S5, (5.1), author pp.~16--18]{BPSJac}. Proposition~\ref{prop-jac-residual} applies to that correspondence. Its Albanese image alone would not justify the conclusion; the trace-minus-diagonal action is the reason. No statement about every full-span surface or every Fourier transform follows.
+
+\section{A principally polarized product that is not a Jacobian}\label{sec-jac-polarized-product}
+The type-$(1,2)$ surface product has a natural principal polarization, but this does not provide a genus-four Jacobian retraction. The following strengthens the polarized exclusion to the unpolarized product under its endomorphism hypothesis.
+
+\begin{proposition}[The type-$(1,2)$ product]\label{prop-jac-polarization-unique}
+Let $(A,L)$ be a complex abelian surface of type $(1,2)$, put $\lambda=\varphi_L$, and normalize the primitive dual polarization by $\widehat\lambda\lambda=[2]$. The homomorphism
+\[
+ \Lambda=\begin{pmatrix}\lambda&1\\1&\widehat\lambda\end{pmatrix}
+ :A\times\widehat A\longrightarrow\widehat A\times A
+\]
+is a principal polarization, and the polarized variety is not a Jacobian of a smooth genus-four curve. If $\End(A)=\Z$, every principal polarization on $A\times\widehat A$ is equivalent to $\Lambda$ under an automorphism. Thus in that case the unpolarized product is not a genus-four Jacobian.
+\end{proposition}
+\begin{proof}
+The inverse of $\Lambda$ is the integral matrix
+\[
+ \begin{pmatrix}\widehat\lambda&-1\\-1&\lambda\end{pmatrix}.
+\]
+To verify positivity pull back by $j=1_A\times\lambda:A^2\to A\times\widehat A$. The resulting scalar matrix relative to $\lambda$ is
+\[
+ M_0=\begin{pmatrix}1&1\\1&2\end{pmatrix}.
+\]
+It represents $m^*L\otimes p_2^*L$, which is ample since $(a,b)\mapsto(a+b,b)$ is an automorphism. Ampleness descends along the finite surjection $j$, so $\Lambda$ is principal. Its restriction to $A\times0$ has type $(1,2)$. Bor\'owka's exclusion theorem says precisely that such a polarized fourfold cannot be a smooth Jacobian \cite[Corollary~2(1), p.~1540, with proof on p.~1541]{BorowkaJac}.
+
+Assume now $\End(A)=\Z$. Rational symmetric homomorphisms $A\to\widehat A$ form a line. Integral symmetric homomorphisms identify with $\NS(A)$ over $\C$, so the primitive polarization generates that group. The dual polarization is primitive too: divisibility by an integer $k>1$ would make its Euler characteristic two divisible by $k^2$. Thus
+\[
+ \Hom(A,\widehat A)=\Z\lambda,\qquad
+ \Hom(\widehat A,A)=\Z\widehat\lambda,
+ \qquad\End(\widehat A)=\Z.
+\]
+Every polarization on $X$ consequently has a matrix
+\[
+ \Lambda_{a,b,c}=\begin{pmatrix}a\lambda&b\\b&c\widehat\lambda\end{pmatrix},
+ \qquad a,b,c\in\Z.
+\]
+Its pullback by $j$ has positive definite binary matrix $M=\left(\begin{smallmatrix}a&b\\b&2c\end{smallmatrix}\right)$. The degree formula gives
+\[
+ 16(\det M)^4=(\deg j)^2\deg\Lambda_{a,b,c}.
+\]
+Since $\deg j=4$, principality forces $\det M=2ac-b^2=1$, with the positive sign selected by definiteness. Then $b$ is odd; reduction modulo eight gives $ac\equiv1\pmod4$, so $a,c$ are odd too. In particular $M\bmod2=M_0\bmod2$.
+
+Every positive definite integral unimodular binary form is isometric to the identity form. To check this directly, choose a shortest primitive vector of squared length $k$, extend it to a basis, and reduce the inner product $d$ with the second vector to $|d|\le k/2$. If its other squared length is $c'$, minimality gives $c'\ge k$, whence
+\[
+ 1=kc'-d^2\ge3k^2/4.
+\]
+Therefore $k=1$, then $d=0$ and $c'=1$. It follows that some $G\in\mathrm{GL}_2(\Z)$ has $G^tMG=M_0$.
+
+The common form modulo two has a unique nonzero isotropic vector, $(0,1)$. The second column of $G$ is consequently congruent to $(0,1)$, so write
+\[
+ G=\begin{pmatrix}u&2v\\w&z\end{pmatrix},\qquad
+ U=\begin{pmatrix}u&v\widehat\lambda\\w\lambda&z\end{pmatrix}.
+\]
+Then $Uj=jG$. Since $uz-2vw=\pm1$, the adjugate formula gives an integral inverse for $U$. The equality of pulled-back polarizations and injectivity of isogeny pullback on N\'eron--Severi groups give $U^*\Lambda_{a,b,c}=\Lambda$. Every principal polarization is therefore equivalent to the excluded one. An unpolarized isomorphism to a Jacobian would pull its canonical principal polarization back to one of them, a contradiction.
+\end{proof}
+
+This proposition excludes a genus-four realization of the particular product. It gives no obstruction to a retraction of $A$ through Jacobians of larger dimension. Its role is to locate a failed construction within the remaining integral question.
+
+\section{What remains open}\label{sec-jac-open}
+Theorem~\ref{thm-jac-split} equates three properties of a complex abelian variety. It does not make them automatic. For an abelian surface with even $\delta(A)$, the uniform bound leaves $\sJ(A)\in\{1,2\}$. For a threefold with $\gcd(\delta(A),6)>1$, it leaves the corresponding divisors of six. A general type-$(1,2)$ complex surface with endomorphism ring $\Z$, and the nonprincipal threefold types $(1,1,3)$ and $(1,2,2)$, still require an existence or nonexistence argument for the relevant integral cycle.
+
+In dimensions two and three, Proposition~\ref{prop-jac-numerical} identifies the unresolved existence problem with numerical integrality of $P^2/2$ or $P^4/24$ on the product with the dual. In the narrower surface scope of Theorem~\ref{thm-jac-parity}, it is also the existence of a correspondence with odd $t-s$. Neither a rational Fourier isometry nor an \emph{\'etale}-motivic integral projector supplies that ordinary Chow cycle.
+
+The restrictions proved here explain why some constructions cannot settle the question. Curves supported in proper abelian subvarieties have the exact divisibility of Proposition~\ref{prop-jac-proper-lattice}. Divisor products and semihomogeneous Chern classes have the divisibility of Propositions~\ref{prop-jac-divisor-products} and~\ref{prop-jac-semihom}. The specified residual fibre products have even parity. These are restrictions on their stated classes of constructions. They do not cover arbitrary curves, arbitrary bundles, or arbitrary algebraic correspondences.
+
+The real-multiplication results retain their order hypotheses. Proposition~\ref{prop-jac-rm} makes no conclusion about $\delta(A)$ at a prime where the acting order is nonmaximal. The characteristic-$p$ result retains its Lie condition for the assertion $\delta(A)=1$. For arbitrary supersingular threefolds in characteristics two and three, the bounds of Proposition~\ref{prop-jac-supersingular} alone still leave the possibility of a nontrivial index.
+
+Grothendieck's first integral question on the same sheet concerns an inverse to the Albanese pullback for an arbitrary variety. Voisin's counterexample \cite[Theorem~1.4 and Lemma~1.5]{VoisinCHZeroJac} shows why its negative answer is separate from the abelian-variety criterion proved here. The conclusion for his second question is exact in the abelian-variety case: its least integral multiplier is the Jacobian index, with the known positive and negative cases stated in Theorems~\ref{thm-jac-bounds} and~\ref{thm-jac-minimal-index}.
+
+\section*{Method and records}
+The mathematics and text are AI-produced. The small-dimensional bounds and the surface-construction results were produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 19 November 2026. The index-square divisibility and the dimension-four, -five and -six comparison were produced by Claude Opus~5.5 (Anthropic), effort max, on 24 November 2026. The inverse-correspondence theorem and general prime-divisibility formulation were produced by Claude Opus~5.5 (Anthropic), effort max, on 25 November 2026. Their published account is \cite{HexagonJac}. The first-projector argument in arbitrary dimension, this exposition and the renewed proof and source checks were produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 30 November 2026.
+
+The main statements received separate statement-only reconstruction attempts by the same current model before comparison with the proofs. These are same-model checks, not human review or formal verification. Exact exterior-algebra and finite arithmetic calculations were rerun; their finite ranges check the displayed signs and formulas, and make no assertion about existence of an algebraic cycle. The program \emph{Jacobian integral identities} and the reproducible checks are described at \url{\workbenchurl}. The index of the records is at \url{\recordurl}. Before posting version~2, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, opened Voisin's paper (its definition, statements and questions) and the theorem on cubic threefolds, compared the two questions with the transcription of the manuscript leaves, checked the exterior-algebra formulas with a program of its own, and added Corollary~\ref{cor-jac-universal} with its paragraph. Corollary~\ref{cor-jac-ct} (version~3) is an observation of J.-L.~Colliot-Th\'el\`ene of 1~December 2026, written out by Claude Opus~5.5 at effort max with Section~4 of his notes opened. On 1~December Claude Opus~5.5 at effort max redid the bidegree argument of Lemma~\ref{lem-jac-chern-extraction} by hand, and a second session of that model, which had not seen the first reading, read Corollary~\ref{cor-jac-ct} with its sources; two clauses of its proof come from that reading. Version~1 (25~November 2026) had the bounds, the index comparison and the inverse criterion. No human has checked this paper. To the extent that rights exist in this text, it is dedicated to the public domain under CC0~1.0.
+
+\begin{thebibliography}{99}
+
+\bibitem{ADFIOJac}
+Valery Alexeev, Ron Donagi, Gavril Farkas, Elham Izadi, Angela Ortega. \emph{The uniformization of the moduli space of principally polarized abelian 6-folds}. Journal f\"ur die reine und angewandte Mathematik 761 (2020), 163--217. \href{https://doi.org/10.1515/crelle-2018-0005}{doi:10.1515/crelle-2018-0005}.
+
+\bibitem{AlexandrouJac}
+Theodosis Alexandrou. \emph{A surface with representable $\CH_0$-group but no universal zero-cycle}. arXiv:2602.13435 (version of 26 November 2026), to appear in J. Reine Angew. Math. \url{https://arxiv.org/abs/2602.13435}.
+
+\bibitem{BanerjeeJac}
+Kalyan Banerjee. \emph{Universal codimension two cycle on a very general cubic threefold}. arXiv:2509.06013v1. Version 1, 7 September 2025. \url{https://arxiv.org/abs/2509.06013v1}.
+
+\bibitem{BPSJac}
+Francesco Bastianelli, Gian Pietro Pirola, Lidia Stoppino. \emph{Galois closure and {Lagrangian} varieties}. Advances in Mathematics 225(6) (2010), 3463--3501. \href{https://doi.org/10.1016/j.aim.2010.06.006}{doi:10.1016/j.aim.2010.06.006}.
+
+\bibitem{BdGFJac}
+Thorsten Beckmann, Olivier {de Gaay Fortman}. \emph{Integral {Fourier} transforms and the integral {Hodge} conjecture for one-cycles on abelian varieties}. Compositio Mathematica 159(6) (2023), 1188--1213. \href{https://doi.org/10.1112/S0010437X23007133}{doi:10.1112/S0010437X23007133}.
+
+\bibitem{BeauvilleFourierJac}
+Arnaud Beauville. \emph{Quelques remarques sur la transformation de {Fourier} dans l'anneau de {Chow} d'une vari\'et\'e ab\'elienne}. In \emph{Algebraic Geometry (Tokyo/Kyoto, 1982)}, Lecture Notes in Mathematics 1016, Springer, 1983, pp.~238--260. \url{https://math.univ-cotedazur.fr/u/beauvill/pubs/fourier.pdf}.
+
+\bibitem{BeauvillePrymJac}
+Arnaud Beauville. \emph{Prym varieties and the {Schottky} problem}. Inventiones Mathematicae 41 (1977), 149--196. \href{https://doi.org/10.1007/BF01418373}{doi:10.1007/BF01418373}.
+
+\bibitem{BorowkaJac}
+Pawe{\l} Bor{\'o}wka. \emph{Non-simple principally polarised abelian varieties}. Annali di Matematica Pura ed Applicata 195 (2016), 1531--1549. \href{https://doi.org/10.1007/s10231-015-0527-6}{doi:10.1007/s10231-015-0527-6}.
+
+\bibitem{CTNotesJac}
+Jean-Louis Colliot-Th\'el\`ene. \emph{Notes sur l'application d'Albanese pour les z\'ero-cycles}. arXiv:2504.21726v2 (8 June 2025). \url{https://arxiv.org/abs/2504.21726v2}.
+
+\bibitem{DworkOgusJac}
+Bernard Dwork, Arthur Ogus. \emph{Canonical liftings of {Jacobians}}. Compositio Mathematica 58(1) (1986), 111--131. \url{https://www.numdam.org/item/CM_1986__58_1_111_0.pdf}.
+
+\bibitem{EGFSJac}
+Philip Engel, Olivier {de Gaay Fortman}, Stefan Schreieder. \emph{Matroids and the integral {Hodge} conjecture for abelian varieties}. arXiv:2507.15704v3. Version 3, 27 March 2026. \url{https://arxiv.org/abs/2507.15704v3}.
+
+\bibitem{EGFSSixJac}
+Philip Engel, Olivier {de Gaay Fortman}, Stefan Schreieder. \emph{Optimality of the {Prym--Tyurin} construction for {A6}}. arXiv:2512.04902v1. Version 1, 4 December 2025. \url{https://arxiv.org/abs/2512.04902v1}.
+
+\bibitem{ESJac}
+Philip Engel, Stefan Schreieder. \emph{On the degree of subvarieties on abelian varieties}. arXiv:2606.31894v1. Version 1, 30 June 2026. \url{https://arxiv.org/abs/2606.31894v1}.
+
+\bibitem{FuLiJac}
+Lie Fu, Zhiyuan Li. \emph{Supersingular irreducible symplectic varieties}. In \emph{Rationality of Varieties}, Progress in Mathematics 342, Springer, 2021, pp.~147--200. \href{https://doi.org/10.1007/978-3-030-75421-1_7}{doi:10.1007/978-3-030-75421-1\_7}.
+
+\bibitem{FultonJac}
+William Fulton. \emph{Intersection Theory}. Second edition. Springer, 1998. \href{https://doi.org/10.1007/978-1-4612-1700-8}{doi:10.1007/978-1-4612-1700-8}.
+
+\bibitem{GKUWJac}
+Andreas Gross, Inder Kaur, Martin Ulirsch, Annette Werner. \emph{Semi-homogeneous vector bundles on abelian varieties: moduli spaces and their tropicalization}. Moduli 3 (2026), e8, 1--37. \href{https://doi.org/10.1017/S2949764726100228}{doi:10.1017/S2949764726100228}.
+
+\bibitem{GrabowskiJac}
+Craig Grabowski. \emph{On the Integral {Hodge} Conjecture for 3-folds}. Ph.D. thesis, Duke University, 2004. \url{https://www.math.ens.psl.eu/~obenoist/textes/Grabowski.pdf}.
+
+\bibitem{GrothJac}
+Alexander Grothendieck. \emph{Manuscript on integral correspondences}. Montpellier archive, cote 14, scans 68--71. Manuscript sheets 67--70; Proposition 2.7 and Questions 1--2. 
+
+\bibitem{HexagonJac}
+\emph{Multiplication by 2 and by 6 through products of Jacobians, and the Jacobian index of a very general abelian variety of dimension 4, 5 and 6}. Hexagon 2611.01067v1. Version 1, 25 November 2026. \url{https://hexagonmath.org/2611.01067v1}.
+
+\bibitem{KahnJac}
+Bruno Kahn. \emph{Divided powers on abelian varieties}. arXiv:2602.11135v2. Version 2, posted 8 June 2026; manuscript dated 5 June 2026. \url{https://arxiv.org/abs/2602.11135v2}.
+
+\bibitem{MilneCMJac}
+James S. Milne. \emph{Complex Multiplication}. Version 0.10, 14 July 2020. \url{https://www.jmilne.org/math/CourseNotes/CM.pdf}.
+
+\bibitem{MilneJac}
+James S. Milne. \emph{Jacobian varieties}. In \emph{Arithmetic Geometry}, Springer, 1986, pp.~167--212. Author notes revised 12 June 2021, with the original numbering. \url{https://www.jmilne.org/math/xnotes/JVs.pdf}.
+
+\bibitem{MukaiJac}
+Shigeru Mukai. \emph{Duality between {$D(X)$} and {$D(\widehat X)$} with its application to {Picard} sheaves}. Nagoya Mathematical Journal 81 (1981), 153--175. \href{https://doi.org/10.1017/S002776300001922X}{doi:10.1017/S002776300001922X}.
+
+\bibitem{MumfordJac}
+David Mumford. \emph{Abelian Varieties}. Oxford University Press, 1970. 
+
+\bibitem{OortLiftJac}
+Frans Oort. \emph{Finite group schemes, local moduli for abelian varieties, and lifting problems}. Compositio Mathematica 23(3) (1971), 265--296. \url{https://www.numdam.org/item/CM_1971__23_3_265_0.pdf}.
+
+\bibitem{OortUenoJac}
+Frans Oort, Kenji Ueno. \emph{Principally polarized abelian varieties of dimension two or three are {Jacobian} varieties}. Journal of the Faculty of Science, University of Tokyo, Section IA, Mathematics 20 (1973), 377--381. \url{https://ir.cwi.nl/pub/27912/27912.pdf}.
+
+\bibitem{SSJac}
+Federico Scavia, Fumiaki Suzuki. \emph{On direct summands of products of {Jacobians} over arbitrary fields}. arXiv:2507.09821v2. Version 2, 22 July 2025. \url{https://arxiv.org/abs/2507.09821v2}.
+
+\bibitem{SevesoJac}
+Marco Adamo Seveso. \emph{The arithmetic theory of local constants for abelian varieties}. Rendiconti del Seminario Matematico della Universit\`a di Padova 127 (2012), 17--40. \url{https://www.numdam.org/item/RSMUP_2012__127__17_0/}.
+
+\bibitem{SuhJac}
+Junecue Suh. \emph{Standard conjecture of {K\"unneth} type with torsion coefficients}. Algebra \& Number Theory 11(7) (2017), 1573--1596. \href{https://doi.org/10.2140/ant.2017.11.1573}{doi:10.2140/ant.2017.11.1573}.
+
+\bibitem{VoisinJac}
+Claire Voisin. \emph{Cycle classes on abelian varieties and the geometry of the {Abel--Jacobi} map}. Pure and Applied Mathematics Quarterly 20(5) (2024), 2469--2496. \href{https://doi.org/10.4310/PAMQ.241105235723}{doi:10.4310/PAMQ.241105235723}.
+
+\bibitem{YoshiokaJac}
+K\={o}ta Yoshioka. \emph{Moduli spaces of stable sheaves on abelian surfaces}. Mathematische Annalen 321 (2001), 817--884. \url{https://arxiv.org/abs/math/0009001v2}.
+
+\bibitem{YuHBJac}
+Chia-Fu Yu. \emph{On reduction of {Hilbert--Blumenthal} varieties}. Annales de l'Institut Fourier 53(7) (2003), 2105--2154. \href{https://doi.org/10.5802/aif.2002}{doi:10.5802/aif.2002}.
+
+\bibitem{YuSuperJac}
+Chia-Fu Yu. \emph{A note on supersingular abelian varieties}. arXiv:1412.7107v2. Version 2; arXiv header 10 June 2017, manuscript dated 13 June 2017. \url{https://arxiv.org/abs/1412.7107v2}.
+
+\bibitem{VoisinCHZeroJac}
+Claire Voisin. \emph{Varieties with representable {$\mathrm{CH}_0$}-group and a question of {Colliot-Th\'el\`ene}}. Algebraic Geometry 12(6) (2025), 888--901. \href{https://doi.org/10.14231/AG-2025-027}{doi:10.14231/AG-2025-027}.
+
+\bibitem{AtiyahJac}
+Michael F. Atiyah. \emph{{K}-Theory}. W. A. Benjamin, 1967. Notes by D. W. Anderson. \url{https://webhomes.maths.ed.ac.uk/~v1ranick/papers/atiyahk.pdf}.
+
+\bibitem{StacksJac}
+{The Stacks Project Authors}. \emph{The Stacks Project}. Tags 0AG0, 0AGA and 0B9T; accessed 30 November 2026. \url{https://stacks.math.columbia.edu}.
+\end{thebibliography}
+
+\end{document}
