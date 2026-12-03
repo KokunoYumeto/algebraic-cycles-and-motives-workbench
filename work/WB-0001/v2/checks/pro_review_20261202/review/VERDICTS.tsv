@@ -1,0 +1,18 @@
+change_id	verdict	reason	proof_location
+E_H01_DELIGNE_v3-c01	accept	All named prior mathematical corrections are valid; each was checked although already present in both supplied sources.	VERDICT_PROOFS.md §§1,3–5,7; math/AUDIT.md; recursion/AUDIT.md
+E_H01_DELIGNE_v3-diff	revise	All three actual editorial hunks are decided below; retain future date prospectively and restore supported historical identity.	VERDICT_PROOFS.md §§1–2; next_version/against_ours.diff
+H01-DIFF-01-source-date	revise	Retain3December as planned release and distinguish1December preparation from2December review.	VERDICT_PROOFS.md §2; root_checks/PROPOSED_EDITS.md
+H01-DIFF-02-title-date	revise	Make the intended release date explicitly prospective; queue status does not establish a future publication event.	VERDICT_PROOFS.md §2; OPEN_DECISIONS.md D011
+H01-DIFF-03-historical-identity	hold	Restore the original historical audit sentence verbatim; neither the changed mode nor the newly added historical check is established by the original.	VERDICT_PROOFS.md §2; source_audit/FINAL_SOURCE_CHECK.md
+H01-Deligne-scope	revise	Retain valid restricted scope and add exactWeilII3.3.10 foriota-mixed real weights; no mixedness inference from pointwise bounds.	VERDICT_PROOFS.md §3; source_audit/SOURCE_AUDIT.md
+H01-Lafforgue-scope	accept	Finite determinant and fixed character representatives with mixed summands matchVII.6(ii) andVII.8 exactly.	VERDICT_PROOFS.md §3; source_audit/SOURCES.tsv
+H01-sign-condition	accept	Commutation and equalrth powers are sufficient; the order4 counterexample refutes necessity, and arbitrary noncommuting signs still fail.	VERDICT_PROOFS.md §4; math/AUDIT.md; recursion/AUDIT.md
+H01-twist-continuity	accept	ContinuousGaloisC is required and suffices; arbitrary coefficient-prime scalar twists are correctly excluded.	VERDICT_PROOFS.md §4; math/AUDIT.md
+H01-Gauss-remainder	accept	FullW_k formula has correct nondegenerate/degenerate terms, infinity correction, parity signs andTate twist.	VERDICT_PROOFS.md §5; recursion/AUDIT.md; computations/COMPUTATION_AUDIT.md
+H01-SGA-locator	revise	Replace broad§4 by exact dimension equations andProposition4.2; short quadratic specialization validates the imported statement.	VERDICT_PROOFS.md §3; source_audit/SOURCE_AUDIT.md
+H01-Alpoge-locator	revise	Distinguishp2identity fromp3footnote3 with exactpp2–3locator.	VERDICT_PROOFS.md §3; source_audit/SOURCES.tsv
+H01-archive	revise	Add originalscan40/49citations andPDF/footer convention; preserve question/program status of semisimplicity passage.	VERDICT_PROOFS.md §7; root_checks/CATALOGUE_AND_ARCHIVE.md
+H01-F24-signed-spectrum	revise	Include exact-catalogue quantitative specialization with fullreal/visible/even-length hypotheses and both obstructionexamples.	VERDICT_PROOFS.md §6; math/proposed_signed_spectrum.tex; math/AUDIT.md
+H01-computations	hold	The stated determinant range andmatrixidentities are correct and reproduced; newGauss tests independently support the formula.	VERDICT_PROOFS.md §8; computations/COMPUTATION_AUDIT.md; next_version/checks/
+H01-semsimplicity	hold	Trace and spectral bounds do not give semisimplicity; nilpotent adjoint example andcontinuousunipotent twist are valid.	VERDICT_PROOFS.md §7; recursion/AUDIT.md
+H01-current-provenance	revise	Append only actualcurrentmodel/date/checkscope; preserve earlier record links,CC0 anddocumented historical identity.	VERDICT_PROOFS.md §§2,8; math/FINAL_SOURCE_CHECK.json

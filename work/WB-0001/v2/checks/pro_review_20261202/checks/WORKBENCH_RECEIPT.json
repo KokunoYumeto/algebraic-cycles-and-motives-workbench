@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-02",
+  "repository_commit_pinned_by_root": "ae80d3c85be3f159306576e0911a4a28364ea0e0",
+  "cited_directory_url": "https://github.com/KokunoYumeto/grothendieck-montpellier-archive/tree/main/research/grh_20261120/deligne_sign_only",
+  "directory_response_sha256": "03c1d7f2c3ab06a9b58b242a5b8895217b77edd47300db00919da24bad81b189",
+  "entries": 13,
+  "read_records": [
+    {
+      "file": "deligne_CHECK_EVENTS.tsv",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/grothendieck-montpellier-archive/main/research/grh_20261120/deligne_sign_only/CHECK_EVENTS.tsv",
+      "sha256": "98eca9665d46f011d3ba7bdfab7f43b28ceda9f984c9d1bb7a7149db5a301c83",
+      "bytes": 64095
+    },
+    {
+      "file": "deligne_CHECK_a3ccbc11_20261121.md",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/grothendieck-montpellier-archive/main/research/grh_20261120/deligne_sign_only/CHECK_a3ccbc11_20261121.md",
+      "sha256": "d6d2c25625d61e3479a460bde1110c40dd4641d26860f66cb5ef53f8181afa22",
+      "bytes": 17867
+    },
+    {
+      "file": "deligne_LEDGER.md",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/grothendieck-montpellier-archive/main/research/grh_20261120/deligne_sign_only/LEDGER.md",
+      "sha256": "8ea9662ff634c6c3b835079e4405c8f810343f032dea6c74fd961431b8b8cd58",
+      "bytes": 7650
+    },
+    {
+      "file": "deligne_README.md",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/grothendieck-montpellier-archive/main/research/grh_20261120/deligne_sign_only/README.md",
+      "sha256": "8b0c7cc79a54609f937de59833774baa54d554dcd46d6a01809f2d5ae2775f2a",
+      "bytes": 7717
+    },
+    {
+      "file": "deligne_VERIFICATION.md",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/grothendieck-montpellier-archive/main/research/grh_20261120/deligne_sign_only/VERIFICATION.md",
+      "sha256": "b41210b44836ef15fe58b898cb5322123d9c1190e85aecfa2616d17ca6296ece",
+      "bytes": 4496
+    }
+  ],
+  "other_relevant_record": "research/grh_20261120/intakes/GCT_NSRH/INTAKE_GCT_NSRH_20261121_part2.md",
+  "other_record_sha256": "318244fc0ae7ff21a1d3d454eb9f5226735f4fe3351f6b03bb78b7aafc30ebd9",
+  "finding": "Cited directory contains records and papers, no corresponding standalone squarefree/matrix/Gauss program. F50 intake describes proofs and checks but contains no corresponding executable script. No original-script replay claimed. The determinant input formula/range is explicit in the submitted paper and was fully reproduced.",
+  "bounded_tree_scope": "Root supplied complete research subtree476 and packages subtree3260 entries; whole archive tree is truncated and is not used to claim whole-repository absence.",
+  "pinned_tree_verification": [
+    {
+      "path": "grh_20261120/deligne_sign_only/CHECK_EVENTS.tsv",
+      "git_blob_sha1": "8d165dfdfca14f6a60f7740b0b3b3b61ef1ae1f8",
+      "matches_pinned_research_tree": true
+    },
+    {
+      "path": "grh_20261120/deligne_sign_only/CHECK_a3ccbc11_20261121.md",
+      "git_blob_sha1": "157efac78cc5c1fee2d0e74f0fb73e5a9d645aa1",
+      "matches_pinned_research_tree": true
+    },
+    {
+      "path": "grh_20261120/deligne_sign_only/LEDGER.md",
+      "git_blob_sha1": "5d26768120f6f421989bbbbeb101dbddb3fd2629",
+      "matches_pinned_research_tree": true
+    },
+    {
+      "path": "grh_20261120/deligne_sign_only/README.md",
+      "git_blob_sha1": "5e86b304d8823acfd4749b40fd6439329a1d5f7c",
+      "matches_pinned_research_tree": true
+    },
+    {
+      "path": "grh_20261120/deligne_sign_only/VERIFICATION.md",
+      "git_blob_sha1": "81d264889a87eece54f34fadabdfa394585380d8",
+      "matches_pinned_research_tree": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "recorded_utc": "2026-12-02T18:08:49.567287+00:00",
+  "reviewer": "GPT-6 Astra Pro (OpenAI), /root/p01_recursion; separate mode/effort not exposed",
+  "classification": "new exact implementation and execution after reading submitted proofs; not historical-script replay",
+  "command": "python review/E_H01_DELIGNE_v3/computations/check_gauss_remainder.py",
+  "python": "3.12.16",
+  "source_sha256": "876a7ed1fed02f2342449f20393abe05cfc2672b2667e4dca0d156bf07946444",
+  "results_sha256": "129b8f501c57e090e397d3725b61015cdcf04ec09b893792ee682a9c8912cda0",
+  "exit_code": 0,
+  "reported_elapsed_seconds": 2.583734182000626,
+  "outcome": "PASS"
+}

@@ -1,0 +1,19 @@
+{
+  "reviewer": "GPT-6 Astra Pro (OpenAI); separate mode/effort not exposed",
+  "date_utc": "2026-12-02T18:08:24.293115+00:00",
+  "classification": "Separate targeted code check and unchanged replay of another reviewer implementation; not independent implementation",
+  "source_sha256": "876a7ed1fed02f2342449f20393abe05cfc2672b2667e4dca0d156bf07946444",
+  "author_output_sha256": "129b8f501c57e090e397d3725b61015cdcf04ec09b893792ee682a9c8912cda0",
+  "replay_output_sha256": "c051c09ea702b38fca8d8da0f71297e0e71a28f9b6d1f453ea66ba24467dbace",
+  "original_files_unchanged": true,
+  "exact_results_match_excluding_elapsed_time": true,
+  "field_count": 10,
+  "case_count": 37,
+  "squarefree_W_cases": 30,
+  "quadratic_form_sums_checked": 765,
+  "brute_enumeration_cases": 18,
+  "nontrivial_lifting_checks": 6,
+  "outcome": "PASS",
+  "stdout": "F_3, k=[2, 4, 6, 8]: PASS\nF_5, k=[2, 4, 6, 8]: PASS\nF_7, k=[2, 4, 6, 8]: PASS\nF_11, k=[2, 4, 6, 8]: PASS\nF_13, k=[2, 4, 6, 8]: PASS\nF_9, k=[2, 4, 6, 8]: PASS\nF_25, k=[2, 4, 6]: PASS\nF_27, k=[2, 4, 6, 8]: PASS\nF_49, k=[2, 4, 6]: PASS\nF_81, k=[2, 4, 6]: PASS\n{\"outcome\": \"PASS\", \"field_count\": 10, \"case_count\": 37, \"squarefree_W_cases\": 30, \"quadratic_form_sums_checked\": 765, \"brute_enumeration_cases\": 18, \"elapsed_seconds\": 2.351670780000859, \"source_sha256\": \"876a7ed1fed02f2342449f20393abe05cfc2672b2667e4dca0d156bf07946444\"}\n",
+  "stderr": ""
+}

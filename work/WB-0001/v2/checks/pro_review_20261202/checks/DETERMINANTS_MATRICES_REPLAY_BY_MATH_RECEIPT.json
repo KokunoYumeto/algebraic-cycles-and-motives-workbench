@@ -1,0 +1,15 @@
+{
+  "reviewer": "GPT-6 Astra Pro (OpenAI); separate mode/effort not exposed",
+  "date_utc": "2026-12-02T18:04:51.760590+00:00",
+  "classification": "Separate targeted source-code check and replay of another reviewer implementation; not independent implementation",
+  "source_sha256": "80c99255e0742a1200b35030fda19a5af352a920564461a3b1c87abf78e8ca2b",
+  "author_output_sha256": "d2de69a1ec92b57da43ec987d4e68ec9c6175e76ef995194bf048f0f9e1e05d1",
+  "replay_output_sha256": "20aa08fddee190b9f15a80260c701a357fa733af3501fd18289221b1e9925e80",
+  "original_files_unchanged": true,
+  "exact_results_match_excluding_elapsed_time": true,
+  "case_count": 200,
+  "squarefree_count": 170,
+  "outcome": "PASS",
+  "stdout": "{\"outcome\": \"PASS\", \"determinant_cases\": 200, \"squarefree_count\": 170, \"elapsed_seconds\": 1.0102481709982385, \"source_sha256\": \"80c99255e0742a1200b35030fda19a5af352a920564461a3b1c87abf78e8ca2b\"}\n",
+  "stderr": ""
+}

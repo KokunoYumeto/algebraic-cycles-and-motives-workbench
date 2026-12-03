@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-12-02T18:15:36.828694+00:00",
+  "status": "COMPLETE",
+  "source_sha256": "85cdbebec619c9a8f9f60dc99cbc7d3ea4eac245e88d15ac6ea2b6930389f8b6",
+  "mathematical_scope": "Full targeted sign,continuous twists,Gauss Wk,squarefreeness,matrix and final finite signed-spectrum checks PASS",
+  "separate_code_checks_and_replays": "PASS both scripts",
+  "portable_packaged_replay": "PASS all exact mathematical data match",
+  "remaining": []
+}

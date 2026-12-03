@@ -1,0 +1,19 @@
+key	citation	address	used	how_read
+Alpoge	L. Alp\"oge, note on the Riemann hypothesis, 20 November 2026, https://alpo.ge/remark.pdf.	https://alpo.ge/remark.pdf	cited in the paper	see PROVENANCE.md, Citations
+Bombieri	E. Bombieri, Counting points on curves over finite fields (d'apr\`es S. A. Stepanov), S\'eminaire Bourbaki 1972/73, Expos\'e 430, Lecture Notes in Math. 383, Springer, 1974, 234--241.		cited in the paper	see PROVENANCE.md, Citations
+WeilI	P. Deligne, La conjecture de Weil. I, Publ. Math. IH\'ES 43 (1974), 273--307.		cited in the paper	see PROVENANCE.md, Citations
+WeilII	P. Deligne, La conjecture de Weil. II, Publ. Math. IH\'ES 52 (1980), 137--252.		cited in the paper	see PROVENANCE.md, Citations
+Jouanolou	J.-P. Jouanolou, Th\'eor\`emes de Bertini et applications, Birkh\"auser, 1983.		cited in the paper	see PROVENANCE.md, Citations
+KatzACT	N. M. Katz, Affine cohomological transforms, perversity, and monodromy, J. Amer. Math. Soc. 6 (1993), 149--222.		cited in the paper	see PROVENANCE.md, Citations
+KatzLectures	N. M. Katz, $L$-functions and monodromy: four lectures on Weil II, Adv. Math. 160 (2001), 81--132.		cited in the paper	see PROVENANCE.md, Citations
+Kedlaya	K. S. Kedlaya, Fourier transforms and $p$-adic ``Weil II'', Compos. Math. 142 (2006), 1426--1450.		cited in the paper	see PROVENANCE.md, Citations
+Lafforgue	L. Lafforgue, Chtoucas de Drinfeld et correspondance de Langlands, Invent. Math. 147 (2002), 1--241.		cited in the paper	see PROVENANCE.md, Citations
+Laumon	G. Laumon, Transformation de Fourier, constantes d'\'equations fonctionnelles et conjecture de Weil, Publ. Math. IH\'ES 65 (1987), 131--210.		cited in the paper	see PROVENANCE.md, Citations
+Scholl	A. J. Scholl, Hypersurfaces and the Weil conjectures, \href{https://arxiv.org/abs/0912.2073}{arXiv:0912.2073}.	https://arxiv.org/abs/0912.2073	cited in the paper	see PROVENANCE.md, Citations
+SGA4	M. Artin, A. Grothendieck, J.-L. Verdier, Th\'eorie des topos et cohomologie \'etale des sch\'emas (SGA 4), Lecture Notes in Math. 269, 270, 305, Springer, 1972--1973.		cited in the paper	see PROVENANCE.md, Citations
+SGA4h	P. Deligne, Cohomologie \'etale (SGA $4\frac12$), Lecture Notes in Math. 569, Springer, 1977.		cited in the paper	see PROVENANCE.md, Citations
+Stacks	The Stacks Project, https://stacks.math.columbia.edu/tag/00OY.	https://stacks.math.columbia.edu/tag/00OY	cited in the paper	see PROVENANCE.md, Citations
+Archive	Transcription of A. Grothendieck's papers in the Montpellier archive, https://github.com/KokunoYumeto/grothendieck-montpellier-archive.	https://github.com/KokunoYumeto/grothendieck-montpellier-archive	cited in the paper	see PROVENANCE.md, Citations
+Archive16	A. Grothendieck, Formalisme alg\'ebrique des correspondances et alg\`ebres de Poincar\'e--Hodge, Universit\'e de Montpellier, cote 16, https://grothendieck.umontpellier.fr/16.pdf. Locators are PDF scan numbers, including the cover; scans 40 and 49 have archival footer numbers 39 and 48.	https://grothendieck.umontpellier.fr/16.pdf	cited in the paper	see PROVENANCE.md, Citations
+GCTNSRH	GCT\_NSRH research intake, checkpoint 03, 21 November 2026, Section 1, finding F24, https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/ae80d3c85be3f159306576e0911a4a28364ea0e0/research/grh_20261120/intakes/GCT_NSRH/INTAKE_GCT_NSRH_cp03_20261121.md.	https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/ae80d3c85be3f159306576e0911a4a28364ea0e0/research/grh_20261120/intakes/GCT_NSRH/INTAKE_GCT_NSRH_cp03_20261121.md	cited in the paper	see PROVENANCE.md, Citations
+Zhang	D. Zhang, On an elementary proof of Weil II, 22 November 2026, \href{https://arxiv.org/abs/2611.30749}{arXiv:2611.30749}.	https://arxiv.org/abs/2611.30749	cited in the paper	see PROVENANCE.md, Citations

@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-12-02T18:13:06.688799+00:00",
+  "reviewer": "GPT-6 Astra Pro (OpenAI); separate mode and effort setting not exposed by runtime; run /root/p01_recursion",
+  "source_sha256": "85cdbebec619c9a8f9f60dc99cbc7d3ea4eac245e88d15ac6ea2b6930389f8b6",
+  "outcome": "PASS",
+  "scope": [
+    "rem:sign",
+    "finite signed-spectrum paragraph",
+    "rem:twist complete formula/proof",
+    "rem:ss matrix content",
+    "historical computation paragraph",
+    "final current-review provenance sentence"
+  ],
+  "details": [
+    "Actual assigned clauses read in full after insertion",
+    "New exact SGA4half locators visually verified",
+    "No claim that old scripts were replayed",
+    "Original squarefree range and matrix formulas reproduced by new exact implementations",
+    "Final signed-spectrum quantitative statement and two counterexamples separately checked",
+    "No external papers/scans copied into companion"
+  ],
+  "not_claimed": [
+    "Independent mathematical re-proof before reading manuscript",
+    "Original historical executable replay",
+    "Archive-image or main-proof review by this receipt"
+  ]
+}
