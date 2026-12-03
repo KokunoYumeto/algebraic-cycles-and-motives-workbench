@@ -1,0 +1,11 @@
+E discriminant: -368
+E j: -6912/23
+E7 discriminant: 40 + 80*I
+E7 j: -56512/25 + 38144*I/25
+E7 norm: 929714176/125
+Isogeny equation residual: 0
+Translation-invariance residuals: 0 0
+Splitter applied to opposite line: Matrix([[0], [2*c*d/(a*d - b*c)]])
+Normalized composite: Matrix([[(a*d - b*c)/(2*d), (-a*d + b*c)/(2*c)], [c, d]])
+Composite equation residual: 0
+PASS

@@ -1,0 +1,33 @@
+{
+  "review_identity": "GPT-6 Astra Pro (OpenAI); separate mode/effort unexposed",
+  "date": "2026-12-02",
+  "historical_repository_commit": "1d31cf37e338ce1e16b24c3575d3d8921f69b893",
+  "programs": [
+    {
+      "path": "programs/current/check_elliptic_and_periods.py",
+      "source_url": null,
+      "kind": "new review implementation",
+      "sha256": "484b6c3692d63b927cc5f5e781fcc848767f70a615b8d2fbcc606f19e8980418",
+      "expected_output": "expected/elliptic_period_results.json",
+      "expected_output_sha256": "a63f7f81055770b841247c9a4f78dff6b1ddf73f8f339914c977382aded5644b"
+    },
+    {
+      "path": "programs/historical/period_matrix_check.py",
+      "source_url": "https://raw.githubusercontent.com/KokunoYumeto/algebraic-cycles-and-motives-workbench/1d31cf37e338ce1e16b24c3575d3d8921f69b893/work/WB-0043/v1/checks/code/period_matrix_check.py",
+      "kind": "recovered historical program",
+      "sha256": "287cc72df448b4161b134a5880ab5ccf1c3d382282296941d593a20603bf7413",
+      "expected_output": "expected/historical_period_matrix.json",
+      "expected_output_sha256": "aaf1ad8c03517b8ffefd6ab06d21406970304e7665e9104f7f6cdc405ffd1341"
+    },
+    {
+      "path": "programs/historical/check_arithmetic.py",
+      "source_url": "https://raw.githubusercontent.com/KokunoYumeto/algebraic-cycles-and-motives-workbench/1d31cf37e338ce1e16b24c3575d3d8921f69b893/work/WB-0043/v1/checks/records/periods_blind/check_arithmetic.py",
+      "kind": "recovered historical program",
+      "sha256": "d161295f153c214a0b3c9f13361199c28b101e778057c2c2036e26f03156375d",
+      "expected_output": "expected/historical_arithmetic.txt",
+      "expected_output_sha256": "c2bc03e5aee90dd9dda819eb6af3cc9f7bebf9e7ad32c5ccbd5d7803c69df0a1"
+    }
+  ],
+  "historical_outputs": "All expected outputs here are fresh current-run outputs, checked byte for byte against the pinned reports; fetched unchanged reports are excluded.",
+  "historical_limit": "Current successful executions do not independently certify historical run dates or identities."
+}

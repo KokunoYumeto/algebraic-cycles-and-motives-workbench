@@ -1,0 +1,131 @@
+{
+  "status": "PASS",
+  "provenance": "New exact review code; not a recovered historical program.",
+  "family": {
+    "family_a2": "A*(2 + 2*I)",
+    "family_a4": "I*A**2 + B",
+    "generic_two_isogenous_quotient": [
+      "-4*A - 4*I*A",
+      "4*I*A**2 - 4*B"
+    ],
+    "generic_scale_from_conjugate_v_squared": "-2*I",
+    "v_can_be_1_minus_i": true,
+    "specialization": {
+      "A": 1,
+      "B": -2
+    },
+    "u_squared": "1/2 - I/2",
+    "u_fourth": "-I/2",
+    "coefficient_identities": [
+      "2",
+      "1/2 + I"
+    ],
+    "point_map_source_to_E7": "(X,Y) -> (x,y)=(u^2 X,u^3 Y)",
+    "equation_substitution": "X=x/u^2, Y=y/u^3, followed by multiplication by u^6",
+    "normalized_equation_residual": "0",
+    "invariant_scaling_residuals": "0",
+    "source_invariants": {
+      "c4": "96 + 80*I",
+      "c6": "-704 - 1600*I",
+      "discriminant": "640 - 320*I",
+      "j": "-56512/25 + 38144*I/25"
+    }
+  },
+  "elliptic": {
+    "generic_isogeny_identity_residual": "0",
+    "generic_quadratic_residual": "0",
+    "deck_involution": {
+      "x": "b/x",
+      "y": "-b*y/x^2",
+      "source_equation_residual": "0",
+      "square_is_identity": true,
+      "fixes_xprime_yprime": true,
+      "nontrivial_on_function_field": true
+    },
+    "degree_certificate": "At most two from the printed quadratic and y recovery; at least two from the nontrivial fixing involution.",
+    "E7": {
+      "c4": "40 - 48*I",
+      "c6": "-224 + 576*I",
+      "discriminant": "40 + 80*I",
+      "j": "-56512/25 + 38144*I/25"
+    },
+    "E7_j_norm": "929714176/125",
+    "E7_j_nonreal": true,
+    "E7_j_norm_nonintegral": true,
+    "quotient": {
+      "c4": "160 + 192*I",
+      "c6": "1792 + 4608*I",
+      "discriminant": "2560 - 5120*I",
+      "j": "-56512/25 - 38144*I/25"
+    },
+    "scale_from_conjugate_u0_squared": "-2",
+    "conjugate_scaling_residuals": "0",
+    "rational_example": {
+      "c4": "48",
+      "c6": "-864",
+      "discriminant": "-368",
+      "j": "-6912/23"
+    }
+  },
+  "period_matrix": {
+    "chart_condition": "c*d*(a*d-b*c) != 0",
+    "h": "(-a*d - b*c)/(2*c*d)",
+    "split_matrix": [
+      [
+        "(a*d - b*c)/(2*d)",
+        "(-a*d + b*c)/(2*c)"
+      ],
+      [
+        "c",
+        "d"
+      ]
+    ],
+    "opposite_line_after_split": [
+      "0",
+      "2*c*d/(a*d - b*c)"
+    ],
+    "quadratic_image_relation_residual": "0",
+    "inverse_composite": [
+      [
+        "d/(a*d - b*c)",
+        "1/(2*c)"
+      ],
+      [
+        "-c/(a*d - b*c)",
+        "1/(2*d)"
+      ]
+    ],
+    "rational_section": [
+      [
+        "D/d",
+        "0"
+      ],
+      [
+        "c",
+        "d"
+      ]
+    ],
+    "independent_image_coordinates": [
+      "c",
+      "d",
+      "D=det(A)"
+    ],
+    "image_dimension_certified_by_section": 3,
+    "ambient_matrix_dimension": 4,
+    "five_upper_bounds_g4_b3_u1_v0": [
+      3,
+      1,
+      4,
+      0,
+      3
+    ],
+    "five_strong_predictions": [
+      4,
+      2,
+      5,
+      1,
+      4
+    ],
+    "scope": "Exact rational identities and chart dimension; no numerical period genericity claim."
+  }
+}

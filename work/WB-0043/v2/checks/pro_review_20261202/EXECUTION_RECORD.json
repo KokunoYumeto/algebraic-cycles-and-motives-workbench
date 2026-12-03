@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "reviewer": "GPT-6 Astra Pro (OpenAI); separate mode and effort setting not exposed; /root/p08_computations",
+  "recorded_utc": "2026-12-02T19:58:58.868860+00:00",
+  "environment": {
+    "python": "3.12.16",
+    "sympy": "1.14.0"
+  },
+  "runner_sha256": "e727955f19ae8283ad959c395d3dd1a7ed68310623fb846c071c90f5e32e1fd5",
+  "author_run": {
+    "working_directory": "/tmp",
+    "exit_code": 0,
+    "report": {
+      "status": "PASS",
+      "assertions_enabled_in_child_processes": true,
+      "programs": [
+        {
+          "program": "current/check_elliptic_and_periods.py",
+          "exit_code": 0,
+          "program_sha256": "484b6c3692d63b927cc5f5e781fcc848767f70a615b8d2fbcc606f19e8980418",
+          "output": "elliptic_period_results.json",
+          "output_sha256": "a63f7f81055770b841247c9a4f78dff6b1ddf73f8f339914c977382aded5644b",
+          "byte_identical_to_expected": true
+        },
+        {
+          "program": "historical/period_matrix_check.py",
+          "exit_code": 0,
+          "program_sha256": "287cc72df448b4161b134a5880ab5ccf1c3d382282296941d593a20603bf7413",
+          "output": "historical_period_matrix.json",
+          "output_sha256": "aaf1ad8c03517b8ffefd6ab06d21406970304e7665e9104f7f6cdc405ffd1341",
+          "byte_identical_to_expected": true
+        },
+        {
+          "program": "historical/check_arithmetic.py",
+          "exit_code": 0,
+          "program_sha256": "d161295f153c214a0b3c9f13361199c28b101e778057c2c2036e26f03156375d",
+          "output": "historical_arithmetic.txt",
+          "output_sha256": "c2bc03e5aee90dd9dda819eb6af3cc9f7bebf9e7ad32c5ccbd5d7803c69df0a1",
+          "byte_identical_to_expected": true
+        }
+      ]
+    }
+  },
+  "separate_runner_check": {
+    "reviewer": "GPT-6 Astra Pro (OpenAI); separate mode and effort setting not exposed; /root",
+    "full_runner_read": true,
+    "relocated_execution": true,
+    "working_directory": "/tmp",
+    "exit_code": 0,
+    "report_byte_values_agree": true,
+    "receipt_in_full_review": "root_checks/COMPANION_CHECK.json"
+  },
+  "separate_program_checks": "The final new program and both recovered historical programs were fully read and rerun by root. All expected outputs match those separate executions byte for byte.",
+  "historical_comparison": "Both fresh historical-program outputs also match their pinned original reports byte for byte. The original reports are not included in this companion.",
+  "scope": "Exact algebraic computations only; original historical execution dates and identities are not newly established."
+}

@@ -1,0 +1,13 @@
+change_id	verdict	reason	proof_location
+E_IIIA_01_PERIODS_v2-c01	revise	The nine numbered statements and nine proof environments are unchanged; the mathematical family paragraph is changed and is now made unambiguous.	VERDICT_PROOFS.md §§1–2; math/ORIGINAL_OURS_INVENTORY.json
+E_IIIA_01_PERIODS_v2-diff	revise	All four actual hunks are mapped; mathematical exposition and provenance need the refinements below.	DIFF_COVERAGE.tsv; next_version/against_ours.diff
+P09-DIFF-01-date	revise	Retain the intended3December release prospectively and separate1December preparation from2December review.	VERDICT_PROOFS.md §6; root_checks/PROPOSED_METADATA.md
+P09-DIFF-02-scaling	revise	Coefficients are correct under inverse substitution; explicit old and new coordinates remove the reversed point-map reading.	VERDICT_PROOFS.md §2; math/PROPOSED_SCALING.tex; root_checks/SCALING_PROPOSAL_RECEIPT.json
+P09-DIFF-02-family-scope	hold	Restore the original no-large-exponent-Fermat-hypothesis qualification and antecedent-credit scope.	VERDICT_PROOFS.md §§2–3; source_audit/SOURCE_AUDIT.md
+P09-DIFF-03-first-version	hold	The30November events belong to the first version, as the supplied original records.	VERDICT_PROOFS.md §6; math/ROOT_METADATA_CHECK_RECEIPT.json
+P09-DIFF-03-checker	hold	Restore the documented1December AstraPro/unexposed-mode sentence; do not recertify unsupported historical substitutions.	VERDICT_PROOFS.md §6; root_checks/PROPOSED_METADATA.md
+P09-DIFF-04-bibliography	accept	Same accurate preprint date,equation,pages and URL; the source was opened at the operative locator.	VERDICT_PROOFS.md §3; source_audit/SOURCES.tsv
+P09-connected-nonreal	hold	The two-isogeny,invariants,no-CM,no-real-model and exact degree-one bigrading arguments are correct.	VERDICT_PROOFS.md §4; math/AUDIT.md; computations/
+P09-connected-dimensions	hold	The normalized stabilizers,uniform constructible fibres,real-Frobenius specialization and relative bounds pass.	VERDICT_PROOFS.md §5; math/AUDIT.md
+P09-computations	accept	New exact normalization/elliptic/matrix checks and both actual historical programs pass separate code reads and byte-identical replays.	root_checks/COMPUTATION_REPLAY_RECEIPT.json; computations_review/COMPUTATION_AUDIT.md
+P09-current-review	revise	Append actualcurrent reviewer,date,scope; retain original title,series,CC0 and all records URLs.	VERDICT_PROOFS.md §6; root_checks/ASSEMBLY_RECEIPT.json
