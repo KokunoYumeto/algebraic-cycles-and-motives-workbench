@@ -1,0 +1,15 @@
+item	place	verdict	reason
+hunk01	title footnote	accept	AI-produced authorship and CC0 are explicit; historic and current work are separately attributed.
+hunk02	abstract	revise	Mathematical consequences accepted; replace by158-word abstract preserving the public v3 CT consequences and current review attribution.
+hunk03	page break	accept	Removal of a forced clearpage is editorial and does not change a statement.
+hunk04	introduction pointer	accept	The added universal-cycle corollary follows from the exact Voisin inputs and TheoremA.
+hunk05	Corollary3.3 and comparison	accept	All three assertions checked with Voisin1.8/1.11/1.15/1.16 and EGFS. Preserve publicv3 wording that Banerjee claims the related result; no dependence on that preprint.
+hunk06	method and provenance	accept	Preserve historic Claude Opus5.5 effortmax events as historic claims; current root and referee events are separately recorded, without reclassifying them as independent reproofs.
+hunk07	Banerjee reference	accept	Public preprint metadata and claimed statement checked; it remains a comparison citation, never a proof input.
+c01	recorded addition of Corollary3.3	accept	Matches hunk05 and the actual proof.
+c02	corollary/abstract/introduction/reference package	accept	Every mathematical addition reviewed; abstract revised as in hunk02.
+c03	historic fork2 checks	accept	Accurate as provenance carried from the source; does not certify fresh checks in this continuation.
+c04	background/Hexagon credit	accept	Credit retained; current exact source-locator audit recorded separately.
+public-v3	baseline selection	accept	Public2611.01067v3 exists and its CT corollary is preserved; both v2-to-v4 and v3-to-v4 diffs supplied.
+kahn-comparison	Remark3.2 and introduction	revise	Replace bare comparison by alpha*:ordinaryCH->etaleCH, Betti compatibility, and proved absence of an ordinary preimage for the specified first projectors.
+seveso-order	new order-enlargement proposition	revise	Refute sourceLemmaA.10 with an explicit elliptic lattice; prove exact minimum degree overC by order saturation. Full-order polarization proof stays independent of the faulty lemma.

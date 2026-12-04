@@ -1,0 +1,10 @@
+{
+  "posted_v2_sha256": "30610901dfd14aff07df169207acbb346a3e1d2a2b0afde5338ccd1f5ce18e1f",
+  "v3_source_sha256": "f00f6d9305ce977c7dabf00293a4ab84e8fc2f1911d4088caee0f7a7a3497279",
+  "review_source_sha256": "cd5d12d148735d0b450f754fb9a64fe3380b7f9d67e34a038dceb1fe867128c7",
+  "abstract_space_delimited_words": 158,
+  "public_v3_checked": "https://hexagonmath.org/pdf/2611.01067v3",
+  "new_numbered_theorems": 1,
+  "new_source_correction": "prop-jac-order-saturation gives the exact complex order-enlargement degree and a counterexample to Seveso Lemma A.10; targeted check by review_incidence before insertion.",
+  "new_proved_comparison": "Change-of-topology non-surjectivity on first projectors for very general ppav of dimension at least four; targeted check by review_incidence before insertion."
+}
