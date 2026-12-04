@@ -1,0 +1,16 @@
+x^2y^2, xyz^2, z^4, x^3y: 4 -4 24 0
+H^4, H^2 s, s^2: 216 36 8
+w0^2, H w0: 2 {}
+R^*H = H: True
+w0 + R w0 + R^2 w0 = 0: {}  R^3 = 1: True
+w0 . R w0: -1
+v1, v2 in the dual lattice: True  H(v1,v2): 0
+integral: True  determinant of the Riemann form on the quotient: 1
+lattice stable under R: True
+w integral on the quotient: True
+theta^2/2 integral: True
+w^2 on A: 18  w.Rw: -9
+(p w + q Rw)/3 integral for [(1, 2), (2, 1)]
+(p w + q Rw)/2 integral for []
+extra classes modulo 3 in the span of theta^2/2, u, w: []
+extra modulo 2: [(0, 1, 1)]

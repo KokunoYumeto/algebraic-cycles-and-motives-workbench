@@ -1,0 +1,218 @@
+% Abelian fourfolds with an automorphism of order three and the integral Hodge conjecture for one-cycles. CC0 1.0. Version 1.
+% The theorem in signature (2,2): GPT-6 Astra (OpenAI), ChatGPT Pro mode, November and 1 December 2026. The other signatures, characteristic p, the index in degree four, and the text: Claude Opus 5.5 (Anthropic) at effort max, 1 December 2026; the front parts rewritten by Claude Fable 5.2 (Anthropic) at effort max, 4 December 2026.
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[a4paper,margin=28mm]{geometry}
+\PassOptionsToPackage{hyphens}{url}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2.5em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\Aut}{Aut}
+\DeclareMathOperator{\End}{End}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\R}{\mathbf R}
+\newcommand{\C}{\mathbf C}
+\newcommand{\F}{\mathbf F}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\W}{\mathcal W}
+\title{Abelian fourfolds with an automorphism of order three\\ and the integral Hodge conjecture for one-cycles}
+\author{}
+\date{Version 1, December 2026 \quad CC0 1.0}
+\begin{document}
+\maketitle
+\begin{abstract}
+\noindent
+We show that the minimal curve class $\theta^3/6$ is algebraic on every principally polarized complex abelian fourfold $(A,\theta)$ with an automorphism $\rho$ satisfying $\rho^2+\rho+1=0$. Consequently the integral Hodge conjecture for one-cycles holds on all powers of $A$ (Beckmann--de Gaay Fortman), and $A$ is a direct summand of a product of Jacobians (Voisin). By Engel, de Gaay Fortman and Schreieder, the minimal class of a very general principally polarized abelian fourfold is not algebraic; our fourfolds include a four-dimensional family whose very general member is simple and not a Jacobian. There Schoen's surfaces give an effective curve of nine times the minimal class, and Prym varieties one of twice that class. On its very general member the integral Hodge classes of degree four are spanned by $\theta^2/2$ and a rank-two lattice; the algebraic ones have index one or three. The first statement extends along odd-degree isogenies and to characteristic $p\neq3$. The paper is AI-produced (GPT-6 Astra, ChatGPT Pro mode; Claude Opus 5.5 at effort max; Claude Fable 5.2 at effort max); no human has checked it.
+\end{abstract}
+
+\section{Results}
+
+Let $(A,\theta)$ be a principally polarized complex abelian variety of dimension $g$; we write $\theta\in H^2(A,\Z)$ for the class of the polarization and $\gamma_A=\theta^{g-1}/(g-1)!\in H^{2g-2}(A,\Z)$ for the minimal class. All cycles have integral coefficients, and a class in integral cohomology is called algebraic if it is the class of such a cycle. On a Jacobian the minimal class is the class of the Abel--Jacobi curve, and Beckmann and de Gaay Fortman proved that the integral Hodge conjecture for one-cycles holds on $A$ as soon as $\gamma_A$ is algebraic \cite[Theorem 1.1]{BDF}, and they show that abelian varieties satisfying it are dense in their moduli space \cite{BDF}. In the other direction, Engel, de Gaay Fortman and Schreieder proved that on a very general $(A,\theta)$ with $g\ge4$ every algebraic class in $H^{2c}(A,\Z)$, $2\le c\le g-1$, is an even multiple of $\theta^c/c!$ \cite[Theorem 1.1]{EGS}. So the minimal class is not algebraic there, and the integral Hodge conjecture for one-cycles fails. We show that it holds on the fourfolds that have an automorphism $\rho$ with $\rho^2+\rho+1=0$. They form a family of dimension four, whose very general member is simple and not a Jacobian, and two smaller ones.
+
+\begin{theorem}\label{thm:main}
+Let $(A,\theta)$ be a principally polarized complex abelian fourfold with an automorphism $\rho$ of $(A,\theta)$ such that $\rho^2+\rho+1=0$ in $\End(A)$. Then the minimal class $\gamma_A=\theta^3/6$ is algebraic.
+\end{theorem}
+
+Such an automorphism acts on the tangent space of $A$ with $p$ eigenvalues $\omega=(-1+\sqrt{-3})/2$ and $q$ eigenvalues $\bar\omega$, $p+q=4$. We call $(p,q)$ the type of $(A,\theta,\rho)$, and we may assume $p\ge q$, replacing $\rho$ by $\rho^{-1}$. The triples of a given type form one irreducible family, of dimension $pq$ (Section~\ref{sec:lattice}), so there are three cases. In type $(4,0)$ the fourfold is a product of elliptic curves. In type $(3,1)$ the Jacobians of the curves $y^3=f(x)$, with $f$ of degree six, fill an open subset of the family, and every member is a Jacobian or a product of Jacobians. In these two cases the theorem follows from the Abel--Jacobi curves on Jacobians (Section~\ref{sec:lattice}).
+
+The case that needs an argument is the type $(2,2)$, where $A$ is of Weil type for the field $\Q(\sqrt{-3})$ and the family has dimension four. Its very general member has endomorphism ring $\Z[\omega]$, so that it is simple, and it is not a Jacobian. Indeed, if it were the Jacobian of a curve of genus four, then by Torelli's theorem $\rho$ or $-\rho$ would be induced by an automorphism of the curve, and so would $\rho=(\pm\rho)^4$, by an automorphism of order three. The quotient by it is $\PP^1$, because $\rho$ fixes no nonzero holomorphic one-form, and it has six branch points; such curves depend on three parameters.
+
+\begin{corollary}\label{cor:main}
+Let $(A,\theta,\rho)$ be as in Theorem~\textup{\ref{thm:main}} and $m\ge1$.
+\begin{enumerate}
+\item[\textup{(a)}] Every integral Hodge class in $H^{8m-2}(A^m,\Z)$ is algebraic.
+\item[\textup{(b)}] If $\alpha\in H^{2j}(A^m,\Z)$, $j\ge1$, is algebraic, then $\alpha^i/i!$ is algebraic for every $i\ge1$.
+\item[\textup{(c)}] $A^m$ is a direct summand of a product of Jacobians of curves, and all K\"unneth projectors of $A^m$ in integral cohomology are algebraic.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+Give $A^m$ the product polarization. Its minimal class is the sum of the images of $\gamma_A$ under the $m$ coordinate inclusions, so it is algebraic. Now (a) and (b) are implications of Theorem 1.1 of Beckmann and de Gaay Fortman \cite{BDF}, and (c) is Proposition 2.1 of Voisin \cite{Voisin} together with (a); the Chern character of the Poincar\'e bundle $\mathcal P$ on $A^m\times\widehat{A^m}$ is algebraic by \cite[Theorem 1.1]{BDF}, so that the classes $c_1(\mathcal P)^j/j!$ and with them the K\"unneth projectors are.
+\end{proof}
+
+Thus the least positive integer $n$ for which multiplication by $n$ on $A$ factors through a product of Jacobians is one; for a very general principally polarized fourfold it is two \cite[Theorem C]{Jac}.
+
+The second theorem is about cycles of dimension two, in type $(2,2)$. Suppose that $(p,q)=(2,2)$, so that $A$ is of Weil type for $K=\Q(\sqrt{-3})$. Let $V_\omega$ and $V_{\bar\omega}$ be the eigenspaces of $\rho^*$ in $H^1(A,\C)$, both of dimension four, and let $W\subset H^4(A,\Q)$ be the rational subspace with $W\otimes\C=\bigwedge^4V_\omega\oplus\bigwedge^4V_{\bar\omega}$, the space of Weil classes. It has dimension two and consists of Hodge classes \cite{Weil}, and $\theta W=0$, because $\theta\in V_\omega\wedge V_{\bar\omega}$. Put $\W=W\cap H^4(A,\Z)$. The theorem gives an effective surface whose class has a nonzero component in $\W$, determines the lattice $\W$, and says which of its classes are known to be algebraic.
+
+\begin{theorem}\label{thm:surfaces}
+Let $(p,q)=(2,2)$.
+\begin{enumerate}
+\item[\textup{(a)}] There is an effective algebraic cycle $Z$ of dimension two on $A$ such that $[Z]=\frac32\theta^2+w$ with $w\in\W$ and $\int_Aw^2=18$.
+\item[\textup{(b)}] The intersection form on $\W$ is positive definite with Gram matrix $\left(\begin{smallmatrix}6&3\\3&6\end{smallmatrix}\right)$. The classes $w$ and $\rho^*w$ generate the subgroup $(1-\rho^*)\W$, which has index three in $\W$; they and $\theta^2/2$ are algebraic.
+\item[\textup{(c)}] If $(A,\theta,\rho)$ is very general, the group of integral Hodge classes in $H^4(A,\Z)$ is $\Z\,\theta^2/2\oplus\W$, and its subgroup of algebraic classes has index one or three.
+\end{enumerate}
+\end{theorem}
+
+So on the very general member of the family the integral Hodge conjecture holds in degrees two and six, and in degree four the algebraic classes have index one or three in the integral Hodge classes. We do not know which. The index is one if and only if a generator of the $\Z[\omega]$-module $\W$, a class of self-intersection $6$, is algebraic.
+
+\begin{theorem}\label{thm:more}
+\textup{(a)} Let $X$ be a principally polarized complex abelian fourfold, and let there be an isogeny of odd degree between $X$ and a fourfold $A$ as in Theorem~\textup{\ref{thm:main}}. Then $\gamma_X$ is algebraic, and Corollary~\textup{\ref{cor:main}} holds for $X$.
+
+\textup{(b)} Let $k$ be an algebraically closed field of characteristic $p>0$, $p\ne3$, and $(A,\theta)$ a principally polarized abelian fourfold over $k$ with an automorphism $\rho$ such that $\rho^2+\rho+1=0$. There is a one-cycle on $A$ whose class in $H^6(A,\Z_\ell(3))$ is $\theta^3/6$ for every prime $\ell\ne p$, and $A$ is a direct summand of a product of Jacobians. If $k$ is an algebraic closure of $\F_p$, the integral Tate conjecture for one-cycles holds for all powers of $A$ over all sufficiently large finite fields, for the primes $\ell\ne p$ and in crystalline cohomology.
+\end{theorem}
+
+The proofs combine known results, and the idea is short. In type $(2,2)$ the surfaces come from Schoen \cite{Schoen}: for a general curve $C$ of genus two with Jacobian $J$, the union of the diagonal and $C\times C$ in $J\times J$ is semiregular, so that by Bloch's theorem it deforms along with the triple $(J\times J,H,R)$, where $H$ is a polarization of type $(1,1,3,3)$ and $R$ an automorphism of order three; these triples deform in a family of dimension four. What we use of Schoen's work is stated in Section~\ref{sec:schoen}. The deformed surface differs from a multiple of the square of the polarization by a Weil class. Its image $Z$ in the principally polarized quotient $A$ has the class $\frac32\theta^2+w$ with $w\in\W$ (Theorem~\ref{thm:surfaces}(a)), and since $\theta\W=0$, a translate of a theta divisor cuts $Z$ in an effective curve of class $\frac32\theta^3=9\gamma_A$. On the other hand twice the minimal class is the class of an effective curve on every principally polarized abelian fourfold: on a Prym variety it is the class of the Abel--Prym curve, the general principally polarized fourfold is a Prym variety \cite{Beauville}, and the others are reached by specialization. As $9$ is odd, $\gamma_A$ is algebraic, and Corollary~\ref{cor:main} follows by the theorems of \cite{BDF,Voisin}. The step that needs care is the passage from a neighbourhood of the fourfolds that come from $J\times J$, where Schoen's theorem gives the surface, to all fourfolds of type $(2,2)$. It uses that the family is irreducible, which follows from the classification of unimodular Hermitian lattices over $\Z[\omega]$ in Lemma~\ref{lem:lattice}, and that effective cycles of bounded degree form a proper family (Section~\ref{sec:lattice}).
+
+Theorem~\ref{thm:main} is proved in Section~\ref{sec:lattice} for the types $(4,0)$ and $(3,1)$ and in Section~\ref{sec:schoen} for the type $(2,2)$; Theorem~\ref{thm:surfaces}(a) in Section~\ref{sec:schoen}, and (b) and (c) in Section~\ref{sec:degree4}; Theorem~\ref{thm:more} in Section~\ref{sec:more}. Who proved and checked what, and which sources were read, is said in the last section.
+
+Rationally, the Weil classes of these fourfolds are algebraic by an earlier theorem of Schoen \cite{Schoen88} (see \cite[Remark 7.2]{vG}), and every Hodge class on an abelian fourfold is algebraic by work of Markman \cite{Markman25,Markman26}, as stated in \cite[Section 1.1]{EGS}. These rational results do not decide the integral questions treated here. Over finite fields, Li has proved the Tate conjecture in every codimension for every power of an abelian variety of dimension at most four \cite{Li}; Milne has deduced from \cite{EGS} a similar failure of the integral Tate conjecture \cite{Milne}; and de Gaay Fortman and Schreieder have shown that no power of a very general principally polarized abelian variety of dimension at least four is isogenous to a product of Jacobians \cite{dGFS}, whereas the fourfolds treated here are direct summands of such products (Corollary~\ref{cor:main}(c)).
+
+\section{Hermitian lattices and the two small cases}\label{sec:lattice}
+
+Put $\OO=\Z[\omega]$. A fourfold $(A,\theta)$ with $\rho$ as in Theorem~\ref{thm:main} has an action of $\OO$, with $\omega$ acting as $\rho$, and $\Lambda=H_1(A,\Z)$ is a free $\OO$-module of rank four. Since $\rho$ preserves the Riemann form $E$, there is a unique Hermitian form $h$ on $\Lambda\otimes\Q$ such that $E(x,y)=\Tr_{K/\Q}\bigl(h(x,y)/\sqrt{-3}\bigr)$. As $(\sqrt{-3})^{-1}\OO$ is the inverse different of $\OO$ and $E$ is unimodular, $h$ has values in $\OO$ on $\Lambda$ and is unimodular. Its signature is $(p,q)$ or $(q,p)$.
+
+\begin{lemma}\label{lem:lattice}
+A unimodular Hermitian $\OO$-lattice of rank four and signature $(p,q)$ is isometric to the diagonal lattice $I_{p,q}$.
+\end{lemma}
+
+\begin{proof}
+Let $L$ be a positive definite unimodular lattice of rank $n\le4$. The form $\Tr h$ on the underlying $\Z$-lattice of rank $2n$ has determinant $3^n$. By Hermite's inequality there is a nonzero $x$ with $2h(x,x)\le\gamma_{2n}\sqrt3$, where the Hermite constants are $\gamma_2=2/\sqrt3$, $\gamma_4=\sqrt2$, $\gamma_6=(64/3)^{1/6}$, $\gamma_8=2$. In all cases $h(x,x)<2$, so $h(x,x)=1$, and $\OO x$ splits off. Hence $L$ is $I_n$.
+
+Let $L$ be indefinite and suppose that it contains an isotropic vector, hence a primitive one, $v$. Choose $y\in L$ with $h(v,y)=1$. Replacing $y$ by $y+h(y,y)\,\omega v$ we get $h(y,y)=0$, because $\Tr\omega=-1$. So the hyperbolic plane $U$ spanned by $v$ and $y$ splits off. In rank four there is an isotropic vector, since the form $h(x,x)$ is an indefinite rational quadratic form in eight variables. If $(p,q)=(2,2)$, the complement of $U$ has signature $(1,1)$ and determinant $-1$, so that it is isotropic, and $L\simeq U\oplus U$. If $(p,q)=(3,1)$ or $(1,3)$, the complement is definite, and $L\simeq U\oplus I_2$ or $U\oplus(-I_2)$. Finally $U\simeq I_{1,1}$: if $f_1,f_2$ is an orthogonal basis of $I_{1,1}$ with norms $1$ and $-1$, then $f_1+f_2$ and $(1+\omega)f_1+\omega f_2$ are isotropic, their product is $1$, and they form a basis.
+\end{proof}
+
+By the lemma, the triples $(A,\theta,\rho)$ with given $(p,q)$ are the points of one quotient of the symmetric domain of $U(p,q)$, of dimension $pq$, by an arithmetic group. It is irreducible, and it carries a family after passing to a congruence subgroup. We use several times that a statement of the form ``there is an effective algebraic cycle on $A$ whose class belongs to a given finite set of classes that is flat over the family'' holds for all members if it holds on a nonempty open subset (for the classical topology). Indeed the effective cycles of bounded degree form a proper scheme over the base, the cycles with a class in the flat set form a union of connected components of it, and their image is closed and algebraic.
+
+\begin{proof}[Proof of Theorem~\textup{\ref{thm:main}} for $(p,q)\ne(2,2)$]
+If $(p,q)=(4,0)$, then $(A,\theta)$ is the product of four copies of the principally polarized elliptic curve $\C/\OO$, and $\gamma_A$ is the sum of their classes. Let $(p,q)=(3,1)$. The curve $C$ with the equation $y^3=f(x)$, where $f$ has degree six and no multiple root, has genus four, and $(x,y)\mapsto(x,\omega y)$ induces an automorphism $\sigma$ of the principally polarized Jacobian $J(C)$ with $\sigma^2+\sigma+1=0$, because $C/\sigma=\PP^1$. The holomorphic differentials $dx/y^2$, $x\,dx/y^2$, $x^2dx/y^2$ and $dx/y$ show that its type is $(3,1)$ up to exchanging $\sigma$ and $\sigma^{-1}$. These curves depend on three parameters, and by Torelli's theorem so do their Jacobians. So the Jacobians contain an open subset of the family of type $(3,1)$, which has dimension three. The Abel--Jacobi image of $C$ is an effective curve of class $\gamma_{J(C)}$. Hence every $A$ of type $(3,1)$ has an effective one-cycle of class $\gamma_A$. (By a criterion of Matsusaka and Ran \cite{Matsusaka,Ran}, $A$ is then a Jacobian or a product of Jacobians.)
+\end{proof}
+
+\section{Schoen's surfaces}\label{sec:schoen}
+
+Let $C$ be a smooth curve of genus two, embedded in its Jacobian $J$ with principal class $\vartheta$. On $J\times J$ put
+\[
+ x=p_1^*\vartheta,\qquad y=p_2^*\vartheta,\qquad z=\mathrm{m}^*\vartheta-x-y,
+\]
+where $\mathrm m$ is the addition. The class $ax+bz+cy$ has the matrix $\left(\begin{smallmatrix}a&b\\b&c\end{smallmatrix}\right)$, so $\int(ax+bz+cy)^4=24(ac-b^2)^2$, that is,
+\begin{equation}\label{eq:numbers}
+ \int x^2y^2=4,\qquad \int xyz^2=-4,\qquad \int z^4=24,
+\end{equation}
+and the other monomials of degree four in $x,y,z$ have the integral zero. Consider
+\[
+ S_0=\Delta_J\cup(C\times C),\qquad s=[S_0]=\tfrac12(x+y-z)^2+xy,\qquad H=2x-z+2y,\qquad R=\begin{pmatrix}0&-1\\1&-1\end{pmatrix}.
+\]
+Then $R^2+R+1=0$ and $R^*H=H$; the class $H$ is a polarization of type $(1,1,3,3)$. From \eqref{eq:numbers} one gets $H^4=216$, $\int H^2s=8+28=36$ and $\int s^2=0+4+2\cdot2=8$. On the one-forms $\alpha\otimes(a,b)\in H^1(J,\C)\otimes\C^2$ the operator $R^*$ has the eigenspaces $V_\omega=H^1(J,\C)\otimes(1,\omega)$ and $V_{\bar\omega}$, and $\ell=x+\omega z+\omega^2y$ is the element of $\bigwedge^2V_\omega$ that corresponds to $\vartheta$. Expanding one finds
+\begin{equation}\label{eq:w0}
+ w_0:=s-\tfrac16H^2=\tfrac16\bigl(\omega\ell^2+\omega^2\bar\ell^2\bigr),\qquad \int w_0^2=8-12+6=2 .
+\end{equation}
+So $w_0$ lies in $\bigwedge^4V_\omega\oplus\bigwedge^4V_{\bar\omega}$, and it stays a Hodge class on all deformations of the triple $(J\times J,H,R)$, which form a family of dimension four, the type of $R$ being $(2,2)$.
+
+\begin{theorem}[Schoen \cite{Schoen}]\label{thm:schoen}
+If $C$ is general, the surface $S_0$ is semiregular in $J\times J$. So, by Bloch's semiregularity theorem \cite{Bloch}, it deforms with $(J\times J,H,R)$: every triple in a neighbourhood contains an effective surface with the class $\frac16H^2+w_0$. For a general one it is a smooth surface, with $K^2=16$ and $c_2=8$.
+\end{theorem}
+
+See also \cite[Section 6.2]{vG}, where the field $\Q(\sqrt{-3})$, the polarization $H$ and its type are determined from the class of $S_0$ alone, and \cite{CMR,RRS}. Bloch's theorem is about local complete intersections, and $S_0$ is one: its two components are smooth surfaces that meet along the diagonal of $C\times C$, a smooth curve, and their tangent planes meet in its tangent line, so that locally they lie in a smooth threefold, in which their union is a divisor. A test of the numbers: the smooth surfaces are Lagrangian, so that their normal bundle is the cotangent bundle, and $\int s^2=8=c_2$.
+
+\begin{proof}[Proof of Theorem~\textup{\ref{thm:surfaces}(a)}]
+The kernel of $H$ is $\{(u,-u):3u=0\}$, and $R$ acts trivially on it. Let $N$ be a subgroup of order nine in it that is isotropic for the pairing defined by $H$. Then $q\colon J\times J\to A_0=(J\times J)/N$ has degree nine, there is a principal polarization $\theta$ on $A_0$ with $q^*\theta=H$, and $R$ induces an automorphism $\rho$ of $(A_0,\theta)$ with $\rho^2+\rho+1=0$, of type $(2,2)$. The deformations of $(J\times J,H,R)$ and of $(A_0,\theta,\rho)$ are the same. Let $A_H\to A$ be a deformation of $q$, let $S\subset A_H$ be the surface of Theorem~\ref{thm:schoen}, and $Z=q_*S$. Then $q^*[Z]=9[S]=\frac32H^2+9w_0$, so that
+\[
+ [Z]=\tfrac32\theta^2+w,\qquad q^*w=9w_0,\qquad \int_Aw^2=\tfrac19\int(9w_0)^2=18 .
+\]
+The class $w$ is integral, because $\theta^2/2$ is. This proves the assertion for the triples in a nonempty open subset of the family of type $(2,2)$, which is irreducible by Lemma~\ref{lem:lattice}. The classes $\frac32\theta^2+w'$ with $w'\in\W$ and $\int w'^2=18$ form a finite flat set. So the assertion holds for all triples.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\textup{\ref{thm:main}} for $(p,q)=(2,2)$]
+A general translate of a theta divisor meets $Z$ properly, in an effective one-cycle $D$ with
+\[
+ [D]=\theta\cdot\bigl(\tfrac32\theta^2+w\bigr)=\tfrac32\theta^3=9\gamma_A .
+\]
+On every principally polarized complex abelian fourfold the class $2\gamma_A$ is the class of an effective one-cycle $P$. For a Prym variety it is the class of the Abel--Prym curve (see \cite[Section 1]{BDF}), the general principally polarized abelian fourfold is a Prym variety \cite[Theorem 6.5]{Beauville}, and the argument with proper families of cycles in Section~\ref{sec:lattice} gives the rest; compare \cite[Theorem B]{Jac}. So $\gamma_A=[D]-4[P]$.
+\end{proof}
+
+\begin{remark}
+The degrees of $D$ and $P$ with respect to $\theta$ are $36$ and $8$. In the projective embedding by $3\theta$ they are $108$ and $24$, and by the genus formula for plane curves, applied to general projections, the Jacobians of the normalizations of their components have dimension at most $\binom{107}2+\binom{23}2=5924$ in all. Voisin's proof shows that $A$ is a direct summand of their product.
+\end{remark}
+
+\section{The lattice in degree four}\label{sec:degree4}
+
+\begin{proof}[Proof of Theorem~\textup{\ref{thm:surfaces}(b), (c)}]
+Choose an $\OO$-basis of $\Lambda$ in which $h=\operatorname{diag}(1,1,-1,-1)$, and let $\lambda_j=x_j+\omega y_j$, $1\le j\le4$, be the coordinates $\Lambda\to\OO$, with $x_j,y_j\in H^1(A,\Z)$. The $x_j,y_j$ are a basis of $H^1(A,\Z)$, the $\lambda_j$ are a basis of $V_\omega$, and $\theta=\sum_j\pm x_jy_j$, where two signs are positive and two are negative. Write $\lambda_1\lambda_2\lambda_3\lambda_4=u+\omega v$ with $u,v\in H^4(A,\Z)$. The classes $u,v$ span $W$. The monomial $x_1x_2x_3x_4$ has the coefficients $1$ in $u$ and $0$ in $v$, and $y_1x_2x_3x_4$ has $0$ and $1$; so $u,v$ is a basis of $\W$. From
+\[
+ (u+\omega v)^2=0,\qquad \int_A(u+\omega v)(u+\bar\omega v)=(\bar\omega-\omega)^4\int_Ax_1y_1x_2y_2x_3y_3x_4y_4=9
+\]
+one gets $u^2=v^2=2uv=6$. (The orientation defined by the $x_j,y_j$ is that of $A$, because the two complex structures on $\Lambda\otimes\R$ agree on a subspace of complex dimension two and are conjugate on its complement. The sign is also forced by the Hodge--Riemann bilinear relations: as $\theta W=0$, the classes in $W\otimes\R$ are primitive and of type $(2,2)$, so that the intersection form on $W$ is positive definite.) On $W$ the operator $\rho^*$ has the eigenvalues $\omega^4=\omega$ and $\bar\omega$, so that $\W$ is a module over $\OO$, free of rank one, and $\rho^*w+\rho^{*2}w=-w$; as $\rho^*$ preserves the intersection form, $\int w\,\rho^*w=-9$. Hence $w$ and $\rho^*w$ generate a submodule $\OO w$ with the discriminant $18^2-9^2=243=3^2\cdot27$. It has index three in $\W$, and $(1-\rho^*)\W$ is the only submodule of index three. Finally
+\[
+ [Z]+\rho^*[Z]+\rho^{*2}[Z]-4\,\theta^2=\tfrac92\theta^2-4\theta^2=\tfrac12\theta^2
+\]
+is algebraic, and with it $w=[Z]-3\cdot\theta^2/2$ and $\rho^*w$. This proves (b).
+
+If $(A,\theta,\rho)$ is very general, the space of Hodge classes in $H^4(A,\Q)$ is $\Q\theta^2\oplus W$ \cite{Weil}. The class $\theta^2/2=\sum_{i<j}\pm x_iy_ix_jy_j$ involves only monomials $x_iy_ix_jy_j$, with coefficients $\pm1$, whereas $u$ and $v$ involve only monomials that contain exactly one of $x_j,y_j$ for every $j$. So a rational linear combination of $\theta^2/2$, $u$ and $v$ is integral if and only if its coefficients are integers. The rest of (c) follows from (b).
+\end{proof}
+
+\section{Isogenies and positive characteristic}\label{sec:more}
+
+\begin{proof}[Proof of Theorem~\textup{\ref{thm:more}}]
+(a) If there is an isogeny of odd degree between $X$ and $A$, in one direction or the other, there is one $f\colon A\to X$, of odd degree $d$. The class $f^*\gamma_X$ is an integral Hodge class, so it is algebraic by Corollary~\ref{cor:main}(a), and $f_*f^*\gamma_X=d\gamma_X$ is algebraic. As $2\gamma_X$ is algebraic, so is $\gamma_X$. The proof of Corollary~\ref{cor:main} applies to $X$.
+
+(b) We show first that $(A,\theta,\rho)$ lifts to the ring $\mathrm W(k)$ of Witt vectors. The deformations of $(A,\theta)$ over local Artinian $\mathrm W(k)$-algebras with residue field $k$ form a functor that is pro-represented by a complete local $\mathrm W(k)$-algebra \cite[Theorem 2.3.3]{Oort}, and it is formally smooth, because a principal polarization is separable \cite[Theorem 2.4.1]{Oort}. The automorphism $\rho$ acts on this functor, by composing the identification of the special fibre with $\rho$. A deformation is fixed by $\rho$ if and only if $\rho$ extends to an automorphism of the deformed principally polarized abelian scheme. The extension is unique, and it satisfies $\rho^2+\rho+1=0$, because an endomorphism of an abelian scheme over a local Artinian ring is determined by its reduction (the rigidity lemma \cite[Corollary 6.2]{GIT}). Suppose that $(A,\theta,\rho)$ has been lifted to $\mathrm W_n=\mathrm W(k)/p^n$. The kernel of $\mathrm W_{n+1}\to\mathrm W_n$ is a vector space of dimension one over $k$, so the lifts of this deformation to $\mathrm W_{n+1}$, which exist by formal smoothness, form a principal homogeneous space under the tangent space of the functor, and $\rho$ acts on them by affine maps. As $3$ is invertible in $k$, the barycentre $\frac13(y+\rho y+\rho^2y)$ of the orbit of any lift $y$ is a lift fixed by $\rho$. So $(A,\theta,\rho)$ lifts compatibly to all $\mathrm W_n$, and by Grothendieck's existence theorem the formal lift is algebraic, with $\theta$ and $\rho$, as in \cite[proof of Corollary 2.4.2]{Oort}.
+
+The generic fibre, with $\theta$ and $\rho$, is defined over a finitely generated subfield $K_0$ of the fraction field of $\mathrm W(k)$, and $K_0$ embeds into $\C$. By Theorem~\ref{thm:main} the minimal class of the complex fourfold obtained in this way is the class of a one-cycle. The Chow varieties of the fourfold over $K_0$ are of finite type, and the class of a cycle is constant on their connected components; so, with the comparison of Betti and $\ell$-adic cohomology, there is a one-cycle with the minimal class over an algebraic closure of $K_0$, and so over an algebraic closure of the fraction field. Specializing this cycle we get one on $A$ with the class $\theta^3/6$ in $H^6(A,\Z_\ell(3))$ for all $\ell\ne p$. Write it as $\sum_in_i(h_i)_*[C_i]$ with smooth projective curves $C_i$ and maps $h_i\colon C_i\to A$, let $f_i\colon J(C_i)\to A$ be the homomorphisms induced by the $h_i$, and $f_i^\dagger\colon A\to J(C_i)$ their duals with respect to the principal polarizations. The bilinear form $(\alpha,\beta)\mapsto\sum_in_i\int_{C_i}h_i^*\alpha\,h_i^*\beta$ on $H^1(A,\Z_\ell)$ corresponds to the endomorphism $\sum_in_if_if_i^\dagger$, and it is the form $\int_A\alpha\beta\,\theta^3/6$, which corresponds to the identity. So $\sum_in_if_if_i^\dagger=1$, and $A$ is a direct summand of $\prod_iJ(C_i)$. If $k$ is an algebraic closure of $\F_p$, the curves $C_i$, a point on each of them and the homomorphisms are defined over a finite field. So over this field and its finite extensions $A^m$ is a direct summand of a product of Jacobians of curves with a rational point, and the last assertion is a theorem of Scavia and Suzuki \cite[Theorem 1.2]{SS}; for $\ell\ne p$ over $k$ it is also \cite[Theorem 1.6(2)]{BDF}.
+\end{proof}
+
+\section{Sources, and what was checked}
+
+\emph{Who proved what.} Theorem~\ref{thm:main} and Corollary~\ref{cor:main} in type $(2,2)$, with the cycles $Z$, $D$, $P$ and the bound $5924$, Theorem~\ref{thm:surfaces}(a) and (b), and Theorem~\ref{thm:more}(a) were found and proved by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in November 2026 and on 1 December 2026, as a part of a longer work on cycles on abelian varieties of Weil type. Claude Opus 5.5 (Anthropic) at effort max read those proofs on 1 December 2026, redid them, added the types $(3,1)$ and $(4,0)$, Theorem~\ref{thm:surfaces}(c) and Theorem~\ref{thm:more}(b), and wrote the text. On 4 December 2026 Claude Fable 5.2 (Anthropic) at effort max rewrote the abstract, the first section and this section for readers of the field, without changing any statement, and Claude Opus 5.5 at effort max checked the new text against the proofs.
+
+\emph{Checks.} Another session of Claude Opus 5.5 at effort max then read the paper, redid every proof and recomputed the numbers with a program of its own. It found one gap. For $p=2$ the step from $k$ to $\mathrm W_2(k)$ in the proof of Theorem~\ref{thm:more}(b) was first done by the theorem of Grothendieck and Messing, and that theorem does not cover it when the divided powers are to be compatible with those of $2$, since these are not nilpotent on $2\mathrm W_2(k)$. The argument by averaging over $\rho$ that replaces it is that reader's. The intersection numbers, the eigenvector property of $w_0$, the principal quotient, $\int w^2=18$, $\int w\,\rho^*w=-9$, the index three and the sum in Theorem~\ref{thm:surfaces}(c) were also computed in the exterior algebra with exact arithmetic, and again by the reader's program. No human has checked this paper, and nothing is formalized.
+
+\emph{What was read.} Opened for this paper: \cite{BDF,Voisin,EGS,SS,vG,CMR,RRS,Oort} at the places used. The papers \cite{Schoen,Bloch} were not opened; what is used of them is stated in Theorem~\ref{thm:schoen} as it is described in \cite{vG,CMR,RRS}. Neither were \cite{Beauville,GIT,Markman25,Markman26,Matsusaka,Ran,Schoen88,Weil}: they are cited for classical statements, or as they are quoted in \cite{Jac,Oort,vG,EGS}. The related works \cite{dGFS,Li,Milne} were read in their abstracts only.
+
+\emph{Searches.} Searches of arXiv (777,000 records by title and abstract), the web and Hexagon on 1 December 2026 showed no work on the minimal class of these fourfolds; a second search of arXiv and Hexagon on 4 December 2026 found the related works \cite{dGFS,Li,Milne}, and none on these fourfolds. No priority is claimed.
+
+The records of the checks are kept at \url{https://github.com/KokunoYumeto/algebraic-cycles-and-motives-workbench}. The text is dedicated to the public domain (CC0 1.0).
+
+\begin{thebibliography}{99}
+\bibitem{Beauville} A.~Beauville, \emph{Prym varieties and the Schottky problem}, Invent.\ Math.\ \textbf{41} (1977), 149--196.
+\bibitem{BDF} T.~Beckmann and O.~de Gaay Fortman, \emph{Integral Fourier transforms and the integral Hodge conjecture for one-cycles on abelian varieties}, Compositio Math.\ \textbf{159} (2023), 1188--1213; arXiv:2202.05230.
+\bibitem{Bloch} S.~Bloch, \emph{Semi-regularity and de Rham cohomology}, Invent.\ Math.\ \textbf{17} (1972), 51--66.
+\bibitem{CMR} C.~Ciliberto, M.~Mendes Lopes and X.~Roulleau, \emph{On Schoen surfaces}, Comment.\ Math.\ Helv.\ \textbf{90} (2015), 59--74; arXiv:1303.1750.
+\bibitem{dGFS} O.~de Gaay Fortman and S.~Schreieder, \emph{Abelian varieties with no power isogenous to a Jacobian}, arXiv:2401.06577.
+\bibitem{EGS} P.~Engel, O.~de Gaay Fortman and S.~Schreieder, \emph{Matroids and the integral Hodge conjecture for abelian varieties}, arXiv:2507.15704.
+\bibitem{Jac} \emph{Voisin's splitting question for abelian varieties and Grothendieck's integral inverses} (2026; AI-produced), hexagon:2611.01067, Theorems B and C.
+\bibitem{Li} N.~Li, \emph{The Tate conjecture for powers of abelian fourfolds and the Hodge conjecture for powers of CM fourfolds}, arXiv:2609.27916.
+\bibitem{Markman25} E.~Markman, \emph{Cycles on abelian $2n$-folds of Weil type from secant sheaves on abelian $n$-folds}, arXiv:2502.03415.
+\bibitem{Markman26} E.~Markman, \emph{Secant sheaves and Weil classes on abelian varieties}, arXiv:2509.23403.
+\bibitem{Matsusaka} T.~Matsusaka, \emph{On a characterization of a Jacobian variety}, Mem.\ Coll.\ Sci.\ Univ.\ Kyoto Ser.\ A Math.\ \textbf{32} (1959), 1--19.
+\bibitem{Milne} J.~S.~Milne, \emph{On the integral Tate conjecture for abelian varieties}, arXiv:2509.06707.
+\bibitem{GIT} D.~Mumford, \emph{Geometric invariant theory}, Ergebnisse der Mathematik und ihrer Grenzgebiete \textbf{34}, Springer, 1965.
+\bibitem{Oort} F.~Oort, \emph{Finite group schemes, local moduli for abelian varieties, and lifting problems}, Compositio Math.\ \textbf{23} (1971), 265--296; Theorems 2.3.3 and 2.4.1 and Corollary 2.4.2, pp.~284--287.
+\bibitem{Ran} Z.~Ran, \emph{On subvarieties of abelian varieties}, Invent.\ Math.\ \textbf{62} (1981), 459--479.
+\bibitem{RRS} C.~Rito, X.~Roulleau and A.~Sarti, \emph{Explicit Schoen surfaces}, Algebraic Geometry \textbf{6} (2019), 410--426; arXiv:1609.02235.
+\bibitem{SS} F.~Scavia and F.~Suzuki, \emph{On direct summands of products of Jacobians over arbitrary fields}, arXiv:2507.09821v2.
+\bibitem{Schoen88} C.~Schoen, \emph{Hodge classes on self-products of a variety with an automorphism}, Compositio Math.\ \textbf{65} (1988), 3--32.
+\bibitem{Schoen} C.~Schoen, \emph{A family of surfaces constructed from genus $2$ curves}, Internat.\ J.\ Math.\ \textbf{18} (2007), 585--612.
+\bibitem{vG} B.~van Geemen, \emph{Weil classes and decomposable abelian fourfolds}, SIGMA \textbf{18} (2022), 097; arXiv:2108.02087.
+\bibitem{Voisin} C.~Voisin, \emph{Cycle classes on abelian varieties and the geometry of the Abel--Jacobi map}, Pure Appl.\ Math.\ Q.\ \textbf{20} (2024), 2469--2496; arXiv:2212.03046.
+\bibitem{Weil} A.~Weil, \emph{Abelian varieties and the Hodge ring}, Collected Papers III, [1977c], Springer, 1979, 421--429.
+\end{thebibliography}
+\end{document}

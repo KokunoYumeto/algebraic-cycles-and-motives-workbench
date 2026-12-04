@@ -1,0 +1,17 @@
+int H^4 = 216 (paper: 216)
+{'x2y2': Fraction(4, 1), 'xyz2': Fraction(-4, 1), 'z4': Fraction(24, 1), 'x2z2': Fraction(0, 1), 'xz3': Fraction(0, 1), 'x2yz': Fraction(0, 1)} (paper: 4, -4, 24, others 0)
+int H^2 s = 36 (paper 36); int s^2 = 8 (paper 8); int Delta^2 = 0 (e(J) = 0)
+int w0^2 = 2 (paper 2); H w0 = 0: True
+R^*H = H: True ; w0 + R^*w0 + R^*^2 w0 = 0: True ; int w0 R^*w0 = -1 (expect -1 = -2/2)
+index of Lambda in Lambda_0: 9
+Lambda_0 contains Lambda and is R-stable: yes
+det of H on Lambda_0 (principal: 1): 1
+int_A0 theta^4 = 24 (principal: 24)
+theta^2/2 integral on A_0: True ; theta^3/6: True ; theta^2/6 not: True
+w = 9 w0 integral on A_0: True ; [Z] integral: True ; int_A0 w^2 = 18 (paper 18) ; int_A0 w R^*w = -9 (paper -9)
+basis of W in terms of (w0, R^*w0): [[3, -3], [0, 9]]
+W basis integral: True True
+Gram of W: [[6, -9], [-9, 18]] det 27 (paper: (6 3; 3 6), det 27; positive definite: True )
+index of Z w + Z R^*w in W: 3 (paper: 3)
+theta^2/2 + W: the coefficient lattice has index 1 over Z^3 (1 means: integral iff integer coefficients)
+orbit sum - 4 theta^2 = theta^2/2: True
