@@ -1,0 +1,7 @@
+event_id	date_utc	event_type	subject	outcome	scope_limit	evidence
+PLACES-peer-01	2026-12-03	STATEMENT_ONLY_ATTEMPT	Theorems A/B conventions and statements	Partial independent reconstruction sealed before source exposure	Core CM image, canonical CM maps and compactness not independently reconstructed	PLACES_INDEPENDENT_ATTEMPT.md
+PLACES-peer-02	2026-12-03	EXPOSED_PROOF_READ	Core A/B and their dependency chain	Accepted after targeted proof reading	Not a second complete audit of every numbered result	PLACES_EXPOSED_REFEREE.md
+PLACES-peer-03	2026-12-03	EXPOSED_PROOF_READ	Countable Legendre obstruction and path towers	Correction supported at stated coefficient conventions	Historical superscript ambiguity retained	PLACES_EXPOSED_REFEREE.md
+PLACES-peer-04	2026-12-03	FULL_DIFF_READ	Original-to-posted eight hunks and posted-to-v2 current diff	All changed passages accepted	No theorem or proof changed in v2	PLACES_EXPOSED_REFEREE.md
+PLACES-peer-05	2026-12-03	FRESH_SOURCE_MATCH	CM/CFT, historical scans, Legendre and contextual references	Exact locators personally read	External full proofs not recertified	PLACES_REFEREE_SOURCES.tsv
+PLACES-peer-06	2026-12-03	ACCESS_LIMIT	Taylor classical-groups book	Author-host full PDF unavailable; indexed Theorem8.8 only	Other Taylor locators not freshly inspected by this referee	PLACES_EXPOSED_REFEREE.md

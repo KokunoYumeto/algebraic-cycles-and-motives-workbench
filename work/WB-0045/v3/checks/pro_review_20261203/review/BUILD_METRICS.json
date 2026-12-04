@@ -1,0 +1,13 @@
+{
+  "source_sha256": "698874acc7e729a4ac60cc2ec3dccbfe83ec7a8deca359dc4512667750e6884b",
+  "pdf_sha256": "32703af3945644ec0d73cb9f69e11e3301e628d0a448df5cd5cba156bc19d5aa",
+  "pages": 20,
+  "overfull_boxes": 0,
+  "underfull_hbox_warnings": 3,
+  "undefined_references": 0,
+  "arithmetic_assertions": 86,
+  "abstract_words": 166,
+  "engine": "Tectonic 0.17.0",
+  "source_assets": "single standalone TeX source; standard TeX packages only",
+  "visual_pages_inspected": 20
+}
