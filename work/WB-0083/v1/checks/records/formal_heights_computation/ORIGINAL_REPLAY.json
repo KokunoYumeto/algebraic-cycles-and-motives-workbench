@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-11-30T20:05:18.701834+00:00",
+  "completed_utc": "2026-11-30T20:05:19.198463+00:00",
+  "runner": "code/replay_formal_height_seed.py",
+  "runner_sha256": "c229204a302f125214cfd8d79298e5c49d82fda2f94121ba850c548f588be254",
+  "source_path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/programs/all_height_seed_checks.py",
+  "source_sha256": "a6c5ebcc3d60c6318379f3ec789638284c94d2ef812763b746d0dd14dbc866fa",
+  "command": "python3 all_height_seed_checks.py (isolated temporary copy)",
+  "python": "3.12.14",
+  "exit_code": 0,
+  "stdout": "{\"status\": \"passed\", \"structural_cases\": 11, \"seed_coefficient_cases\": 39, \"stabilizer_cases\": 10, \"scope_counterexamples\": 1, \"count_vectors_examined\": 90813, \"output\": \"/tmp/formal_height_replay_po8pc4yy/certificates/all_height_seed_results.json\"}\n",
+  "stderr": "",
+  "results_path": "records/formal_heights_computation/ORIGINAL_REPLAY_RESULTS.json",
+  "results_sha256": "cec85a5538be94b0830bbd18ed1d990c88e2be04e66a19f037f50cff779f335f",
+  "structural_cases": 11,
+  "seed_coefficient_cases": 39,
+  "stabilizer_cases": 10,
+  "scope_counterexamples": 1,
+  "source_and_attached_certificate_unchanged": true,
+  "scope": "Exact finite integer exponent/multinomial checks and two finite stabilization coefficient checks, including endpoints; not a universal height or smoothness proof.",
+  "new_independent_proof_attempt": false
+}

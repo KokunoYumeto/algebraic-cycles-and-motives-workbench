@@ -1,0 +1,739 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage{enumitem}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{2em}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbf Z}\newcommand{\Q}{\mathbf Q}
+\newcommand{\F}{\mathbf F}\newcommand{\PP}{\mathbf P}
+\newcommand{\Gm}{\mathbf G_m}\newcommand{\OO}{\mathcal O}
+\newcommand{\Spec}{\operatorname{Spec}}\newcommand{\et}{\mathrm{\acute et}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/algebraic-cycles-and-motives-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\hypersetup{pdftitle={Every finite Artin--Mazur height over prime fields, after Kawakami, Takamatsu and Yoshikawa},pdfauthor={}}
+\title{Every finite Artin--Mazur height over prime fields\protect\\
+after Kawakami, Takamatsu and Yoshikawa\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max, with the opening rewritten for readers by
+Claude Fable~5.2 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every prime $p$ and every integer $h\ge1$ we give an explicit smooth,
+geometrically integral anticanonical (Calabi--Yau) hypersurface over the
+prime field $\F_p$ whose Artin--Mazur formal group has height exactly $h$.
+Its degree and its number of homogeneous variables are $p^h+p+1$.
+Kawakami, Takamatsu and Yoshikawa proved that every finite height occurs
+over an algebraically closed field; their hypersurface is a general member
+of a family, which need not be defined over $\F_p$. Over prime fields,
+explicit examples were known for even heights over $\F_2$, by the same
+authors, and for quartic K3 surfaces over a few fields. We keep their idea
+of separating one variable and make the remaining choices explicit.
+First we write down an integer form whose diagonal coefficients, which by
+Stienstra's theorem give the logarithm of the formal group, vanish below
+$p^h$, while the one at $p^h$ has $p$-adic valuation $h-1$. A second
+explicit equation then makes the hypersurface smooth without changing
+these coefficients. The degree is not claimed to be optimal.
+The paper is AI-produced (GPT-6 Astra, ChatGPT Pro mode; Claude Opus~5.5 at effort max; Claude Fable~5.2 at effort max);
+no human has checked it.
+\end{abstract}
+\setcounter{tocdepth}{1}
+\begingroup\small\tableofcontents\endgroup
+\clearpage
+
+\section{Prescribing a geometric formal-group height}
+Artin and Mazur attach formal groups to the higher multiplicative
+cohomology of a variety in characteristic $p$ \cite{height_ArtinMazur}.
+For a smooth anticanonical hypersurface, that is, a Calabi--Yau
+hypersurface of degree $d$ in $\PP^{d-1}$, the one in the top degree is a
+formal group of dimension one, and its height, a positive integer or
+infinity, is the Artin--Mazur height of the hypersurface. Kawakami,
+Takamatsu and Yoshikawa proved that every finite height occurs over an
+algebraically closed field
+\cite[Convention~4.15 and Theorem~4.18]{height_KTYII}. Their hypersurface
+is a general member of a family, so that its field of definition is not
+controlled. We show that every finite height already occurs over the
+prime field $\F_p$, for every prime $p$, and we write down the equation.
+The height is read off from an integral lift of the equation by
+Stienstra's formula for the logarithm of the formal group
+\cite{height_Stienstra}.
+
+Let $p$ be a prime. If $X\subset\PP^{d-1}_{\F_p}$ is a smooth
+geometrically integral hypersurface of degree $d$, put $n=d-2$.
+For a local Artinian $\F_p$-algebra $R$ with residue field $\F_p$, write
+$X_R=X\times_{\F_p}\Spec R$.
+
+\begin{definition}[Top Artin--Mazur formal group]
+\label{def-height-formal-group}
+The top Artin--Mazur functor is
+\[
+ \Phi_X(R)=\ker\bigl(H^n_{\et}(X_R,\Gm)
+                  \longrightarrow H^n_{\et}(X,\Gm)\bigr).
+\]
+In the hypersurface situation used here it is represented by a smooth
+one-dimensional commutative formal group. Its height is $h$ if, in a
+formal parameter $T$, multiplication by $p$ has first nonzero term
+$cT^{p^h}$ with $c\ne0$. The height is infinite when the entire
+multiplication-by-$p$ series is zero.
+\end{definition}
+
+The representing formal group and its integral logarithm are the known
+input recalled in Proposition~\ref{prop-height-stienstra}. ``Explicit''
+in the next theorem means that finite sums, products and a specified
+integer algorithm give the equation for any given $p,h$; no choice of a
+rational point on a parameter space is needed.
+
+\begin{mainthm}[Every finite height over each prime field]
+\label{thm-height-prime-field}
+For every prime $p$ and every integer $h\ge1$, there is an explicit
+smooth geometrically integral anticanonical hypersurface
+\[
+ X_{p,h}\subset\PP^{d-1}_{\F_p},\qquad d=p^h+p+1,
+\]
+of degree $d$ whose top Artin--Mazur formal group has height exactly $h$.
+Its dimension is $p^h+p-1$.
+\end{mainthm}
+
+The content of the theorem is the field of definition: the equation has
+its coefficients in $\F_p$. The dimension grows with $p^h$, and it is not
+claimed to be the least possible. The same construction works in every
+larger degree congruent to one modulo $p$
+(Corollary~\ref{cor-height-larger-degrees}).
+
+\subsection{Known constructions and the field of definition}
+Kawakami, Takamatsu and Yoshikawa prove the existence of anticanonical
+hypersurfaces of every finite height over an algebraically closed field
+\cite[Convention~4.15 and Theorem~4.18]{height_KTYII}; for $h>1$ their
+degree is $p^h-1$. Their proof intersects a nonempty smoothness locus
+with a nonempty locus defined by the required height conditions. An
+intersection of nonempty open sets over an algebraic closure need not
+contain a point over the prime field. Theorem~A gives equations over
+that field, at the larger degree $p^h+p+1$.
+
+Over prime fields the following was known. In characteristic two,
+\citet[\S6.2, Example~6.7]{height_KTYI} give explicit equations over
+$\F_2$ of height $2r$, degree $2^r+1$ and dimension $2^r-1$. (In their
+notation, with $h$ for our $r$, the recurrence $N_{i-1}-N_i=2^i$ for the
+indices of the blocks should read $N_{i-1}-N_i=2^{h-i}$: as printed, the
+polynomial is not homogeneous when $h=3$, and the values $N_{h-2}=3$ and
+$N_{h-3}=7$ stated there agree with $2^{h-i}$.) So the even heights over
+$\F_2$ were already realized, in smaller dimension than here. In dimension two, \citet[Introduction]{height_BGP2025} give quartic
+K3 surfaces of every possible K3 height over $\F_5$ and $\F_7$, and
+\citet[Theorem~1.4(3) and \S6.3]{height_BGHM2026} give quartic K3
+surfaces of heights one through four over $\F_{17}$, $\F_{19}$ and
+$\F_{23}$. These computations prescribe the height in a fixed dimension
+over particular prime fields. Theorem~A treats every prime and every
+finite height by one construction, in which the dimension grows. It is
+not the first construction of unbounded heights over $\F_2$, and it does
+not give minimal dimensions.
+
+\subsection{The idea of the proof}
+The height is computed from Stienstra's integral logarithm. Let
+$\widetilde F\in\Z_p[v_1,\ldots,v_d]$ be a form of degree $d$ whose
+reduction defines $X$. By \citet[Theorem~1]{height_Stienstra}, in the
+form recalled in Proposition~\ref{prop-height-stienstra}, the formal
+group $\Phi_X$ is the reduction of a formal group law over $\Z_p$ with
+logarithm $\sum_{t\ge1}B_t(\widetilde F)\,T^t/t$, where the diagonal
+coefficient $B_t(\widetilde F)$ is the coefficient of
+$(v_1\cdots v_d)^{t-1}$ in $\widetilde F^{\,t-1}$. Suppose that
+$B_t(\widetilde F)=0$ for $2\le t<p^h$ and that $B_{p^h}(\widetilde F)$
+has $p$-adic valuation $h-1$. Then the logarithm is
+\[
+ T+\frac{B}{p^h}T^{p^h}+O(T^{p^h+1}),\qquad v_p(B)=h-1,
+\]
+and a direct computation of the multiplication-by-$p$ series shows that
+the height is exactly $h$ (Lemma~\ref{lem-height-truncated-log}). So the
+theorem asks for an integer form with these diagonal coefficients whose
+reduction modulo $p$ is smooth. The difficulty is to have both at once
+over the prime field. A form that carries the required coefficients can
+be singular, and replacing it by a general smooth member of a family, as
+one may over an algebraically closed field, loses the field of
+definition.
+
+We follow Kawakami, Takamatsu and Yoshikawa in separating one variable:
+one monomial of the form is a pure power of $x_1$, and no other monomial
+contains $x_1$ \citep[proof of Theorem~4.18]{height_KTYII}. What is new
+is that the remaining choices are made explicitly, in two steps.
+
+The first step is a form $G_{p,h}$ of degree $N=p^h-1$ in $N$
+variables, for $h\ge2$, whose diagonal coefficients are known exactly
+(Proposition~\ref{prop-height-seed}). It is the sum of $x_1^N$ and of
+$(2h-1)(p-1)-1$ further monomials. Their exponents are fixed by a list
+$\nu_1,\nu_2,\ldots$ of powers of $p$ with sum $N$ and by binary vectors
+with prescribed weighted sums. They are arranged so that the monomial
+$(x_1\cdots x_N)^r$ does not occur in $G_{p,h}^{\,r}$ when $N\nmid r$,
+and occurs for $r=N$ with only one choice of multiplicities, the $j$-th
+monomial being used $\nu_j$ times. Hence $B_t(G_{p,h})=0$ for
+$2\le t<p^h$, and $B_{p^h}(G_{p,h})$ is the single multinomial
+coefficient $N!/\prod_j\nu_j!$, whose valuation is $h-1$ by Legendre's
+formula. No cancellation has to be controlled. The vanishing holds in
+$\Z$ and not only modulo $p$; this is what allows the height to be
+computed from the truncated logarithm, without inferring it from a
+single Hasse coefficient.
+
+The second step makes the hypersurface smooth and keeps these
+coefficients (Proposition~\ref{prop-height-stabilization}). Let $G$ be
+an integer form of degree $u$ in $x_1,\ldots,x_u$, let $Q\ge u+2$ be a
+multiple of $p$, and put $m=Q-1$. We pass to the form
+\[
+ F_G=yzA_G+y^{Q+1}+\sum_{i=1}^{m}x_i^{Q+1}-x_1z^Q,\qquad
+ A_G=G\prod_{i=u+1}^{m}x_i+x_1^m,
+\]
+of degree $Q+1$ in the $Q+1$ variables $x_1,\ldots,x_m,y,z$. The
+exponent of $z$ shows that a contribution to $B_t(F_G)$ with $t\le Q$
+can only use the term $yzA_G$, and the padding variable $x_{u+1}$ then
+excludes the term $x_1^m$ of $A_G$. So $B_t(F_G)=B_t(G)$ in $\Z$ for
+$1\le t\le Q$. Smoothness is a computation with the partial derivatives
+modulo $p$, and it uses $p\mid Q$. The relation
+$y(F_G)_y-z(F_G)_z=y^{Q+1}$ forces $y=0$ at a singular point. The
+derivatives in the $x_i$ then give $x_2=\cdots=x_m=0$ and
+$x_1^Q=z^Q\ne0$, and at such a point $(F_G)_y=zx_1^m$ does not vanish.
+The argument is the same for all $p$, including $p=2$.
+
+Theorem~A follows with $G=G_{p,h}$ and $Q=p^h+p$ for $h\ge2$, and with
+the Fermat form $x_1^{p-1}+\cdots+x_{p-1}^{p-1}$ and $Q=2p$ for $h=1$
+(Section~\ref{sec-height-main-proof}).
+
+\section{Integral logarithms and the first nonzero term}
+This section states the external formal-group input and the elementary
+calculation that will extract the height.
+
+For a degree-$u$ homogeneous polynomial $G\in\Z[x_1,\ldots,x_u]$, set
+\begin{equation}\label{eq-height-diagonal}
+ B_t(G)=[(x_1\cdots x_u)^{t-1}]G^{t-1}\qquad(t\ge1).
+\end{equation}
+Here the bracket denotes the indicated integer coefficient and
+$B_1(G)=1$. The same notation is used for a polynomial in a different
+number of variables, always with degree equal to that number.
+
+\begin{proposition}[Stienstra's anticanonical specialization]
+\label{prop-height-stienstra}
+Let $d\ge4$ and let $\widetilde F\in\Z_p[v_1,\ldots,v_d]$ be
+homogeneous of degree $d$, with nonzero reduction $F$ defining a smooth
+geometrically integral hypersurface $X\subset\PP^{d-1}_{\F_p}$.
+There is an integral one-dimensional formal-group law over $\Z_p$
+whose reduction represents $\Phi_X$ and whose normalized logarithm is
+\begin{equation}\label{eq-height-logarithm}
+ L(T)=\sum_{t\ge1}\frac{B_t(\widetilde F)}{t}T^t.
+\end{equation}
+\end{proposition}
+
+This is \citet[Theorem~1, pp.~907--908, and \S3.9, p.~914]{height_Stienstra},
+specialized to one hypersurface. We spell out the hypotheses in this
+form. The base $\Z_p$ is noetherian and flat over $\Z$.
+In Stienstra's notation the ambient projective dimension is $N=d-1$
+and the codimension is $r=1$, so his degree condition is
+$d\ge d-N=1$.
+The polynomial is a nonzero divisor. Its quotient is flat over
+$\Z_p$: if $pA=\widetilde F B$, reduction modulo $p$ in the polynomial
+domain shows that $B=pB_1$, after which cancellation gives
+$A=\widetilde F B_1$. Thus the quotient is torsion-free over the
+discrete valuation ring; the same flatness holds on the projective
+charts. The degree is the number of variables. Stienstra's indexing
+set of positive exponent vectors of this total degree therefore
+consists of the single vector $(1,\ldots,1)$, giving the dimension one
+and the diagonal coefficient in \eqref{eq-height-logarithm}.
+The base-change identification in his theorem gives the stated
+Artin--Mazur functor over $\F_p$. More explicitly, on a constant
+nilpotent thickening the reduction map on units is split; its kernel
+is the sheaf of principal units. Its cohomology is the displayed
+kernel in Definition~\ref{def-height-formal-group}. The comparison
+with the etale description is Stienstra's \S2.2 and Artin--Mazur's
+II, \S1, pp.~103--104.
+
+\begin{lemma}[A first nonzero logarithmic coefficient]
+\label{lem-height-truncated-log}
+Let $\mathcal F$ be a one-dimensional formal-group law over $\Z_p$.
+Suppose that its normalized logarithm over $\Q_p$ satisfies
+\[
+ L(T)=T+\frac{B}{p^h}T^{p^h}+O(T^{p^h+1}),\qquad
+ h\ge1,\quad B\in\Z_p,\quad v_p(B)=h-1.
+\]
+Then the reduction of $\mathcal F$ has height exactly $h$.
+\end{lemma}
+\begin{proof}
+Write $q=p^h$ and $a=B/q$. Composition of power series over $\Q_p$
+gives
+\[
+ L^{-1}(T)=T-aT^q+O(T^{q+1}).
+\]
+Multiplication by $p$ is $L^{-1}(pL(T))$, so
+\begin{align*}
+ [p]_{\mathcal F}(T)
+ &=pT+(p-p^q)aT^q+O(T^{q+1})\\
+ &=pT+(1-p^{q-1})\frac{B}{p^{h-1}}T^q+O(T^{q+1}).
+\end{align*}
+The coefficients of $T^2,\ldots,T^{q-1}$ are exactly zero.
+The coefficient of $T^q$ is a $p$-adic unit, since both factors in its
+last expression are units. The series is integral because
+$\mathcal F$ is integral. Reduction modulo $p$ proves the claim.
+\end{proof}
+
+\section{A smooth equation preserving diagonal coefficients}
+This section gives the geometric construction independently of the
+particular coefficient polynomial that will enter it.
+
+\begin{proposition}[Smooth stabilization]
+\label{prop-height-stabilization}
+Let $G\in\Z[x_1,\ldots,x_u]$ be homogeneous of degree $u\ge1$.
+Let $Q$ be a positive multiple of $p$ with $Q\ge u+2$, and set
+$m=Q-1$ and $d=Q+1$. Define integer polynomials
+\begin{align}
+ A_G&=G(x_1,\ldots,x_u)\prod_{i=u+1}^{m}x_i+x_1^m,
+       \label{eq-height-padding}\\
+ F_G&=yzA_G+y^{Q+1}+\sum_{i=1}^{m}x_i^{Q+1}-x_1z^Q.
+       \label{eq-height-smooth-equation}
+\end{align}
+Then $F_G$ is homogeneous of degree $d$ in $d$ variables. Its
+reduction modulo $p$ defines a smooth geometrically integral
+anticanonical hypersurface in $\PP^{d-1}_{\F_p}$. Moreover,
+\begin{equation}\label{eq-height-preserved}
+ B_t(F_G)=B_t(G)\quad\hbox{in }\Z\qquad(1\le t\le Q).
+\end{equation}
+The same equations, for a degree-$u$ polynomial over any
+$\F_p$-algebra $R$, define a smooth projective family
+$\pi:X_G\longrightarrow\Spec R$ with geometrically integral fibres.
+The modules $\pi_*\OO_{X_G}$ and $R^{d-2}\pi_*\OO_{X_G}$ are
+canonically free of rank one, compatibly with every base change.
+The second is generated, through the hypersurface connecting map,
+by the Laurent class $(x_1\cdots x_myz)^{-1}$.
+On universal coefficient spaces the construction is an affine-linear
+closed embedding into the chart where the coefficient of $y^d$ is one.
+\end{proposition}
+\begin{proof}
+Both terms of $A_G$ have degree $m$, so all the terms of $F_G$ have
+degree $m+2=d$. The padding product is nonempty because $m>u$.
+
+Put $r=t-1$, so $0\le r<Q$. In a contribution to
+$(x_1\cdots x_myz)^r$ in $F_G^r$, the term $-x_1z^Q$ cannot occur:
+its exponent of $z$ is already too large. The only other term involving
+$z$ is $yzA_G$. Since each selection of this term contributes one
+power of $z$, all $r$ factors must select it. In $A_G^r$, the target
+power of the padding variable $x_{u+1}$ is $r$; that variable has
+exponent one in $G\prod_{i>u}x_i$ and does not occur in $x_1^m$.
+Thus every factor selects the first term. Removing the padding proves
+\eqref{eq-height-preserved}, including $r=0$ and the endpoint $t=Q$.
+
+For smoothness work over $\overline{\F}_p$. Since $p\mid Q$, the
+partial derivatives satisfy
+\[
+ (F_G)_y=zA_G+y^Q,\qquad (F_G)_z=yA_G,
+ \qquad y(F_G)_y-z(F_G)_z=y^{Q+1}.
+\]
+At a common zero of all partial derivatives, the last equality forces
+$y=0$. The derivatives with respect to the other variables then give
+\[
+ x_i^Q=0\ (i>1),\qquad x_1^Q=z^Q.
+\]
+Consequently $x_2=\cdots=x_m=0$. At a projective point, both $x_1$
+and $z$ must be nonzero; otherwise every coordinate is zero. The
+padding product vanishes on this coordinate axis, whence
+$A_G=x_1^m$. The remaining derivative $(F_G)_y=zx_1^m$ is nonzero,
+a contradiction. This proves smoothness. It uses only $p\mid Q$;
+it neither requires $Q$ to be a power of $p$ nor excludes $p=2$.
+
+For the family over $R$, the equation is monic in $y$.
+Its homogeneous coordinate ring is free over $R[x_1,\ldots,x_m,z]$
+with basis $1,y,\ldots,y^{d-1}$, and is therefore flat over $R$.
+Homogeneous localization is flat; its degree-zero summand is a direct
+summand as an $R$-module, so each projective chart is flat over $R$.
+The morphism is finitely presented, and the same derivative calculation
+works over the algebraic closure of every residue field. The criterion
+of flatness and geometrically smooth fibres proves that $\pi$ is smooth
+\cite[Tag 01V8]{height_Stacks}.
+
+The hypersurface sequence over $R$ is
+\[
+ 0\longrightarrow\OO_{\PP^{d-1}}(-d)
+   \xrightarrow{F_G}\OO_{\PP^{d-1}}
+   \longrightarrow\OO_X\longrightarrow0
+\]
+and projective-space cohomology, over an arbitrary coefficient ring,
+gives $\pi_*\OO_X=R$ and the connecting isomorphism
+\[
+ R^{d-2}\pi_*\OO_X\simeq
+ H^{d-1}(\PP^{d-1}_R,\OO(-d))\simeq R
+\]
+\cite[Tag 01XT]{height_Stacks}. In the standard affine-cover complex,
+the last module is the quotient of degree-$(-d)$ Laurent monomials
+by those with some nonnegative exponent. Its only surviving monomial
+is $(x_1\cdots x_myz)^{-1}$. This also makes both identifications
+compatible with arbitrary base change. On a geometric fibre,
+$H^0(\OO_X)$ is the ground field, so that fibre is connected.
+It is regular by smoothness;
+its local rings are domains \cite[Tag 00NP]{height_Stacks}, so its
+irreducible components are disjoint. Connectedness therefore gives
+geometric integrality.
+Taking determinants in the conormal sequence, using
+$\omega_{\PP^{d-1}}=\OO(-d)$ and conormal bundle $\OO_X(-d)$,
+gives $\omega_X\simeq\OO_X$ on each fibre. The hypersurface is
+anticanonical because its degree equals the number of homogeneous
+variables.
+
+Finally, multiplication of the monomials of $G$ by
+$yz\prod_{i>u}x_i$ gives distinct coefficient positions, none occupied
+by a fixed term of $F_G$. Projection onto those positions recovers
+every input coefficient. The other positions are fixed constants,
+which proves the claimed affine-linear closed embedding.
+\end{proof}
+
+The integer identity in this proposition is stronger than equality of
+the first Hasse coefficient modulo $p$. The range $t\le Q$ and the
+presence of a padding variable will both be needed for the height
+calculation.
+
+The least admissible multiple $Q\ge u+2$ gives $d\le u+p+2$.
+If a polynomial is represented by a division-free arithmetic circuit,
+the construction adds $O(d\log d)$ gates: use products for the padding
+and repeated squaring for the pure powers. A list of $T$ monomials
+gains at most $m+3$ monomials. These representation bounds do not
+require expanding the universal coefficient space.
+
+\section{An integer polynomial with one diagonal contribution}
+This section constructs the coefficient data for heights at least two.
+We follow the separated-variable idea in
+\citet[proof of Theorem~4.18]{height_KTYII}: one monomial is
+$x_1^{p^h-1}$ and all other monomials are independent of $x_1$.
+The additional construction below fixes their exponents so that the
+first diagonal coefficient has exactly one prescribed multiplicity vector.
+We first give the elementary binary selection used for its exponents.
+
+\begin{lemma}[Binary weighted sums]
+\label{lem-height-binary-sums}
+Let $1=w_1\le\cdots\le w_r$ be positive integers satisfying
+\[
+ w_j\le1+\sum_{i<j}w_i\qquad(1\le j\le r).
+\]
+Every integer between zero and $\sum_iw_i$ is a sum of a sublist.
+More precisely, the descending greedy rule, selecting $w_j$ whenever
+it does not exceed the remaining target, always leaves remainder zero.
+\end{lemma}
+\begin{proof}
+Induct on $r$. Write $W=\sum_{i<r}w_i$ and let the target be $t$.
+If $t\ge w_r$, the new target $t-w_r$ lies between zero and $W$.
+If $t<w_r$, then $t\le w_r-1\le W$, so omitting $w_r$ leaves a
+target in the same range. Induction proves both assertions.
+\end{proof}
+
+Fix $h\ge2$ and put
+\[
+ N=p^h-1,\qquad s=(2h-1)(p-1).
+\]
+Form a nondecreasing list $\nu=(\nu_1,\ldots,\nu_s)$ of powers of $p$
+with the following multiplicities:
+\begin{center}
+\begin{tabular}{@{}cc@{}}
+\toprule
+Entry & Multiplicity\\
+\midrule
+$1$ & $2p-1$\\
+$p^k$, $1\le k\le h-2$ & $2p-2$ for each $k$\\
+$p^{h-1}$ & $p-2$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The middle range is empty when $h=2$, and the last multiplicity is
+zero when $p=2$. Distinguish the first entry $\nu_1=1$, set
+$w_j=\nu_{j+1}$ for $1\le j\le s-1$, and write
+$S_0=0$, $S_j=\sum_{i=1}^jw_i$.
+
+For $0\le t\le N-1$, choose a binary vector
+$u_t\in\{0,1\}^{s-1}$ by the following explicit rule. If $t=S_j$,
+take the vector whose first $j$ entries are one and whose others are
+zero. At every other $t$, use the descending greedy selection for
+the list $w$, with the distinguished first entry of $\nu$ removed.
+In $N$ variables define
+\begin{equation}\label{eq-height-seed-monomials}
+ M_1=x_1^N,\qquad
+ M_{j+1}=\prod_{t=1}^{N-1}
+       x_{t+1}^{\,1+u_{t,j}-u_{t-1,j}},\qquad
+ G_{p,h}=\sum_{j=1}^{s}M_j.
+\end{equation}
+
+\begin{proposition}[The exact integer coefficient]
+\label{prop-height-seed}
+The vectors above satisfy $w\cdot u_t=t$ for every $0\le t\le N-1$.
+The monomials in \eqref{eq-height-seed-monomials} are pairwise
+distinct and have degree $N$; the exponents in $M_2,\ldots,M_s$
+belong to $\{0,1,2\}$. For every integer $r\ge0$,
+\begin{equation}\label{eq-height-seed-coefficient}
+ B_{r+1}(G_{p,h})=
+ \begin{cases}
+ 0,&N\nmid r,\\[1mm]
+ \displaystyle\frac{(aN)!}{\prod_{j=1}^{s}(a\nu_j)!},
+       &r=aN,
+ \end{cases}
+\end{equation}
+where the second case includes $a=0$. Consequently
+\begin{equation}\label{eq-height-seed-vanishing}
+ B_t(G_{p,h})=0\ (2\le t<p^h),\qquad
+ v_p\bigl(B_{p^h}(G_{p,h})\bigr)=h-1.
+\end{equation}
+\end{proposition}
+\begin{proof}
+The number of entries and their sum are
+\begin{align*}
+ (2p-1)+(h-2)(2p-2)+(p-2)&=(2h-1)(p-1)=s,\\
+ (2p-1)+2(p-1)\sum_{k=1}^{h-2}p^k+(p-2)p^{h-1}
+ &=p^h-1=N.
+\end{align*}
+Thus $\sum_jw_j=N-1$. The list $w$ begins with $2p-2$ ones.
+Before its first entry of weight $p^k$, the total of its lower weights
+is $2(p^k-1)$. It therefore satisfies the hypothesis of
+Lemma~\ref{lem-height-binary-sums}. The greedy vectors have the
+required weighted sums, as do the prescribed prefix vectors. In
+particular $u_0=0$ and $u_{N-1}=(1,\ldots,1)$.
+
+Every displayed exponent is zero, one or two. Telescoping gives
+\[
+ \deg M_{j+1}
+ =N-1+u_{N-1,j}-u_{0,j}=N.
+\]
+Only $M_1$ involves $x_1$. If exponent columns $j<k$ among the
+other monomials agreed, their successive differences and $u_0=0$
+would give $u_{t,j}=u_{t,k}$ for all $t$. The prefix vector at
+$t=S_j$ contradicts this. All the monomials are therefore distinct.
+
+Consider a contribution to $(x_1\cdots x_N)^r$ in $G_{p,h}^r$.
+Let $n_j$ be the number of copies of $M_j$ selected. The exponent of
+$x_1$ is $Nn_1$, so a contribution is possible only if $r=aN$.
+Then $n_1=a$ and, putting $n'=(n_2,\ldots,n_s)$, we have
+\[
+ \sum_{j=2}^sn_j=a(N-1).
+\]
+The exponent condition at $x_{t+1}$ is consequently
+\[
+ (u_t-u_{t-1})\cdot n'=a.
+\]
+Summing from $u_0=0$ gives $u_t\cdot n'=at$.
+At $t=S_j$, the prefix vectors give
+$n_2+\cdots+n_{j+1}=aS_j$. Successive differences force
+$n_{j+1}=aw_j$. Conversely the vector $n=a\nu$ has the required
+sum and every required exponent, since $w\cdot u_t=t$.
+There is exactly one count vector, and the multinomial theorem gives
+\eqref{eq-height-seed-coefficient}.
+
+For $2\le t<p^h$ one has $0<t-1<N$, proving the vanishing.
+At $t=p^h$ the coefficient is $N!/\prod_j\nu_j!$.
+For a nonnegative integer $b$, let $s_p(b)$ be its base-$p$ digit
+sum. Counting the factors divisible by each power of $p$ gives
+$v_p(b!)=(b-s_p(b))/(p-1)$. Each $\nu_j$ is a power of $p$, whereas
+$s_p(N)=h(p-1)$. It follows that
+\[
+ v_p\left(\frac{N!}{\prod_j\nu_j!}\right)
+ =\frac{s-h(p-1)}{p-1}=h-1.
+\]
+This proves \eqref{eq-height-seed-vanishing}.
+\end{proof}
+
+The algorithm uses $N$ binary vectors of length $s-1$.
+Each is obtained by at most $s-1$ comparisons and subtractions on
+integers of $O(\log N)$ bits. Adjacent differences give the full
+exponent table. Precomputing the squares of the variables builds
+each of $M_2,\ldots,M_s$ with $O(N)$ multiplications, while repeated
+squaring builds $x_1^N$ with $O(\log N)$ multiplications. This gives
+an explicit division-free arithmetic circuit with
+$O(Ns+\log N)$ gates. These are construction bounds in the displayed
+size $N$. Since all $\nu_j\ge1$ and their sum is $N$, one has $s\le N$.
+Thus the equation in Theorem~A is constructed in time polynomial in
+its displayed degree, including the bit cost of the integer operations.
+This is not a polynomial bound in the binary length of $h$.
+
+\section{The hypersurfaces and their heights}
+\label{sec-height-main-proof}
+We now combine the integer coefficient and the smooth equation.
+
+\begin{proof}[Proof of Theorem~\ref{thm-height-prime-field}]
+First let $h\ge2$, put $q=p^h$, and take $G_{p,h}$ from
+Proposition~\ref{prop-height-seed}. It has degree and variable count
+$u=q-1$. Set $Q=q+p$. Then $p\mid Q$, $Q\ge u+2$, and $Q\ge q$.
+Proposition~\ref{prop-height-stabilization} gives a smooth
+geometrically integral hypersurface with degree and variable count
+$Q+1=q+p+1$, and the required dimension $q+p-1$.
+
+Use its displayed integer equation as a $\Z_p$-lift. The exact
+coefficient identity gives
+\[
+ B_t(F_{G_{p,h}})=0\quad(2\le t<q),\qquad
+ v_p\bigl(B_q(F_{G_{p,h}})\bigr)=h-1.
+\]
+By Proposition~\ref{prop-height-stienstra} its formal-group logarithm
+is $T+(B_q/q)T^q+O(T^{q+1})$.
+Lemma~\ref{lem-height-truncated-log} proves that its height is $h$.
+
+For $h=1$, take the integer Fermat polynomial
+\[
+ G=x_1^{p-1}+\cdots+x_{p-1}^{p-1}
+\]
+of degree $u=p-1$ in $p-1$ variables. For $2\le t<p$, a diagonal
+contribution is impossible: all exponents of each variable are
+multiples of $p-1$, whereas the target exponent lies strictly
+between zero and $p-1$. At $t=p$, every one of the $p-1$ monomials
+must occur once, giving $B_p(G)=(p-1)!$, a $p$-adic unit.
+This also covers $p=2$, when $G=x_1$ and there are no intermediate
+values of $t$. Set $Q=2p$. Then $Q\ge u+2$ and $Q\ge p$.
+The same two propositions and the same logarithmic lemma give a
+smooth hypersurface of height one with degree and variable count
+$2p+1=p^1+p+1$.
+
+Every step of the binary construction and every term of
+\eqref{eq-height-smooth-equation} is specified. Reducing these
+integer coefficients modulo $p$ gives the promised equation over
+the prime field.
+\end{proof}
+
+\begin{corollary}[Larger degrees]
+\label{cor-height-larger-degrees}
+Fix $p$ and $h\ge1$. For every integer $d\ge p^h+p+1$ with
+$d\equiv1\pmod p$, there is an explicit smooth geometrically integral
+anticanonical hypersurface of degree $d$ in $\PP^{d-1}_{\F_p}$
+whose top Artin--Mazur formal group has height $h$.
+\end{corollary}
+\begin{proof}
+Use the same coefficient polynomial as in the proof of Theorem~A and
+set $Q=d-1$. It is a multiple of $p$, has $Q\ge u+2$, and satisfies
+$Q\ge p^h$. Proposition~\ref{prop-height-stabilization} therefore
+preserves every coefficient needed for the identical logarithm
+calculation. No extension of the ground field occurs.
+\end{proof}
+
+\begin{example}[Height two in characteristic two]
+\label{ex-height-two}
+For $p=2$ and $h=2$, the multiplicity list is $(1,1,1)$.
+The vectors are $(0,0),(1,0),(1,1)$ and the coefficient polynomial is
+\[
+ G=x_1^3+x_2^2x_3+x_2x_3^2.
+\]
+It has $B_2(G)=B_3(G)=0$ and $B_4(G)=3!=6$.
+With $Q=6$, the explicit smooth hypersurface in $\PP^6_{\F_2}$ is
+\[
+ yz\bigl((x_1^3+x_2^2x_3+x_2x_3^2)x_4x_5+x_1^5\bigr)
+ +y^7+\sum_{i=1}^5x_i^7-x_1z^6=0.
+\]
+For its integer lift the logarithm begins
+$L(T)=T+\tfrac32T^4+O(T^5)$, and hence
+\[
+ [2](T)=2T-21T^4+O(T^5).
+\]
+The first nonzero term modulo two is $T^4$, giving height two.
+The larger dimension of this example is not needed to realize that
+height: the earlier characteristic-two constructions already do so
+in smaller dimension. It illustrates the uniform equation and the
+integer precision in its proof.
+\end{example}
+
+For the next characteristic-two case, $h=3$, the multiplicity list
+is $(1,1,1,2,2)$ and the first nonzero coefficient is
+$B_8=7!/(2!2!)=1260$. Its valuation is two, exactly as required.
+The smooth degree is eleven. These small integer calculations
+illustrate Proposition~\ref{prop-height-seed}; the proposition proves
+the construction for every $p$ and $h$.
+
+\section{Scope and further questions}
+The theorem settles explicit realization of every finite height over
+each prime field when the dimension may grow. It gives no optimal
+dimension or degree. The characteristic-two even-height examples of
+Kawakami--Takamatsu--Yoshikawa show that a uniform construction can be
+far from the best one for a particular prime and height.
+
+One can therefore ask for the least dimension of a smooth
+anticanonical hypersurface over $\F_p$ with a specified height, and
+for constructions in smaller degrees outside the congruence class
+of Corollary~\ref{cor-height-larger-degrees}. Neither question is
+answered here. The degree $p^h+p+1$ is exponential in $h$ for fixed
+$p$; the construction does not give an equation of polynomial size
+in a binary-encoded varying height. Infinite height is also outside
+the finite-height assertion.
+
+Only finitely many coefficients are preserved by each choice of
+$Q$. No equality of the entire logarithms before and after
+stabilization is claimed. The intermediate coefficient polynomial
+need not define a smooth variety; its formal group is never used.
+
+\section*{Method and availability}
+\emph{Who did what.} The mathematics originated in AI-produced work by
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, in November 2026. The present
+text and proof review are by the same model in the same mode, on
+30 November 2026. On 4 December 2026 Claude Fable~5.2 (Anthropic) at effort max
+rewrote the abstract, the first section and this section for readers of the
+field, without changing any statement, and Claude Opus~5.5 at effort max
+checked the new text against the proofs.
+
+\emph{Checks.} In one separate attempt the same model was given the
+statement only. It reconstructed the coefficient mechanism and proved
+the height-one and characteristic-two height-two cases, and it remained
+partial at the existence of a smooth member over the prime field for
+arbitrary height. That partial outcome is preserved separately from the
+checks of the complete proof printed here. Before posting, on
+30 November 2026, Claude Opus~5.5 (Anthropic) at effort max followed
+every proof, compared the cited places of the two papers of Kawakami,
+Takamatsu and Yoshikawa and of Batubara, Garzella and Pan, and
+recomputed with a program of its own the binary construction and its
+coefficients for $(p,h)=(2,2),(2,3),(3,2),(2,4)$, the diagonal
+coefficients of the smooth equations for
+$(p,h)=(2,1),(2,2),(3,1),(2,3)$ up to degree~$9$ or~$12$, and the
+integrality and first unit coefficient of $[p](T)$. No human has checked
+the mathematics, and nothing in it is formalized.
+
+\emph{Records.} The source comparisons, complete proof readings and
+mathematical checks are in the records, whose index is at
+\url{\recordurl}. Equations and finite coefficient checks are available
+through the \emph{Formal-height construction checks} in the workbench,
+\url{\workbenchurl}. The text and original programs are dedicated to the
+public domain under CC0 1.0.
+
+\begin{thebibliography}{99}
+\footnotesize
+\bibitem[Artin and Mazur(1977)]{height_ArtinMazur}
+Michael Artin and Barry Mazur, \emph{Formal groups arising from algebraic varieties},
+Annales Scientifiques de l'\'Ecole Normale Sup\'erieure (4) \textbf{10}
+(1977), no.~1, 87--131. \url{https://doi.org/10.24033/asens.1322}.
+\bibitem[Stienstra(1987)]{height_Stienstra}
+Jan Stienstra, \emph{Formal group laws arising from algebraic varieties},
+American Journal of Mathematics \textbf{109} (1987), no.~5, 907--925.
+\url{https://doi.org/10.2307/2374494}.
+\bibitem[Kawakami et~al.(2025a)]{height_KTYI}
+Tatsuro Kawakami, Teppei Takamatsu and Shou Yoshikawa,
+\emph{Fedder type criteria for quasi-F-splitting I},
+arXiv:2204.10076v3, version of 21 November 2025.
+\url{https://arxiv.org/abs/2204.10076v3}.
+\bibitem[Kawakami et~al.(2025b)]{height_KTYII}
+Tatsuro Kawakami, Teppei Takamatsu and Shou Yoshikawa,
+\emph{Fedder type criteria for quasi-F-splitting II},
+arXiv:2511.17270v1, 21 November 2025.
+\url{https://arxiv.org/abs/2511.17270v1}.
+\bibitem[The Stacks Project Authors(2026)]{height_Stacks}
+The Stacks Project Authors, \emph{The Stacks Project},
+\url{https://stacks.math.columbia.edu}, accessed 30 November 2026.
+Tags are given at the point of use.
+\bibitem[Batubara, Garzella and Pan(2025)]{height_BGP2025}
+Ryan Batubara, Jack J.~Garzella and Alex Pan,
+\emph{K3 surfaces of any Artin--Mazur height over $\mathbb F_5$ and
+$\mathbb F_7$ via quasi-$F$-split singularities and GPU acceleration},
+\href{https://arxiv.org/abs/2502.12428v3}{arXiv:2502.12428v3},
+11 July 2025.
+\bibitem[Batubara et~al.(2026)]{height_BGHM2026}
+Ryan Batubara, Jack J.~Garzella, Yongyuan Huang and Maximus Mellberg,
+\emph{Newton strata realization for hypersurfaces via explicit $p$-adic cohomology},
+Research in Number Theory \textbf{12} (2026), article~110, 23~pp.
+\href{https://doi.org/10.1007/s40993-026-00802-6}{doi:10.1007/s40993-026-00802-6}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,39 @@
+{
+  "status": "PASS_TARGETED_EXPOSED_CHECK",
+  "completed_utc": "2026-11-30T20:13:03.574416+00:00",
+  "model": "GPT-6 Astra Pro (OpenAI)",
+  "mode": "ChatGPT Pro",
+  "numerical_reasoning_effort": "not exposed",
+  "checked_claims": [
+    "Smooth stabilization for all F_p-algebras and all admissible p-multiples Q, including characteristic2",
+    "Universal monic flatness, projective smoothness, geometric integrality, canonical bundle and coherent line",
+    "Affine-linear coefficient-space embedding and stated construction-cost interface",
+    "Exact integer coefficient preservation for every1<=t<=Q, including endpoint",
+    "Root proposed truncated-log height proof and revised h=1 Fermat seed",
+    "Direct larger-degree corollary for every d congruent1modp above the stated threshold",
+    "Clause-wise inventory/dependency allocation and preservation of historical metadata"
+  ],
+  "unresolved_or_separate": [
+    "Stienstra primary-source matching belongs to the source role; no new primary read claimed here",
+    "Root owns complete seed/manuscript acceptance and final printed labels",
+    "Novelty comparison is a separate source gate",
+    "Counting complexity, derivative theory, generic height recursion and unrelated aliases are not blanket-promoted"
+  ],
+  "independent_attempts_added": 0,
+  "registered_events_added": 0,
+  "global_mutation": false,
+  "inventory_application_ready": false,
+  "detailed_inventory_rows": 49,
+  "family_catalog_rows": 172,
+  "historical_indexed_event_associations": 272,
+  "unique_exact_historical_evidence_locators": 267,
+  "dependency_nodes": 18,
+  "historical_attempt_count_inferred": false,
+  "selected_inventory_rows_changed": [],
+  "inventory_snapshot_sha256": "4488086a066f1443c47a64c7c47d95dc1cb6d3d4fdd61c8de67b9d14aa4f801f",
+  "current_inventory_sha256": "4488086a066f1443c47a64c7c47d95dc1cb6d3d4fdd61c8de67b9d14aa4f801f",
+  "historical_index_unchanged": true,
+  "all_selected_history_fields_preserved": true,
+  "source_exposure_record": "SOURCE_EXPOSURE.json",
+  "no_tests_or_samples_used_as_infinite_proof": true
+}

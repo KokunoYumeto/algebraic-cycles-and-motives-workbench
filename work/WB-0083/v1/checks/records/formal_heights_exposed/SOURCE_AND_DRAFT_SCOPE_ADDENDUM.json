@@ -1,0 +1,41 @@
+{
+  "created_utc": "2026-11-30T20:16:25.516766+00:00",
+  "kind": "Post-snapshot source-role and current-draft scope addendum",
+  "initial_scope_manifest_sha256": "515b6041758fe932b1b81b6a59973e412ed5d572e73eb907a3b71a373fcc2939",
+  "initial_targeted_report_sha256": "9b25bf922933f2871315aac53a4c5a165052e341e14eccef20a6e09682dc7509",
+  "initial_records_modified": false,
+  "no_new_independent_attempt": true,
+  "source_role_update": {
+    "report_path": "/workspace/scratch/965af167b71f/VOL_III_A_MOTIVES_output/records/formal_heights_sources/STIENSTRA_INTERFACE.md",
+    "report_sha256": "cb9f60625210f3246171d45a2ff77a9b3c8eea42369d725a47e79cf578981a17",
+    "actual_read_by_this_worker": "Entire internal source-role report, lines1–86; not the external primary scan.",
+    "source_role": "/root/local_charzero_blind",
+    "reported_primary_read_scope": "Stienstra published scan pp907–919 including complete relevant Theorem1 proof; supplementary Artin–Mazur reading exactly limited in that report.",
+    "actual_manuscript_bibliography_key": "height_Stienstra",
+    "superseded_provisional_key_in_initial_map": "fh_Stienstra1987",
+    "exact_source_interface": "Theorem1 pp907–908; specialization§3.9p914; proof§4pp914–919. Z_p flat/noetherian, one homogeneous regular element with flat quotient, N=d-1,r=1,D=d, degree condition d>=1>=1 and one positive index.",
+    "current_gate_scope": "Direct source-role matching is now available. It is exposed source evidence, not this worker primary-source reading or a new independent theorem attempt.",
+    "primary_scan_opened_by_this_worker": false
+  },
+  "current_draft_statement_read": {
+    "path": "/workspace/scratch/965af167b71f/VOL_III_A_MOTIVES_output/papers/10_formal_heights/VOL_III_A_MOTIVES_10_formal_heights.tex",
+    "sha256_at_read": "f2ea87b6cfb3520566c5d08c07accc9715dd7b61b61e9cd1468e0afd6701df77",
+    "sha256_now": "f2ea87b6cfb3520566c5d08c07accc9715dd7b61b61e9cd1468e0afd6701df77",
+    "read_scope": "All eight formal statement environments only, plus source/cost search matches and construction paragraphs477–489,525–531. No complete manuscript proof reading is claimed.",
+    "formal_statement_start_lines": [
+      95,
+      207,
+      242,
+      274,
+      353,
+      404,
+      533,
+      548
+    ],
+    "scope_map": "CURRENT_DRAFT_SCOPE_MAP.tsv",
+    "final_printed_labels_not_frozen_by_this_check": true
+  },
+  "mathematical_update": "No change to the stabilization or truncated-log conclusions. The source input is now supported by a separate completed source-role report. The current draft prints the prime-field specialization, so old universal-family rows remain partial associations.",
+  "global_mutation": false,
+  "fresh_blind_worker_contact": false
+}

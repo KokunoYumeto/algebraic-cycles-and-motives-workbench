@@ -1,0 +1,27 @@
+Python: 3.12.14
+SymPy: 1.14.0
+Relation, variable-count, and valuation checks:
+p=2, h=2, d=7, r=3, padding=3, valuation=1: PASS
+p=2, h=3, d=11, r=5, padding=3, valuation=2: PASS
+p=2, h=4, d=19, r=7, padding=7, valuation=3: PASS
+p=2, h=5, d=35, r=9, padding=19, valuation=4: PASS
+p=2, h=6, d=67, r=11, padding=47, valuation=5: PASS
+p=2, h=7, d=131, r=13, padding=107, valuation=6: PASS
+p=2, h=8, d=259, r=15, padding=231, valuation=7: PASS
+p=3, h=2, d=13, r=6, padding=3, valuation=1: PASS
+p=3, h=3, d=31, r=10, padding=13, valuation=2: PASS
+p=3, h=4, d=85, r=14, padding=59, valuation=3: PASS
+p=3, h=5, d=247, r=18, padding=213, valuation=4: PASS
+p=3, h=6, d=733, r=22, padding=691, valuation=5: PASS
+p=5, h=2, d=31, r=12, padding=9, valuation=1: PASS
+p=5, h=3, d=131, r=20, padding=93, valuation=2: PASS
+p=5, h=4, d=631, r=28, padding=577, valuation=3: PASS
+p=7, h=2, d=57, r=18, padding=23, valuation=1: PASS
+p=7, h=3, d=351, r=30, padding=293, valuation=2: PASS
+Small direct multiplicity enumeration:
+p=2, h=2, first balanced multiplicities=[(3, [(1, 1, 1)])], B=6: PASS
+p=2, h=3, first balanced multiplicities=[(7, [(1, 1, 1, 2, 2)])], B=1260: PASS
+p=3, h=2, first balanced multiplicities=[(8, [(1, 1, 1, 1, 1, 3)])], B=6720: PASS
+Characteristic-two septim Euclidean certificate:
+All six displayed identities, gcd=1, and square reductions: PASS
+VERDICT REMAINS PARTIAL: no general F_p smoothing has been established.

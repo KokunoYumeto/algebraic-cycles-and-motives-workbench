@@ -1,0 +1,255 @@
+{
+  "created_utc": "2026-11-30T20:35:48.405759+00:00",
+  "model": "GPT-6 Astra Pro (OpenAI)",
+  "mode": "ChatGPT Pro",
+  "numerical_reasoning_effort": "not exposed",
+  "role": "exposed scope amendment following complete expert manuscript reading",
+  "status": "PROPOSED_CLAUSE_SCOPED_MAPPING",
+  "ready_for_inventory_application": false,
+  "global_mutation": false,
+  "independent_attempts_added": 0,
+  "registered_events_added": 0,
+  "historical_event_counts_are_attempt_counts": false,
+  "initial_frozen_manifest": {
+    "path": "records/formal_heights_exposed/FINAL_MANIFEST.sha256",
+    "sha256": "1d77dbf56b4242890889641308badff2f359637f1f5b06299162e165477403ca",
+    "owned_records": 14,
+    "all_unchanged": true
+  },
+  "initial_expert_basis": {
+    "sha256": "2b104348b555f78665636467124663798b902cd24fbc64ee16cb246da443ac1f",
+    "complete_lines": 688
+  },
+  "final_math_reading_basis": {
+    "path": "papers/10_formal_heights/VOL_III_A_MOTIVES_10_formal_heights.tex",
+    "sha256": "8b0e74dfe4e3da2e54d6cc85ab105fc0005e62e37ad370e995e824ffc68f701a",
+    "complete_lines": 715
+  },
+  "final_layout_only_basis": {
+    "sha256": "3b0f06c69ec9fa5ff55e3483104baa66675ba3972bb836a71c4c46d52258db61",
+    "lines": 716,
+    "delta": "one added bibliography small command; exact byte comparison verified"
+  },
+  "line_locator_basis": "Both final bases coincide through line680; all mathematical locators in this mapping are unchanged.",
+  "inventory_sha256": "4488086a066f1443c47a64c7c47d95dc1cb6d3d4fdd61c8de67b9d14aa4f801f",
+  "historical_index_sha256": "3ede26aa60d796f55fcc48bbf8ac42c6e8ee5d92df2eb1b5d32034b917b488a3",
+  "counts": {
+    "amended_rows": 9,
+    "full_exact_statement_rows": 4,
+    "partial_exact_clauses_rows": 3,
+    "narrow_special_case_rows": 2,
+    "prior_detailed_rows_retained": 49,
+    "prior_family_catalog_rows_retained": 172,
+    "prior_historical_associations_retained": 272
+  },
+  "rows": [
+    {
+      "item_id": "E:COUNTING_VARIETIES:CV-FG-THM-ALL-HEIGHTS",
+      "original_source": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_seeds.tex:176-187",
+      "original_state": "assigned_needs_current_proof_check",
+      "coverage": "full_exact_statement",
+      "printed_labels": [
+        "thm-height-prime-field"
+      ],
+      "current_manuscript_locators": [
+        "95–104",
+        "553–590"
+      ],
+      "covered_clause": "Every prime p and finite h; explicit prime-field smooth geometrically integral anticanonical hypersurface, degree and variable count p^h+p+1, dimension p^h+p−1, exact height h.",
+      "unprinted_or_separate_clause": "None in this exact original statement; no complexity or optimality assertion imported.",
+      "proposed_disposition": "Eligible for full main-result association after parent acceptance/registration.",
+      "credit_and_role": "Theorem A: explicit construction after the separated-variable idea of Kawakami–Takamatsu–Yoshikawa; Stienstra supplies the known geometric formal-group input.",
+      "historical_recorded_checks_sha256": "47e167748834fc274b64e7290eab1c73e1d0efff7fa2b6433df8ce46dd5dfcfe",
+      "historical_indexed_event_associations": 20,
+      "historical_checks_preserved": true,
+      "whole_row_coverage_eligible": true,
+      "global_mutation": false
+    },
+    {
+      "item_id": "E:COUNTING_VARIETIES:CV-FG-THM-SEEDS-INTRO",
+      "original_source": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_introduction.tex:47-57",
+      "original_state": "assigned_needs_current_proof_check",
+      "coverage": "full_exact_statement",
+      "printed_labels": [
+        "thm-height-prime-field",
+        "prop-height-stabilization",
+        "prop-height-seed"
+      ],
+      "current_manuscript_locators": [
+        "95–104",
+        "374–378",
+        "392–397",
+        "536–547",
+        "553–590"
+      ],
+      "covered_clause": "Same main result, trivial canonical bundle, and construction time polynomial in displayed degree, including integer bit costs; s≤N and the circuit bounds are printed.",
+      "unprinted_or_separate_clause": "No polynomial bound in binary-encoded h and no complexity-class classification.",
+      "proposed_disposition": "Eligible for full alias association to Theorem A with the supporting cost paragraphs retained; no new full same_as or merged_into relation is requested here.",
+      "credit_and_role": "Alias of the same geometric main result, not an additional main theorem or independent attempt.",
+      "historical_recorded_checks_sha256": "5d89be081e4f14a9e9b4fa7424d1f4b5c5898aa36bfb325673ce5acb932d74ef",
+      "historical_indexed_event_associations": 3,
+      "historical_checks_preserved": true,
+      "whole_row_coverage_eligible": true,
+      "global_mutation": false
+    },
+    {
+      "item_id": "E:COUNTING_VARIETIES:CV-FG-PROP-COEFFICIENT-SEED",
+      "original_source": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_seeds.tex:54-80",
+      "original_state": "assigned_needs_current_proof_check",
+      "coverage": "full_exact_statement",
+      "printed_labels": [
+        "prop-height-seed",
+        "lem-height-binary-sums"
+      ],
+      "current_manuscript_locators": [
+        "408–458",
+        "460–547"
+      ],
+      "covered_clause": "Binary-vector construction, distinct degree-N monomials with exponents 0/1/2, every-r diagonal multinomial identity, lower coefficient vanishing, valuation h−1, O(Ns+log N) circuit and output-sensitive construction costs.",
+      "unprinted_or_separate_clause": "None in the exact seed proposition. The every-r identity is retained, not replaced merely by p-power tests.",
+      "proposed_disposition": "Eligible for full supporting-result association including the immediately following construction-cost paragraph.",
+      "credit_and_role": "Explicit coefficient refinement of the credited separated-variable mechanism; exposed full-expert check, not a new blind attempt.",
+      "historical_recorded_checks_sha256": "0fbcc889f6c64a7cb159caa809e98e7e5371cf73dc1fd7c49102d871da66d911",
+      "historical_indexed_event_associations": 6,
+      "historical_checks_preserved": true,
+      "whole_row_coverage_eligible": true,
+      "global_mutation": false
+    },
+    {
+      "item_id": "E:COUNTING_VARIETIES:CV-THM-STABILIZER",
+      "original_source": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/core.tex:43-54",
+      "original_state": "assigned_needs_current_proof_check",
+      "coverage": "full_exact_statement",
+      "printed_labels": [
+        "prop-height-stabilization"
+      ],
+      "current_manuscript_locators": [
+        "283–385",
+        "387–397"
+      ],
+      "covered_clause": "Every F_p-algebra R, every positive p-multiple Q≥u+2, smooth projective family with geometrically integral fibres, compatible trivialized top coherent line, affine-linear closed coefficient embedding, and Hasse coefficient identity B_p(F_G)=B_p(G). The universal polynomial coefficient proof applies over R.",
+      "unprinted_or_separate_clause": "The exact core.tex43–54 statement does not assert coherent Frobenius action. Its coefficient identity and trivialized line are distinct assertions and both are covered.",
+      "proposed_disposition": "Eligible for full supporting-result association to Proposition4.1. Correct the earlier snapshot’s overbroad coherent-Frobenius residue for this exact row while preserving that snapshot unchanged.",
+      "credit_and_role": "Explicit stabilization plus standard cohomology, flatness/smoothness and regular-local-domain inputs credited to Stacks.",
+      "historical_recorded_checks_sha256": "7a5115701264906acf37a71167e856e60ddb7fbd4c26f1289f051b8909065d82",
+      "historical_indexed_event_associations": 9,
+      "historical_checks_preserved": true,
+      "whole_row_coverage_eligible": true,
+      "global_mutation": false
+    },
+    {
+      "item_id": "E:COUNTING_VARIETIES:CV-THM-STABILIZATION-INTRO",
+      "original_source": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/introduction.tex:23-29",
+      "original_state": "assigned_needs_current_proof_check",
+      "coverage": "partial_exact_clauses",
+      "printed_labels": [
+        "prop-height-stabilization"
+      ],
+      "current_manuscript_locators": [
+        "283–385",
+        "392–397"
+      ],
+      "covered_clause": "Universal affine coefficient embedding, smooth anticanonical geometric fibres, compatible trivialized coherent line, least-Q degree bound d≤u+p+2, sparse and circuit costs.",
+      "unprinted_or_separate_clause": "Original introduction.tex24–26 additionally identifies the Frobenius action on that line. The current paper does not print that action even though it preserves B_p.",
+      "proposed_disposition": "Associate the listed geometric/representation clauses only. Keep the action clause outside Paper10; no full alias merge.",
+      "credit_and_role": "The unprinted action is a separate standard Katz/cohomological calculation, not established merely by equality of coefficients.",
+      "historical_recorded_checks_sha256": "94f1a1678948b4f7c43bbe73bc0161ef9a0a060189d6a1220876d334260048a4",
+      "historical_indexed_event_associations": 9,
+      "historical_checks_preserved": true,
+      "whole_row_coverage_eligible": false,
+      "global_mutation": false
+    },
+    {
+      "item_id": "E:COUNTING_VARIETIES:CV-FG-LEM-REPLICA",
+      "original_source": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_counting.tex:32-55",
+      "original_state": "assigned_needs_current_proof_check",
+      "coverage": "partial_exact_clauses",
+      "printed_labels": [
+        "prop-height-stabilization"
+      ],
+      "current_manuscript_locators": [
+        "297–299",
+        "314–322"
+      ],
+      "covered_clause": "Original formal_counting.tex32–38 only: exact integer b_t(F_G)=B_t(G) for every1≤t≤Q including the endpoint.",
+      "unprinted_or_separate_clause": "The C_i A_i(phi) formula, congruences and unit assertions, and #P membership at original lines39–55 remain in the counting cluster.",
+      "proposed_disposition": "Associate the first coefficient-preservation clause only; leave counting/complexity clauses and historical evidence intact.",
+      "credit_and_role": "Supporting coefficient identity; no new counting result or complexity proof.",
+      "historical_recorded_checks_sha256": "6c3bc7015d243ef8a8f5932d6933f76e18c15a29029eef16c341d46fb7400d22",
+      "historical_indexed_event_associations": 7,
+      "historical_checks_preserved": true,
+      "whole_row_coverage_eligible": false,
+      "global_mutation": false
+    },
+    {
+      "item_id": "E:COUNTING_VARIETIES:CV-LEM-COHERENT",
+      "original_source": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/core.tex:87-93",
+      "original_state": "assigned_needs_current_proof_check",
+      "coverage": "partial_exact_clauses",
+      "printed_labels": [
+        "prop-height-stabilization"
+      ],
+      "current_manuscript_locators": [
+        "300–306",
+        "352–373"
+      ],
+      "covered_clause": "The family’s compatible trivialized top coherent line with Laurent generator, and H0 supporting connectedness.",
+      "unprinted_or_separate_clause": "The original semilinear Frobenius formula c e ↦ c^p h_p(F)e is unprinted. The family proposition does not by itself print every broader d≥3 arbitrary-hypersurface formulation of the old row.",
+      "proposed_disposition": "Associate only the stated family cohomology/base-change/generator consequence; preserve the action and any wider formulation separately.",
+      "credit_and_role": "Known projective-space cohomology and hypersurface-sequence calculation; no new Katz primary-source reading by this worker.",
+      "historical_recorded_checks_sha256": "640cc68370e2cfe52d3623e5e0947ad8f1cf7b5581c3de42c99fb5589acbc4e8",
+      "historical_indexed_event_associations": 5,
+      "historical_checks_preserved": true,
+      "whole_row_coverage_eligible": false,
+      "global_mutation": false
+    },
+    {
+      "item_id": "E:COUNTING_VARIETIES:CV-FG-LEM-HEIGHT-LOG",
+      "original_source": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_groups.tex:147-171",
+      "original_state": "assigned_needs_current_proof_check",
+      "coverage": "narrow_special_case_only",
+      "printed_labels": [
+        "lem-height-truncated-log"
+      ],
+      "current_manuscript_locators": [
+        "251–277"
+      ],
+      "covered_clause": "Integral one-dimensional law with all logarithmic coefficients of degrees2 throughp^h−1 exactly zero and coefficient B/p^h of valuation−1 has reduction of exact height h.",
+      "unprinted_or_separate_clause": "The original arbitrary-logarithm recursion, previous nonzero terms, all height thresholds and infinite-height criterion are not printed or certified by this special case.",
+      "proposed_disposition": "Record special-case provenance only; do not mark the broad old lemma fully handled.",
+      "credit_and_role": "Elementary series inversion; no general Hazewinkel/Vlasenko height recursion adopted.",
+      "historical_recorded_checks_sha256": "c935586ce32e15443e8476c1f936dc4a01d261b90a36a35e05ac28e8ef9fcd66",
+      "historical_indexed_event_associations": 19,
+      "historical_checks_preserved": true,
+      "whole_row_coverage_eligible": false,
+      "global_mutation": false
+    },
+    {
+      "item_id": "E:COUNTING_VARIETIES:CV-FG-PROP-HEIGHT-ONE",
+      "original_source": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_groups.tex:21-38",
+      "original_state": "assigned_needs_current_proof_check",
+      "coverage": "narrow_special_case_only",
+      "printed_labels": [
+        "prop-height-stienstra",
+        "lem-height-truncated-log",
+        "thm-height-prime-field"
+      ],
+      "current_manuscript_locators": [
+        "216–249",
+        "251–277",
+        "571–590"
+      ],
+      "covered_clause": "Known integral formal-group input in printed d≥4 scope and explicit h=1 construction via a Fermat coefficient polynomial, including p=2.",
+      "unprinted_or_separate_clause": "General Hasse-action/point-count equivalence, counting-family scalar and complexity classifications, sparse/fixed-dimension algorithms, and dimension-one height classification remain separate.",
+      "proposed_disposition": "Associate only the specific height-one consequence and precisely restricted known input. No whole-row promotion.",
+      "credit_and_role": "The intermediate Fermat polynomial is coefficient data; no smooth intermediate variety or formal group is asserted.",
+      "historical_recorded_checks_sha256": "35731b3ca1fe4a1dd64809b55387a1a9f5529c2299dfc0855af228e6ad94377b",
+      "historical_indexed_event_associations": 13,
+      "historical_checks_preserved": true,
+      "whole_row_coverage_eligible": false,
+      "global_mutation": false
+    }
+  ],
+  "all_other_prior_proposals": "Unchanged in the frozen49-row proposal; no blanket promotion of the172-row catalog.",
+  "fresh_blind_attempt": "Not read or contacted; this amendment does not change its status."
+}

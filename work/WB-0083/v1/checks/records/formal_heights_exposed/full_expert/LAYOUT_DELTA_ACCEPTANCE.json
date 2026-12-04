@@ -1,0 +1,20 @@
+{
+  "recorded_utc": "2026-11-30T20:35:48.405759+00:00",
+  "role": "read-only layout-only delta acceptance after complete715-line expert reading",
+  "old_sha256": "8b0e74dfe4e3da2e54d6cc85ab105fc0005e62e37ad370e995e824ffc68f701a",
+  "old_lines": 715,
+  "new_sha256": "3b0f06c69ec9fa5ff55e3483104baa66675ba3972bb836a71c4c46d52258db61",
+  "new_lines": 716,
+  "root_receipt_path": "records/formal_heights_bibliography_layout_delta.json",
+  "root_receipt_sha256": "a65b3c5e04070e706713849c054a9f4312862caf295478419b927ccbb9d85a55",
+  "root_receipt_read_in_full": true,
+  "exact_delta": "Insert one \\small line immediately after \\begin{thebibliography}{99}.",
+  "check": "Removing exactly that line from current bytes gives the old SHA256; no other byte changes.",
+  "mathematical_text_changed": false,
+  "citation_text_changed": false,
+  "bibliography_entry_text_changed": false,
+  "acceptance": "PASS_LAYOUT_ONLY_DELTA",
+  "own_pdf_visual_review": false,
+  "no_global_mutation": true,
+  "independent_attempts_added": 0
+}

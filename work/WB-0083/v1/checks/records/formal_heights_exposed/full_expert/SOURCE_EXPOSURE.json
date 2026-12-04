@@ -1,0 +1,198 @@
+{
+  "recorded_utc": "2026-11-30T20:38:52.878386+00:00",
+  "role": "exposed complete expert reading and separate scope amendment",
+  "model": "GPT-6 Astra Pro (OpenAI)",
+  "mode": "ChatGPT Pro",
+  "numerical_reasoning_effort": "not exposed",
+  "prior_exposure": "Prior exposure retained in immutable records/formal_heights_exposed/SOURCE_EXPOSURE.json and SOURCE_AND_DRAFT_SCOPE_ADDENDUM.json. This is an exposed continuation, never a clean statement-only attempt.",
+  "initial_full_read": {
+    "path": "papers/10_formal_heights/VOL_III_A_MOTIVES_10_formal_heights.tex",
+    "sha256": "2b104348b555f78665636467124663798b902cd24fbc64ee16cb246da443ac1f",
+    "ranges": [
+      "1–245",
+      "246–490",
+      "491–688"
+    ],
+    "complete": true,
+    "completed_before_utc": "2026-11-30T20:27:29Z",
+    "time_precision": "Exact start/end clock not retained for this earlier reading; the upper bound is not an asserted exact completion time."
+  },
+  "current_full_read": {
+    "path": "papers/10_formal_heights/VOL_III_A_MOTIVES_10_formal_heights.tex",
+    "sha256": "8b0e74dfe4e3da2e54d6cc85ab105fc0005e62e37ad370e995e824ffc68f701a",
+    "ranges": [
+      "1–34",
+      "35–185",
+      "186–420",
+      "421–634",
+      "635–715"
+    ],
+    "complete": true,
+    "read_window_start_utc": "2026-11-30T20:27:29Z",
+    "completed_by_utc": "2026-11-30T20:30:36Z",
+    "time_precision": "Clock-bounded read window, not fabricated per-line timestamps."
+  },
+  "final_layout_delta": {
+    "sha256": "3b0f06c69ec9fa5ff55e3483104baa66675ba3972bb836a71c4c46d52258db61",
+    "lines": 716,
+    "acceptance_record": "LAYOUT_DELTA_ACCEPTANCE.json",
+    "exact_one_line_byte_comparison_passed": true
+  },
+  "project_statement_rereads": [
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/core.tex",
+      "sha256": "3dcd19bbd79151f1b4a15e29a65952392337176c5d43aef5f60a3d9179c4bf04",
+      "ranges": [
+        "43–54",
+        "87–93"
+      ],
+      "scope": "Exact original clauses; no new complete old-proof reading is claimed for these rereads."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/introduction.tex",
+      "sha256": "d7427147c1a7787117cfe537e69e0deb4237f9164c3bff63498920601b683238",
+      "ranges": [
+        "23–29"
+      ],
+      "scope": "Exact original clauses; no new complete old-proof reading is claimed for these rereads."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_introduction.tex",
+      "sha256": "07d50806330e7bbc2464f29514b8296bc052b6ac234fa0f678d317e1803011aa",
+      "ranges": [
+        "47–57"
+      ],
+      "scope": "Exact original clauses; no new complete old-proof reading is claimed for these rereads."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_seeds.tex",
+      "sha256": "e53f1e62d002eda97c7f9823b626da21c7b807763eaabcfde93a90486a348616",
+      "ranges": [
+        "54–80",
+        "176–187"
+      ],
+      "scope": "Exact original clauses; no new complete old-proof reading is claimed for these rereads."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_counting.tex",
+      "sha256": "a5806753a39e0c9bc5eccb379b692422fa7a0748cd56c1da4d9d475404991001",
+      "ranges": [
+        "32–55"
+      ],
+      "scope": "Exact original clauses; no new complete old-proof reading is claimed for these rereads."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_groups.tex",
+      "sha256": "05d621bc46a9fccdbf86573d88fa24d82a7c4aa86fbced93eb031803b940b4a8",
+      "ranges": [
+        "21–38",
+        "147–171"
+      ],
+      "scope": "Exact original clauses; no new complete old-proof reading is claimed for these rereads."
+    }
+  ],
+  "source_role_reports_read": [
+    {
+      "path": "records/formal_heights_sources/STIENSTRA_INTERFACE.md",
+      "sha256": "cb9f60625210f3246171d45a2ff77a9b3c8eea42369d725a47e79cf578981a17",
+      "scope": "Entire internal report; evidence of the source role’s reading, not this worker’s primary-paper reading."
+    },
+    {
+      "path": "records/formal_heights_sources/NOVELTY_AND_CREDIT.md",
+      "sha256": "ef352a88da7d770ec7b8705a6d458707ca758f82099fd5885d008f7a60fd39ad",
+      "scope": "Entire internal report; evidence of the source role’s reading, not this worker’s primary-paper reading."
+    },
+    {
+      "path": "records/formal_heights_sources/FINAL_SOURCE_AUDIT.md",
+      "sha256": "57be7c4de5f527108774c3801b09031304acd49c92c4efb506d7463c177eff22",
+      "scope": "Entire internal report; evidence of the source role’s reading, not this worker’s primary-paper reading."
+    },
+    {
+      "path": "records/formal_heights_sources/STACKS_SUPPORT_SUPPLEMENT.md",
+      "sha256": "1b2b0e0e3a94710ae3051a73d197ab33ae8fa6983436d3314c1ee7c84673ec91",
+      "scope": "Entire internal report; evidence of the source role’s reading, not this worker’s primary-paper reading."
+    }
+  ],
+  "direct_primary_web_reads": [
+    {
+      "url": "https://stacks.math.columbia.edu/tag/01XS",
+      "tags": [
+        "01XT",
+        "01XV"
+      ],
+      "actually_read": "Section30.8 displayed lines18–108 and54–196: complete Lemmas30.8.1 and30.8.2, relative statement30.8.3. Later projective-bundle proof partly displayed only, with no full-read credit.",
+      "refs": [
+        "turn496712510view0",
+        "turn372660624view1"
+      ]
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/01XT",
+      "actually_read": "Lemma30.8.1 complete statement/proof through official section page; direct stable-tag page also opened.",
+      "refs": [
+        "turn372660624view2"
+      ]
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/01XV",
+      "actually_read": "Lemma30.8.2 complete statement/proof, displayed lines23–53, including arbitrary base change and multiplication-map compatibility.",
+      "refs": [
+        "turn855467570view0"
+      ]
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/01V8",
+      "actually_read": "Current Lemma29.35.3 statement and one-line proof, lines23–25. Stable tag avoids older indexed numbering.",
+      "refs": [
+        "turn372660624view0"
+      ]
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/00TF",
+      "actually_read": "Lemma10.137.16 complete statement/proof, lines23–33. Further preparatory lemmas cited there were not all opened.",
+      "refs": [
+        "turn855467570view1"
+      ]
+    },
+    {
+      "url": "https://stacks.math.columbia.edu/tag/00NP",
+      "actually_read": "Lemma10.106.2 complete statement/proof, lines24–25. Comments also seen but not used.",
+      "refs": [
+        "turn313199206view0"
+      ]
+    }
+  ],
+  "primary_web_version_policy": "Official current HTML read2026-11-30, identified by stable tags and returned source refs. No Git commit, downloaded-file hash or image inspection is invented.",
+  "exact_web_queries": [
+    {
+      "engine": "system1",
+      "query": "site:stacks.math.columbia.edu flat locally of finite presentation all fibres smooth morphism smooth lemma"
+    },
+    {
+      "engine": "system1",
+      "query": "site:stacks.math.columbia.edu relative Euler sequence projective space cotangent"
+    }
+  ],
+  "web_query_time_limits": {
+    "date": "2026-11-30",
+    "after_utc": "2026-11-30T20:16:25.516766+00:00",
+    "before_utc": "2026-11-30T20:27:29Z",
+    "exact_batch_clock": "Not retained; no exact second fabricated."
+  },
+  "web_query_scope": "Two targeted standard-support queries, not a new novelty investigation. No external source extraction copied into output.",
+  "printed_label_metadata": {
+    "path": "papers/10_formal_heights/VOL_III_A_MOTIVES_10_formal_heights.aux",
+    "scope": "Nine matching newlabel lines only; no visual review claim."
+  },
+  "fresh_blind_worker_contact": false,
+  "fresh_blind_worker_output_read": false,
+  "fresh_blind_method_scope_check": "Manuscript wording compared with parent’s supplied PARTIAL/special-case summary only. The sealed fresh record was deliberately not opened.",
+  "mathematical_program_replays": [],
+  "finite_tests_used_as_infinite_proof": false,
+  "metadata_scripts_executed": true,
+  "global_files_written": [],
+  "new_independent_attempts": 0,
+  "registered_events_added": 0,
+  "personal_context_used": false,
+  "new_public_actions": false
+}

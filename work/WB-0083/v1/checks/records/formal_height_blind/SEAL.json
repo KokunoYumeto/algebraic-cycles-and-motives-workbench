@@ -1,0 +1,27 @@
+{
+  "status": "FROZEN",
+  "verdict": "PARTIAL",
+  "main_assertion_count": 1,
+  "attempt_count": 1,
+  "mathematical_retry_count": 0,
+  "mathematical_freeze_utc": "2026-11-30 20:22:33 UTC",
+  "seal_written_utc": "2026-11-30 20:23:03 UTC",
+  "statement_packet_sha256": "3817230293a7ca548a97a7c34d2d1c91af5f86e34d89e954f546f9fb131b5c71",
+  "manifest_file": "SHA256SUMS",
+  "manifest_sha256": "7ca7077501bcb7c19a4654e1005f111c5dc5ee94c8b14d8170d5fe89eef04230",
+  "payload_sha256": {
+    "ATTEMPT.md": "a33d460a0faa607864021659ad8844712d4bad5ea40b879813d10c5cc2b7d676",
+    "SOURCE_AND_EXPOSURE_LOG.md": "9223ddb65cc0b601dfb09a86e061f1c715ee050a470d5ecc8cf4cb0d7dc054dc",
+    "VERDICT.md": "69919d4f2a53adcea0b93e716767f6a1c6e8cb1ea50045b2248f155c1e8ea15d",
+    "exposure_log.json": "55eb3b4f5a1312a26d99e61c25ee206bff5165a1917fde7433791d4d7ff93a9e",
+    "metadata.json": "ac281d90beb39f987d92aa02fec72f7051b87ccc2cc8c972593248fede6f39d4",
+    "verification.py": "bb2f99da21f4fa46fff4f4dc866755c2076c5006091b6498988eb9df335797c4",
+    "verification_output.txt": "85719c05a21c1ae99eec6884b00f5f10b93e8372485a0b421c3190983431bddb"
+  },
+  "universal_prime_field_assertion_established": false,
+  "unresolved_gap": "A nonempty smooth open subset over F_p has not been shown to have an F_p point for arbitrary p,h.",
+  "project_proof_exposed_before_freeze": false,
+  "human_or_formal_verification_claimed": false,
+  "immutability": "Protocol freeze, SHA256 content commitment, and filesystem mode 0444. No external trusted timestamp or WORM claim.",
+  "later_comparison_rule": "Any later exposed comparison or correction must be separate and must not overwrite the original attempt or verdict."
+}

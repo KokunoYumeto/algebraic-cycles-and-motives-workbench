@@ -1,0 +1,193 @@
+{
+  "task_start_utc": "2026-11-30T19:55:53Z",
+  "recorded_utc": "2026-11-30T20:13:03.574416+00:00",
+  "model": "GPT-6 Astra Pro (OpenAI)",
+  "mode": "ChatGPT Pro",
+  "numerical_reasoning_effort": "not exposed",
+  "task_kind": "EXPOSED targeted proof/interface and inventory/dependency check",
+  "prior_exposure": {
+    "description": "Prior candidate sorting read existing source/novelty metadata and unexpectedly displayed embedded derivations; this task is expressly exposed and makes no clean-boundary claim.",
+    "record": "records/next_after_brauer/EXPOSURE_LOG.json",
+    "sha256": "033336f04a0f7b38b23824cfe840061dd4ff48989db1c23a2ad4778060b3d33e"
+  },
+  "reads": [
+    {
+      "path": "/workspace/scratch/965af167b71f/VOL_III_A_MOTIVES_output/records/formal_heights_activation.json",
+      "sha256": "68da41fd7adf72f4709ef9c9c952b16933cdd5d968eabd19e15357961270f2a2",
+      "locators": [
+        "entire file"
+      ],
+      "role": "Current activation and authorization",
+      "read_limit": "Statement-packet path/hash read as metadata; packet itself not opened."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/VOL_III_A_MOTIVES_output/VOL_III_A_MOTIVES_inventory.tsv",
+      "sha256": "4488086a066f1443c47a64c7c47d95dc1cb6d3d4fdd61c8de67b9d14aa4f801f",
+      "locators": [
+        "all rows parsed for selection; all 172 counting-family metadata entries catalogued; 49 selected rows preserved"
+      ],
+      "role": "Inventory scope and aliases",
+      "read_limit": "Metadata, statements as stored, exact history strings. No global mutation. Initial overlarge display was truncated; no complete-read credit for that display alone."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/VOL_III_A_MOTIVES_output/records/inventory/HISTORICAL_CHECK_INDEX.tsv",
+      "sha256": "3ede26aa60d796f55fcc48bbf8ac42c6e8ee5d92df2eb1b5d32034b917b488a3",
+      "locators": [
+        "272 indexed associations extracted for the 49 selected rows"
+      ],
+      "role": "Historical event metadata",
+      "read_limit": "Exact fields preserved. Several large displays and displayed excerpts were truncated; only explicit displayed portions receive reading credit. Old underlying proof bodies were not opened through these locators. Event associations are not attempts."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/VOL_III_A_MOTIVES_output/records/next_after_brauer/HISTORICAL_RECORD_POINTERS.json",
+      "sha256": "dc48a18ab8d694e2f77d16265ab07053a1b54fc80377345624da4db45d38bef8",
+      "locators": [
+        "source field only"
+      ],
+      "role": "Locate inherited event index",
+      "read_limit": "No new old-proof check."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/core.tex",
+      "sha256": "3dcd19bbd79151f1b4a15e29a65952392337176c5d43aef5f60a3d9179c4bf04",
+      "locators": [
+        "43–116 complete supporting argument, including cost paragraph78",
+        "1–39 and118–211 also displayed; line212 partly displayed in a truncated broader output"
+      ],
+      "role": "Attached stabilization, cohomology, base change and geometry",
+      "read_limit": "The targeted argument was read in full. No complete read of the whole core section is claimed; counting/further proof material beyond the displayed range was not reviewed."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_seeds.tex",
+      "sha256": "e53f1e62d002eda97c7f9823b626da21c7b807763eaabcfde93a90486a348616",
+      "locators": [
+        "1–259, complete file"
+      ],
+      "role": "Seed statement/proof and exact dependency interfaces",
+      "read_limit": "Full exposed read for scope and interfaces; root owns the whole seed proof. No separate statement-only reconstruction or old finite-program execution."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_counting.tex",
+      "sha256": "a5806753a39e0c9bc5eccb379b692422fa7a0748cd56c1da4d9d475404991001",
+      "locators": [
+        "1–117",
+        "118–139 statement",
+        "264–282 statement",
+        "311–326 statement",
+        "381–395 statement",
+        "450–503"
+      ],
+      "role": "Exact coefficient-preservation clause and boundaries of mixed counting results",
+      "read_limit": "Whole preservation proof57–65 checked. Other displayed statements/proof portions read for dependency allocation; no complexity theorem is newly certified."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_groups.tex",
+      "sha256": "05d621bc46a9fccdbf86573d88fa24d82a7c4aa86fbced93eb031803b940b4a8",
+      "locators": [
+        "1–243"
+      ],
+      "role": "Attached formal-group input and height-criterion scope",
+      "read_limit": "Complete displayed range read, including the general logarithmic recursion. Direct primary sources cited there were not opened by this worker. No whole mixed height-one proposition promotion."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_introduction.tex",
+      "sha256": "07d50806330e7bbc2464f29514b8296bc052b6ac234fa0f678d317e1803011aa",
+      "locators": [
+        "1–16 and partial17 in an initially truncated display",
+        "18–85",
+        "86–106 statement",
+        "108–116 statement",
+        "125–147 statement"
+      ],
+      "role": "Exact alias, construction-bound and complexity/formal-theory scopes",
+      "read_limit": "Only the named displayed ranges. No independent source or theorem reconstruction."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/introduction.tex",
+      "sha256": "d7427147c1a7787117cfe537e69e0deb4237f9164c3bff63498920601b683238",
+      "locators": [
+        "1–40"
+      ],
+      "role": "Stabilization alias and boundaries of counting main theorem",
+      "read_limit": "Statement and surrounding scope text only."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_algorithms.tex",
+      "sha256": "9a23da278c72768c6f3ff31d12b490cc804c037a53aba77fde0ce3e08cdcf54d",
+      "locators": [
+        "72–88 statement",
+        "196–203 statement"
+      ],
+      "role": "Identify remaining full-height and sparse/fixed-dimensional complexity claims",
+      "read_limit": "Proofs not opened."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_derivatives.tex",
+      "sha256": "201efa731600e5a1ae6b0fea22e45a3addffda8538e80ad089f4f201fa660038",
+      "locators": [
+        "28–50 statement",
+        "184–199 statement"
+      ],
+      "role": "Identify separate derivative-theory claims",
+      "read_limit": "Proofs not opened."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/contributions/all_height_seed_blind/PERMITTED_STABILIZER_STATEMENT.md",
+      "sha256": "004c665421bcec638c9c4a18c54e7146fb3f0165fee5d0c481885d243f048502",
+      "locators": [
+        "entire file"
+      ],
+      "role": "Historical scope/freeze metadata",
+      "read_limit": "The 2026-11-25 historical worker record is distinct from the fresh Paper10 worker. Its 599-line reconstruction and program were not opened or rerun in this task."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/contributions/all_height_seed_blind/CLAIM_COVERAGE.json",
+      "sha256": "565ba84aa77f8dee801456ee9d19d80dacd2fc20c80bf4679690610d5348f042",
+      "locators": [
+        "entire file"
+      ],
+      "role": "Historical scope/freeze metadata",
+      "read_limit": "The 2026-11-25 historical worker record is distinct from the fresh Paper10 worker. Its 599-line reconstruction and program were not opened or rerun in this task."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/contributions/all_height_seed_blind/DRAFT_FREEZE.json",
+      "sha256": "434f94162194ac74ba6440bd39a73c1bdae3cfbbb038f9a8dda13b0cdb27fb40",
+      "locators": [
+        "entire file"
+      ],
+      "role": "Historical scope/freeze metadata",
+      "read_limit": "The 2026-11-25 historical worker record is distinct from the fresh Paper10 worker. Its 599-line reconstruction and program were not opened or rerun in this task."
+    },
+    {
+      "path": "/workspace/scratch/965af167b71f/base/returns/COUNTING_VARIETIES/COUNTING_VARIETIES/contributions/all_height_seed_blind/SAVE_STATUS.json",
+      "sha256": "9ba6bb20afe9843ad44a60eed4681a48d1f3ea88774c96aa9f68e1b0da844c8d",
+      "locators": [
+        "entire file"
+      ],
+      "role": "Historical scope/freeze metadata",
+      "read_limit": "The 2026-11-25 historical worker record is distinct from the fresh Paper10 worker. Its 599-line reconstruction and program were not opened or rerun in this task."
+    }
+  ],
+  "source_role_message": {
+    "from": "/root/local_charzero_blind",
+    "scope": "Primary Stienstra source gate still being checked at the time of the message; prospective key fh_Stienstra1987.",
+    "source": "Stienstra, Formal group laws arising from algebraic varieties, AJM109(1987)907–925; Theorem1 p907, specializationp908, functor/base-change construction",
+    "external_path_reported": "/tmp/formal_heights_sources/Stienstra1987/primary.pdf",
+    "external_sha256_reported": "1887c3337d34fddcb2067c0521dc44c62daac3ddf19c3b226d4dfd4904fbe4f0",
+    "opened_by_this_worker": false,
+    "source_gate_completion_claimed": false
+  },
+  "parent_proof_steering": {
+    "read": "Proposed truncated-log proof, revised h=1 Fermat seed and larger-degree corollary supplied in the parent message during this check.",
+    "status": "Checked explicitly in TARGETED_CHECK.md; exposed simplification, not retry or new independent attempt."
+  },
+  "external_primary_sources_opened": [],
+  "external_searches": [],
+  "new_program_executions": [],
+  "personal_context_used": false,
+  "fresh_formal_height_blind_contact": false,
+  "fresh_formal_height_blind_output_read": false,
+  "global_files_written": [],
+  "owned_output_directory": "/workspace/scratch/965af167b71f/VOL_III_A_MOTIVES_output/records/formal_heights_exposed",
+  "no_new_public_action": true
+}

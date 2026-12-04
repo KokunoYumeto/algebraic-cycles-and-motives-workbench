@@ -1,0 +1,94 @@
+{
+  "recorded_utc": "2026-11-30T20:38:52.878386+00:00",
+  "model": "GPT-6 Astra Pro (OpenAI)",
+  "mode": "ChatGPT Pro",
+  "numerical_reasoning_effort": "not exposed",
+  "verdict": "PASS_EXPOSED_COMPLETE_EXPERT_READING",
+  "substantive_mathematical_gaps_found": [],
+  "repairs_requested": [],
+  "initial_basis_sha256": "2b104348b555f78665636467124663798b902cd24fbc64ee16cb246da443ac1f",
+  "initial_basis_complete_lines": 688,
+  "full_math_reading_basis_sha256": "8b0e74dfe4e3da2e54d6cc85ab105fc0005e62e37ad370e995e824ffc68f701a",
+  "full_math_reading_basis_complete_lines": 715,
+  "accepted_layout_only_final_sha256": "3b0f06c69ec9fa5ff55e3483104baa66675ba3972bb836a71c4c46d52258db61",
+  "accepted_layout_only_final_lines": 716,
+  "formal_environment_count": 9,
+  "main_theorem_count": 1,
+  "formal_environments": [
+    {
+      "kind": "definition",
+      "label": "def-height-formal-group",
+      "printed_label": "1.1"
+    },
+    {
+      "kind": "mainthm",
+      "label": "thm-height-prime-field",
+      "printed_label": "A"
+    },
+    {
+      "kind": "proposition",
+      "label": "prop-height-stienstra",
+      "printed_label": "3.1"
+    },
+    {
+      "kind": "lemma",
+      "label": "lem-height-truncated-log",
+      "printed_label": "3.2"
+    },
+    {
+      "kind": "proposition",
+      "label": "prop-height-stabilization",
+      "printed_label": "4.1"
+    },
+    {
+      "kind": "lemma",
+      "label": "lem-height-binary-sums",
+      "printed_label": "5.1"
+    },
+    {
+      "kind": "proposition",
+      "label": "prop-height-seed",
+      "printed_label": "5.2"
+    },
+    {
+      "kind": "corollary",
+      "label": "cor-height-larger-degrees",
+      "printed_label": "6.1"
+    },
+    {
+      "kind": "example",
+      "label": "ex-height-two",
+      "printed_label": "6.2"
+    }
+  ],
+  "known_input_proposition": "prop-height-stienstra",
+  "prior_targeted_freeze": {
+    "manifest_sha256": "1d77dbf56b4242890889641308badff2f359637f1f5b06299162e165477403ca",
+    "entries": 14,
+    "all_entries_match": true
+  },
+  "inventory_sha256": "4488086a066f1443c47a64c7c47d95dc1cb6d3d4fdd61c8de67b9d14aa4f801f",
+  "historical_index_sha256": "3ede26aa60d796f55fcc48bbf8ac42c6e8ee5d92df2eb1b5d32034b917b488a3",
+  "inventory_and_history_unchanged_at_recording": true,
+  "new_independent_attempts": 0,
+  "registered_events_added": 0,
+  "mathematical_tests_run": 0,
+  "metadata_scripts_used": true,
+  "fresh_blind_worker_contact": false,
+  "fresh_blind_output_read": false,
+  "fresh_blind_verdict_changed": false,
+  "parent_method_summary": "PARTIAL at universal prime-field smooth-member gap; specific h=1 and (p,h)=(2,2) success reported by parent and retained in manuscript. Underlying sealed record not read by this worker.",
+  "source_role_primary_paper_reads_not_double_counted": true,
+  "direct_standard_primary_reads": [
+    "Stacks01XT",
+    "Stacks01XV",
+    "Stacks01V8",
+    "Stacks00TF",
+    "Stacks00NP"
+  ],
+  "report": "FULL_EXPERT_REVIEW.md",
+  "scope_amendment": "../universal_amendment/FINAL_INVENTORY_PROPOSAL_AMENDMENT.json",
+  "global_mutation": false,
+  "registration_or_inventory_application_ready": false,
+  "separate_gates": "Parent acceptance, registration, inventory application and visual/PDF review are outside this record."
+}

@@ -1,0 +1,6 @@
+{
+  "changed_utc": "2026-11-30T20:19:15.181211+00:00",
+  "old_sha256": "574717a206e045a69d7ae4eda27e4520fceea207016482ef0361a54d5857dd3b",
+  "new_sha256": "458b6bce856d61cdb2543982d8c3c051407cba59450c157d4794886c19f63435",
+  "reason": "Use exact integer square root for prime-input validation; no construction or checker mathematics changed. Original fresh result remains bound to preserved GENERATOR_V1.py; new result is a validation-only rerun."
+}

@@ -1,0 +1,170 @@
+{
+  "created_utc": "2026-11-30T20:11:12.802441+00:00",
+  "status": "SCOPED_EXPOSED_DEPENDENCY_MAP",
+  "nodes": [
+    {
+      "claim_id": "S1",
+      "claim": "Weight list and binary-vector construction",
+      "inventory_scope": "CV-FG-PROP-COEFFICIENT-SEED",
+      "attached_locator": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_seeds.tex:11–44,82–108",
+      "dependencies": "Integer combinatorics",
+      "check_scope": "Root seed proof; read for exact dependency allocation",
+      "external_source_or_credit": "None"
+    },
+    {
+      "claim_id": "S2",
+      "claim": "Distinct coefficient-one degree-N monomials",
+      "inventory_scope": "CV-FG-PROP-COEFFICIENT-SEED",
+      "attached_locator": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_seeds.tex:46–60,110–120",
+      "dependencies": "S1",
+      "check_scope": "Root seed proof; no separate reconstruction here",
+      "external_source_or_credit": "None"
+    },
+    {
+      "claim_id": "S3",
+      "claim": "Exact all-r diagonal period/multinomial identity",
+      "inventory_scope": "CV-FG-PROP-COEFFICIENT-SEED",
+      "attached_locator": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_seeds.tex:62–70,122–145",
+      "dependencies": "S1,S2",
+      "check_scope": "Root seed proof; precise stronger vanishing interface retained",
+      "external_source_or_credit": "None"
+    },
+    {
+      "claim_id": "S4",
+      "claim": "Valuation h-1 at q=p^h",
+      "inventory_scope": "CV-FG-PROP-COEFFICIENT-SEED",
+      "attached_locator": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_seeds.tex:71–75,147–158",
+      "dependencies": "S3; Legendre factorial identity",
+      "check_scope": "Read and checked as the seed/stabilization interface, not a new attempt",
+      "external_source_or_credit": "Elementary factorial valuation; no additional research-source premise"
+    },
+    {
+      "claim_id": "G1",
+      "claim": "Homogeneity and exact degree/variable count",
+      "inventory_scope": "CV-THM-STABILIZER",
+      "attached_locator": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/core.tex:43–56",
+      "dependencies": "Displayed polynomial",
+      "check_scope": "Exposed whole check PASS",
+      "external_source_or_credit": "None"
+    },
+    {
+      "claim_id": "G2",
+      "claim": "Smoothness over every characteristic-p geometric fibre",
+      "inventory_scope": "CV-THM-STABILIZER",
+      "attached_locator": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/core.tex:58–71",
+      "dependencies": "G1; p divides Q; padding coordinate",
+      "check_scope": "Exposed whole check PASS, including p=2 and non-power Q",
+      "external_source_or_credit": "Standard hypersurface Jacobian criterion"
+    },
+    {
+      "claim_id": "G3",
+      "claim": "Universal-base flatness and smooth family",
+      "inventory_scope": "CV-THM-STABILIZER",
+      "attached_locator": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/core.tex:73–75",
+      "dependencies": "Monicity in y; G2",
+      "check_scope": "Exposed whole check PASS",
+      "external_source_or_credit": "Flat finite-presentation/fibre smoothness criterion, or relative Jacobian charts"
+    },
+    {
+      "claim_id": "G4",
+      "claim": "Geometric integrality, coherent line and canonical bundle",
+      "inventory_scope": "CV-LEM-COHERENT;CV-THM-STABILIZER",
+      "attached_locator": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/core.tex:87–116",
+      "dependencies": "G2,G3; hypersurface exact sequence",
+      "check_scope": "Exposed whole check PASS",
+      "external_source_or_credit": "Standard projective-space cohomology and adjunction"
+    },
+    {
+      "claim_id": "G5",
+      "claim": "Affine-linear coefficient embedding",
+      "inventory_scope": "CV-THM-STABILIZER;CV-THM-STABILIZATION-INTRO",
+      "attached_locator": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/core.tex:75;introduction.tex:23–29",
+      "dependencies": "Padding distinct from fixed terms",
+      "check_scope": "Exposed whole check PASS; optional stronger printed scope",
+      "external_source_or_credit": "None"
+    },
+    {
+      "claim_id": "G6",
+      "claim": "Exact integer preservation for every1<=t<=Q",
+      "inventory_scope": "CV-FG-LEM-REPLICA first clause",
+      "attached_locator": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_counting.tex:32–38,57–65",
+      "dependencies": "G1; target exponent and padding",
+      "check_scope": "Exposed whole check PASS; counting remainder excluded",
+      "external_source_or_credit": "None"
+    },
+    {
+      "claim_id": "G7",
+      "claim": "Coherent Frobenius coefficient",
+      "inventory_scope": "CV-LEM-COHERENT",
+      "attached_locator": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/core.tex:109–113",
+      "dependencies": "Hypersurface Cech generator; G6 at t=p",
+      "check_scope": "Exposed calculation checked; optional in focused manuscript",
+      "external_source_or_credit": "Attached attribution: Katz Algorithm2.3.7.14/SpecialCase2.3.7.17 pp35–36; no new primary read"
+    },
+    {
+      "claim_id": "H0",
+      "claim": "Integral formal-group law and normalized logarithm",
+      "inventory_scope": "Stienstra source input",
+      "attached_locator": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_groups.tex:124–145",
+      "dependencies": "Smooth anticanonical positive-dimensional fibre; flat regular integer lift",
+      "check_scope": "External source gate owned by source role; not newly read here",
+      "external_source_or_credit": "Stienstra1987 Theorem1 p907, specializationp908, functor/base-change construction; proposed key fh_Stienstra1987"
+    },
+    {
+      "claim_id": "H1",
+      "claim": "Truncated-log exact height computation",
+      "inventory_scope": "Special case of CV-FG-LEM-HEIGHT-LOG, with a narrower direct proof",
+      "attached_locator": "Parent exposed proposal; TARGETED_CHECK.md sections7–8",
+      "dependencies": "S3,S4,G6,H0",
+      "check_scope": "Exposed check PASS; no need for general p-typicalization or Vlasenko",
+      "external_source_or_credit": "Only H0 is external research input"
+    },
+    {
+      "claim_id": "H2",
+      "claim": "Fermat intermediate seed for h=1",
+      "inventory_scope": "Exposed replacement preserving CV-FG-THM-ALL-HEIGHTS",
+      "attached_locator": "Parent exposed proposal; TARGETED_CHECK.md section8",
+      "dependencies": "G=sum x_i^(p-1); coefficient counting; Q=2p",
+      "check_scope": "Exposed check PASS, including p=2",
+      "external_source_or_credit": "None beyond H0 for its stabilized formal-group interpretation"
+    },
+    {
+      "claim_id": "M",
+      "claim": "All finite heights at degree p^h+p+1",
+      "inventory_scope": "CV-FG-THM-ALL-HEIGHTS;CV-FG-THM-SEEDS-INTRO",
+      "attached_locator": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_seeds.tex:176–225;formal_introduction.tex:47–57",
+      "dependencies": "S1–S4,G1–G6,H0–H2",
+      "check_scope": "Full acceptance belongs to root and primary-source gate; supporting interface PASS",
+      "external_source_or_credit": "H0"
+    },
+    {
+      "claim_id": "D",
+      "claim": "Every larger degree congruent1modp",
+      "inventory_scope": "Direct geometric corollary of the same construction",
+      "attached_locator": "Parent exposed proposal; TARGETED_CHECK.md section9",
+      "dependencies": "Q=d-1>=p^h+p; G1–G6,H1,H2",
+      "check_scope": "Exposed check PASS; not a separate main theorem or numerical extrapolation",
+      "external_source_or_credit": "H0"
+    },
+    {
+      "claim_id": "COST",
+      "claim": "Polynomial construction in displayed degree",
+      "inventory_scope": "CV-FG-THM-SEEDS-INTRO cost clause; seed and stabilization cost clauses",
+      "attached_locator": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_seeds.tex:76–79,160–165;core.tex:78",
+      "dependencies": "s<=N; integer comparisons of O(logN) bits; repeated squaring",
+      "check_scope": "Exposed scope check PASS; no polynomial-in-binary-h claim",
+      "external_source_or_credit": "None"
+    },
+    {
+      "claim_id": "NOVELTY",
+      "claim": "Exact field/degree novelty comparison",
+      "inventory_scope": "Literature boundary, not a proof premise",
+      "attached_locator": "returns/COUNTING_VARIETIES/COUNTING_VARIETIES/workbench/papers/counting/sections/formal_seeds.tex:250–259",
+      "dependencies": "Primary-source audit by source role",
+      "check_scope": "Pending outside this exposed check; no new novelty certification",
+      "external_source_or_credit": "KTY II Convention4.15/Theorem4.18 and neighboring sources to be checked by source role"
+    }
+  ],
+  "no_new_independent_attempt": true,
+  "fresh_blind_worker_contact": false
+}
