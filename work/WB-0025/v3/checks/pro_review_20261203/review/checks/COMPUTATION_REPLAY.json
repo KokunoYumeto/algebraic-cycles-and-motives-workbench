@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "posted_version": "2611.01439v2",
+  "posted_source_sha256": "0dbdf5228af546a0402b61f5037a07ff0609e6f632d5313bd86f8da5bd3e8caf",
+  "original_scripts": [
+    {
+      "path": "VOL_III_A_MOTIVES_papers_workspace/returns/ARCHIVE_SA_REMAINDERS/workbench/papers/finite_field_descent/check_arithmetic.py",
+      "sha256": "64d321ec39657bb4da9d749a37c01e8a0dab9d452b8610d5049ab6f3f42737a9",
+      "exit_code": 0,
+      "stdout": "check_arithmetic.py.stdout.txt"
+    },
+    {
+      "path": "VOL_III_A_MOTIVES_papers_workspace/returns/ARCHIVE_SA_REMAINDERS/workbench/papers/finite_field_descent/check_class_one.py",
+      "sha256": "a2d1f4af806b8ca0fe3d21285334c4faa479636ce9f3faf84757a904acee2916",
+      "exit_code": 0,
+      "stdout": "check_class_one.py.stdout.txt"
+    }
+  ]
+}

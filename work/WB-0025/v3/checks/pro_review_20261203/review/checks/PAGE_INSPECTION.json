@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-03",
+  "time_utc": "08:53:33",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "pdf_sha256": "63ba39c0cf171d683b7cf802b85d6d7668c8ca469d00a914a0a635beaebd44f5",
+  "source_sha256": "0fa051fce62bbcc54a5f6490287e955668cd44a50f2fe571608e66df3c87ed12",
+  "render": "PyMuPDF Matrix(1.3,1.3)",
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "f6a7573ec710d63eacc1cb457fbbf1ee4b7d42abfca668ee4add59159570a114",
+      "visually_opened": true,
+      "verdict": "PASS: readable mathematical text/displays; no clipping or layout fault"
+    },
+    {
+      "page": 2,
+      "sha256": "32821df4c393c90465ad1646502b46c3fdac5a30b7c7fa0f182160c1b151188c",
+      "visually_opened": true,
+      "verdict": "PASS: readable mathematical text/displays; no clipping or layout fault"
+    },
+    {
+      "page": 3,
+      "sha256": "bec2eefd896a794a4b56aa8f0aa1f2d5fc23c3c654e0963a9283018977b23f8f",
+      "visually_opened": true,
+      "verdict": "PASS: readable mathematical text/displays; no clipping or layout fault"
+    },
+    {
+      "page": 4,
+      "sha256": "debe6007b301baabc498eaed65ce0b268e0ddb91b31594a0e4e9fd5f1a7d8bee",
+      "visually_opened": true,
+      "verdict": "PASS: readable mathematical text/displays; no clipping or layout fault"
+    },
+    {
+      "page": 5,
+      "sha256": "e76bd6b0e3f894863b5746da1f35ade94bc361e84d0f16ca5776f166e9f05819",
+      "visually_opened": true,
+      "verdict": "PASS: readable mathematical text/displays; no clipping or layout fault"
+    },
+    {
+      "page": 6,
+      "sha256": "0071fd805f9f028369f2ee5f23f7abb9110b0ce7962c085861561a2e4f7a5a10",
+      "visually_opened": true,
+      "verdict": "PASS: readable mathematical text/displays; no clipping or layout fault"
+    },
+    {
+      "page": 7,
+      "sha256": "8ce50bbbf3307b176f16d0870757d2882bcb398a28108dbf62194908b13c174a",
+      "visually_opened": true,
+      "verdict": "PASS: readable mathematical text/displays; no clipping or layout fault"
+    },
+    {
+      "page": 8,
+      "sha256": "8940b41010ad64041ed97f38e98ec57491a11bca6a86fa5629e6e3aa2d1a5eb7",
+      "visually_opened": true,
+      "verdict": "PASS: readable mathematical text/displays; no clipping or layout fault"
+    },
+    {
+      "page": 9,
+      "sha256": "2d107e0982a41366a86b2d3ce2a128a5f9f904ed32c70b49b62434e2294b0c97",
+      "visually_opened": true,
+      "verdict": "PASS: readable mathematical text/displays; no clipping or layout fault"
+    },
+    {
+      "page": 10,
+      "sha256": "daa233475db4e0c6a52b2559d40cacb6ee0fb849e26efc01b619b1bb84cdb16f",
+      "visually_opened": true,
+      "verdict": "PASS: readable mathematical text/displays; no clipping or layout fault"
+    },
+    {
+      "page": 11,
+      "sha256": "a3756d8ac82995c329d8b43cd2ebae2e0ac5273094fd0f9f729ca66fc1cef2b5",
+      "visually_opened": true,
+      "verdict": "PASS: readable mathematical text/displays; no clipping or layout fault"
+    },
+    {
+      "page": 12,
+      "sha256": "1e72c469aa6206e6578baf21257ba681b8e8c2cd08444a4f726e2b95575f65b8",
+      "visually_opened": true,
+      "verdict": "PASS: readable mathematical text/displays; no clipping or layout fault"
+    },
+    {
+      "page": 13,
+      "sha256": "38a28d482fe469399d41bdf0eb4ad1c0fee8714e41f76cd3519992d0929fd1ed",
+      "visually_opened": true,
+      "verdict": "PASS: readable mathematical text/displays; no clipping or layout fault"
+    },
+    {
+      "page": 14,
+      "sha256": "74e2592301938514137889e1775c47a3e9edf306cee22c63a5f399d30cbd24ce",
+      "visually_opened": true,
+      "verdict": "PASS: readable mathematical text/displays; no clipping or layout fault"
+    },
+    {
+      "page": 15,
+      "sha256": "0a02134707ef3075c7b6c8b087350b7d8475873ef980c3bd6c20844400387994",
+      "visually_opened": true,
+      "verdict": "PASS: readable mathematical text/displays; no clipping or layout fault"
+    }
+  ],
+  "coverage": "All15pages of final source after shorter abstract and source-correction Remark6.1; actually opened in image viewer, not inferred from rendering."
+}

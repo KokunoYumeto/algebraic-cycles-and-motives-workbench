@@ -1,0 +1,9 @@
+Nine-exponent example: norm(eta)=8, trace(eta)=3; norm(gamma)=512, trace(gamma)=24; slopes=2/3,1/3; n0=9.
+Maximum-lowering example: norm(alpha)=27, trace(alpha)=6; polynomial=T^6-6*T^3+27; local degree 3 kills both Brauer invariants.
+For M=6: admissible cyclotomic orders by degree bound=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 18]; b=2520.
+For a degree-six field: phi(m)|6 permits [1, 2, 3, 4, 6, 7, 9, 14, 18].
+PASS: all exact arithmetic assertions; field embeddings and geometric realization are proved in the paper, not certified by this program.
+
+STDERR
+
+EXIT 0

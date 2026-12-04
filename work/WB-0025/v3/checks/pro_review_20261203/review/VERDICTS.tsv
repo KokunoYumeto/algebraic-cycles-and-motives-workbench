@@ -1,0 +1,30 @@
+statement_id	locator	verdict	reason
+TH-DIVISOR	Theorem1.1	PASS	Geometric compatibility after a common finite-field extension; Bezout gives exponent gcd(n,n0); reduced norm gives a central model at dn; n0 divides dn.
+TH-RADICAL	Theorem1.2	PASS	Root-of-unity factor killed by b; field degree ≤M; rc=d is exactly the dimension-preserving embedding test; t=1 is present; alpha^b independent.
+TH-NINE	Theorem1.3	PASS	Quadratic class group order3; every compatible Frobenius has cube central; the Q2 local cube argument forces it central; class-group obstruction forces9|e; all multiples occur.
+TH-LOWER	Proposition1.4	PASS	At both3-adic places alpha has valuations1,2; cube-root extensions degree3 split local division algebra; dimension remains3 and central exponent3 lowers to1.
+TH-SEXTIC	Proposition1.5	PASS	The sextic is CM via real cubic and negative quadratic discriminants; no quadratic subfield by discriminant divisibility; Minkowski and explicit generators give h=1; local residue degree3 gives d=1 and minimum3.
+TH-PRIME	Proposition1.6	PASS	Order-l element in normal-closure group has two l-cycles exchanged by central conjugation; Chebotarev gives residue degreesl; ideal construction yields stable CM center and l|nmin|2l hK.
+TH-COMPAT	Lemma3.1	PASS	Power identity makes x integral Weil; K⊂Q(x); centralizer local invariants agree with Honda–Tate, including all infinite and non-p places; dimensions equal; common extension gives isogeny.
+TH-CENTRAL	Proposition4.1	PASS	Integrality, ideal-class order and unit-norm order are successive necessary and sufficient obstructions; quotient exponent2; Kronecker restores exact power compatibility; a divides d lcm fv.
+TH-QUAD	Corollary4.2	PASS	Split quadratic local degrees1 make a=d; ideal class power2j−d has order t/gcd(t,2j−d); positive rational unit group trivial; central exponent≤hKd.
+TH-EMBED	Lemma5.1	PASS	Simple module over D^op⊗L has K-dimension rdc; an embedding gives rc=d and conversely that dimension makes it rank1 over D^op, inducing L→D.
+TH-CLASS	Postedv2 Lemma6.1; v3 Lemma6.2	PASS	Minkowski bound<4; prime above2 nonprincipal by norm2 equation; eta generates its cube; prime above3 is inverse ideal class; hK=3.
+TH-TORSION	Postedv2 Lemma6.2; v3 Lemma6.3	PASS	Possible subfield degrees1 or3 overK; cyclotomic degree divides6; quadratic composita exclude orders3,4,6; unique quadratic subfields exclude7,9,14,18.
+TH-LOCAL	Postedv2 Lemma6.3; v3 Lemma6.4	PASS	A Q2 scalar of valuation divisible3 is a cube because Z2 units have bijective cube map; X³−a splits linear timesquadratic; degree3 division algebra has no quadratic subfield.
+TH-ABELIAN	Proposition7.1	PASS	Common decomposition subgroup fixes every p-prime; sigma(alpha)/alpha is a Kronecker unit; stable generated center makes subgroup trivial; a=d and n0|2hKd.
+TH-UNIFORM-OLD	Proposition7.2 postedv2	REVISE	Original arithmetic reduction valid; conjectural presentation superseded by proved TH-UNIFORM-NEW using Axiom Math Theorem1.4 and exact Odlyzko §4. Separately targeted checked before insertion.
+TH-UNIFORM-NEW	Version3 Proposition7.2	PASS	CM zeta zero-freeness excludes quadratic exceptional zero; explicit beta estimate inserts g(m)=1 into Odlyzko4.3–4.9; effective exponential estimate bounds degree; nmin | n0 | 2Hd lcm(1,...,C(H)).
+TH-BASE-EXTENSION	Version3 Remark6.1	PASS	Base-change multiplicity is [Q(pi):Q(pi^N)] ind(D_pi)/ind(D_piN), by Frobenius-root powers and Honda–Tate. The beta example has degree/index6,1→2,3 and multiplicity1. This refutes Thakur2020Prop1.2 and its following absolute-simplicity consequence. Root derivation separately targeted checked before insertion.
+DIFF-01	@@ -24,37 +24,33 @@	PASS	Title-footnote model punctuation/current review credit, version/date, and theorem-first abstract; original CC0 and empty author preserved. Abstract separately supplied and checked by root.
+DIFF-02	@@ -154,9 +150,9 @@	PASS	Historical23November credit retained with exact model name; internal run language removed without changing priority or mathematics.
+DIFF-03	@@ -207,8 +203,14 @@	PASS	Marseglia comparison specifies B/F_(p^n) to geometric isogeny class; geometrically simple ordinary case has d=1 and nmin=n0.
+DIFF-04	@@ -226,20 +228,23 @@	PASS	Introduction replaces unproved CM-degree premise with proved C(H) and divisibility common multiple; exact primary references added.
+DIFF-05	@@ -251,9 +256,8 @@	PASS	Prime-half-degree consequence applies proved B(H,1), giving ell≤B(H,1); construction unchanged.
+DIFF-06	@@ -633,6 +637,36 @@	PASS	New Remark6.1 proves exact base-extension multiplicity and corrects ThakurProp1.2 by the existing beta threefold; original section6lemmas renumber6.2–6.4.
+DIFF-07	@@ -916,46 +950,84 @@	PASS	Old conditional Proposition7.2/status text replaced by complete unconditional effective proof and exact attribution; see TH-UNIFORM-NEW and separate targeted checks.
+DIFF-08	@@ -1012,14 +1084,13 @@	PASS	Prime-half-degree proof applies newProp7.2; obsolete hypothetical commentary replaced by established relation.
+DIFF-09	@@ -1030,10 +1101,9 @@	PASS	Open questions retain sharpness and compact-formula issues while recording proved uniform existence.
+DIFF-10	@@ -1042,8 +1112,8 @@	PASS	Method attribution punctuation corrected and internal run phrase removed; historical checks remain historically attributed.
+DIFF-11	@@ -1068,7 +1138,19 @@	PASS	Method note records current all-proof/source checks, exact limited blind reproof scope, targeted analytic check and page inspection; no human or Lean rerun claimed.
+DIFF-12	@@ -1077,6 +1159,18 @@	PASS	Bibliography adds AxiomMathTheorem1.4 and originalOdlyzko; all original references preserved.

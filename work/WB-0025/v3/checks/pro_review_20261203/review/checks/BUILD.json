@@ -1,0 +1,20 @@
+{
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 / LaTeX2e 2024-11-01 patch level 2",
+  "passes": 3,
+  "command": [
+    "pdflatex",
+    "-fmt=/tmp/VOL_III_A_MOTIVES_tex/pdflatex.fmt",
+    "-output-format=pdf",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "VOL_III_A_MOTIVES_papers_thakur_descent_v3.tex"
+  ],
+  "tex_sha256": "0fa051fce62bbcc54a5f6490287e955668cd44a50f2fe571608e66df3c87ed12",
+  "pdf_sha256": "63ba39c0cf171d683b7cf802b85d6d7668c8ca469d00a914a0a635beaebd44f5",
+  "pages": 15,
+  "overfull_boxes": [],
+  "overfull_over_2pt": 0,
+  "undefined_references": [],
+  "missing_glyphs": [],
+  "status": "PASS"
+}

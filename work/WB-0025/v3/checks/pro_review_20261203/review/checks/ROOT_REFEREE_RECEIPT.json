@@ -1,0 +1,16 @@
+{
+  "date_utc": "2026-12-03T08:51:22.585832+00:00",
+  "referee": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; root",
+  "scope": "Entire source, all fifteen proofs, full exposed referee after prior sealed statement-only reconstruction",
+  "source_sha256": "0fa051fce62bbcc54a5f6490287e955668cd44a50f2fe571608e66df3c87ed12",
+  "independent_record_sha256": "ace03a36b659bba7a24ed1995a00c47f0c54667ca3c052328a2f833e21155e3d",
+  "first_posted_proof_exposure_utc": "2026-12-03T08:47:45+00:00",
+  "abstract_targeted_replacement": "Theorem-first abstract proposed by root after full reading; no change to mathematical scope",
+  "blind_main_results": [
+    "thm:divisor",
+    "thm:radical"
+  ],
+  "other_statements_check_type": "exposed full referee, not a blind reconstruction",
+  "new_source_issue": "separately targeted-checked before insertion; inserted Remark6.1 checked byroot afterward",
+  "numbered_results": 16
+}
