@@ -1,0 +1,864 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=27mm]{geometry}
+\usepackage[round,authoryear]{natbib}
+\usepackage{booktabs,longtable,array,enumitem,needspace}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbb Q}\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}\newcommand{\N}{\mathbb N}
+\newcommand{\Spec}{\operatorname{Spec}}\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/algebraic-cycles-and-motives-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\let\lamparagraph\paragraph
+\renewcommand{\paragraph}{\Needspace{5\baselineskip}\lamparagraph}
+\title{Rational Frobenius lifts: Hodge numbers, Galois images and Brauer periods\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing note for
+who proved, wrote and checked what; Claude Fable~5.2 (Anthropic) at effort max rewrote
+the abstract, the second paragraph of Section~1 and parts of the closing note. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\author{}\date{6 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $X$ be a smooth projective geometrically connected variety over $\Q$ with a smooth projective model away from finitely many primes; a prime $p$ admits a rational lift if absolute Frobenius on the fibre at $p$ extends to an endomorphism of the model over $\Z_{(p)}$. One such prime forces $h^{a,b}(X)=0$ for $a\ne b$ and the vanishing of odd cohomology, and Frobenius acts semisimply on $H^{2a}$ with eigenvalues $p^a$ times roots of unity of bounded order. If the lifting primes have positive upper density, the Galois image $G$ on the Tate-normalized even cohomology is finite and the density is at most $|Z(G)|/|G|$; above $1/4$ the image is abelian, and the Weil restriction of $\mathbb P^1$ from the splitting field of $x^4-2$ attains $1/4$ with a nonabelian image. The lifts need not commute, unlike those of Borger's $\Lambda$-schemes. We determine the least degree of a field over which the cohomology becomes abelian, with sharp examples. Lifting primes are not determined by point counts, motives or Galois representations: two surfaces over $\Z$ with the same Grothendieck class, Chow motive and number of points over every finite ring have no lift at any prime and commuting lifts at every prime, respectively. On a Severi--Brauer scheme of period $e$, an endomorphism of degree $d$ of a fibre lifts exactly when $e$ divides $d-1$, so the lifting primes have density $1/\varphi(e)$; over a number field $K$, commuting lifts on one open exist exactly when $\mu_e\subset K$. GPT-6 Astra (OpenAI), ChatGPT Pro mode, produced and checked these results in a longer study of Borger's programme; Claude Opus~5.5 (Anthropic) at effort max took them from it and checked the main proofs before posting; Claude Fable~5.2 (Anthropic) at effort max rewrote the abstract and part of the opening. No human has checked them.
+\end{abstract}
+
+\section{What rational Frobenius lifts force}
+\label{sec-lam-intro}
+In Borger's approach to geometry over the field with one element, a
+$\Lambda$-structure on a flat scheme over $\Z$ is a family of commuting
+endomorphisms, one for each prime $p$, each reducing to the $p$th-power
+Frobenius modulo $p$. Borger proved that for a separated $\Lambda$-scheme
+of finite type over $\Z$ the Galois action on the compactly supported
+$\ell$-adic cohomology of the generic fibre is abelian and becomes a sum of Tate twists over a
+cyclotomic field \citep[Theorem~6.1 and Corollary~6.2]{Borger2009}.
+
+This paper asks what much less forces for a smooth projective variety
+over $\Q$: a lift at a single prime, or lifts at a set of primes of
+positive density, with no commutation between the lifts.
+Theorem~\ref{thm-lam-lift-density} answers both. A single lift already
+forces $h^{a,b}=0$ off the diagonal and the vanishing of odd cohomology.
+If the lifting primes have positive upper density, the Galois group acts
+on the Tate-normalized even cohomology through a finite group $G$, the
+density is at most the proportion $|Z(G)|/|G|$ of central elements, and
+above $1/4$ the action is abelian. The value $1/4$ is attained with a
+nonabelian image (Proposition~\ref{prop-lam-lift-quarter}). The least
+degree $b(X)$ of a field over which the cohomology becomes abelian is the
+least index of an abelian subgroup of $G$, so that $b(X)\delta\le1/2$ when
+$G$ is nonabelian, where $\delta$ is the density of the lifting primes,
+and $b(X)\le2$ when $\delta>1/8$
+(Theorem~\ref{thm-lam-abelianizing-degree}); both bounds are sharp
+(Proposition~\ref{prop-lam-sharp-degree}). The lifting
+primes are not determined by point counts, motives or Galois
+representations (Theorem~\ref{thm-lam-indistinguishable-counts}). For
+Severi--Brauer schemes the Brauer period determines them exactly
+(Theorem~\ref{thm-lam-brauer-lifting-primes}) and decides when commuting
+lifts exist on one open (Theorem~\ref{thm-lam-brauer-commuting} and
+Corollary~\ref{cor-lam-brauer-iterates}). The statements come first, then the proofs.
+
+\subsection{Rational lifting sets and sharp density bounds}
+\label{sec-lam-statements-density}
+These statements show what the existence and density of rational lifts force, and what equal counting data cannot determine.
+
+Fix a smooth projective geometrically connected $X/\Q$ and
+a smooth projective model away from finitely many primes. Say $p$
+admits a rational lift if absolute Frobenius on its fibre extends to
+an endomorphism of the model over $\Z_{(p)}$. Both the generic
+rationality and the reduction on the entire fibre enter the result.
+
+The upper natural density of a prime set $\mathcal P$ is
+$\limsup_{x\to\infty}\#\{p\in\mathcal P:p\le x\}/\pi(x)$; its upper
+Dirichlet density is
+$\limsup_{s\downarrow1}\sum_{p\in\mathcal P}p^{-s}/\log(1/(s-1))$.
+Here $\pi(x)$ counts all rational primes, and finite exceptional sets
+do not change either density.
+
+\begin{theorem}[One lift and the density of lifts]\label{thm-lam-lift-density}
+If one such prime exists, $h^{a,b}(X)=0$ for $a\ne b$, and odd
+cohomology vanishes. On each $H^{2a}$ its Frobenius action is
+semisimple with eigenvalues $p^a$ times roots of unity of orders
+bounded in terms of the Betti numbers of $X$ alone.
+
+Let $\mathcal P$ be the set of primes admitting rational lifts. If its
+upper natural or upper Dirichlet density is positive, the representation
+on $\bigoplus_a H^{2a}_{\rm et}(X_{\overline\Q},\Q_\ell)(a)$ has finite
+image $G$ for every $\ell$. In that case the upper density is at most
+$|Z(G)|/|G|$. If the upper density exceeds $1/4$ the image is abelian
+and each cohomology group splits over $\overline\Q_\ell$ as a sum of
+finite-order Dirichlet characters with its indicated Tate twist.
+No commutation of the chosen lifts is assumed.
+\end{theorem}
+
+\nopagebreak[4]\noindent\emph{Proof: page~\pageref{proof-thm-lam-lift-density}.}
+
+\begin{proposition}[Sharpness on a geometrically connected variety]
+\label{prop-lam-lift-quarter}
+Let $K$ be the splitting field of $x^4-2$ and put
+$X=\operatorname{Res}_{K/\Q}\mathbb P^1_K$. For its smooth projective
+model over the unramified primes the rational-lift primes have density
+exactly $1/4$. The Galois action on $H^2(1)$ is nonabelian.
+\end{proposition}
+
+\nopagebreak[4]\noindent\emph{Proof: page~\pageref{proof-prop-lam-lift-quarter}.}
+
+Retain the smooth projective model and lift primes of
+Theorem~\ref{thm-lam-lift-density}. Write $\delta>0$ for either of
+their upper densities. For a number field $F\subset\overline\Q$ say
+that $F$ abelianizes the cohomology if every Tate-normalized
+$H^{2a}_{\mathrm{et}}(X_{\overline\Q},\Q_\ell)(a)$ has abelian
+$G_F$-image, for every $a$ and every $\ell$. Over
+$\overline\Q_\ell$ this means a direct sum of finite-order characters
+of $G_F$. Let $b(X)$ be the least degree of such an $F$.
+
+\begin{theorem}[The common quotient and minimum degree]
+\label{thm-lam-abelianizing-degree}
+For the different primes $\ell$, the representations of $G_\Q$ on
+$\bigoplus_a H^{2a}_{\mathrm{et}}(X_{\overline\Q},\Q_\ell)(a)$ all have the same kernel.
+Let $E/\Q$ be the fixed field of this kernel, a finite Galois extension, and let
+$G=\Gal(E/\Q)$. Then
+\[
+ b(X)=\min_{A\le G,\ A\ {\rm abelian}}[G:A].
+\]
+If $G$ is nonabelian, $b(X)\delta\le 1/2$. If $\delta>1/8$, then
+$b(X)\le2$.
+\end{theorem}
+
+\nopagebreak[4]\noindent\emph{Proof: page~\pageref{proof-thm-lam-abelianizing-degree}.}
+
+\begin{proposition}[Sharp degrees on connected projective varieties]
+\label{prop-lam-sharp-degree}
+For each $r\ge2$ there is a smooth projective geometrically connected
+$X/\Q$ with natural and Dirichlet lift density $2^{-r}$ and
+$b(X)=2^{r-1}$. In particular the strict threshold $1/8$ for a
+quadratic abelianizing field cannot be lowered.
+\end{proposition}
+
+\nopagebreak[4]\noindent\emph{Proof: page~\pageref{proof-prop-lam-sharp-degree}.}
+
+For a smooth projective scheme $S$ over a fixed nonempty open
+$U\subset\operatorname{Spec}\Z$, write $\mathcal P(S)$ for the primes of $U$ at
+which $S$ admits a rational lift, as in Theorem~\ref{thm-lam-lift-density}.
+
+\begin{theorem}\label{thm-lam-indistinguishable-counts}
+There are smooth projective geometrically connected surfaces $D,T$
+over $\Z$ with the following properties. For every smooth projective
+$S/U$ with geometrically connected fibres, the two products $D_U\times S$
+and $T_U\times S$ have the same relative Grothendieck class over $U$,
+the same Chow motive on the generic fibre, and the same number of
+points over every finite commutative $U$-algebra. Their rational
+lifting-prime sets are respectively
+\[
+                  \varnothing,\qquad \mathcal P(S).
+\]
+For $S=U$ the common count over $\F_q$ is $1+5q+q^2$.
+One of these surfaces over $\Z$ admits a commuting family of
+Frobenius lifts at every prime. The generic surfaces even have
+isomorphic integral Chow rings with their canonical classes.
+For the Weil restrictions constructed in the proof of
+Proposition~\ref{prop-lam-sharp-degree}, this comparison gives identical
+Tate-normalized Galois representations whose lifting sets are the empty
+set and, up to finitely many primes, the set of primes whose Frobenius is
+central in the Galois group of the splitting field.
+\end{theorem}
+
+\nopagebreak[4]\noindent\emph{Proof: page~\pageref{proof-thm-lam-indistinguishable-counts}.}
+
+\subsection{Brauer classes and simultaneous lifts}
+\label{sec-lam-statements-brauer}
+These statements compute a rational lifting obstruction and distinguish individual lifts from a commuting family on one open model.
+
+The period $e$ of a central simple algebra is the order of its
+class in the Brauer group, and its degree is the square root of its
+dimension over its center. For a number field $K$, a relative lift at
+$\mathfrak p$ reduces to the $N\mathfrak p$-power Frobenius, where
+$N\mathfrak p=\#(\mathcal O_K/\mathfrak p)$. The group $\mu_e$ consists
+of the $e$th roots of unity, $\mu_e(K)$ denotes its $K$-rational elements,
+and $\varphi(e)=\#(\Z/e\Z)^\times$. The exponent of a finite group is
+the least positive integer killing every element, with exponent one for
+the trivial group.
+
+\begin{theorem}\label{thm-lam-brauer-lifting-primes}
+Let $A/\Q$ be a central simple algebra of degree $n\ge2$ and
+period $e$, let $U$ be an open of $\operatorname{Spec}\Z$ on
+which it extends to an Azumaya algebra, and let $P/U$ be its
+Severi--Brauer scheme. For $p\in U$ and $d\ge1$, every specified
+endomorphism of $P_{\F_p}$ of geometric algebraic degree $d$ lifts
+over $\Z_{(p)}$ if $e\mid d-1$; none lifts otherwise. A morphism
+has algebraic degree $d$ when it pulls the geometric hyperplane
+class back to $d$ times that class.
+Consequently the $k$th iterate of absolute Frobenius lifts
+exactly when $e\mid p^k-1$. The rational lifting primes have
+natural and Dirichlet density $1/\varphi(e)$. For the $k$th iterate
+their densities are
+\[
+ \frac{\#\{u\in(\Z/e\Z)^\times:u^k=1\}}{\varphi(e)}.
+\]
+For every finite commutative $U$-algebra $R$, the $R$-scheme $P_R$
+is isomorphic to $\mathbb P_R^{n-1}$. At every prime of $U$, over the
+henselization or the completion every prescribed positive-degree
+residue endomorphism lifts, including absolute Frobenius. For $0\le j<n$ its $H^{2j}(j)$ over $\Q$
+is the one-dimensional trivial Galois representation, and its odd
+cohomology vanishes. These exact lifting densities can be arbitrarily
+small.
+\end{theorem}
+
+\nopagebreak[4]\noindent\emph{Proof: page~\pageref{proof-thm-lam-brauer-lifting-primes}.}
+
+\begin{theorem}[Commuting Frobenius lifts on Severi--Brauer varieties]
+\label{thm-lam-brauer-commuting}
+Let $A$ be a central simple algebra over a number field $K$, and
+let $e$ be its period in $\operatorname{Br}(K)$. Its Severi--Brauer
+variety admits a relative $\Lambda$-structure on some nonempty open
+of $\operatorname{Spec}\mathcal O_K$ if and only if $\mu_e\subset K$.
+More precisely, on a single such open $U$ there are commuting
+$U$-endomorphisms indexed by all its finite primes $\mathfrak p$.
+Their reductions are the $N\mathfrak p$-power Frobenius of the
+actual fibres, in the sense of \citet[Section~1, pp.~2 and~4]{BorgerDeSmit2018}.
+Every Azumaya model of $A$ has this property after shrinking when the
+condition holds. In particular over $\Q$ the permitted periods are
+$1$ and $2$. Over $K(\zeta_e)$ every Severi--Brauer variety over $K$
+acquires such a model.
+\end{theorem}
+
+\nopagebreak[4]\noindent\emph{Proof: page~\pageref{proof-thm-lam-brauer-commuting}.}
+
+\begin{corollary}[Commuting iterates over the original field]
+\label{cor-lam-brauer-iterates}
+Let $A$ be a central simple algebra over a number field $K$, of period
+$e$, and put $H=\operatorname{Gal}(K(\mu_e)/K)$, $f=\#\mu_e(K)$, and
+\[
+                       k_0=\operatorname{lcm}(e/f,\exp H).
+\]
+On a suitable nonempty open of $\operatorname{Spec}\mathcal O_K$, over which
+$A$ extends to an Azumaya algebra, the $k_0$th iterates of all residue
+Frobenii of its Severi--Brauer scheme admit simultaneous commuting lifts. The same holds at every multiple
+of $k_0$. Any uniform exponent for all primes of an open must
+be a multiple of $\exp H$. These bounds agree when $e/f$ divides
+$\exp H$.
+\end{corollary}
+
+\nopagebreak[4]\noindent\emph{Proof: page~\pageref{proof-cor-lam-brauer-iterates}.}
+
+\section{How many rational Frobenius lifts force abelian cohomology?}
+\label{sec-lam-lift-density}
+This section relates the density of rational lifting primes to the size and commutativity of the normalized Galois image.
+A separate endomorphism over $\Z_{(p)}$ for each of a set of primes
+is weaker data than a family of commuting lifts over one base. In the
+projective case the density of this set controls the global Galois
+action. The setting and the rational lifts are those of
+Section~\ref{sec-lam-statements-density}.
+
+\paragraph{Proof of Theorem~\ref{thm-lam-lift-density}.}\label{proof-thm-lam-lift-density}
+The idea is to play two properties of a rational lift against each
+other. Over $\Q$ it respects the Hodge decomposition, and Serre's Kähler
+argument \citep{SerreKahler} makes it, after normalization, an isometry;
+modulo $p$ it is Frobenius, so its pullback of a form of degree $a$ is
+divisible by $p^a$.
+The two are compatible only when the off-diagonal Hodge numbers vanish.
+Because the lift is defined over $\Q$, the Frobenius elements of lifting
+primes are central in the Galois image, and Chebotarev's theorem turns
+centrality into the density bound.
+
+\begin{proof}
+Let $f$ be the rational generic endomorphism supplied at $p$, and take
+the first Chern class $h$ of a relative ample bundle. Proper smooth
+base change gives $f^*h=ph$ on generic cohomology: on the special
+fibre Frobenius pulls back the line bundle to its $p$th power. Betti
+comparison gives the same identity on complex cohomology. The Kähler
+argument of \citet[Theorem 1 and its proof]{SerreKahler} shows that on
+degree $i$, $p^{-i/2}f^*$ preserves a positive Hermitian metric. Indeed
+it fixes the normalized Lefschetz operator in the graded cohomology
+algebra, respects the primitive decomposition and Hodge types, and
+preserves the normalized top integral. The Hodge--Riemann positive
+form on the primitive summands therefore gives the claimed isometry.
+In particular the action is semisimple and all its eigenvalues have
+absolute value $p^{i/2}$.
+
+The generic linear map on $H^b(X,\Omega^a_{X/\Q})$ is defined over
+$\Q$. Its eigenvalues occur on $H^{a+b}$ by the functorial Hodge
+decomposition. Write $m=h^{a,b}$; its determinant $D\in\Q$ satisfies
+$|D|=p^{(a+b)m/2}$. Over $\Z_{(p)}$ the differential of a Frobenius
+lift takes relative $1$-forms into $p$ times the relative differentials,
+since its reduction is zero. Exterior powers give the factor $p^a$ on
+$a$-forms. On coherent cohomology pull back first, then apply this
+divisible map of sheaves. Thus the induced map on the finite integral
+cohomology module modulo torsion has image contained in $p^a$ times
+that lattice. Properness and localization identify its rationalization
+with the generic group, so $v_p(D)\ge am$. For $m>0$ this gives $a\le b$.
+Hodge symmetry gives the reverse inequality. In degree $2a$ there is now
+only the single Hodge summand. At primes above $p$ every eigenvalue of
+$p^{-a}f^*$ is integral by the integral lattice just used. At all
+other finite places it is integral by the singular cohomology lattice
+for $f^*$ (modulo torsion). Its complex conjugates all have modulus one,
+since the normalized characteristic polynomial is rational and the
+metric computation applies to every eigenvalue. Kronecker's theorem
+makes each one a root of unity. If $B$ is the largest Betti number,
+one common exponent is the least common multiple of the $n$ with
+$\varphi(n)\le B$. This is finite. Comparison identifies the matrix
+at $p$ on $\ell$-adic cohomology for $\ell\ne p$.
+
+Fix $\ell$. Let $\rho$ be the sum of the degree-normalized actions,
+and $G$ its compact image. For $p\in\mathcal P$, $p\ne\ell$, conjugacy
+representatives of Frobenius act as the normalized $f^*$, with inverses
+if one uses arithmetic Frobenius throughout. This matrix belongs to
+$Z(G)$ because the endomorphism is defined over $\Q$. The elements of
+$Z(G)$ whose orders divide the common exponent form a finite subgroup
+$A$: they commute and are simultaneously diagonalizable in characteristic
+zero, and each diagonal entry belongs to one fixed finite group.
+The bounds only use $X$. Take a stable $\Z_\ell$-lattice and reduce
+the image modulo $\ell^k$, writing $G_k,A_k$ for the images.
+Chebotarev \citep[Theorem 8.31]{MilneANT2020} for the resulting finite Galois extension bounds both upper
+densities of $\mathcal P$ by $|A_k|/|G_k|$, since $A_k$ is central.
+If $G$ is infinite, $|G_k|$ tends to infinity whereas $|A_k|\le|A|$.
+Positive upper density thus implies $G$ finite, and Chebotarev gives
+the asserted center bound. A finite group with cyclic quotient by its
+center is abelian: lifts of a generator and central elements commute.
+Hence a nonabelian finite group has center of index at least four.
+Finally finite abelian representations split into characters of
+finite order, which by the Kronecker--Weber theorem are Dirichlet characters.
+\end{proof}
+
+\paragraph{Proof of Proposition~\ref{prop-lam-lift-quarter}.}\label{proof-prop-lam-lift-quarter}
+\begin{proof}
+The positive fourth root has degree four by Eisenstein and generates a
+real field. Adjoining $i$ gives its splitting field of degree eight.
+The roots form a square; the Galois group is its dihedral symmetry
+group $D_4$, with center of order two. Over a splitting field $X$ is a
+product of eight projective lines. It descends projectively because
+the product polarization and Segre embedding are invariant under
+permutation of factors. The same split description descends along the
+unramified finite étale extension at a good prime. The degree-two
+classes of the individual factors give the regular permutation
+representation on $H^2(1)$ by the product formula. In particular this
+representation is faithful, so the preceding centrality obstruction
+excludes every noncentral Frobenius.
+
+At a central Frobenius prime, label the split factors by the Galois set
+of embeddings of $K$. The factor permutation induced by Frobenius
+commutes with the entire descent group. It therefore descends to an
+automorphism of the model over $\Z_{(p)}$. The coordinatewise map
+$[x:y]\mapsto[x^p:y^p]$ also descends. Their composite, with the
+permutation oriented as in the split description of the special
+fibre, is its absolute Frobenius: in split coordinates it first raises
+the coordinates to $p$th powers and permutes factors by the action
+on their labels. This constructs the required rational endomorphism,
+without a compatibility choice at other primes. Chebotarev gives
+density $2/8$. More explicitly, the center fixes $i$ and
+$\sqrt 2$ and has fixed field $\Q(i,\sqrt2)=\Q(\zeta_8)$.
+The qualifying odd primes are exactly $p\equiv1\pmod8$. The split
+product also proves geometric connectedness.
+\end{proof}
+
+\subsection{One finite quotient and the degree of an abelianizing field}
+\label{sec-lam-abelianizing-degree}
+This subsection determines the smallest field extension making the common finite cohomological image abelian and proves sharp bounds.
+The density $\delta$ and the degree $b(X)$ are those defined before
+Theorem~\ref{thm-lam-abelianizing-degree}.
+
+\paragraph{Proof of Theorem~\ref{thm-lam-abelianizing-degree}.}\label{proof-thm-lam-abelianizing-degree}
+\begin{proof}
+Put $V_\ell=\bigoplus_a H^{2a}_{\mathrm{et}}(X_{\overline\Q},
+\Q_\ell)(a)$. Theorem~\ref{thm-lam-lift-density} gives a finite
+image for each $\ell$. For a pair $\ell,\ell'$ take the joint finite image
+of $G_\Q$ on $V_\ell$ and $V_{\ell'}$. Every conjugacy class in this
+group is attained at some common good prime $p\ne\ell,\ell'$ by
+Chebotarev. At $p$ the two traces equal the same rational number.
+Indeed the characteristic polynomial of geometric Frobenius in each
+untwisted degree has integer coefficients independent of $\ell$
+\citep[Theorem~1.6]{DeligneWeilI}, and normalization multiplies
+the trace in degree $2a$ by $p^{-a}$. Thus, for any joint-image
+element, its two traces are rational and equal. A finite-order linear
+map in characteristic zero has trace equal to its dimension precisely
+when it is the identity: embed its cyclotomic eigenvalues in $\C$ and
+use equality in the unit-circle triangle inequality, with the sum
+positive real. The dimensions are the same by Betti comparison.
+Consequently the two kernels agree. Varying $\ell'$ gives the single
+finite extension $E$. The argument also identifies, degree by degree,
+the rational character values of the normalized representations of $G$.
+
+For any finite field extension $F/\Q$, embedded in $\overline\Q$,
+the image of $G_F$ in $G$ has fixed field $E\cap F$ in $E$:
+an element of $E$ fixed by $G_F$ belongs to $F$. If that image $A$
+is abelian, $[G:A]=[E\cap F:\Q]\le[F:\Q]$. Conversely $E^A$
+has degree $[G:A]$ and abelianizes all the cohomology for any abelian
+$A\le G$. This proves the minimum formula, including nonnormal fields.
+
+Let $m=[G:Z(G)]$. If $G$ is nonabelian, the inverse image of any
+nontrivial cyclic subgroup of $G/Z(G)$ is abelian. Such a subgroup
+has order at least two, so $b(X)\le m/2$. Theorem~\ref{thm-lam-lift-density}
+gives $\delta\le1/m$. If $\delta>1/8$, then $m<8$.
+For a nonabelian $G$ its central quotient cannot be cyclic, so the only
+possibilities are the Klein four group or the nonabelian group of order
+six. Each has a cyclic subgroup of index two.
+\end{proof}
+
+\paragraph{Proof of Proposition~\ref{prop-lam-sharp-degree}.}\label{proof-prop-lam-sharp-degree}
+\begin{proof}
+Take $V=\F_2^r$, $W=\bigwedge^2 V$, and fix an ordered basis $e_i$.
+On $V\times W$ put
+\[
+ (x,z)(y,u)=(x+y,z+u+B(x,y)),\qquad
+ B(x,y)=\sum_{i<j}x_i y_j\,e_i\wedge e_j .
+\]
+Bilinearity gives associativity, $(0,0)$ is the identity, and the
+inverse of $(x,z)$ is $(x,z+B(x,x))$. The commutator is $(0,x\wedge y)$.
+Since $r\ge2$, the center is $0\times W$ and has index $2^r$.
+The image of an abelian subgroup in $V$ has dimension at most one,
+since two independent vectors have nonzero exterior product.
+Each line has abelian full inverse image, so the smallest index
+of an abelian subgroup is $2^{r-1}$.
+
+This finite $2$-group $G$ is solvable. By Shafarevich's theorem,
+in the version including the prime two
+\citep[Theorem~1 and Section~5]{SchmidtWingberg1998},
+there exists a finite Galois extension $E/\Q$ with group $G$.
+Set $X=\operatorname{Res}_{E/\Q}\mathbb P^1_E$. Over $E$ it is a
+product of projective lines, with the regular permutation of factors;
+the product polarization descends. Over each unramified prime it has
+the smooth projective model described in the proof of Proposition~\ref{prop-lam-lift-quarter}.
+The factor classes on $H^2(1)$ give a faithful regular permutation
+representation, and all normalized cohomology over $E$ is trivial by
+the product formula. Its common quotient is therefore exactly $G$.
+
+At an unramified prime the permutation of the split factors induced
+by Frobenius is its element in the regular action, up to conjugacy
+and the chosen orientation. A rational Frobenius lift must act
+centrally on this faithful representation, by the centrality step in the
+proof of Theorem~\ref{thm-lam-lift-density}.
+Conversely, if Frobenius is central, its permutation commutes with
+the descent action. Compose that permutation, oriented as on the
+special fibre, with coordinatewise $p$th-power maps of the projective
+lines. Both maps descend over $\Z_{(p)}$, and their composite reduces
+to absolute Frobenius. The lifting primes thus agree away from
+finitely many primes with the central Chebotarev set. Its density is
+$|Z(G)|/|G|=2^{-r}$. The minimum formula gives the stated degree.
+\end{proof}
+
+\subsection{The same counts over all finite rings and different lifting primes}
+\label{sec-lam-indistinguishable-counts}
+This subsection shows that all finite-ring counts and the generic Chow motive can agree while rational lifting sets differ.
+
+\paragraph{Proof of Theorem~\ref{thm-lam-indistinguishable-counts}.}\label{proof-thm-lam-indistinguishable-counts}
+The idea is to compare two blowups of $\mathbb P^2_\Z$ at four points:
+in general position, giving the split quintic del Pezzo surface $D$,
+and at torus-fixed points, giving a toric surface $T$. The blowup
+formulas cannot tell them apart, while the toric structure gives $T$
+commuting lifts of Frobenius and a count of ramification along the ten
+$(-1)$-curves rules out any lift on $D$. That $D$ has no lift also
+follows from the stronger results of Achinger, Witaszek and Zdanowicz
+modulo $p^2$ (see the remark after the proof); what is new here is the
+pairing with a toric surface that has the same counts.
+
+\begin{proof}
+Take $D$ to be the blowup of $\mathbb P^2_\Z$ at the three coordinate
+vertices and at $[1:1:1]$. These sections are disjoint and the four
+three-point determinants are units, so every fibre is the split
+quintic del Pezzo surface. Take $T$ to be a split toric surface
+obtained by four successive blowups of torus-fixed sections of
+$\mathbb P^2_\Z$ and its transforms, using for instance the three
+vertices and an invariant section on the first exceptional line.
+Regular fan subdivision preserves smoothness and projectivity. The
+multiplications by $p$ on its fan give mutually commuting morphisms
+over $\Z$ lifting absolute Frobenius. A torus-fixed section $e$
+gives, from any lift $F$ on $T_U\times S$, the lift
+$s\mapsto\operatorname{pr}_S F(e,s)$ on $S$. Conversely take the
+product of a lift on $S$ with the toric $p$th-power map.
+
+In the relative Grothendieck ring, blowing up one section replaces
+its class by the class of its projective normal line bundle, a
+$\mathbb P^1$-bundle, and adds $\mathbb L$. Both surfaces therefore
+have class $1+5\mathbb L+\mathbb L^2$. On the generic fibre the
+blowup formula for Chow motives gives one unit summand, five
+Lefschetz summands and their tensor square as last summand.
+In the integral Chow ring of either generic surface, the pulled-back
+line and the total exceptional transforms freely generate the divisor
+group modulo rational equivalence; their intersection form is
+$\operatorname{diag}(1,-1,-1,-1,-1)$ in the degree-one point class.
+The canonical class has coordinates $(-3,1,1,1,1)$ in both bases.
+These assertions follow successively from the projective blowup formula
+and the projection formula, including for the infinitely near fourth
+center. Multiplication and tensor product with $S$ give the asserted
+class and motive. In particular each degree of $\ell$-adic cohomology
+has the same Galois representation. If $R$ is a finite local ring
+with maximal ideal $\mathfrak m$ and residue field $k$, smoothness
+and lifting through its powers give
+$\#Y(R)=|\mathfrak m|^{\dim Y}\#Y(k)$ for each of these models $Y$:
+through a square-zero layer the lifts of a point form a torsor under
+the tangent space tensored with that layer. A finite ring is a
+product of local rings. This proves the full finite-ring assertion.
+
+To exclude a lift on $D_U\times S$, suppose one exists at $p$ and
+write $f$ for its characteristic-zero generic map. For every line
+bundle extending over the model its pullback class under $f$ equals
+$p$ times the original numerical class, by proper smooth base change
+of first Chern classes. In particular the pullback of an ample class
+is ample. The map is finite surjective, since it contracts no curve
+and its top self-intersection is positive. It is separable in
+characteristic zero, with effective ramification divisor $R_f$ of
+class $K-f^*K$. Its numerical class is therefore $(1-p)K$.
+
+The four exceptional lines and the strict transforms of the six
+joining lines give ten $(-1)$-curves $E_i$ with $(-K_D)E_i=1$.
+Regard their products with $S$ as prime divisors $B_i$. If $b_i$
+is the coefficient of $B_i$ in $f^*B_i$, the remaining effective
+divisor has nonnegative intersection with a general ruling
+$E_i\times\{s\}$ in $B_i$. The total intersection is $-p$ and
+$B_i$ has intersection $-1$ with that ruling. Hence $b_i\ge p$.
+The ramification along $B_i$ is at least $b_i-1$: finiteness
+forces its image to be the divisor $B_i$, and a local equation for
+the target divisor pulls back to a unit times a $b_i$th power
+of a parameter at its generic point. Thus
+$R_f\ge(p-1)\sum_i B_i$. Intersect with a general ample curve
+of class $-mK_D$ in a general fibre $D\times\{s\}$, for $m$
+sufficiently large. The degree of $R_f$ is $5m(p-1)$, whereas
+the ten divisors contribute $10m(p-1)$. This contradiction excludes
+every lift, including lifts that mix the two factors, and the argument
+works at every prime of $U$.
+The final Chebotarev assertion follows by applying the two
+equalities of lifting sets to the earlier Weil restrictions.
+\end{proof}
+
+The geometric nonliftability of a nontoric smooth rational surface
+and its persistence in a smooth proper product already follow from the
+stronger modulo-$p^2$ results of Achinger, Witaszek and Zdanowicz
+\citep[Proposition~6.4 and Corollary~2.11]{AWZliftII}.
+The comparison here pairs those obstructions with explicit integral
+models having identical finite-ring counts and with each prescribed
+lifting set $\mathcal P(S)$.
+
+\section{The exact rational lifting primes of a Severi--Brauer model}
+\label{sec-lam-brauer-lifting}
+This section computes the Brauer obstruction to individual lifts and then constructs commuting lifts or a common iterate on one open model.
+A Brauer class gives an independently detectable obstruction even
+when all Tate-normalized Galois representations are trivial and
+every finite-ring reduction is a projective space.
+
+\paragraph{Proof of Theorem~\ref{thm-lam-brauer-lifting-primes}.}\label{proof-thm-lam-brauer-lifting-primes}
+The idea is to treat the endomorphisms themselves as points of a
+scheme. The degree-$d$ endomorphisms of a projective space are an open
+subset of the projective space of $n$-tuples of degree-$d$ forms; for
+the twisted form $P$ this space is a second Severi--Brauer scheme $Q$,
+whose class is $(1-d)$ times the class of $A$, as in Liedtke's formula
+for twisted linear systems. A lift is a rational point of $Q$, and when
+the class of $Q$ vanishes every prescribed endomorphism of the special
+fibre lifts.
+\begin{proof}
+Work over the local ring $B=\Z_{(p)}$. On the split projective space
+of lines in $V=B^n$, degree-$d$ maps are represented by the
+basepoint-free open in the projective space of
+\[
+                 W=V\otimes\operatorname{Sym}^d(V^\vee).
+\]
+Indeed a point represents $n$ degree-$d$ homogeneous forms up to
+common scalar, and their evaluation defines a morphism precisely
+when they have no common geometric zero in a fibre. Properness of
+the incidence locus makes this an open condition on the coefficients.
+This description is compatible with base change and with conjugation
+of the maps by projective coordinates. In particular it descends,
+together with its evaluation morphism, along the $\operatorname{PGL}_n$
+torsor giving $P$. The ambient coefficient space becomes another
+Severi--Brauer scheme $Q/B$.
+
+The action of a scalar $z$ on $W$ is $z^{1-d}$. To compute the
+descent class lift the projective transition matrices locally to
+linear matrices. Their scalar cocycle, representing $[A]$ up to
+the common choice of convention, is raised to $1-d$ on $W$.
+Thus the generic Brauer class of $Q$ vanishes exactly when
+$(d-1)[A]=0$. This field-level necessity is also the pullback
+formula for twisted linear systems in
+\citet[Theorem~3.4(1) and Remark~3.5(2)]{LiedtkeBSMorphisms}.
+For an endomorphism over $B$ its geometric algebraic degree is
+the same in the generic and special fibres. One can see this by
+pulling back a relative polarization such as the anticanonical
+bundle and using proper smooth base change on its first Chern
+class. Relative geometric hyperplane classes have rank one and
+the anticanonical class is $n$ times their generator. Existence
+of the generic map gives a rational coefficient point in $Q$,
+so the class $(d-1)[A]$ must vanish.
+
+Conversely, when the class vanishes the generic projective space
+$Q_\Q$ has a rational point. Properness of $Q$ extends it to a
+section over the DVR $B$. A Severi--Brauer scheme with a section
+over a local ring is split: its section gives a minimal ideal
+bundle for the Azumaya algebra, whose action identifies the
+algebra or its opposite with the endomorphism algebra of that
+bundle, and a finite projective module over a local ring is free.
+Now take the coefficient point of the \emph{specified} special
+morphism. It is in the descended open. Using an isomorphism
+$Q\simeq\mathbb P^M_B$, where $M+1$ is the rank of $W$, lift its projective coordinates, with one unit coordinate, to $B$.
+The lifted section lies in the open since its inverse complement
+is closed in $\operatorname{Spec}B$ and misses the closed point.
+The descended evaluation supplies an endomorphism with precisely
+the prescribed reduction. The $p^k$-power morphism has algebraic
+degree $p^k$, so Dirichlet's theorem in residue classes (or
+cyclotomic Chebotarev) proves the two density assertions.
+
+Over a finite local $R$ the special Severi--Brauer fibre has a
+rational point by Wedderburn's theorem over its finite residue
+field. Smoothness lifts this point through the nilpotent maximal
+ideal to an $R$-section. The preceding splitting argument applies;
+products handle all finite rings. At a good prime the residue
+fibre has the same rational point. Over the henselization, or
+over the completion, smoothness and Hensel's lemma give a
+section. The split coefficient construction lifts every prescribed
+morphism in every positive degree. Over a henselization the
+data even descend to an \'etale neighborhood with unchanged
+residue field, by finite presentation. Geometrically, the powers of
+the hyperplane class generate cohomology and are invariant under
+projective coordinate changes, giving the cohomological assertion
+with the usual Tate twists. Finally the global Brauer invariant
+sequence realizes period $e$ by taking local invariants $1/e$ and
+$-1/e$ at two distinct finite places and zero at the others. As
+$e$ grows the densities $1/\varphi(e)$ can tend to zero.
+\end{proof}
+
+The same coefficient calculation applies to independent lifts over
+a number field $K$, replacing $p$ by the residue cardinality
+$N\mathfrak p$ in the Frobenius degree. For a period $e$ model
+the primes at which the residue Frobenius itself lifts have density $1/[K(\zeta_e):K]$ by
+Chebotarev, since the residue cardinality is the cyclotomic
+Frobenius exponent. The construction prescribes each individual
+reduction. It does not impose commutation on lifts chosen at
+different primes.
+
+\paragraph{Proof of Theorem~\ref{thm-lam-brauer-commuting}.}\label{proof-thm-lam-brauer-commuting}
+Necessity is a density count. For sufficiency the idea is that when
+$\mu_e\subset K$ the algebra is split over a Kummer extension by the
+clock and shift matrices, whose entries are $e$th roots of unity. Such
+monomial matrices commute with the $q$th-power maps when
+$q\equiv1\pmod e$, so each power map, composed with the descent matrix
+of its Frobenius element, descends, and these lifts commute.
+\begin{proof}
+The density of the individual lifting primes computed above is
+$1/[K(\zeta_e):K]$. All primes of an open have density one, which
+proves necessity. For sufficiency a split algebra uses ordinary
+coordinate powers. For $e>1$ fix a primitive $e$th root $\zeta\in K$.
+Write $A=M_r(D)$. The number-field cyclicity and period--index
+theorems give a cyclic maximal subfield of $D$ of degree $e$ and
+a cyclic algebra presentation \citep[Chapter~VIII,
+Theorem~2.6 and its following paragraph, p.~233]{MilneCFTBrauer}.
+By Kummer theory take a generator of this field whose $e$th
+power is $a\in K^\times$. Choosing a generator of its cyclic
+Galois group, and the corresponding crossed-product generator,
+gives a presentation
+\[
+          X^e=a,\qquad Y^e=b,\qquad XY=\zeta YX
+          \quad (b\in K^\times).
+\]
+Here the generator of the Galois group acts on $X$ by
+$X\mapsto\zeta^{-1}X$.
+
+Put $F=K(\alpha,\beta)$ with $\alpha^e=a,\ \beta^e=b$.
+Its Galois group $G$ is abelian. Write
+$g\alpha=\zeta^{u_g}\alpha$ and $g\beta=\zeta^{v_g}\beta$.
+On the basis $e_i$, $i\in\Z/e\Z$, take
+$Se_i=\zeta^i e_i$ and $Re_i=e_{i+1}$.
+Thus $SR=\zeta RS$ and the projective matrices
+\[
+                  C_g=I_r\otimes S^{-v_g}R^{u_g}
+                    \quad\text{in }\operatorname{PGL}_{re}(K)
+\]
+form a homomorphism with abelian image. The semilinear action on
+matrices given by $M\mapsto C_gg(M)C_g^{-1}$ fixes the matrix units
+on the $r$-factor and the matrices $\alpha S,\beta R$ on the
+$e$-factor. The latter satisfy the three displayed relations.
+The $e^2$ matrices $S^iR^j$ are independent, since on each cyclic
+diagonal the $e$ characters of $\Z/e\Z$ are independent. Hence
+the fixed algebra is precisely $A$, by descent and equality of
+dimensions. The induced action on projective lines in $F^{re}$
+therefore gives its Severi--Brauer variety: minimal right ideals
+of a matrix algebra are the operators with image in a fixed line.
+
+Remove the primes over $e$, the zeros and poles of $a,b$ and the
+ramified primes of $F/K$. Then the integral closure is a finite
+\'etale $G$-torsor. The same matrices define descent on the split
+projective space over it, yielding a smooth proper Azumaya model.
+Any other given Azumaya model is isomorphic to this one on a
+further open, since the generic isomorphism and its inverse spread
+out. For each remaining $\mathfrak p$ let $q=N\mathfrak p$ and
+$\sigma_{\mathfrak p}\in G$ be its arithmetic Frobenius. It is
+independent of the place over $\mathfrak p$. At these primes
+$q\equiv1\pmod e$ by reduction of $\mu_e$. In split coordinates put
+\[
+       \Phi_{\mathfrak p}
+            = C_{\sigma_{\mathfrak p}}\circ [q],
+       \qquad [q]([z_i])=[z_i^q].
+\]
+Each power map commutes with every $C_g$, since its monomial
+entries lie in $\mu_e$. The $C_g$ commute projectively. These facts
+give both equivariance for the descent datum and commutation of all
+the descended endomorphisms on that single open.
+
+To check the reduction, identify a geometric fibre using a place
+over $\mathfrak p$. Its arithmetic residue Galois action on
+geometric points is $z\mapsto C_{\sigma_{\mathfrak p}}[z_i^q]$
+by the chosen semilinear descent. The $q$-power Frobenius of the
+descended special fibre has exactly this action on geometric
+points. The fibre is geometrically reduced and separated, so those
+points determine the morphism. This verifies the specified
+Frobenius on each fibre. If prime operators outside $U$ are also
+indexed, assign the identity at those inverted primes.
+Finally, after extension to $K(\zeta_e)$ the new period divides
+$e$, so the criterion applies there.
+\end{proof}
+
+\paragraph{Proof of Corollary~\ref{cor-lam-brauer-iterates}.}\label{proof-cor-lam-brauer-iterates}
+\begin{proof}
+For $e=1$ use ordinary powers. In the cyclic presentation for
+$e>1$ write $L/K$ for the cyclic maximal subfield with generator
+$\tau$, and $Y$ for the element acting on $L$ by $\tau$ and
+satisfying $Y^e=b$. Let $F=L(\mu_e,\beta)$ where $\beta^e=b$.
+For $g\in G=\operatorname{Gal}(F/K)$ write
+\[
+       g|_L=\tau^{u_g},\qquad g\beta=\zeta^{v_g}\beta,
+       \qquad g\zeta=\zeta^{a_g}.
+\]
+Here $v_{gh}=v_g+a_gv_h$ in $\Z/e\Z$. Modify the preceding
+clock and shift descent by setting
+$C_g=I_r\otimes S^{-v_g}R^{-u_g}$. These matrices now form a
+projective Galois cocycle, since $g(S)=S^{a_g}$ and $g(R)=R$.
+In one block the twisted matrix action fixes
+$E(x)=\operatorname{diag}(\tau^{-i}x)_{i\bmod e}$ for $x\in L$
+and $\beta R$. These generate the required cyclic algebra:
+$RE(x)R^{-1}=E(\tau x)$, and over $F$ the $E(x)$ span all
+diagonal matrices by Galois separability. This again gives the
+required projective descent over a single good open after
+inverting the ramified primes and the primes of $eb$ and its
+denominators.
+
+Let $k=k_0$ and $\sigma$ be an arithmetic Frobenius in $G$ at
+a good prime of norm $q$. Since $a_\sigma\equiv q\pmod e$,
+$q^k\equiv1\pmod e$. Also
+$v_{\sigma^k}=v_\sigma(1+q+\cdots+q^{k-1})$ modulo $e$.
+The sum is divisible by $e/f$. Indeed, for $p^h\mid e/f$ with
+$p\nmid q-1$, use $(q-1)(1+\cdots+q^{k-1})=q^k-1$.
+If $p\mid q-1$, then $p^h\mid k$, and
+\[
+    \frac{q^{p^h}-1}{q-1}
+        =\prod_{j=0}^{h-1}\sum_{i=0}^{p-1}q^{ip^j}
+\]
+is divisible by $p^h$. Thus $C_{\sigma^k}$ has entries in
+$K$ because $\zeta^{v_{\sigma^k}}\in\mu_f$. It commutes
+projectively with all the $C_g$. Moreover, $\sigma^k$ fixes
+every entry of these matrices. The cocycle identity now gives
+$C_{g\sigma^kg^{-1}}=C_{\sigma^k}$ projectively. Hence the
+correction is independent of the chosen prime over $\mathfrak p$.
+As before $C_{\sigma^k}\circ[q^k]$ descends, all such maps
+commute and their reductions are the actual iterated Frobenii.
+Powers give every multiple. For the divisibility in the opposite
+direction, the necessary local degree condition forces
+$q^k\equiv1\pmod e$ for almost every prime. Chebotarev realizes
+every element of $H$ and proves $\exp H\mid k$.
+\end{proof}
+
+\section*{Method and records}
+\emph{Who found, proved and wrote what.} GPT-6 Astra (OpenAI), in ChatGPT Pro
+mode, produced the originating arguments in November 2026 and revised and
+checked them on 1--4 December 2026, as part of a longer study of bad fibres
+and zeta functions in Borger's programme (70 pages, in a series of papers
+on Connes's programme). The statements and proofs here are taken from that
+study, with the changes listed below.
+
+\emph{Checks in the writing run.} On 4 December 2026 a separate instance of
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, reconstructed the principal statements
+of the study before reading their proofs; another read the whole source
+against the primary sources, and a third read it as a newcomer.
+
+\emph{This paper.} On 5 December 2026 Claude
+Opus~5.5 (Anthropic) at effort max took these results from the study, wrote
+the abstract, the two opening paragraphs of Section~1 and this note, removed three passages of
+the proof sections that repeated definitions given with the statements, and
+replaced one reference to another result of the study by the fact it stood
+for (finite-order characters of the absolute Galois group of $\Q$ are
+Dirichlet characters, by the Kronecker--Weber theorem). It also wrote the
+outlines before the proofs of Theorems~\ref{thm-lam-lift-density},
+\ref{thm-lam-indistinguishable-counts}, \ref{thm-lam-brauer-lifting-primes}
+and~\ref{thm-lam-brauer-commuting}. On the same day Claude Fable~5.2 (Anthropic) at effort max rewrote the abstract and the second paragraph of the opening section, and gave the check and the remaining results their own paragraphs in this note; no statement or argument was changed.
+
+\emph{Check before posting.} Before posting, Claude Opus~5.5 (Anthropic) at effort max followed the proofs of Theorem~\ref{thm-lam-lift-density}, Proposition~\ref{prop-lam-lift-quarter}, Theorem~\ref{thm-lam-abelianizing-degree} and Proposition~\ref{prop-lam-sharp-degree}, the nonliftability argument in Theorem~\ref{thm-lam-indistinguishable-counts} and the lifting criterion in Theorem~\ref{thm-lam-brauer-lifting-primes}; it checked the Grothendieck-ring and Chow-ring computations of Theorem~\ref{thm-lam-indistinguishable-counts}, the descent construction of Theorem~\ref{thm-lam-brauer-commuting} and the iterate count of Corollary~\ref{cor-lam-brauer-iterates} only through their stated steps; it read the paper in full. A separate instance of Claude Opus~5.5 (Anthropic) at effort max, given this paper, then read it in full; the problems it found were corrected by hand.
+
+\emph{What is not in this paper.} The other results of the study will be
+posted separately: the comparison between the cohomology of a bad fibre of
+a proper flat $\Lambda$-scheme and its generic cohomology, with the
+resulting local zeta factors; results on arithmetic curves and on open
+subschemes of tori stable under powers; integral models of finite
+$\Lambda$-schemes; and a numerical intersection space built from the
+explicit formula.
+
+\emph{Records.} No human has checked this paper, and its results have not
+been formalized. The \href{\workbenchurl}{workbench} and the \href{\recordurl}{permanent index}
+give the records. To the extent that rights exist in this text, it is
+dedicated to the public domain under CC0~1.0.
+
+\begin{thebibliography}{99}
+\bibitem[Borger(2009)]{Borger2009}
+Borger, J. (2009).
+\emph{$\Lambda$-rings and the field with one element}
+[Preprint, arXiv:0906.3146; author edition dated 26 November 2024].
+\url{https://arxiv.org/abs/0906.3146}.
+Theorem~6.1 and Corollary~6.2.
+
+\bibitem[Borger and de Smit(2018)]{BorgerDeSmit2018}
+Borger, J., \& de Smit, B. (2018).
+\emph{Explicit class field theory and the algebraic geometry of
+$\Lambda$-rings} [Preprint, arXiv:1809.02295v1].
+Section~1, pp.~2 and~4.
+\url{https://arxiv.org/abs/1809.02295}.
+
+\bibitem[Milne(2020a)]{MilneANT2020}
+Milne, J. S. (2020a, July 19).
+\emph{Algebraic Number Theory} (Version~3.08).
+Theorem~8.31 (the Chebotarev density theorem).
+\url{https://www.jmilne.org/math/CourseNotes/ANT.pdf}.
+
+\bibitem[Serre(1960)]{SerreKahler}
+J.-P. Serre, Analogues kählériens de certaines conjectures de Weil,
+\emph{Annals of Mathematics} (2) 71 (1960), 392--394,
+Theorem 1 and its proof. \url{https://doi.org/10.2307/1970088}.
+
+\bibitem[Deligne(1974)]{DeligneWeilI}
+P. Deligne, La conjecture de Weil. I, \emph{Publications Mathématiques
+de l'IHÉS} 43 (1974), 273--307, Theorem~1.6, p.~276.
+\url{https://doi.org/10.1007/BF02684373}.
+
+\bibitem[Schmidt and Wingberg(1998)]{SchmidtWingberg1998}
+A. Schmidt and K. Wingberg, \emph{Šafarevič's theorem on solvable
+groups as Galois groups}, ANT-0136, 1998, Theorem~1 and Section~5.
+\url{https://arxiv.org/abs/math/9809211}.
+
+\bibitem[Achinger et~al.(2023)]{AWZliftII}
+P. Achinger, J. Witaszek, and M. Zdanowicz, \emph{Global Frobenius
+liftability II: surfaces and Fano threefolds}, Ann. Sc. Norm.
+Super. Pisa Cl. Sci. (5) \textbf{24} (2023), 329--366.
+Author version arXiv:2102.02788, Corollary~2.11 and Proposition~6.4.
+\url{https://arxiv.org/abs/2102.02788}.
+
+\bibitem[Liedtke(2017)]{LiedtkeBSMorphisms}
+C. Liedtke, \emph{Morphisms to Brauer--Severi varieties, with
+applications to del Pezzo surfaces}, Theorem~3.4(1) and
+Remark~3.5(2), author manuscript pp.~13--15.
+\url{https://math.nyu.edu/~tschinke/books/simons15/submitted/brauerseveri5.pdf}.
+
+\bibitem[Milne(2020b)]{MilneCFTBrauer}
+J. S. Milne, \emph{Class Field Theory}, version 4.03 (6 August 2020),
+Chapter VIII, Theorem 2.6 and the following paragraph, p.~233.
+\url{https://www.jmilne.org/math/CourseNotes/CFT.pdf}.
+
+\end{thebibliography}
+\end{document}
