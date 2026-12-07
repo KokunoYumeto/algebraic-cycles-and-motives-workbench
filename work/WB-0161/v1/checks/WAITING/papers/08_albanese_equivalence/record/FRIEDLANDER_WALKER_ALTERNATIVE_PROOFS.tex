@@ -1,0 +1,37 @@
+% Complete earlier checked Sections9--10; notation and references are those of the article.
+% Retained alternative proof; ranges superseded by the Totaro--Schoen fourfold and general rationalization.
+\section{An elliptic family with zero singular cylinder}
+Walker's proof of Theorem~6.2 turns a Friedlander cycle into a family
+whose Lawson cylinder is detected although its singular cylinder
+vanishes. We use its elliptic case and check that the resulting morphic
+invariant annihilates the parameter relations needed here.
+Let $Q^6\subset\PP^7_\C$ be a smooth quadric. The two middle-dimensional rulings give independent algebraic classes in $H_6(Q^6,\Q)$. Friedlander's existence theorem \cite[Theorem~3.4 and conventions~1.2]{friedlander}, in the form recalled by Walker \cite[Theorem~6.1]{walker}, provides a smooth hypersurface $Y\subset Q^6$ of sufficiently high degree and an integral two-cycle $\gamma$ on this fivefold that is zero in singular homology but nonzero after applying $s:L_2H_4(Y)\to L_1H_4(Y)$ and rationalizing. Only existence of such a $Y$ is needed here; no numerical degree bound is asserted. Here $L_jH_m$ is Lawson homology, and iterated $s$ gives the cycle map to singular homology.
+
+Fix any elliptic curve $E/\C$ with origin $o$, and put $X_0=Y\times E$. On $E\times X_0$ take the exterior product of $\gamma$ with $\Delta_E-E\times[o]$, ordered by its parameter and target factors. Call it $Z_0$. It has codimension four, is normalized and sends $[a]-[o]$ to $\gamma\times([a]-[o])$. Its singular cylinder $H_1(E)\to H_5(X_0)$ sends $v$ to $\operatorname{cl}(\gamma)\times v=0$. Its Lawson cylinder sends $v$ to $\gamma\times v$. To see that this map is injective over $\Q$, choose, for each nonzero $v$, a degree-one cohomology class $w$ on $E$ with $\langle v,w\rangle\ne0$. Pull $w$ back, cap with the cylinder, and integrate along $E$. The result is $\langle v,w\rangle\,s\gamma\ne0$ in $L_1H_4(Y)_\Q$, by the product calculation in the proof of \cite[Theorem 6.2]{walker}.
+
+Walker's morphic Abel--Jacobi homomorphism on algebraically trivial two-cycles is functorial for these correspondences and agrees with Albanese on zero-cycles \cite[Example 5.5 and Theorem 5.7]{walker}. For each smooth projective parameter $T$, a correspondence $W:T\dashrightarrow X_0$ carries the zero-cycle morphic Abel--Jacobi homomorphism on $T$ to that on $X_0$ by functoriality. The former is the ordinary Albanese map. Thus the value at $W_*v$ is zero whenever the degree-zero cycle $v$ is in its Albanese kernel, and all generators of $N^4(X_0)$ are killed. For the family $Z_0$ it induces the Jacobian map of the Lawson cylinder, with the standard Hodge twist. The latter has nontorsion image. In detail, the source $H_1(E,\Q)$ is pure of weight $-1$; the nonzero image in the twisted Lawson ind-mixed Hodge structure gives a nonzero complex image modulo $F^0$ by strictness, since the conjugate Hodge types of the source are $(-1,0)$ and $(0,-1)$. The integral Lawson group is countable. The rational span of its image modulo $F^0$ remains countable, and cannot contain the nonzero complex subspace just obtained. The quotient Jacobian map, whose source is $E(\C)$, therefore has nontorsion image. This is the elliptic case of the construction in the proof of \cite[Theorem 6.2]{walker}. In particular $u_{Z_0}\otimes\Q\ne0$.
+
+\begin{proof}[Completion of Theorem~\ref{thm-albanese-bundle}]
+For the prescribed $d,i$ take $m=d-6$, $j=i-4$, so that $0\le j\le m$. On $X=X_0\times\PP^m$ pull the family back and multiply by $h^j$, with $h$ the hyperplane class. It remains a normalized integral family of the claimed codimension. The singular cylinder is still zero. The projective bundle formula embeds the old $P^4(X_0)$ as the $j$-summand in $P^i(X)$, so the new family retains its nontorsion image.
+\end{proof}
+For the product just used there is also a direct left inverse: multiply by $h^{m-j}$ and integrate over $\PP^m$. The composite is the identity on the original family, with integral coefficients.
+
+\section{Smooth rational targets}
+The elliptic sixfold embeds with codimension two in a rational eightfold.
+The exceptional divisor of its blow-up raises the cycle codimension by
+one and has an integral left inverse. This preserves the family
+obstruction and supplies the rational targets.
+\begin{proof}[Proof of Theorem~\ref{thm-albanese-rational}]
+Embed the elliptic curve $E$ as a smooth plane cubic by $|3o|$. The sixfold $X_0=Y\times E$ above is a smooth codimension-two subvariety of
+\[
+ M=Q^6\times\PP^2 ,\qquad X_0\hookrightarrow M.
+\]
+Indeed $Y$ is a smooth divisor in the quadric, and the plane cubic is a divisor in the second factor. Set $W=\operatorname{Bl}_{X_0}M$. Projection from a point on the complex quadric is birational to projective space, so $M$ and $W$ are rational. Both are smooth and projective. Let $j:D\hookrightarrow W$ be the exceptional divisor, $p:D=\PP(N_{X_0/M})\to X_0$ its projective-line bundle and $\xi=c_1(\mathcal O_D(1))$. In every degree the integral map
+\[
+ j_*p^*: P^a(X_0)\longrightarrow P^{a+1}(W)
+\]
+has left inverse $-p_*j^*$. Indeed $j^*j_*u=c_1(N_{D/W})u=-\xi u$, and $p_*\xi=1$. All four operators are integral Chow correspondences and descend to the quotients by parameter relations as shown above. Applying them relatively over the elliptic parameter gives a normalized family of codimension five on $W$. Its singular cylinder is still zero by functoriality. The left inverse recovers $u_{Z_0}$ and hence its nontorsion image. In contrast $\CH^5(\PP^8)_{\rm alg}=0$.
+
+For general $i,d$, put $m=d-8$ and $j'=i-5$. Our two hypotheses say precisely $0\leq j'\leq m$. Multiply the pullback family on the rational $W\times\PP^m$ by $h^{j'}$ and use the same integral left inverse as in Theorem~\ref{thm-albanese-bundle}. This gives the claimed rational $d$-fold and codimension, with no rationalization needed for the construction.
+\end{proof}
+

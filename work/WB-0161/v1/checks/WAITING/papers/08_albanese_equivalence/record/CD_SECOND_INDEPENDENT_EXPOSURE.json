@@ -1,0 +1,77 @@
+{
+  "record_type": "protected_independent_reproof_exposure_boundary",
+  "agent": "/root/albanese_cd_independent",
+  "model": "GPT-6 Astra Pro",
+  "exact_reasoning_effort": "Inherited; runtime does not expose exact setting",
+  "boundary_recorded_utc": "2026-12-07 01:44:06 UTC",
+  "authorized_manuscript_exposure": [
+    {
+      "absolute_path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/MAIN_STATEMENTS_ONLY.tex",
+      "sha256": "95bb5643c8b5eb52dc9f197707d5393fa5bf0e197efe2e15887b6284baaf3c16",
+      "first_read_clock_observation_utc": "2026-12-07 01:31:00 UTC",
+      "content_scope": "Definitions and statements A–D only"
+    }
+  ],
+  "prohibited_material_opened": [],
+  "manuscript_proof_opened": false,
+  "manuscript_bibliography_opened": false,
+  "other_audit_reports_opened": false,
+  "existing_source_download_inventory_read": false,
+  "other_worker_mathematics_read": false,
+  "draft_comparison_performed_before_freeze": false,
+  "hints_requested": false,
+  "other_workers_contacted": [],
+  "communication_with_parent_only": true,
+  "subagents_spawned": 0,
+  "incidental_automatic_search_result_snippets": [
+    {
+      "reference": "turn706238116search4",
+      "title": "Constructions of Beilinson–Bloch height pairings",
+      "domain": "openmath-atlas.org",
+      "action": "Automatic search-result snippet displayed; page not opened; not a proof import."
+    },
+    {
+      "reference": "turn706238116search16",
+      "title": "TauCetiRoadmap motives and algebraic cycles README",
+      "domain": "webkkk.net",
+      "action": "Automatic result snippet displayed; not opened; no assertion used."
+    },
+    {
+      "reference": "turn622488789search6",
+      "title": "Integral autoduality for Murre's incidence correspondence: a characteristic-five obstruction",
+      "domain": "hexagonmath.org",
+      "action": "Automatic search-result snippet, including a provenance block for an apparently related series, displayed. Page not opened. The parent was notified. No assertion from it is imported."
+    },
+    {
+      "reference": "turn597389873search5",
+      "title": "Topology of rational equivalence closures and Lawson homology",
+      "domain": "borowiecki.dev",
+      "action": "Automatic snippet of a 2026 result displayed; page not opened; no theorem imported."
+    },
+    {
+      "references": [
+        "turn597389873search2",
+        "turn769912407search2"
+      ],
+      "title": "A Secondary Multiplicative Structure on Lawson Homology",
+      "domains": [
+        "pith.science",
+        "emergentmind.com"
+      ],
+      "action": "Automatic snippets of a 2026 result displayed despite date restrictions; pages not opened; no assertion imported."
+    }
+  ],
+  "claim_of_independence": "Statement-only manuscript exposure, with explicitly disclosed incidental independent-web-search snippets; no comparison against a manuscript proof or other audit mathematics before freeze.",
+  "own_local_writes_only_under": [
+    "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/CD_SECOND_INDEPENDENT_*.md/json",
+    "/tmp/albanese_cd_independent_sources"
+  ],
+  "persistence": "Parent handles checkpoint/persistent saving.",
+  "checking_provenance": {
+    "human_check": false,
+    "different_model_check": false,
+    "formal_verification": false,
+    "self_review": true,
+    "metadata_hashing_is_not_a_mathematical_proof_check": true
+  }
+}

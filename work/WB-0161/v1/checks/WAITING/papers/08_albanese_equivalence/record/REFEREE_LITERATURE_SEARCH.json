@@ -1,0 +1,268 @@
+{
+  "reviewer": "GPT-6 Astra Pro",
+  "effort": "inherited from the coordinating session; the exact effort setting is not exposed by the runtime",
+  "worker": "/root/recover_archive",
+  "date_utc": "2026-12-07",
+  "purpose": "Fresh statement-driven literature, priority and hypothesis-removal searches for the full manuscript referee, independent of the citation worker. Earlier later-section searches are separately identified.",
+  "frozen_candidate_sha256": "7465dae770855db53aef94b7fa6e20467d5ddc5ed88e6e07bedb3aee3a4776d7",
+  "fresh_search_engine": "system1_search_query",
+  "fresh_query_count": 21,
+  "fresh_queries": [
+    {
+      "number": 1,
+      "batch": 1,
+      "query": "\"Albanese equivalence\" \"rational\" \"Walker\""
+    },
+    {
+      "number": 2,
+      "batch": 1,
+      "query": "\"Albanese equivalence\" \"cohomology\" Friedlander"
+    },
+    {
+      "number": 3,
+      "batch": 1,
+      "query": "\"Albanese\" \"Suslin homology\" \"divisible\" kernel characteristic"
+    },
+    {
+      "number": 4,
+      "batch": 1,
+      "query": "\"Grothendieck\" \"cohomological\" \"Albanese equivalence\""
+    },
+    {
+      "number": 5,
+      "batch": 2,
+      "query": "\"Albanese equivalence\" \"projective bundle\""
+    },
+    {
+      "number": 6,
+      "batch": 2,
+      "query": "\"Albanese equivalence\" \"one-motivic\""
+    },
+    {
+      "number": 7,
+      "batch": 2,
+      "query": "\"Walker\" \"Albanese\" \"birational\" quotient cycles"
+    },
+    {
+      "number": 8,
+      "batch": 2,
+      "query": "\"Suslin homology\" \"kernel\" \"divisible\" characteristic p Albanese"
+    },
+    {
+      "number": 9,
+      "batch": 3,
+      "query": "\"morphic Abel-Jacobi\" \"rational\" varieties"
+    },
+    {
+      "number": 10,
+      "batch": 3,
+      "query": "\"Albanese equivalence\" cycles",
+      "recency_days": 1095
+    },
+    {
+      "number": 11,
+      "batch": 3,
+      "query": "\"integral Hodge\" \"Enriques\" \"degree\" rational map"
+    },
+    {
+      "number": 12,
+      "batch": 3,
+      "query": "\"one-motivic Chow\" Albanese"
+    },
+    {
+      "number": 13,
+      "batch": 4,
+      "query": "site:hexagonmath.org Albanese cycles Walker"
+    },
+    {
+      "number": 14,
+      "batch": 4,
+      "query": "site:arxiv.org \"Albanese equivalence\""
+    },
+    {
+      "number": 15,
+      "batch": 4,
+      "query": "\"A complete answer to Albanese base change for incomplete varieties\""
+    },
+    {
+      "number": 16,
+      "batch": 4,
+      "query": "\"Albanese\" \"surface\" \"Saito\" \"homological\""
+    },
+    {
+      "number": 17,
+      "batch": 5,
+      "query": "site:hexagonmath.org \"Albanese\""
+    },
+    {
+      "number": 18,
+      "batch": 5,
+      "query": "\"Albanese equivalence\" \"Friedlander\" \"Saito\""
+    },
+    {
+      "number": 19,
+      "batch": 5,
+      "query": "\"Chow\" \"Albanese\" \"birational invariant\" \"kernel\" \"Walker\"",
+      "recency_days": 1095
+    },
+    {
+      "number": 20,
+      "batch": 6,
+      "query": "Binda Krishna Suslin homology via cycles with modulus applications Theorem 1.4 arxiv"
+    },
+    {
+      "number": 21,
+      "batch": 6,
+      "query": "Ghosh Krishna Roitman Suslin homology Theorem 1.7 torsion smooth quasi projective"
+    }
+  ],
+  "earlier_later_section_query_count": 9,
+  "earlier_later_section_queries": [
+    "Ayoub Barbieri Viale 1 motivic sheaves Albanese functor Theorem 3.1.4 pdf",
+    "Saito filtration Chow groups products cycles 6.2.1 Corollary 6.3 Albanese kernel",
+    "Suzuki Walker Abel Jacobi map kernel divisible stable birational Ottem Enriques pencils",
+    "Schoen exterior product Chow groups transcendental elliptic curve Theorem 0.2 torsion",
+    "Spiess Szamuely Albanese map Theorem 1.2 algebraic closure finite field isomorphism torsion",
+    "Ayoub Barbieri Viale 0607738 1.3.11 1.3.12 Albanese",
+    "Saito Generalization Abel theorem 6.2.1 6.3 finite quotient integral algebraic homological",
+    "\"Bloch\" \"Srinivas\" \"Remarks on correspondences\" pdf 1983",
+    "\"William Fulton\" \"Intersection Theory\" \"Theorem 3.3\" pdf 1998"
+  ],
+  "retention_limit": "The exact queries are retained here. The first combined fresh result output was truncated by the tool output budget; this file is not represented as a complete raw-result archive. Other search refs identify actual returned results, not a claim that every indexed result was read. Exact per-query clock times were not recorded and are not invented.",
+  "batch_results": [
+    {
+      "batch": 1,
+      "refs": [
+        "turn472234148search2",
+        "turn472234148search6",
+        "turn472234148search3",
+        "turn472234148search8",
+        "turn472234148search4"
+      ],
+      "assessment": "ACMV Walker, Geisser Albanese/Suslin, Hu-Kahn and para-abelian results provided primary comparison leads. None by itself supplied the explicit rational zero-cylinder quotient counterexample."
+    },
+    {
+      "batch": 2,
+      "refs": [
+        "turn724194695search0",
+        "turn724194695search6",
+        "turn724194695search2",
+        "turn724194695search4",
+        "turn724194695search5"
+      ],
+      "assessment": "Albanese/Picard 1-motives, Geisser, an author publication list, ACMV and derived logarithmic Albanese sheaves were distinguished from the exact claim. Secondary bibliographic results were discovery only."
+    },
+    {
+      "batch": 3,
+      "refs": [
+        "turn251686655search7",
+        "turn251686655search1",
+        "turn251686655search3",
+        "turn251686655search4",
+        "turn251686655search9"
+      ],
+      "assessment": "The Walker primary PDF was read at the needed functoriality and elliptic-product proofs. Other integral-Hodge examples and author slides were not promoted into the specific degree or novelty claim."
+    },
+    {
+      "batch": 4,
+      "refs": [
+        "turn827185995search0",
+        "turn827185995search1",
+        "turn827185995search4",
+        "turn827185995academia5",
+        "turn827185995academia6",
+        "turn827185995search3"
+      ],
+      "assessment": "The 2026 ACMV Albanese base-change result was checked as a different comparison. An unrelated author-name match was rejected. Morihiko Saito was not confused with Hiroshi Saito."
+    },
+    {
+      "batch": 5,
+      "refs": [
+        "turn860382660search0",
+        "turn860382660search1",
+        "turn860382660search2",
+        "turn860382660search3",
+        "turn860382660search9",
+        "turn860382660search7"
+      ],
+      "assessment": "Unrelated Hexagon hits were excluded. A title corresponding to a future paper was only a search hit and was not audited. A secondary Binda-Krishna listing led to the primary GK/BK searches; no technical conclusion relies on the secondary listing."
+    },
+    {
+      "batch": 6,
+      "refs": [
+        "turn107635736search0",
+        "turn107635736academia8",
+        "turn107635736academia10",
+        "turn107635736search6",
+        "turn107635736search4"
+      ],
+      "assessment": "Material recent comparison found: Ghosh-Krishna Theorem 1.7 gives full Serre-Albanese torsion isomorphism under a smooth projective compactification hypothesis. Binda-Krishna is formulated using a smooth projective reduced-modulus pair. These hypotheses do not replace the arbitrary-parameter proof."
+    }
+  ],
+  "primary_followups": [
+    {
+      "work": "Ghosh-Krishna, Zero-cycles on normal projective varieties",
+      "url": "https://arxiv.org/pdf/2012.11249v3",
+      "refs": [
+        "turn871796022view0",
+        "turn662824118view0",
+        "turn662824118view1",
+        "turn662824118view2"
+      ],
+      "locators": "Theorem 1.7, PDF page 4; opening and hypotheses of proof in section 9.2, PDF page 40. Root separately read the entire proof.",
+      "local_pdf": "/tmp/audit_geometry_inputs/sources/Ghosh_Krishna_normal_2012_11249.pdf",
+      "bytes": 608066,
+      "sha256": "bed7c82171fbfb5df382d681851003c45ffc285cec03ee39cc67932422fd955e",
+      "publication": "Journal of the Institute of Mathematics of Jussieu 22 (2023), 2241–2295; DOI 10.1017/S1474748022000032; inspected arXiv v3, 14 January 2022"
+    },
+    {
+      "work": "Binda-Krishna, Suslin homology via cycles with modulus and applications",
+      "url": "https://arxiv.org/pdf/2202.06808v2",
+      "refs": [
+        "turn871796022view1",
+        "turn107635736search0"
+      ],
+      "locators": "Introduction and theorem scope, especially Theorem 1.4 and the defining smooth projective modulus-pair setup.",
+      "local_pdf": "/tmp/audit_geometry_inputs/sources/Binda_Krishna_modulus_2202_06808.pdf",
+      "bytes": 398498,
+      "sha256": "97dccdb9bb45671c50a632222ec6b2b32bed9d78f81873c6da1c53cf1d11f824",
+      "publication": "Transactions of the American Mathematical Society 376(2) (2023), 1445–1473; DOI 10.1090/tran/8815; inspected arXiv v2, 1 September 2022"
+    },
+    {
+      "work": "Achter-Casalaina-Martin-Vial, A complete answer to Albanese base change for incomplete varieties",
+      "url": "https://aif.centre-mersenne.org/item/10.5802/aif.3721.pdf",
+      "refs": [
+        "turn827185995search1",
+        "turn827185995search4",
+        "turn827185995academia5"
+      ],
+      "assessment": "Primary contemporary comparison; base change is not the asserted equality of generated integral relations and does not erase the stated compactification distinction."
+    },
+    {
+      "work": "Walker, The morphic Abel-Jacobi map",
+      "refs": [
+        "turn251686655search7",
+        "turn251686655search1"
+      ],
+      "local_pdf": "/tmp/audit_geometry_inputs/sources/Walker_morphic_AJ_2007.pdf",
+      "sha256": "43bf7e882cb69d67f9b68230342b35d5e6e3bead944e5e11508e46d7245c6302",
+      "locators": "Example 5.5; Theorem 5.7(4); Theorems 6.1 and 6.2 with the product proof. The morphic target is distinguished from the regular coniveau Walker target."
+    }
+  ],
+  "earlier_primary_refs": [
+    "turn623157149view0",
+    "turn623157149view1",
+    "turn969136716search4",
+    "turn969136716search9",
+    "turn623157149academia6",
+    "turn153545403search0",
+    "turn153545403search6",
+    "turn153545403search2"
+  ],
+  "access_limits": [
+    "Bloch-Srinivas 1983 original full text remained unavailable at the attempted primary locators. The IAS record explicitly did not supply it; a publication list established metadata only. The manuscript generic-point/norm/support proof was independently checked instead.",
+    "Fulton initially appeared only through subscription/preview metadata. This limit was subsequently resolved by an original second-edition facsimile on a third-party host. I personally inspected p.115; the citation worker inspected the complete stated locator ranges and recorded their page-image hashes.",
+    "No exhaustive novelty claim follows from a finite set of searches. No matching earlier explicit rational-target counterexample surviving this full quotient was found in the inspected sources. The actual prior Friedlander-Walker seed, Saito constructions, ABV reflection, and known Z4 invariant are credited explicitly."
+  ],
+  "outcome": "No mathematical blocker from current-literature checks. Material refinements were the exact GK comparison, Saito/ABV credit, precise Fulton locator, and Z4-source hypothesis in the degree corollary; all are disposed of in the referee report and integration addendum."
+}

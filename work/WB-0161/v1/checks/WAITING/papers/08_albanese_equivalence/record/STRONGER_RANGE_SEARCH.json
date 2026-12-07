@@ -1,0 +1,47 @@
+{
+  "completed_utc": "2026-12-07T02:17:38+00:00",
+  "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+  "engine": "system1_search_query for this stronger-range pass; primary sources only used as evidence",
+  "queries": [
+    "\"Albanese equivalence\" \"Totaro\"",
+    "\"Albanese\" \"generic\" \"torsion\" \"Schoen\" \"equivalence\"",
+    "\"Albanese varieties and base change\" Achter Casalaina Vial 2026",
+    "\"Simple Hironaka resolution\" \"2005\" Wlodarczyk",
+    "\"Merkurjev Suslin\" \"K-cohomology\" pdf site:math.ucla.edu",
+    "\"K-cohomology of Severi\" pdf Suslin",
+    "\"Complex varieties with infinite Chow groups modulo 2\" correction erratum",
+    "\"Albanese equivalence\" \"torsion\" generic",
+    "site:arxiv.org exact titles for Totaro, ACMV regular homomorphisms, Kahn regular homomorphism",
+    "site:hexagonmath.org \"Albanese equivalence\" \"Totaro\" (recency365)",
+    "finite birational projection hypersurface Stacks Project",
+    "\"Strong resolution of singularities in characteristic zero\" \"Encinas\" \"Hauser\" 821",
+    "\"Varieties over\" \"infinite Chow groups modulo almost all primes\" Scavia",
+    "\"Infinite torsion in Griffiths groups\" Schreieder \"algebraically\"",
+    "\"Noninjectivity of the cycle class map\" \"Scavia\" \"Suzuki\" arxiv",
+    "\"S1056-3911-01-00291-0\" pdf",
+    "\"Schoen\" \"Complex varieties\" \"(0.2)\""
+  ],
+  "query_precision_note": "The exact quoted strings are preserved where retained; the two explicitly described title/finite-projection rows are faithful search-family descriptions rather than invented verbatim tool logs. Parent and referee retain their own exact queries separately.",
+  "opened_arxiv_histories": [
+    "1502.02071",
+    "1911.09911",
+    "2007.07592",
+    "2210.05017",
+    "math/0211423",
+    "2307.05729",
+    "2011.15047",
+    "2208.06713",
+    "2605.22494"
+  ],
+  "limits": [
+    "Native Hexagon endpoint inaccessible; indexed domain search is not exhaustive.",
+    "No absence theorem from negative search results.",
+    "No recursive reading claim for all imported source dependencies."
+  ],
+  "new_exact_prior_credit": [
+    "Schoen2000 Prop3.1/Lemma3.2/Cor3.4",
+    "CTS2026 TheoremA.1",
+    "Totaro2016 Cor0.2",
+    "Scavia2024 Theorem1.1 (Schoen credit) and Cor1.4"
+  ]
+}

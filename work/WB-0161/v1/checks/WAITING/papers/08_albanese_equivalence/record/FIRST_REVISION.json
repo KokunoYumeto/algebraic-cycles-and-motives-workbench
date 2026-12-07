@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-12-07T01:11:15.989481+00:00",
+  "source_sha256": "7465dae770855db53aef94b7fa6e20467d5ddc5ed88e6e07bedb3aee3a4776d7",
+  "bytes": 79092,
+  "abstract_words_approx": 173,
+  "state": "first revised candidate; not final-refereed or built",
+  "new_proof_preintegration_check": "record/LATER_SECTIONS_INTERIM_REVIEW.md plus separate exact-candidate worker acceptance, original candidate SHA829381acc1ca70570261e0e159c1633fc47a2448ff9954bdc6ca9631e5032ec3",
+  "formal_statements": 15
+}

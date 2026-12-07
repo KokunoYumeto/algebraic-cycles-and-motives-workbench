@@ -1,0 +1,54 @@
+{
+  "paper": "08_albanese_equivalence",
+  "kind": "completed protected statement-only independent reproof freeze",
+  "frozen_at_utc": "2026-12-07T01:41:14.072068+00:00",
+  "model": "GPT-6 Astra Pro",
+  "reasoning_effort": "inherited; exact value not exposed by runtime",
+  "first_statement_access_utc": "2026-12-07T00:54:27Z",
+  "statement_packet": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/MAIN_STATEMENTS_ONLY.tex",
+    "sha256": "95bb5643c8b5eb52dc9f197707d5393fa5bf0e197efe2e15887b6284baaf3c16",
+    "bytes": 3313
+  },
+  "report": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/INDEPENDENT_REPROOF.md",
+    "sha256": "257fd11f30527546681058be90d287a622dd8ef3f2bd86c611015285b78196e9",
+    "bytes": 50770
+  },
+  "partial_freezes_preserved": {
+    "report_sha256": "28cb564cdf9504cbb015dea7167fb071015f01ba571c739021c04d3bc643a969",
+    "freeze_json_sha256": "1073a7fd326753bc2f26e9992e5ff67150e36fa26ae79cf1e31245e85a4f5f25",
+    "at_utc": "2026-12-07T01:23:23.924765Z"
+  },
+  "exposure": {
+    "read_paper08_manuscript": false,
+    "read_paper08_author_proofs": false,
+    "read_paper08_run_records_or_audit_proofs": false,
+    "received_author_or_parent_proof_hint": false,
+    "inputs": "Only the statement packet plus independently located public primary literature and standard mathematical background.",
+    "incidental_search_exposure": "Unrelated recent search snippets occurred; no identified paper08 proof or draft was opened."
+  },
+  "verdicts": {
+    "A": "independently proved using imported alteration and Weil extension theorems",
+    "B_torsion": "independently proved using imported Bloch specialization and Roitman inputs",
+    "B_integral_transpose": "independently proved",
+    "C_bundle": "independently proved from ordinary integral Chow bundle formula",
+    "C_existence": "independently proved using a new connecting generic-point survival proof and imported Totaro, Merkurjev-Suslin, Schoen theorems",
+    "D": "independently proved using the preceding seed, classical generic projection, and explicit split blow-up correspondence"
+  },
+  "actual_check_types": [
+    "independent literature-assisted mathematical proofs",
+    "primary-source statement and selected proof-passage reads",
+    "adversarial mathematical controls",
+    "provenance hash operations"
+  ],
+  "math_code_written_or_run": false,
+  "formal_prover_used": false,
+  "source_check_limits": [
+    "Imported deep theorems were not re-proved in full.",
+    "Schoen 2000 theorem and beginning of proof were read through the primary publisher index; direct full-PDF opens failed.",
+    "Generic projection was imported from a primary published research report statement, with an independent dimensional and local blow-up check.",
+    "All source access limits are stated in report section 8."
+  ],
+  "post_freeze_rule": "Preserve this report and partial freezes exactly. Subsequent manuscript exposure or corrections must be recorded separately."
+}

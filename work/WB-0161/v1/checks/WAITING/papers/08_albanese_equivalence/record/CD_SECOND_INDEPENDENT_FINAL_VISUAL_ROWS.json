@@ -1,0 +1,353 @@
+{
+  "record_type": "final_every_page_actual_visual_inspection",
+  "reviewer": "/root/albanese_cd_independent",
+  "model": "GPT-6 Astra Pro",
+  "effort": "inherited; exact setting not exposed",
+  "inspection_started_utc": "2026-12-07T02:24:54.267494+00:00",
+  "all_page_views_completed_by_utc": "2026-12-07T02:26:40.671494+00:00",
+  "frozen_utc": "2026-12-07T02:27:58.483544+00:00",
+  "status": "PASS",
+  "pages_expected": 23,
+  "pages_actually_viewed": 23,
+  "pdf_path": "/tmp/paper08_final_candidate4_build/AUDIT_GEOMETRY_PAPERS_20261206_08.pdf",
+  "pdf_bytes": 509328,
+  "pdf_sha256": "37038700f5a43ffbb1c725fbeb4226031326f8f144f6b03152861074e8bddc71",
+  "accepted_source_path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_MANUSCRIPT_CANDIDATE_4.tex",
+  "accepted_source_bytes": 94194,
+  "accepted_source_sha256": "0d3d085e79dbfa3e2288bd9ab6ce1fbb91f473c804f3a5b8cff1f83d0c16f748",
+  "posting_source_identical_at_check": true,
+  "rendering_input_provenance": "Root-supplied 150-DPI rasters; individually opened through tools.view_image and actually displayed to this reviewer. PNG/PDF derivation is supplied by root; hashes of the inspected input bytes are independently recorded.",
+  "claims_excluded": [
+    "human review",
+    "different-model review",
+    "formal proof checking",
+    "new independent compilation by this reviewer",
+    "new literature search or re-proof during this visual pass",
+    "click-testing PDF hyperlinks"
+  ],
+  "defects": [],
+  "rows": [
+    {
+      "page": 1,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-01.png",
+      "image_sha256": "dddb7efc6708aedb5bdb6a7945050c71fea4d5a49118305a5ba3861118dae080",
+      "image_bytes": 358000,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Title, abstract, beginning of Section 1, and title provenance footnote",
+      "observation": "The two-line title, superscript footnote marker, date, and abstract are readable. The long provenance footnote and its blue links fit above the page number. Main text ends cleanly above the footnote rule; no overlap or clipping."
+    },
+    {
+      "page": 2,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-02.png",
+      "image_sha256": "8bf6a8dea91e14fd3a49a7e57e488635072c05bfd9e031cefa78bfbdeef0d11c",
+      "image_bytes": 444648,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Definitions and Theorems A–D",
+      "observation": "Chow/Albanese subscripts, primary-torsion notation, the projective-bundle direct sum and arrow, and all four theorem labels render clearly. The new explicit Fermat equation, F_C^3, and Q-bar hypothesis are visible and intact. Each theorem statement remains readable across its ordinary line wraps."
+    },
+    {
+      "page": 3,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-03.png",
+      "image_sha256": "7cda838823cb811b0b7b8b7a06241d2b916ffa1384d861931f157260aeae186f",
+      "image_bytes": 435133,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "End of introduction, proof overview, Section 3, and Lemma 3.1",
+      "observation": "Section headings have accompanying text. Suslin-homology notation, Picard notation, Lemma 3.1, and its opening proof render correctly. The proof continues to page 4 at an ordinary sentence break without missing material or an isolated heading."
+    },
+    {
+      "page": 4,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-04.png",
+      "image_sha256": "00d8be565421e31f56ae45f991ea0cdc3e7f198c5c864e941285fb6e086a4dbc",
+      "image_bytes": 455866,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Lemma 3.1 proof and Section 4 / Proposition 4.1",
+      "observation": "Bars over completed curves, refined-pullback notation, and the proof-ending square are legible. Section 4 and Proposition 4.1 fit comfortably. The numbered proof begins with sufficient text; the final sentence continues normally onto page 5."
+    },
+    {
+      "page": 5,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-05.png",
+      "image_sha256": "e7844f31d3afcf17926f34e568661a62648876ad45c4c344fb7d692e29464d3c",
+      "image_bytes": 439313,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Torsion-lifting proof, steps 1–3, displays D2–D3",
+      "observation": "The exact sequence D2 and factorization D3 are fully visible with their right-hand tags. Superscripts, quotient notation, overbars, and arrow labels render correctly. The display at the foot of the page remains clear of the footer."
+    },
+    {
+      "page": 6,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-06.png",
+      "image_sha256": "201b49d19801a0fa8cbd67a6bee85423fcfa5529d0b335b027ab698c016e4009",
+      "image_bytes": 434930,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Torsion-lifting proof, steps 3–6, displays D4–D6",
+      "observation": "The labelled maps, equivalence arrow in D5, and surjectivity arrow in D6 are legible and aligned. No collision occurs between formulas and equation tags. The final proof-ending square remains inside the text area."
+    },
+    {
+      "page": 7,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-07.png",
+      "image_sha256": "6fd2d2e9104ec553b3319933eaf380ca141cb4ab780a1d6c1a4018ca7ea3d884",
+      "image_bytes": 412968,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Section 5 / proof of Theorem A and start of Section 6",
+      "observation": "The alteration correspondence display, primary-prime conditions, and Bloch-map display are intact. Both section headings have sufficient following text. Theorem B starts at the foot with a normal continuation on page 8."
+    },
+    {
+      "page": 8,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-08.png",
+      "image_sha256": "064e40bbeb7754c05d12e4c3df1554992114959a0f9c154d11f1d6075c0454c6",
+      "image_bytes": 446775,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Proof of Theorem B, Example 6.1, and Section 7",
+      "observation": "Finite-field overbars, Tate-module notation, the cohomological-action display, and the elliptic equation in Example 6.1 are clear. Theorem B ends visibly before the example. Section 7 begins without an orphaned heading."
+    },
+    {
+      "page": 9,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-09.png",
+      "image_sha256": "64819555820cbda1b24d96df79604d03c6931f7bfd6052d429098fc46299a032",
+      "image_bytes": 404315,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Section 8 projective-bundle proof and Section 9 / Lemma 9.1",
+      "observation": "The nested parentheses and summation indices in the coefficient-extraction formula fit without collision. The long Section 9 heading stays within the text width. Lemma 9.1 and its opening explanation are complete and legible."
+    },
+    {
+      "page": 10,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-10.png",
+      "image_sha256": "11f4705e807bd471a0c62b39465bad3c6c33aa9e41ec4bef7eefc3b820330845",
+      "image_bytes": 410328,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Main spread-and-compactification portion of Lemma 9.1",
+      "observation": "The finite relation, local-system map, Albanese-valued sum, and final homomorphism identity all fit inside the margins. Calligraphic families, bars, double subscripts, and primary-torsion superscripts are readable. The bottom sentence continues normally onto page 11."
+    },
+    {
+      "page": 11,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-11.png",
+      "image_sha256": "51b1e1184c8d510fd782a587155c0bff1e20abca6aca3623bae4d5272e15d456",
+      "image_bytes": 424024,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "End of Lemma 9.1, source-credit paragraph, Lemma 9.2, and main C construction",
+      "observation": "The completion of the torsion argument and its proof-ending square are clear. The Schoen / Colliot-Thélène–Schreieder credit paragraph renders correctly. Lemma 9.2, its long labelled kernel map, the nonzero tensor, the nonzero exterior product, and the bottom family formula have no clipping or collisions."
+    },
+    {
+      "page": 12,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-12.png",
+      "image_sha256": "f8c5571883f23508ff6a7aac0b59d26766f818b320b00e5a0b83513a50f824b6",
+      "image_bytes": 447838,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Completion of C, explicit Fermat alternative, and Proposition 10.1",
+      "observation": "The entire-class vanishing and dimension-range paragraph are legible. The bold explicit-choice heading, Fermat equation, Q-bar notation, prime 7, and cited scope paragraph are intact. Proposition 10.1 and both split-injection formulas fit; its proof begins cleanly."
+    },
+    {
+      "page": 13,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-13.png",
+      "image_sha256": "6eec873812e678c72f0632a0a6c0719e2891f1cd0633fa00cbaf638a07c42e49",
+      "image_bytes": 416081,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Proposition 10.1 proof, Theorem D proof, and start of Section 11",
+      "observation": "The exceptional-correspondence formula visibly includes the minus sign in L_R, and the surrounding pullback/pushforward stars remain distinct. Theorem D has its own proof-ending square. The long Section 11 heading and Proposition 11.1 fit without overflow."
+    },
+    {
+      "page": 14,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-14.png",
+      "image_sha256": "c977f51d86f43b3059e3a2c2b272cb4468e92feeb1a04fcb66543d3102c3bcfa",
+      "image_bytes": 451665,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Proposition 11.1 proof and Theorem 11.2",
+      "observation": "Dense inline Picard and cohomology formulas retain legible superscripts/subscripts. The calligraphic sheaf notation and both identifications in Theorem 11.2 are clear. Paragraph and theorem boundaries remain distinguishable; no clipped text."
+    },
+    {
+      "page": 15,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-15.png",
+      "image_sha256": "d7856f64cc2fed78b19d8c3f030f37761c9c1adebedf26621dc4f696ca8f69df",
+      "image_bytes": 475322,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Theorem 11.2 proof and Section 12 / Proposition 12.1",
+      "observation": "The calligraphic kernel K_T is visibly distinct from ordinary K notation. The long Section 12 heading fits within the margins. The rectangle expression, finite-field overbars, and proposition statement are intact; the proof continues normally onto page 16."
+    },
+    {
+      "page": 16,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-16.png",
+      "image_sha256": "cf7afe84c4389058a0593e40d4c271c67ebaafd6020257fa2b0be0e1f510ee40",
+      "image_bytes": 400580,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Rectangle proof and Section 13 / Walker-isogeny setup",
+      "observation": "The graph-correspondence display has complete arrow subscripts and correct spacing. The Walker-factorization display and definition of D^i render clearly. The long Section 13 heading remains inside the text width; no overlap or clipping."
+    },
+    {
+      "page": 17,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-17.png",
+      "image_sha256": "7f6fcbe8b15ca2665e5022a25b6b2971365858f63a645384d8d79c36bfeeb26f",
+      "image_bytes": 425036,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Theorem 13.1 and start of fixed-target subsection",
+      "observation": "The theorem, blow-up direct-sum formula, degree-transfer formulas, and proof-ending square are legible. The subsection heading 13.1 has its defining paragraph directly below. Accents, superscripts, and summation indices show no visible defects."
+    },
+    {
+      "page": 18,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-18.png",
+      "image_sha256": "96b138c957dc5bccd2b96efb740dba96e8aaa31349832c501a20cb66526db5ca",
+      "image_bytes": 516871,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Proposition 13.2 and dense fixed-target proof",
+      "observation": "All equivalences in the proposition are visible. Dense inline kernel, quotient, product, and generic-point notation stays within the margins and remains readable. The page ends in an ordinary proof continuation; no heading or display is stranded."
+    },
+    {
+      "page": 19,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-19.png",
+      "image_sha256": "d0f596d9f9e90c62272e0d63df5ffd6adc09d85ccb9b20cd96ecca70c67da2f6",
+      "image_bytes": 465222,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "End of Proposition 13.2, support Proposition 13.3, and Proposition 13.4",
+      "observation": "The support statement and its superscripted Jacobian isomorphisms render correctly. Proof endings are visible. Proposition 13.4 and several lines of its explanation remain together before the continuation on page 20."
+    },
+    {
+      "page": 20,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-20.png",
+      "image_sha256": "e2882c768b83fa401cfd5394b5f144c45c2c1816f6e76de5ebc3bce8a3299103",
+      "image_bytes": 482490,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Explicit order-two example and Corollary 13.5",
+      "observation": "The parity congruence, Legendre equation, tensor notation, and Deligne/cohomology expressions are intact. The proof-ending square is placed correctly. Corollary 13.5 is fully visible at the foot of the page without clipping."
+    },
+    {
+      "page": 21,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-21.png",
+      "image_sha256": "0d5a08a24c0f3328112aa5009a6d3f767c3cdfbde64f7851a07810163cdf60fa",
+      "image_bytes": 437615,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "Degree-obstruction proof, Scope of the examples, and Method and records",
+      "observation": "The Hodge-class quotient and its accompanying definition fit cleanly. The Scope heading and construction-range inequalities are legible. The method/provenance paragraph continues normally to page 22; the page number remains unobstructed."
+    },
+    {
+      "page": 22,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-22.png",
+      "image_sha256": "2883db58df00bc4b0bb7fc1bec2a6e79e17e03cff3ef8a97fea1e9994e68439e",
+      "image_bytes": 395848,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "End of Method and records; references 1–16",
+      "observation": "The continuing provenance links and References heading are clear. New references 1–6, including accented author names and exact source locators, render legibly. Long URLs wrap inside the text area, including references 1, 12, and 16; no entry or link is clipped."
+    },
+    {
+      "page": 23,
+      "image_path": "/tmp/audit_geometry_render08_0d3d085e/page-23.png",
+      "image_sha256": "10be270268ddcd4926ebea149ada74e204e5885ae40e87c4247e472fa7e690ef",
+      "image_bytes": 324163,
+      "image_dimensions_px": [
+        1241,
+        1754
+      ],
+      "actual_individual_image_view": true,
+      "status": "PASS",
+      "location": "References 17–29",
+      "observation": "The remaining bibliography is complete in the image. Épijournal and other accents, section symbols, DOI strings, and wrapped URLs render clearly. The final reference and final page number have ample clear margin; no missing terminal text or clipping."
+    }
+  ]
+}

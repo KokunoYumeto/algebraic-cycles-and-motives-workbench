@@ -1,0 +1,394 @@
+{
+  "schema_version": 1,
+  "reviewer": {
+    "agent": "/root/albanese_cd_independent",
+    "model": "GPT-6 Astra Pro",
+    "effort": "inherited; exact setting not exposed",
+    "human_check": false,
+    "other_model_check": false,
+    "formal_proof_check": false
+  },
+  "scope": "Literal manuscript-visible review of changed statements/proofs and affected uses; full source read for newcomer exposition.",
+  "candidate": {
+    "path": "record/STRONGER_MANUSCRIPT_CANDIDATE.tex",
+    "sha256": "bca66bbc6dbc6160e2b3b23a88b4b349ec1ee2a05c0101c96cdecda41db76ab2",
+    "bytes": 90987,
+    "lines": 1147
+  },
+  "baseline": {
+    "path": "posting_ready/AUDIT_GEOMETRY_PAPERS_20261206_08.tex",
+    "sha256": "5fe08fab7cb0a2bb096ce5b359a38c73373d197c4fb0da4d04a07c1cfb766752"
+  },
+  "mathematical_gate": "PASS_RELATIVE_TO_EXPLICIT_PRIMARY_IMPORTS",
+  "unresolved_mathematical_clauses_in_changed_scope": [],
+  "editorial_correction_recommended": [
+    "U06"
+  ],
+  "future_scavia_substitution": "Lead received after mathematical reading; not opened or used before this freeze; outside this acceptance.",
+  "rows": [
+    {
+      "id": "S01",
+      "candidate_lines": "42–48",
+      "claim": "Title/PDF title and abstract",
+      "status": "PASS",
+      "reason": "The rational-sixfold title and fourfold/sixfold, whole-integral-class, and propagated ranges match the constructions."
+    },
+    {
+      "id": "S02",
+      "candidate_lines": "60",
+      "claim": "Prior work and new contribution",
+      "status": "PASS",
+      "reason": "Totaro Corollary 0.2 and Schoen Theorem 0.2 receive explicit credit; extraction and survival modulo N are separately identified."
+    },
+    {
+      "id": "S03",
+      "candidate_lines": "80–85",
+      "claim": "Main Theorem C",
+      "status": "PASS",
+      "reason": "Integral projective-bundle clause is unchanged; new existence range and whole-class conclusion follow from Section 9."
+    },
+    {
+      "id": "S04",
+      "candidate_lines": "87–88",
+      "claim": "Main Theorem D",
+      "status": "PASS",
+      "reason": "Section 10 gives a rational sixfold in codimension four and all i≥4, d≥i+2."
+    },
+    {
+      "id": "S05",
+      "candidate_lines": "94, 527, 714–716",
+      "claim": "Former morphic route and later regular Walker map",
+      "status": "PASS",
+      "reason": "The old sixfold/eightfold route is explicitly in the record; no new proof depends on it. The two maps remain distinguished."
+    },
+    {
+      "id": "S06",
+      "candidate_lines": "108–111",
+      "claim": "Revised overview",
+      "status": "PASS_WITH_EDITORIAL_NOTE",
+      "reason": "It correctly previews the finite-witness, Roitman, normalization, and codimension-two blow-up argument; say projective line explicitly."
+    },
+    {
+      "id": "L91-01",
+      "candidate_lines": "449–455",
+      "claim": "Elliptic-family additivity in Chow",
+      "status": "PASS",
+      "reason": "E(C)=CH₀(E)⁰ and correspondence action give an actual Chow homomorphism, not merely quotient additivity."
+    },
+    {
+      "id": "L91-02",
+      "candidate_lines": "455–461",
+      "claim": "Full generated relation and finite witness",
+      "status": "PASS",
+      "reason": "Arbitrary projective Albanese-kernel generators and rational-equivalence data are all included in finite K/k₀."
+    },
+    {
+      "id": "L91-03",
+      "candidate_lines": "463",
+      "claim": "Spreading Chow equality",
+      "status": "PASS",
+      "reason": "Witnesses spread with cycles; continuity/localization and refined fibres justify the identity on the good base."
+    },
+    {
+      "id": "L91-04",
+      "candidate_lines": "465–470",
+      "claim": "Actual fibre Albanese, integrally",
+      "status": "PASS",
+      "reason": "Integral R¹ isomorphisms for all primes on the same connected base eliminate finite kernels in characteristic zero."
+    },
+    {
+      "id": "L91-05",
+      "candidate_lines": "472",
+      "claim": "Curve multisection and completion",
+      "status": "PASS",
+      "reason": "Closed point of generic fibre gives a finite function-field extension, a smooth open curve, and a nonconstant finite completed map."
+    },
+    {
+      "id": "L91-06",
+      "candidate_lines": "473",
+      "claim": "Compactification and extension",
+      "status": "PASS",
+      "reason": "Projective closure plus embedded resolution preserves the smooth open; localization extends cycles and properness extends sections."
+    },
+    {
+      "id": "L91-07",
+      "candidate_lines": "475–480",
+      "claim": "Albanese-zero section sums and Roitman",
+      "status": "PASS",
+      "reason": "The pointwise Albanese-zero morphism extends over C; a primary torsion input therefore gives a torsion Albanese-kernel zero-cycle on S_j, which is zero."
+    },
+    {
+      "id": "L91-08",
+      "candidate_lines": "482–486",
+      "claim": "Identity on all CH₀(C)⁰",
+      "status": "PASS",
+      "reason": "Move representatives off the boundary by Riemann–Roch; constant terms cancel; boundary extensions do not affect the homomorphism identity."
+    },
+    {
+      "id": "L91-09",
+      "candidate_lines": "487",
+      "claim": "Primary-torsion surjectivity for arbitrary degree",
+      "status": "PASS",
+      "reason": "f_*f^*=[δ] and primary divisibility give a lift even when ℓ divides δ."
+    },
+    {
+      "id": "L91-10",
+      "candidate_lines": "487–489",
+      "claim": "Removal of n and generic quotient conclusion",
+      "status": "PASS",
+      "reason": "Division by n inside E[ℓ∞] and actual Chow additivity imply torsion vanishing; contraposition gives infinite order in P at every generic point."
+    },
+    {
+      "id": "L92-01",
+      "candidate_lines": "491–498",
+      "claim": "Free image and splitting",
+      "status": "PASS",
+      "reason": "Finite-rank free image makes ker(c) a direct summand, with infinite mod-ℓ quotient and finite ℓ-torsion."
+    },
+    {
+      "id": "L92-02",
+      "candidate_lines": "499–504",
+      "claim": "Tensor kernel formula",
+      "status": "PASS",
+      "reason": "Direct limit gives vanishing iff ℓ^(r−1)z lies in ℓ^rK, equivalently z lies in ℓK+K[ℓ∞]."
+    },
+    {
+      "id": "L92-03",
+      "candidate_lines": "504",
+      "claim": "Finiteness of T/ℓT",
+      "status": "PASS_WITH_EDITORIAL_NOTE",
+      "reason": "Finite independent representatives lie in a finite primary subgroup; its mod-ℓ rank is bounded by dim_Fℓ K[ℓ]. Clarifying the vector-space notation is optional."
+    },
+    {
+      "id": "L92-04",
+      "candidate_lines": "504–505",
+      "claim": "Nonzero tensor in G",
+      "status": "PASS",
+      "reason": "Infinite domain and finite kernel supply a value, retained by the split inclusion into G."
+    },
+    {
+      "id": "C01",
+      "candidate_lines": "508",
+      "claim": "Totaro input over countable algebraically closed k",
+      "status": "PASS_PRIMARY_VERIFIED",
+      "reason": "Section 1 p.365 and Theorem 3.1 pp.371–372 explicitly use the algebraic closure of the moduli function field over a number field."
+    },
+    {
+      "id": "C02",
+      "candidate_lines": "508",
+      "claim": "Finite CH²(A)[ℓ]",
+      "status": "PASS_PRIMARY_VERIFIED",
+      "reason": "Merkurjev–Suslin Corollary 18.1 p.338 applies to smooth projective varieties over an algebraically closed field with invertible ℓ."
+    },
+    {
+      "id": "C03",
+      "candidate_lines": "508–512",
+      "claim": "Integral homologically trivial extraction",
+      "status": "PASS",
+      "reason": "H⁴ of an abelian variety is finite-rank free; the group lemma applies to the actual integral cycle-map image."
+    },
+    {
+      "id": "C04",
+      "candidate_lines": "514–517, 523",
+      "claim": "Schoen injection and field order",
+      "status": "PASS_PRIMARY_VERIFIED",
+      "reason": "Use original k and transcendental j(E); later k₀ enlargement is not used to reapply Schoen. The chosen primary summand is split."
+    },
+    {
+      "id": "C05",
+      "candidate_lines": "518–523",
+      "claim": "Normalized family and entire integral class",
+      "status": "PASS",
+      "reason": "External product with cl(z)=0 kills the entire integral family class; origin fibre is zero in Chow."
+    },
+    {
+      "id": "C06",
+      "candidate_lines": "523",
+      "claim": "Nontorsion in the full P³ quotient",
+      "status": "PASS",
+      "reason": "The nonzero torsion Chow value is fed to Lemma 9.1; no survival of that torsion point itself is asserted."
+    },
+    {
+      "id": "C07",
+      "candidate_lines": "525",
+      "claim": "All stronger general-target ranges",
+      "status": "PASS",
+      "reason": "m=d−4 and j=i−3 satisfy 0≤j≤m; h^(m−j) integration is an integral left inverse."
+    },
+    {
+      "id": "C08",
+      "candidate_lines": "518–523",
+      "claim": "Initial target is abelian",
+      "status": "PASS_SCOPE_REFINEMENT",
+      "reason": "E×A_C is an abelian fourfold; this may be stated explicitly in the abstract and main C without a new proof."
+    },
+    {
+      "id": "P101-01",
+      "candidate_lines": "531–538",
+      "claim": "General all-codimension split statement",
+      "status": "PASS",
+      "reason": "The proof gives one R and integral correspondences for every 0≤r≤n, and their relative versions."
+    },
+    {
+      "id": "P101-02",
+      "candidate_lines": "543",
+      "claim": "Finite map to Pⁿ",
+      "status": "PASS",
+      "reason": "General n+1 sections have no base point; ampleness forbids positive-dimensional proper fibres; proper plus quasi-finite is finite."
+    },
+    {
+      "id": "P101-03",
+      "candidate_lines": "544",
+      "claim": "Primitive linear combination",
+      "status": "PASS",
+      "reason": "Finite separability and avoidance of finitely many proper complex coefficient subspaces give θ; the trivial-extension case is explicitly handled."
+    },
+    {
+      "id": "P101-04",
+      "candidate_lines": "545",
+      "claim": "Finite birational hypersurface normalization",
+      "status": "PASS_PRIMARY_VERIFIED",
+      "reason": "The additional section preserves finiteness and gives the full function field. Normality identifies X with the normalization; Stacks tags match."
+    },
+    {
+      "id": "P101-05",
+      "candidate_lines": "547",
+      "claim": "Embedded resolution in rational ambient",
+      "status": "PASS_PRIMARY_VERIFIED",
+      "reason": "Włodarczyk Theorem 1.0.2 provides smooth strict transform via smooth-center ambient blow-ups; projectivity and rationality persist."
+    },
+    {
+      "id": "P101-06",
+      "candidate_lines": "547",
+      "claim": "Morphism Y→X",
+      "status": "PASS",
+      "reason": "Normality and dominance factor Y→H through X=H^ν. This prevents a hidden assumption of birational invariance of P."
+    },
+    {
+      "id": "P101-07",
+      "candidate_lines": "547–551",
+      "claim": "a_*a*=1 on all Chow degrees",
+      "status": "PASS",
+      "reason": "Projection formula with a_*[Y]=[X] gives the integral identity; no reverse identity on the entire Chow group is asserted."
+    },
+    {
+      "id": "P101-08",
+      "candidate_lines": "553–557",
+      "claim": "Codimension-two blow-up and sign",
+      "status": "PASS",
+      "reason": "Center dimension n in ambient n+2; normal bundle O_D(−1) gives j*j_*=−ξ and L_RI=1."
+    },
+    {
+      "id": "P101-09",
+      "candidate_lines": "551, 557",
+      "claim": "Preservation of all N relations",
+      "status": "PASS",
+      "reason": "Every operator is a Chow correspondence; composition with an arbitrary defining family preserves its same Albanese-kernel witness."
+    },
+    {
+      "id": "P101-10",
+      "candidate_lines": "538, 557",
+      "claim": "Relative fibres and whole integral class",
+      "status": "PASS",
+      "reason": "Product correspondences commute with refined fibres and integral cycle classes; the relative left inverse also holds."
+    },
+    {
+      "id": "P101-11",
+      "candidate_lines": "532–538, 543–557",
+      "claim": "Endpoint cases n=1, r=0, r=n",
+      "status": "PASS",
+      "reason": "The construction and the sign/projection formula remain valid; no nontrivial extra section or middle-degree hypothesis is used."
+    },
+    {
+      "id": "D01",
+      "candidate_lines": "560–561",
+      "claim": "Rational sixfold and projective-space distinction",
+      "status": "PASS",
+      "reason": "n=4,r=3 gives codimension four on R⁶ with retained infinite-order value; P⁴(P⁶)=0."
+    },
+    {
+      "id": "D02",
+      "candidate_lines": "562",
+      "claim": "All stronger rational ranges",
+      "status": "PASS",
+      "reason": "m=d−6 and j=i−4 satisfy the required nonnegative bounds; stabilization is rational and has the explicit integral left inverse."
+    },
+    {
+      "id": "U01",
+      "candidate_lines": "113–444",
+      "claim": "Retained A/B and projective-bundle machinery",
+      "status": "PASS_UNCHANGED",
+      "reason": "Byte-for-byte comparison with baseline passed; complete text read, with no changed dependency introduced."
+    },
+    {
+      "id": "U02",
+      "candidate_lines": "565–1093",
+      "claim": "Retained later material",
+      "status": "PASS_UNCHANGED",
+      "reason": "Byte-for-byte comparison with baseline passed; complete text read for the present compatibility review."
+    },
+    {
+      "id": "U03",
+      "candidate_lines": "744–803",
+      "claim": "Stable birational defect compatibility",
+      "status": "PASS",
+      "reason": "New rational family has two-cycles, so it lies outside the retained one-cycle and codimension-two invariance assertions."
+    },
+    {
+      "id": "U04",
+      "candidate_lines": "816–959",
+      "claim": "Fixed-target and support positive cases",
+      "status": "PASS",
+      "reason": "The fourfold seed lacks the stated CH₀-support hypothesis; the new rational target is in a different cycle degree. No contradiction or circular dependence."
+    },
+    {
+      "id": "U05",
+      "candidate_lines": "961–1093",
+      "claim": "Other explicit fourfold and degree examples",
+      "status": "PASS",
+      "reason": "These retain their separate W×E hypotheses and role; the new X₀ notation does not replace them."
+    },
+    {
+      "id": "U06",
+      "candidate_lines": "1095–1096",
+      "claim": "Closing ranges and open-case language",
+      "status": "EDITORIAL_CORRECTION_RECOMMENDED",
+      "reason": "Ranges are correct, but broad remaining-open wording should exclude the affirmative endpoint/support cases and avoid claiming a classification."
+    },
+    {
+      "id": "M01",
+      "candidate_lines": "1098–1116",
+      "claim": "Method and model provenance",
+      "status": "PASS_AT_DECLARED_SCOPE",
+      "reason": "Same-model/effort uncertainty and no-human statements are preserved. This review does not itself rerun or certify all previously recorded finite calculations."
+    },
+    {
+      "id": "B01",
+      "candidate_lines": "1119–1122",
+      "claim": "Four new bibliography entries",
+      "status": "PASS_PRIMARY_VERIFIED",
+      "reason": "Totaro, Merkurjev–Suslin, Włodarczyk, and all three Stacks locators match their uses."
+    },
+    {
+      "id": "E01",
+      "candidate_lines": "114, 655",
+      "claim": "Reuse of K_T for group and sheaf",
+      "status": "EDITORIAL_OPTIONAL",
+      "reason": "Local definitions are explicit; calligraphic notation for the sheaf kernel would help a newcomer."
+    },
+    {
+      "id": "V01",
+      "candidate_lines": "Entire candidate",
+      "claim": "Static labels and citations",
+      "status": "PASS_MECHANICAL",
+      "reason": "No duplicate labels, undefined cross-references, or undefined citation keys found."
+    },
+    {
+      "id": "V02",
+      "candidate_lines": "Entire candidate",
+      "claim": "Rendered compilation",
+      "status": "NOT_COMPLETED_ENVIRONMENT",
+      "reason": "Isolated latexmk invocation stopped before source processing because pdflatex.fmt is missing; no successful PDF build or visual inspection is claimed."
+    }
+  ]
+}

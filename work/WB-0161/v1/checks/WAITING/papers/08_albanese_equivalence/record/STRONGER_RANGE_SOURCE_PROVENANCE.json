@@ -1,0 +1,1263 @@
+{
+  "status": "ADDITIONAL_PRIMARY_CHECKS_COMPLETE; STRONGER_MANUSCRIPT_LITERAL_CHECK_PENDING",
+  "recorded_utc": "2026-12-07T02:10:43+00:00",
+  "reviewer": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+  "earlier_accepted_manuscript_hash": "5fe08fab7cb0a2bb096ce5b359a38c73373d197c4fb0da4d04a07c1cfb766752",
+  "argument_inputs": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/INDEPENDENT_REPROOF.md",
+      "bytes": 50770,
+      "sha256": "257fd11f30527546681058be90d287a622dd8ef3f2bd86c611015285b78196e9"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/RATIONALIZATION_ONE_CYCLES_AUTHOR.tex",
+      "bytes": 3709,
+      "sha256": "dd237a7832567692ab296d21e8f8ca33e81c11ca5b83f2ffd5605fd910a5d655"
+    }
+  ],
+  "entries": [
+    {
+      "id": "TotaroInfiniteChow2016",
+      "bibkey": "alb-totaro",
+      "paper_scope": "08",
+      "category": "direct",
+      "authors": "Totaro, Burt",
+      "title": "Complex varieties with infinite Chow groups modulo 2",
+      "year": "2016",
+      "publication_date": "2015-11-25 (online); 2016 (volume)",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "Published2016; arXiv1502.02071v1 only,6February2015; history opened",
+      "canonical_url": "https://doi.org/10.4007/annals.2016.183.1.7",
+      "additional_urls": [
+        "https://annals.math.princeton.edu/wp-content/uploads/annals-v183-n1-p07-p.pdf",
+        "https://arxiv.org/abs/1502.02071"
+      ],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "Complete mathematical §§1–3, printed pp364–374; Corollary0.2 p364; countable function-field setup §1 p365; Proposition2.2, Lemma2.3, Theorem3.1, Lemmas3.2–3.3. Actual page images369,371–373 additionally inspected.",
+      "verified_claim": "Infinite CH²(A)/ell for the generic principally polarized abelian threefold, including over a countable algebraic closure of the level-moduli function field. Cor0.2 already supplies the fourfold ordinary-Chow torsion exterior-product construction. It does not assert survival modulo every Albanese-kernel relation.",
+      "use_decision": "MAIN_SEED_INPUT_WITH_EXPLICIT_PRIOR_CREDIT",
+      "limits": "Local formula and descent defects have exact repairs in TOTARO_SOURCE_PROOF_REPAIR_v3.md (845a5925...). Referee accepted v3; v1 and v2 remain preserved. Bloch–Esnault, Hain, Borel, and the Lefschetz-standard-conjecture input are imported, not independently re-proved. No erratum found in bounded publisher/author search.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Totaro_infinite_Chow_2016.pdf",
+          "filename": "Totaro_infinite_Chow_2016.pdf",
+          "bytes": 366417,
+          "sha256": "935c2781799c9b9243ff69ca528061990abf6ffd1f2e55ae61682c94c86b9341",
+          "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v183-n1-p07-p.pdf",
+          "downloaded_or_verified_utc": "2026-12-07T01:44:15.905355+00:00",
+          "origin": "fresh_download",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Complete mathematical §§1–3, printed pp364–374; Corollary0.2 p364; countable function-field setup §1 p365; Proposition2.2, Lemma2.3, Theorem3.1, Lemmas3.2–3.3. Actual page images369,371–373 additionally inspected.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Totaro_infinite_Chow_2016.txt",
+          "filename": "Totaro_infinite_Chow_2016.txt",
+          "bytes": 33823,
+          "sha256": "36b48da4b50b1f50d1b2f3073d313d2730dbd1b6700813adb4c3d80133e46498",
+          "origin": "derived_text_from_named_primary",
+          "derived_from": "Totaro_infinite_Chow_2016.pdf",
+          "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v183-n1-p07-p.pdf",
+          "available": true,
+          "checked_utc": "2026-12-07T02:10:43+00:00"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "journal": "Annals of Mathematics",
+        "volume": "183",
+        "number": "1",
+        "pages": "363--375",
+        "doi": "10.4007/annals.2016.183.1.7",
+        "eprint": "1502.02071",
+        "archivePrefix": "arXiv"
+      }
+    },
+    {
+      "id": "MerkurjevSuslinK1983",
+      "bibkey": "alb-merkurjev-suslin",
+      "paper_scope": "08",
+      "category": "direct",
+      "authors": "Merkurjev, Alexander S. and Suslin, Andrei A.",
+      "title": "K-cohomology of Severi–Brauer varieties and the norm residue homomorphism",
+      "year": "1983",
+      "publication_date": "1983",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "English translation1983; Russian original1982",
+      "canonical_url": "https://doi.org/10.1070/IM1983v021n02ABEH001793",
+      "additional_urls": [
+        "https://www.mathnet.ru/php/archive.phtml?jrnid=im&option_lang=eng&paperid=1657&wshow=paper",
+        "https://www.mathnet.ru/links/200c3da5ab8bec1f54d746fe993ce400/im1657_eng.pdf"
+      ],
+      "status": "VERIFIED_PRIMARY_WEB_STATEMENT_AND_SECTION_TEXT; LOCAL_PDF_UNAVAILABLE",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "English primary PDF, §18, printed pp338–339 / physicalPDF32–33; Corollary18.1 and §§18.2–18.4 primary text actually read through web retrieval.",
+      "verified_claim": "For a smooth projective variety over an algebraically closed or finite field and an invertible integer n, CH²[n] is finite. Thus CH²(A_Qbar)[ell] is finite for the characteristic-zero threefold used here. §18.4 supplies the coefficient/coniveau description used in the Totaro repair.",
+      "use_decision": "MAIN_FINITE_TORSION_INPUT",
+      "limits": "Local PDF download failed (HTML or503), and screenshot calls returned only text placeholders. No PDF hash or visual formula check is claimed. The hashed artifact is an actual primary-web text retrieval, not a PDF. Cor18.1 wording was directly read; OCR incompleteness limits some §18 formulas. The norm-residue theorem is imported, not re-proved.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Merkurjev_Suslin_1983_web_primary_extract.json",
+          "filename": "Merkurjev_Suslin_1983_web_primary_extract.json",
+          "bytes": 24549,
+          "sha256": "6ce5d34dd9ac594d643b05037f3d6a41d3093dbfb28340a3dda29f43dac05e3e",
+          "url": "https://www.mathnet.ru/links/200c3da5ab8bec1f54d746fe993ce400/im1657_eng.pdf",
+          "origin": "PRIMARY_WEB_TEXT_EXTRACT_NOT_A_PDF",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "English primary PDF, §18, printed pp338–339 / physicalPDF32–33; Corollary18.1 and §§18.2–18.4 primary text actually read through web retrieval.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "journal": "Mathematics of the USSR-Izvestiya",
+        "volume": "21",
+        "number": "2",
+        "pages": "307--340",
+        "doi": "10.1070/IM1983v021n02ABEH001793"
+      }
+    },
+    {
+      "id": "WlodarczykResolution2005",
+      "bibkey": "alb-wlodarczyk",
+      "paper_scope": "08",
+      "category": "direct",
+      "authors": "Włodarczyk, Jarosław",
+      "title": "Simple Hironaka resolution in characteristic zero",
+      "year": "2005",
+      "publication_date": "2005-07-13 (online)",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "Published2005; additional author manuscript dated27January2010",
+      "canonical_url": "https://doi.org/10.1090/S0894-0347-05-00493-5",
+      "additional_urls": [
+        "https://www.math.purdue.edu/~wlodarcz/singularities/Resolution.pdf",
+        "https://www.math.purdue.edu/~wlodarcz/Hiron-Complexity/complexity.pdf"
+      ],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "Published Theorem1.0.2 p781/PDF3 and Theorem1.0.3 p782/PDF4; §2.4 and Proposition2.5.1 pp786–788/PDF8–10; final assembly §§5.5–5.6 p818/PDF40, opening §§5.7–5.8 p819/PDF41. Author2010 version title and Theorems1.0.2–1.0.3 PDF2–3 checked separately.",
+      "verified_claim": "Embedded resolution in a smooth characteristic-zero ambient variety uses smooth centers, is unchanged on the original smooth locus, and makes the strict transform smooth. Applied in projective space, the ambient remains smooth projective and rational.",
+      "use_decision": "RATIONALIZATION_AND_COMPACTIFICATION_INPUT",
+      "limits": "Published PDF downloaded earlier by referee, independently read and rehashed here. The detailed resolution algorithm in §§3–4 is imported rather than independently reconstructed. The2010 author version is an additional version of the same work, not a second published theorem.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Wlodarczyk_embedded_resolution_2005.pdf",
+          "filename": "Wlodarczyk_embedded_resolution_2005.pdf",
+          "bytes": 544827,
+          "sha256": "bb2d56aa9b250c1aecaabbd053efa0f49ffa315d88e414fc4fbed0a2d65abf2f",
+          "url": "https://www.math.purdue.edu/~wlodarcz/singularities/Resolution.pdf",
+          "downloaded_utc": "2026-12-07T01:38:29.778006+00:00",
+          "downloaded_by": "/root/recover_archive",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Published Theorem1.0.2 p781/PDF3 and Theorem1.0.3 p782/PDF4; §2.4 and Proposition2.5.1 pp786–788/PDF8–10; final assembly §§5.5–5.6 p818/PDF40, opening §§5.7–5.8 p819/PDF41. Author2010 version title and Theorems1.0.2–1.0.3 PDF2–3 checked separately.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+          "origin": "downloaded_primary"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Wlodarczyk_embedded_resolution_2005.txt",
+          "filename": "Wlodarczyk_embedded_resolution_2005.txt",
+          "bytes": 129959,
+          "sha256": "9520627f203017c78976759e72f379073b4de959768f181241440fe68b4a2aaa",
+          "origin": "derived_text_from_named_primary",
+          "derived_from": "Wlodarczyk_embedded_resolution_2005.pdf",
+          "url": "https://www.math.purdue.edu/~wlodarcz/singularities/Resolution.pdf",
+          "available": true,
+          "checked_utc": "2026-12-07T02:10:43+00:00"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Wlodarczyk_simple_Hironaka_2010.pdf",
+          "filename": "Wlodarczyk_simple_Hironaka_2010.pdf",
+          "bytes": 329184,
+          "sha256": "db5e2913958918ec648af16227943fd8079c0448bc03ed8c59550aacef9c2421",
+          "url": "https://www.math.purdue.edu/~wlodarcz/Hiron-Complexity/complexity.pdf",
+          "downloaded_or_verified_utc": "2026-12-07T01:44:18.824880+00:00",
+          "origin": "fresh_download",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Published Theorem1.0.2 p781/PDF3 and Theorem1.0.3 p782/PDF4; §2.4 and Proposition2.5.1 pp786–788/PDF8–10; final assembly §§5.5–5.6 p818/PDF40, opening §§5.7–5.8 p819/PDF41. Author2010 version title and Theorems1.0.2–1.0.3 PDF2–3 checked separately.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Wlodarczyk_simple_Hironaka_2010.txt",
+          "filename": "Wlodarczyk_simple_Hironaka_2010.txt",
+          "bytes": 103601,
+          "sha256": "482104a09332e2fbae0006e43d7c15aebc00c99a2d44b970ab00928220402cfe",
+          "origin": "derived_text_from_named_primary",
+          "derived_from": "Wlodarczyk_simple_Hironaka_2010.pdf",
+          "url": "https://www.math.purdue.edu/~wlodarcz/Hiron-Complexity/complexity.pdf",
+          "available": true,
+          "checked_utc": "2026-12-07T02:10:43+00:00"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "journal": "Journal of the American Mathematical Society",
+        "volume": "18",
+        "number": "4",
+        "pages": "779--822",
+        "doi": "10.1090/S0894-0347-05-00493-5"
+      }
+    },
+    {
+      "id": "DeJongAlterations1996",
+      "bibkey": "alb-dejong",
+      "paper_scope": "08",
+      "category": "direct",
+      "authors": "de Jong, Aise Johan",
+      "title": "Smoothness, semi-stability and alterations",
+      "year": "1996",
+      "publication_date": "1996",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "Published primary facsimile",
+      "canonical_url": "https://www.numdam.org/item/PMIHES_1996__83__51_0.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "Theorem4.1 and Remark4.2 printedp66/PDF17; opening proof/reductions4.3–4.10 pp66–67.",
+      "verified_claim": "Over a perfect field the alteration can be generically étale; its source has a regular projective compactification, which is smooth over the perfect field. This matches the imported input in the independent proof of integral Albanese descent.",
+      "use_decision": "FROZEN_INDEPENDENT_PROOF_INPUT",
+      "limits": "The cited statement and opening proof reductions were personally read after the independent proof froze. The complete alteration construction is not re-proved or claimed fully audited.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/deJong_alterations_1996.pdf",
+          "filename": "deJong_alterations_1996.pdf",
+          "bytes": 5538966,
+          "sha256": "9e4e7dab2525e9a0fb0820752434c5a168914873b6118f5a967fcccae257ffb7",
+          "url": "https://www.numdam.org/item/PMIHES_1996__83__51_0.pdf",
+          "downloaded_or_verified_utc": "2026-12-07T01:44:15.018227+00:00",
+          "origin": "fresh_download",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Theorem4.1 and Remark4.2 printedp66/PDF17; opening proof/reductions4.3–4.10 pp66–67.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/deJong_alterations_1996.txt",
+          "filename": "deJong_alterations_1996.txt",
+          "bytes": 113662,
+          "sha256": "2e5161854dbc4d7d20175ae5b03f5dd8dee9a842748bfa3c738ea01fc045f612",
+          "origin": "derived_text_from_named_primary",
+          "derived_from": "deJong_alterations_1996.pdf",
+          "url": "https://www.numdam.org/item/PMIHES_1996__83__51_0.pdf",
+          "available": true,
+          "checked_utc": "2026-12-07T02:10:43+00:00"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "journal": "Publications Mathématiques de l'IHÉS",
+        "volume": "83",
+        "pages": "51--93"
+      }
+    },
+    {
+      "id": "MilneAbelianVarieties1998",
+      "bibkey": "alb-milne-av1998",
+      "paper_scope": "08",
+      "category": "direct",
+      "authors": "Milne, James S.",
+      "title": "Abelian varieties",
+      "year": "1998",
+      "publication_date": "1998-07-27",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "Version1.1,27July1998",
+      "canonical_url": "https://www.jmilne.org/math/CourseNotes/AV110.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "Version1.1 title/date; Theorem3.2 and Lemma3.3 complete proofs, printedpp16–17/PDF18–19; Lemma3.9 and Proposition3.10 complete proofs printedpp18–19/PDF20–21.",
+      "verified_claim": "Extension of rational maps to abelian varieties and rigidity/factorization used in the independent proof. The correct physical pages for Lemma3.9/Prop3.10 are20–21; the frozen independent report says19–20.",
+      "use_decision": "FROZEN_INDEPENDENT_PROOF_INPUT",
+      "limits": "Author course notes, distinct from the already registered1986 chapter. The frozen report is not edited; its one-page physical-locator discrepancy is disclosed here.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Milne_AV110_1998.pdf",
+          "filename": "Milne_AV110_1998.pdf",
+          "bytes": 1143426,
+          "sha256": "d67f407faffaea329565f000ba33923a29778d28c29a4fd0e0d808a8fa816e4c",
+          "url": "https://www.jmilne.org/math/CourseNotes/AV110.pdf",
+          "downloaded_or_verified_utc": "2026-12-07T01:44:16.666696+00:00",
+          "origin": "fresh_download",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Version1.1 title/date; Theorem3.2 and Lemma3.3 complete proofs, printedpp16–17/PDF18–19; Lemma3.9 and Proposition3.10 complete proofs printedpp18–19/PDF20–21.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Milne_AV110_1998.txt",
+          "filename": "Milne_AV110_1998.txt",
+          "bytes": 276762,
+          "sha256": "ff2869bed43075e279219c838f01848f786a344c92391cc66a03f0e85af72c52",
+          "origin": "derived_text_from_named_primary",
+          "derived_from": "Milne_AV110_1998.pdf",
+          "url": "https://www.jmilne.org/math/CourseNotes/AV110.pdf",
+          "available": true,
+          "checked_utc": "2026-12-07T02:10:43+00:00"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "howpublished": "Author course notes, version1.1",
+        "note": "27July1998"
+      }
+    },
+    {
+      "id": "StacksProjectiveBlowup02TX0FVA",
+      "bibkey": "alb-stacks-bundle-blowup",
+      "paper_scope": "08",
+      "category": "direct",
+      "authors": "The Stacks Project Authors",
+      "title": "The Stacks Project: projective bundle and blow-up formulas",
+      "year": "2026",
+      "publication_date": "2026-12-07 (access)",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "Live primary HTML pinned by hashes",
+      "canonical_url": "https://stacks.math.columbia.edu/tag/02TX",
+      "additional_urls": [
+        "https://stacks.math.columbia.edu/tag/0FVA"
+      ],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "Tag02TX/Lemma42.36.2 and Tag0FVA/Lemma42.59.11, complete statements and proofs as served during this run.",
+      "verified_claim": "Integral projective-bundle decomposition and the precise blow-up excess/intersection identity. Tag0FVA is not mislabelled as the entire Chow-group blow-up decomposition.",
+      "use_decision": "FROZEN_INDEPENDENT_PROOF_INPUT",
+      "limits": "Live text pinned by hashes. Tag02TX localization paragraph incorrectly says k-cycle; the class has dimension k+r−1. This local dimension correction leaves the formula and induction valid. Numbering is access-version dependent; tags are stable locators.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Stacks_02TX.html",
+          "filename": "Stacks_02TX.html",
+          "bytes": 19175,
+          "sha256": "cae2c878ac1e2e5c1e0b6d8b63d3d15c5a260f9911ca1afede7e4be32488f59f",
+          "url": "https://stacks.math.columbia.edu/tag/02TX",
+          "downloaded_or_verified_utc": "2026-12-07T01:44:19.640921+00:00",
+          "origin": "fresh_download",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Tag02TX/Lemma42.36.2 and Tag0FVA/Lemma42.59.11, complete statements and proofs as served during this run.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Stacks_0FVA.html",
+          "filename": "Stacks_0FVA.html",
+          "bytes": 16331,
+          "sha256": "72f72fc5d19872db2ac10b6a98d05683b6088874c609f2619179ccb694f1db1b",
+          "url": "https://stacks.math.columbia.edu/tag/0FVA",
+          "downloaded_or_verified_utc": "2026-12-07T01:44:19.673726+00:00",
+          "origin": "fresh_download",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Tag02TX/Lemma42.36.2 and Tag0FVA/Lemma42.59.11, complete statements and proofs as served during this run.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "howpublished": "Tags02TX and0FVA",
+        "note": "Accessed7December2026"
+      }
+    },
+    {
+      "id": "ACMVRegular2023",
+      "bibkey": "alb-acmv-regular",
+      "paper_scope": "08",
+      "category": "scope",
+      "authors": "Achter, Jeffrey D. and Casalaina-Martin, Sebastian and Vial, Charles",
+      "title": "A functorial approach to regular homomorphisms",
+      "year": "2023",
+      "publication_date": "2023",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "Author final version; arXiv1911.09911v2,12October2022; first22November2019",
+      "canonical_url": "https://doi.org/10.14231/AG-2023-003",
+      "additional_urls": [
+        "https://www.math.colostate.edu/~achter/math/algrep1022.pdf",
+        "https://arxiv.org/abs/1911.09911"
+      ],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "Author final version §§7.2–8.2, PDF28–31: Lemma7.6, Theorems7.7/7.9, Proposition7.13, Theorem8.1 and Proposition8.2, with nearby proofs; arXiv history opened.",
+      "verified_claim": "Relative regular homomorphisms/algebraic representatives and codimension-two torsion/Tate-module results are relevant background, but do not identify the manuscript quotient P with an algebraic representative.",
+      "use_decision": "SCOPE_COMPARISON_IN_FROZEN_INDEPENDENT_PROOF",
+      "limits": "Only the named sections and arguments were personally read, not all40 pages or every imported comparison theorem.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/ACMV_regular_2023.pdf",
+          "filename": "ACMV_regular_2023.pdf",
+          "bytes": 384810,
+          "sha256": "5d290d53221c243434624865deeb545faf228e395b364ba3e15f7484ce708f23",
+          "url": "https://www.math.colostate.edu/~achter/math/algrep1022.pdf",
+          "downloaded_or_verified_utc": "2026-12-07T01:44:14.034524+00:00",
+          "origin": "fresh_download",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Author final version §§7.2–8.2, PDF28–31: Lemma7.6, Theorems7.7/7.9, Proposition7.13, Theorem8.1 and Proposition8.2, with nearby proofs; arXiv history opened.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/ACMV_regular_2023.txt",
+          "filename": "ACMV_regular_2023.txt",
+          "bytes": 131210,
+          "sha256": "7dbff7402c1f35f999465f213e5370716bd1b6de50e7160f5a7760097642b5f0",
+          "origin": "derived_text_from_named_primary",
+          "derived_from": "ACMV_regular_2023.pdf",
+          "url": "https://www.math.colostate.edu/~achter/math/algrep1022.pdf",
+          "available": true,
+          "checked_utc": "2026-12-07T02:10:43+00:00"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "journal": "Algebraic Geometry",
+        "volume": "10",
+        "number": "1",
+        "pages": "87--129",
+        "doi": "10.14231/AG-2023-003",
+        "eprint": "1911.09911",
+        "archivePrefix": "arXiv"
+      }
+    },
+    {
+      "id": "SchoenNonrepresentability1993",
+      "bibkey": "alb-schoen-nonrepresentability",
+      "paper_scope": "08",
+      "category": "scope",
+      "authors": "Schoen, Chad",
+      "title": "On Hodge structures and non-representability of Chow groups",
+      "year": "1993",
+      "publication_date": "1993",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "Published primary facsimile",
+      "canonical_url": "https://www.numdam.org/article/CM_1993__88_3_285_0.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "Introduction/Theorems0.3–0.8 pp285–289/PDF2–6; Definitions1.5–1.6 p291/PDF8; Lemma1.8, Proposition1.10 and Lemma1.11 with proofs pp291–294/PDF8–11; Corollary1.17 p295/PDF12.",
+      "verified_claim": "Prior non-representability/weak-representability results and generic-point methods. Some stated consequences depend on generalized Hodge conjectures. No theorem identifying the present quotient by all generated Albanese relations was found in the inspected passages.",
+      "use_decision": "BOUNDED_PRIORITY_COMPARISON",
+      "limits": "The named early sections were read; no complete-paper or exhaustive-priority claim is made. Conditional results remain conditional.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Schoen_nonrepresentability_1993.pdf",
+          "filename": "Schoen_nonrepresentability_1993.pdf",
+          "bytes": 2572989,
+          "sha256": "fb312aae14dbdb6cef4086137a0fd5af9e7c8c1f43b4960cad13ae8387c17344",
+          "url": "https://www.numdam.org/article/CM_1993__88_3_285_0.pdf",
+          "downloaded_or_verified_utc": "2026-12-07T01:44:14.927956+00:00",
+          "origin": "fresh_download",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Introduction/Theorems0.3–0.8 pp285–289/PDF2–6; Definitions1.5–1.6 p291/PDF8; Lemma1.8, Proposition1.10 and Lemma1.11 with proofs pp291–294/PDF8–11; Corollary1.17 p295/PDF12.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Schoen_nonrepresentability_1993.txt",
+          "filename": "Schoen_nonrepresentability_1993.txt",
+          "bytes": 60861,
+          "sha256": "11c2e90e8386bc01efec15e5f4240dc11a28c3db89fe7b9e72cc3ea3939c2a67",
+          "origin": "derived_text_from_named_primary",
+          "derived_from": "Schoen_nonrepresentability_1993.pdf",
+          "url": "https://www.numdam.org/article/CM_1993__88_3_285_0.pdf",
+          "available": true,
+          "checked_utc": "2026-12-07T02:10:43+00:00"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "journal": "Compositio Mathematica",
+        "volume": "88",
+        "number": "3",
+        "pages": "285--316"
+      }
+    },
+    {
+      "id": "KahnRegular2021",
+      "bibkey": "alb-kahn-regular",
+      "paper_scope": "08",
+      "category": "scope",
+      "authors": "Kahn, Bruno",
+      "title": "On the universal regular homomorphism in codimension 2",
+      "year": "2021",
+      "publication_date": "2021",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "Author manuscript; arXiv2007.07592v1,15July2020",
+      "canonical_url": "https://doi.org/10.5802/aif.3408",
+      "additional_urls": [
+        "https://webusers.imj-prg.fr/~bruno.kahn/preprints/Murre-regular3.pdf",
+        "https://arxiv.org/abs/2007.07592"
+      ],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "Entire five-page author manuscript, including Lemmas1–2 and proofs, Remarks2–3, and Conjecture1 on authorPDF4; arXiv history opened.",
+      "verified_claim": "Universal regular homomorphisms in codimension2 and the generic-abelian-threefold times elliptic-curve example are explicit prior context. Conjecture1 asks for failure of a universal regular homomorphism in codimension3; the paper08 quotient-survival argument neither assumes nor settles that conjecture.",
+      "use_decision": "BOUNDED_PRIORITY_AND_TERMINOLOGY_COMPARISON",
+      "limits": "Published metadata verified; mathematical text read is the author manuscript. Universal regular homomorphisms are not silently identified with P.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Kahn_regular_2021.pdf",
+          "filename": "Kahn_regular_2021.pdf",
+          "bytes": 365536,
+          "sha256": "bdc03c48fc224b45dcc17f55be849fc0304f30bb70faeaebbf531efe111f3460",
+          "url": "https://webusers.imj-prg.fr/~bruno.kahn/preprints/Murre-regular3.pdf",
+          "downloaded_or_verified_utc": "2026-12-07T01:44:18.207362+00:00",
+          "origin": "fresh_download",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Entire five-page author manuscript, including Lemmas1–2 and proofs, Remarks2–3, and Conjecture1 on authorPDF4; arXiv history opened.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Kahn_regular_2021.txt",
+          "filename": "Kahn_regular_2021.txt",
+          "bytes": 10887,
+          "sha256": "f76ddeec547031067074f136889e9c343ba9d9a895173cc1940cad27472037ef",
+          "origin": "derived_text_from_named_primary",
+          "derived_from": "Kahn_regular_2021.pdf",
+          "url": "https://webusers.imj-prg.fr/~bruno.kahn/preprints/Murre-regular3.pdf",
+          "available": true,
+          "checked_utc": "2026-12-07T02:10:43+00:00"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "journal": "Annales de l'Institut Fourier",
+        "volume": "71",
+        "number": "2",
+        "pages": "843--848",
+        "doi": "10.5802/aif.3408",
+        "eprint": "2007.07592",
+        "archivePrefix": "arXiv"
+      }
+    },
+    {
+      "id": "ACMVAlbaneseBaseChange2026",
+      "bibkey": "alb-acmv-basechange-scope",
+      "paper_scope": "08",
+      "category": "scope",
+      "authors": "Achter, Jeffrey D. and Casalaina-Martin, Sebastian and Vial, Charles",
+      "title": "A complete answer to Albanese base change for incomplete varieties",
+      "year": "2026",
+      "publication_date": "2026-03-26 (issue publication); 2025-06-17 (online first)",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "Published2026; arXiv2210.05017v3,25June2024; first10October2022",
+      "canonical_url": "https://doi.org/10.5802/aif.3721",
+      "additional_urls": [
+        "https://aif.centre-mersenne.org/item/10.5802/aif.3721.pdf",
+        "https://arxiv.org/abs/2210.05017"
+      ],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "Published introduction pp789–793/PDF2–6, main statements(A)/(B)/(C) referencing Theorems5.1,5.6,6.3; publisher dates and arXiv history.",
+      "verified_claim": "Separable base change, the L/K-image in purely inseparable base change, and smooth relative base change for incomplete varieties provide modern scope context.",
+      "use_decision": "SCOPE_ONLY_NOT_A_MANUSCRIPT_PROOF_INPUT",
+      "limits": "Referee originally supplied a discovery-only lead. This worker subsequently downloaded and personally read the named primary introduction, but has not read complete proofs5.1/5.6/6.3. No inherited discovery is relabelled as a full proof check.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/ACMV_Albanese_base_change_2026.pdf",
+          "filename": "ACMV_Albanese_base_change_2026.pdf",
+          "bytes": 1572818,
+          "sha256": "275d7fa1700b7cfa0c231054487a41eb0f6fe4208e592364c809da459be9a71f",
+          "url": "https://aif.centre-mersenne.org/item/10.5802/aif.3721.pdf",
+          "downloaded_or_verified_utc": "2026-12-07T01:44:17.123352+00:00",
+          "origin": "fresh_download",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Published introduction pp789–793/PDF2–6, main statements(A)/(B)/(C) referencing Theorems5.1,5.6,6.3; publisher dates and arXiv history.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/ACMV_Albanese_base_change_2026.txt",
+          "filename": "ACMV_Albanese_base_change_2026.txt",
+          "bytes": 91203,
+          "sha256": "fe74e32c504b579474352cd7654c52a6690cfea8a4ae72edc265d8b3816ccf18",
+          "origin": "derived_text_from_named_primary",
+          "derived_from": "ACMV_Albanese_base_change_2026.pdf",
+          "url": "https://aif.centre-mersenne.org/item/10.5802/aif.3721.pdf",
+          "available": true,
+          "checked_utc": "2026-12-07T02:10:43+00:00"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "journal": "Annales de l'Institut Fourier",
+        "volume": "76",
+        "number": "2",
+        "pages": "789--828",
+        "doi": "10.5802/aif.3721",
+        "eprint": "2210.05017",
+        "archivePrefix": "arXiv"
+      }
+    },
+    {
+      "id": "PeskineGrusonSecant2010",
+      "bibkey": "alb-peskine-gruson",
+      "paper_scope": "08",
+      "category": "historical input",
+      "authors": "Peskine, Christian",
+      "title": "The k-secant lemma",
+      "year": "2010",
+      "publication_date": "2010",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "Published workshop report",
+      "canonical_url": "https://doi.org/10.4171/OWR/2010/27",
+      "additional_urls": [],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "Joint-work attribution to Laurent Gruson and opening statement, printedp1593/PDF21 of the complete Oberwolfach report.",
+      "verified_claim": "A general projection of a smooth complex n-fold in P^(2n+1) to P^(2n) has only finitely many ordinary double points, defined as two transverse branches. This supports the frozen independent eightfold construction.",
+      "use_decision": "HISTORICAL_INDEPENDENT_ROUTE_SUPERSEDED_BY_N_PLUS_2_CONSTRUCTION",
+      "limits": "The primary research report states this classical fact without a complete proof. No full proof is claimed here; the later root rationalization uses the fully inspected Stacks finite-projection lemmas instead.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Peskine_Gruson_k_secant_2010.pdf",
+          "filename": "Peskine_Gruson_k_secant_2010.pdf",
+          "bytes": 446722,
+          "sha256": "323aeb36e0ab4972e86825b984ecf5c0ca5bf9844306fce70a68d1a16888dfcb",
+          "url": "https://publications.mfo.de/bitstream/handle/mfo/3185/OWR_2010_27.pdf?isAllowed=y&sequence=1",
+          "downloaded_or_verified_utc": "2026-12-07T01:58:10.302727+00:00",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Joint-work attribution to Laurent Gruson and opening statement, printedp1593/PDF21 of the complete Oberwolfach report.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+          "origin": "downloaded_primary"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Peskine_Gruson_k_secant_2010.txt",
+          "filename": "Peskine_Gruson_k_secant_2010.txt",
+          "bytes": 122684,
+          "sha256": "d69d3a6d865951a1ccc2d3bf72770722db98850794dea894b773005a65d38b30",
+          "origin": "derived_text_from_named_primary",
+          "derived_from": "Peskine_Gruson_k_secant_2010.pdf",
+          "url": "https://publications.mfo.de/bitstream/handle/mfo/3185/OWR_2010_27.pdf?isAllowed=y&sequence=1",
+          "available": true,
+          "checked_utc": "2026-12-07T02:10:43+00:00"
+        }
+      ],
+      "bibtype": "incollection",
+      "bibfields": {
+        "booktitle": "Classical Algebraic Geometry, Oberwolfach Reports27/2010",
+        "pages": "1593--1595",
+        "doi": "10.4171/OWR/2010/27",
+        "note": "Report by Christian Peskine on joint work with Laurent Gruson"
+      }
+    },
+    {
+      "id": "EncinasHauserResolution2002",
+      "bibkey": "alb-encinas-hauser",
+      "paper_scope": "08",
+      "category": "alternative input",
+      "authors": "Encinas, Santiago and Hauser, Herwig",
+      "title": "Strong resolution of singularities in characteristic zero",
+      "year": "2002",
+      "publication_date": "2002-12-31 (publisher date)",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "arXivmath/0211423v1 only,27November2002",
+      "canonical_url": "https://doi.org/10.1007/PL00012443",
+      "additional_urls": [
+        "https://arxiv.org/abs/math/0211423",
+        "https://ems.press/journals/cmh/articles/377"
+      ],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "arXivmath/0211423v1 pp1–3: complete strong-resolution formulation and proof overview; publisher metadata and arXiv history opened.",
+      "verified_claim": "An alternative embedded-resolution statement with smooth/regular centers and unchanged smooth locus in characteristic zero.",
+      "use_decision": "ALTERNATIVE_BACKGROUND_IN_FROZEN_INDEPENDENT_PROOF",
+      "limits": "No full resolution-algorithm verification is claimed. Włodarczyk2005 is the direct rationalization input. Publisher metadata verified, local mathematical text is arXivv1.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Encinas_Hauser_strong_resolution_2002.pdf",
+          "filename": "Encinas_Hauser_strong_resolution_2002.pdf",
+          "bytes": 241739,
+          "sha256": "b6c3b43058a6ccf62ee2053094d5b2d2d34a9418132650ac7c0c8ced5173963e",
+          "url": "https://arxiv.org/pdf/math/0211423v1",
+          "downloaded_or_verified_utc": "2026-12-07T01:58:09.382481+00:00",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "arXivmath/0211423v1 pp1–3: complete strong-resolution formulation and proof overview; publisher metadata and arXiv history opened.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+          "origin": "downloaded_primary"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Encinas_Hauser_strong_resolution_2002.txt",
+          "filename": "Encinas_Hauser_strong_resolution_2002.txt",
+          "bytes": 74475,
+          "sha256": "790a817d308d9c0cf55c7ce3d07546854e278a93d0c3a2381c102d54ec850c03",
+          "origin": "derived_text_from_named_primary",
+          "derived_from": "Encinas_Hauser_strong_resolution_2002.pdf",
+          "url": "https://arxiv.org/pdf/math/0211423v1",
+          "available": true,
+          "checked_utc": "2026-12-07T02:10:43+00:00"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "journal": "Commentarii Mathematici Helvetici",
+        "volume": "77",
+        "number": "4",
+        "pages": "821--845",
+        "doi": "10.1007/PL00012443",
+        "eprint": "math/0211423",
+        "archivePrefix": "arXiv"
+      }
+    },
+    {
+      "id": "StacksFiniteProjectionNormalization",
+      "bibkey": "alb-stacks-projection",
+      "paper_scope": "08",
+      "category": "direct",
+      "authors": "The Stacks Project Authors",
+      "title": "The Stacks Project: finite projection and normalization",
+      "year": "2026",
+      "publication_date": "2026-12-07 (access)",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "Live primary HTML pinned by hashes",
+      "canonical_url": "https://stacks.math.columbia.edu/tag/0B1P",
+      "additional_urls": [
+        "https://stacks.math.columbia.edu/tag/0B1Q",
+        "https://stacks.math.columbia.edu/tag/035Q"
+      ],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "Complete proofs of Tags0B1P/Lemma43.23.1,0B1Q/Lemma43.23.2(1), and035Q/Lemma29.55.5(4).",
+      "verified_claim": "Projection from a point outside a projective variety is finite; if dimX<N−1, a suitable general projection is an isomorphism near a chosen smooth point and hence birational. Iteration gives a finite birational hypersurface image. A dominant morphism from a normal variety uniquely factors through normalization.",
+      "use_decision": "EXACT_PRIMARY_SUPPORT_FOR_N_PLUS_2_RATIONALIZATION",
+      "limits": "All dimensional hypotheses are explicitly applied at each projection. Live primary HTML is pinned by hashes. No exhaustive novelty claim follows from these standard lemmas.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Stacks_0B1P.html",
+          "filename": "Stacks_0B1P.html",
+          "bytes": 14585,
+          "sha256": "0436150f0073a11090982e4f90f0c05292745ba0563e7e9125d749f36dded46e",
+          "url": "https://stacks.math.columbia.edu/tag/0B1P",
+          "downloaded_or_verified_utc": "2026-12-07T01:58:09.086397+00:00",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Complete proofs of Tags0B1P/Lemma43.23.1,0B1Q/Lemma43.23.2(1), and035Q/Lemma29.55.5(4).",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+          "origin": "downloaded_primary"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Stacks_0B1Q.html",
+          "filename": "Stacks_0B1Q.html",
+          "bytes": 16396,
+          "sha256": "342a6f32755431f5dbffef9741f15b943999302e1dd47862863d5d1a7a74f471",
+          "url": "https://stacks.math.columbia.edu/tag/0B1Q",
+          "downloaded_or_verified_utc": "2026-12-07T01:58:09.234246+00:00",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Complete proofs of Tags0B1P/Lemma43.23.1,0B1Q/Lemma43.23.2(1), and035Q/Lemma29.55.5(4).",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+          "origin": "downloaded_primary"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Stacks_035Q.html",
+          "filename": "Stacks_035Q.html",
+          "bytes": 26531,
+          "sha256": "5e61b2665633f37a030a1848e08311c12ac0cc65f29292be7120c95cc56b86d1",
+          "url": "https://stacks.math.columbia.edu/tag/035Q",
+          "downloaded_or_verified_utc": "2026-12-07T01:58:09.049127+00:00",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Complete proofs of Tags0B1P/Lemma43.23.1,0B1Q/Lemma43.23.2(1), and035Q/Lemma29.55.5(4).",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+          "origin": "downloaded_primary"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "howpublished": "Tags0B1P,0B1Q and035Q",
+        "note": "Accessed7December2026"
+      }
+    },
+    {
+      "id": "ScaviaChowPrimes2024",
+      "bibkey": "alb-scavia",
+      "paper_scope": "08",
+      "category": "alternative input",
+      "authors": "Scavia, Federico",
+      "title": "Varieties over Qbar with infinite Chow groups modulo almost all primes",
+      "year": "2024",
+      "publication_date": "2024-09-20 (online); 2024-10 (issue)",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "arXiv2307.05729v2,28January2024; first11July2023; published2024",
+      "canonical_url": "https://doi.org/10.1112/jlms.12994",
+      "additional_urls": [
+        "https://arxiv.org/abs/2307.05729"
+      ],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "Full mathematical arXivv2 §§1–7/PDF1–16 and references; Theorem1.1 (Schoen), Theorem1.2 and Corollary1.4/PDF1–2; full final proof/PDF15–16. Actual page images2,5,11,13 additionally viewed; arXiv history and publisher metadata opened.",
+      "verified_claim": "For the Fermat cubic E/Q and any algebraically closed characteristic-zero F, CH²(E_F³)/ell is infinite for every prime ell>5. The ell≡1 mod3 case, includingell7, is credited to Schoen2002 and explicitly restated as Theorem1.1. Cor1.4 is prior ordinary-Chow exterior-product context.",
+      "use_decision": "VERIFIED_EXPLICIT_FERMAT_ALTERNATIVE_AND_PRIORITY_CREDIT",
+      "limits": "Local mathematical source is arXivv2; journal PDF returned403. Local source-formulation corrections are separated in SCAVIA_SOURCE_CHECK.md. The new ell≡2 mod3 case imports Farb–Kisin–Wolfson and Schoen; these deep inputs are not independently re-proved. The proof of Cor1.4 asserts a stronger natural mod-ell injection than follows formally from Schoen0.2 alone; its necessity/possible extra torsion input remains separately scoped, and the manuscript uses its own finite-torsion tensor argument.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Scavia_Chow_mod_primes_2024.pdf",
+          "filename": "Scavia_Chow_mod_primes_2024.pdf",
+          "bytes": 300559,
+          "sha256": "d0853e4e4592c733b23f59378a4fe7776b27c8f76b0152a9e8225fdfa537b1e6",
+          "url": "https://arxiv.org/pdf/2307.05729v2",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Full mathematical arXivv2 §§1–7/PDF1–16 and references; Theorem1.1 (Schoen), Theorem1.2 and Corollary1.4/PDF1–2; full final proof/PDF15–16. Actual page images2,5,11,13 additionally viewed; arXiv history and publisher metadata opened.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+          "origin": "downloaded_primary"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Scavia_Chow_mod_primes_2024.txt",
+          "filename": "Scavia_Chow_mod_primes_2024.txt",
+          "bytes": 48159,
+          "sha256": "3a1cc2ee12839bd4dac7996793760a534006202d5de849b80b54110e8a2633b7",
+          "origin": "derived_text_from_named_primary",
+          "derived_from": "Scavia_Chow_mod_primes_2024.pdf",
+          "url": "https://arxiv.org/pdf/2307.05729v2",
+          "available": true,
+          "checked_utc": "2026-12-07T02:10:43+00:00"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "journal": "Journal of the London Mathematical Society",
+        "volume": "110",
+        "number": "4",
+        "pages": "e12994",
+        "doi": "10.1112/jlms.12994",
+        "eprint": "2307.05729",
+        "archivePrefix": "arXiv"
+      }
+    },
+    {
+      "id": "SchreiederGriffithsTorsion2025",
+      "bibkey": "alb-schreieder-scope",
+      "paper_scope": "08",
+      "category": "scope",
+      "authors": "Schreieder, Stefan",
+      "title": "Infinite torsion in Griffiths groups",
+      "year": "2025",
+      "publication_date": "2024-01-15 (online); 2025 (volume)",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "Published2025; arXiv2011.15047v4,28January2022; first30November2020",
+      "canonical_url": "https://doi.org/10.4171/JEMS/1419",
+      "additional_urls": [
+        "https://ems.press/content/serial-article-files/50379?nt=1",
+        "https://arxiv.org/abs/2011.15047"
+      ],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "Published introduction §§1.1–1.4 pp2571–2575/PDF1–5, Theorems1.1/1.3, Corollaries1.2/1.4 and proof outline; arXiv history.",
+      "verified_claim": "Infinite2-torsion in the third Griffiths group of an Enriques surface times a very general genus3 Jacobian, and an exterior-product injection modulo algebraic equivalence. The quotient is explicitly Griff or CH/algebraic equivalence, not the manuscript quotient by generated Albanese relations.",
+      "use_decision": "BOUNDED_CURRENT_LITERATURE_COMPARISON",
+      "limits": "Introduction and argument outline only; the complete refined-unramified-cohomology proof was not audited and is not an input.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Schreieder_Griffiths_torsion_2025.pdf",
+          "filename": "Schreieder_Griffiths_torsion_2025.pdf",
+          "bytes": 438439,
+          "sha256": "1aec2eb3941265e3df30f78779eb3fc65ccc6f7fb655f83bccab3b11dd089d53",
+          "url": "https://ems.press/content/serial-article-files/50379?nt=1",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Published introduction §§1.1–1.4 pp2571–2575/PDF1–5, Theorems1.1/1.3, Corollaries1.2/1.4 and proof outline; arXiv history.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+          "origin": "downloaded_primary"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Schreieder_Griffiths_torsion_2025.txt",
+          "filename": "Schreieder_Griffiths_torsion_2025.txt",
+          "bytes": 75145,
+          "sha256": "94624b2bdca1ab6d7d0ef10605e7a03eca936b2f59b5ecf5896b86ce4ff625ed",
+          "origin": "derived_text_from_named_primary",
+          "derived_from": "Schreieder_Griffiths_torsion_2025.pdf",
+          "url": "https://ems.press/content/serial-article-files/50379?nt=1",
+          "available": true,
+          "checked_utc": "2026-12-07T02:10:43+00:00"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "journal": "Journal of the European Mathematical Society",
+        "volume": "27",
+        "number": "6",
+        "pages": "2571--2601",
+        "doi": "10.4171/JEMS/1419",
+        "eprint": "2011.15047",
+        "archivePrefix": "arXiv"
+      }
+    },
+    {
+      "id": "ScaviaSuzukiCycleClass2023",
+      "bibkey": "alb-scavia-suzuki-scope",
+      "paper_scope": "08",
+      "category": "scope",
+      "authors": "Scavia, Federico and Suzuki, Fumiaki",
+      "title": "Noninjectivity of the cycle class map in continuous ell-adic cohomology",
+      "year": "2023",
+      "publication_date": "2023",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "Published2023; arXiv2208.06713v2,14April2023; first13August2022",
+      "canonical_url": "https://doi.org/10.1017/fms.2023.1",
+      "additional_urls": [
+        "https://arxiv.org/abs/2208.06713"
+      ],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "Published introduction pp1–3; Lemma5.1 and full proof pp13–14; arXiv history.",
+      "verified_claim": "A prior fourfold product construction detects torsion in kernels of integral continuous ell-adic cycle maps. Lemma5.1 uses Schoen0.2 on the tensor product G⊗Qell/Zell. It does not prove the new quotient-survival statement.",
+      "use_decision": "BOUNDED_CURRENT_LITERATURE_COMPARISON",
+      "limits": "The named theorem statements and Lemma5.1 argument were read, not the entire paper. In Lemma5.1 the intermediate coefficient/base-change paragraph writes X where Y is required, before defining X=Y×E; the correction is recorded separately and has no effect on the tensor construction.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Scavia_Suzuki_cycle_class_2023.pdf",
+          "filename": "Scavia_Suzuki_cycle_class_2023.pdf",
+          "bytes": 501493,
+          "sha256": "4d198716fe3ca00e2370c83715f07ee8efae2c2a01293d54c0b26ed96eca0ad6",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C4896E533EC0105713815D0195C48A3B/S2050509423000014a.pdf/noninjectivity_of_the_cycle_class_map_in_continuous_ell_adic_cohomology.pdf",
+          "status": "SUCCESS",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:10:43+00:00",
+          "inspected_locators": "Published introduction pp1–3; Lemma5.1 and full proof pp13–14; arXiv history.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+          "origin": "downloaded_primary"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/Scavia_Suzuki_cycle_class_2023.txt",
+          "filename": "Scavia_Suzuki_cycle_class_2023.txt",
+          "bytes": 69867,
+          "sha256": "639e38f21b28195075e32c40f8cbe7704e706083f9223e3bee1aca8b55bc99c2",
+          "origin": "derived_text_from_named_primary",
+          "derived_from": "Scavia_Suzuki_cycle_class_2023.pdf",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C4896E533EC0105713815D0195C48A3B/S2050509423000014a.pdf/noninjectivity_of_the_cycle_class_map_in_continuous_ell_adic_cohomology.pdf",
+          "available": true,
+          "checked_utc": "2026-12-07T02:10:43+00:00"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "journal": "Forum of Mathematics, Sigma",
+        "volume": "11",
+        "pages": "e6",
+        "doi": "10.1017/fms.2023.1",
+        "eprint": "2208.06713",
+        "archivePrefix": "arXiv"
+      }
+    },
+    {
+      "id": "SchoenChowModN2002",
+      "bibkey": "alb-schoen-modn",
+      "paper_scope": "08",
+      "category": "priority metadata",
+      "authors": "Schoen, Chad",
+      "title": "Complex varieties for which the Chow group mod n is not finite",
+      "year": "2002",
+      "publication_date": "2002",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "Published2002; original mathematical text unavailable in this run",
+      "canonical_url": "https://doi.org/10.1090/S1056-3911-01-00291-0",
+      "additional_urls": [
+        "https://scholars.duke.edu/publication/797305",
+        "https://sites.math.duke.edu/~schoen/publicationlist.html"
+      ],
+      "status": "VERIFIED_PRIMARY_METADATA; ORIGINAL_MATHEMATICAL_LOCATOR_UNINSPECTED; RESTATEMENT_INSPECTED",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:10:43+00:00",
+      "inspected_locators": "Original theorem locator0.2(i) inherited through Scavia2024 Theorem1.1 and its references. Author institutional metadata actually opened; original mathematical PDF access failed.",
+      "verified_claim": "The explicit Fermat-cubic triple-product result for primes ell≡1 mod3 is expressly credited to Schoen in both independently inspected Totaro2016 introduction and Scavia2024 Theorem1.1.",
+      "use_decision": "PRIORITY_CREDIT_WITH_EXPLICIT_ORIGINAL_ACCESS_LIMIT",
+      "limits": "Original proof and theorem page were NOT personally inspected. AMS local request403 and primary web open internal error; the dated Duke author list has no PDF. Do not label this an original-source proof check or infer a PDF hash. The directly inspected mathematical source is Scavia Theorem1.1.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [],
+      "bibtype": "article",
+      "bibfields": {
+        "journal": "Journal of Algebraic Geometry",
+        "volume": "11",
+        "number": "1",
+        "pages": "41--100",
+        "doi": "10.1090/S1056-3911-01-00291-0"
+      }
+    },
+    {
+      "id": "ColliotTheleneSchreiederDivisibility2026",
+      "bibkey": "alb-cts-divisibility",
+      "paper_scope": "08",
+      "category": "priority and source argument",
+      "authors": "Colliot-Thélène, Jean-Louis and Schreieder, Stefan",
+      "title": "Divisibility phenomena in motivic Bloch–Ogus theory",
+      "year": "2026",
+      "publication_date": "2026-05-21 (arXiv); 2026-05-22 (PDF date)",
+      "date_basis": "Only a date expressly read in primary metadata is given; otherwise publication year. Access/check dates are separate.",
+      "version": "arXiv2605.22494v1 only; author PDF dated22May2026",
+      "canonical_url": "https://arxiv.org/abs/2605.22494",
+      "additional_urls": [
+        "https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/CTSchreieder21May26.pdf"
+      ],
+      "status": "VERIFIED_NAMED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07T02:13:55+00:00",
+      "inspected_locators": "Introduction pp1–6, Lemma2.1 with proof pp6–7, AppendixA TheoremA.1 and complete proof pp30–31, CorollaryA.2 p32. Actual page31 image viewed. arXiv history opened.",
+      "verified_claim": "TheoremA.1 already proves nonvanishing of M⊗Qell/Zell for every subgroup of the generic genus3 Jacobian Chow group with finitely generated cokernel. Taking M to be the integral homological kernel gives an exact prior source for the homologically trivial tensor seed. It does not assert survival modulo all generated Albanese relations or the rational(n+2)-fold realization.",
+      "use_decision": "EXACT_RECENT_PRIORITY_FOR_TENSOR_EXTRACTION",
+      "limits": "Downloaded by referee and independently read/rehashed here. Source date22May2026 differs from URL21May and arXivsubmission21May; all are recorded. The proof incorrectly says Griff² has finite index in CH²/algebraic equivalence; the quotient is instead the finitely generated free cycle-class image, nonzero for a theta-square class. Deleting the unused finite-index claim repairs the proof. Only named sections were inspected, not the complete40-page motivic paper. No result settling the Fermat torsion-divisibility question is claimed.",
+      "evidence_record": "WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "artifacts": [
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/ColliotThelene_Schreieder_divisibility_2026.pdf",
+          "filename": "ColliotThelene_Schreieder_divisibility_2026.pdf",
+          "bytes": 706260,
+          "sha256": "b5bee6f48365dbb903ec9acd12d78475bd9284062a51bbcde632fe0f150762c9",
+          "url": "https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/CTSchreieder21May26.pdf",
+          "downloaded_utc": "2026-12-07T02:11:37.382941+00:00",
+          "downloaded_by": "/root/recover_archive",
+          "available": true,
+          "provenance_status": "CURRENT_BYTES_HASHED",
+          "checked_utc": "2026-12-07T02:13:55+00:00",
+          "inspected_locators": "Introduction pp1–6, Lemma2.1 with proof pp6–7, AppendixA TheoremA.1 and complete proof pp30–31, CorollaryA.2 p32. Actual page31 image viewed. arXiv history opened.",
+          "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+          "origin": "downloaded_primary"
+        },
+        {
+          "path": "/tmp/audit_geometry_inputs/sources/ColliotThelene_Schreieder_divisibility_2026.txt",
+          "filename": "ColliotThelene_Schreieder_divisibility_2026.txt",
+          "bytes": 161923,
+          "sha256": "fc44859712945e588baf7dac9ddd99f8abb80ccb9aac251fccf6a173f9cfe1c1",
+          "origin": "derived_text_from_named_primary",
+          "derived_from": "ColliotThelene_Schreieder_divisibility_2026.pdf",
+          "url": "https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/CTSchreieder21May26.pdf",
+          "available": true,
+          "checked_utc": "2026-12-07T02:13:55+00:00"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "eprint": "2605.22494",
+        "archivePrefix": "arXiv",
+        "note": "Author preprint dated22May2026; arXivv1 submitted21May2026"
+      }
+    }
+  ],
+  "source_access_limits": [
+    "Merkurjev–Suslin English §18 primary web text inspected; no local PDF/image claimed.",
+    "Schoen2002 original mathematical text inaccessible; Scavia Theorem1.1 restatement directly inspected.",
+    "Scavia mathematical copy is arXivv2; journal PDF403, so its local defects are not labelled journal defects.",
+    "The original Bloch–Srinivas full-text exception and native-Hexagon access limit remain unchanged."
+  ],
+  "existing_work_addenda": [
+    {
+      "id": "SchoenExterior2000",
+      "locators": "Theorem0.2 and complete §2 proof pp181–184/PDF5–8 personally read in original audit.",
+      "artifact": {
+        "path": "/tmp/audit_geometry_inputs/sources/Schoen_exterior_2000.pdf",
+        "filename": "Schoen_exterior_2000.pdf",
+        "bytes": 247371,
+        "sha256": "bb6aba1d21fd89d901a4e1ed93d6fc56702ae82d85d4489a9fc8fad60791fc07"
+      },
+      "effect": "Closes historical independent-worker full-PDF access limitation at team level; does not rewrite the frozen report.",
+      "metadata_note": "Publisher-deposited Crossref issue2 agrees with old register; later references often say combined2–3. Original row remains unchanged.",
+      "metadata_artifact": {
+        "path": "/tmp/audit_geometry_inputs/sources/Schoen_2000_publisher_deposit_Crossref.json",
+        "filename": "Schoen_2000_publisher_deposit_Crossref.json",
+        "bytes": 1583,
+        "sha256": "69d16513b5ea31a68caa0e453d3a4ae539cfa29cad796b7d3b1929aab52f7531"
+      },
+      "additional_inspected_locators": "Schoen2000, printedp185/PDF9: Proposition3.1, Lemma3.2 and complete proofs, Corollaries3.3–3.4 with proofs; page185 image personally viewed.",
+      "priority_credit": "Finite-torsion tensor extraction and the abelian-fourfold exterior product already occur in this source.",
+      "additional_image": {
+        "path": "/tmp/audit_geometry_inputs/sources/Schoen_exterior_2000_page009.png",
+        "filename": "Schoen_exterior_2000_page009.png",
+        "bytes": 182836,
+        "sha256": "6722abe0851956a5efc38fb3d7484109d7d638f9a53b0d8a329c972280f8887d"
+      }
+    }
+  ],
+  "proof_repair_versions": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/TOTARO_SOURCE_PROOF_REPAIR.md",
+      "filename": "TOTARO_SOURCE_PROOF_REPAIR.md",
+      "bytes": 10639,
+      "sha256": "41d00882ad2a7c73c4a5f931ee6a7fcc3026a782cb62e846b1bfcf193a6de7fc"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/TOTARO_SOURCE_PROOF_REPAIR_v2.md",
+      "filename": "TOTARO_SOURCE_PROOF_REPAIR_v2.md",
+      "bytes": 11945,
+      "sha256": "c4647046f9ecfe391f9caba4830dbb239de140dff9b9ca0bf95357102b8982dc"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/TOTARO_SOURCE_PROOF_REPAIR_v3.md",
+      "filename": "TOTARO_SOURCE_PROOF_REPAIR_v3.md",
+      "bytes": 12802,
+      "sha256": "845a5925d70b396a74da3f8911ef58bfeb83f214178d548244eefee5f5893e34"
+    }
+  ],
+  "totaro_v3_referee_status": "PASS received from /root/recover_archive; original v1 has an integral-coefficient gap and is superseded, not erased.",
+  "old79_tsv_sha256": "4ad6a908a4fde2c51a12d9e9de0f2e763e21f11ba7879ca1aaf993b1d89f5eae",
+  "old79_bytes_preserved": true,
+  "total_register_rows": 97,
+  "latest_addendum_utc": "2026-12-07T02:13:55+00:00",
+  "cts_source_image": {
+    "path": "/tmp/audit_geometry_inputs/sources/ColliotThelene_Schreieder_divisibility_2026_p31.png",
+    "filename": "ColliotThelene_Schreieder_divisibility_2026_p31.png",
+    "bytes": 398009,
+    "sha256": "6ecad79db05a4abba4883f18f28f82eb00a430dc8cd0e54b249ed802d94731d9"
+  },
+  "totaro_targeted_referee": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/TOTARO_SOURCE_PROOF_REPAIR_TARGETED_CHECK.md",
+    "filename": "TOTARO_SOURCE_PROOF_REPAIR_TARGETED_CHECK.md",
+    "bytes": 19755,
+    "sha256": "70bcac849745210dc8addc1a900c0464f46ed6b73183959131a58ac7e1018363"
+  },
+  "latest_completed_utc": "2026-12-07T02:17:38+00:00",
+  "narrative_record": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+    "bytes": 39510,
+    "sha256": "419a418b962fce0bd4e910adacdd65079b3cab154e5cbb22b56390b767dd9e1b"
+  },
+  "source_corrections_record": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/EXTERNAL_SOURCE_CORRECTIONS_STRONGER.json",
+    "filename": "EXTERNAL_SOURCE_CORRECTIONS_STRONGER.json",
+    "bytes": 6478,
+    "sha256": "04af6953283c3101762854d9948ebe91b68638baf2f5bee107c9abe5b7e89ca3"
+  },
+  "scavia_record": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/SCAVIA_SOURCE_CHECK.md",
+    "filename": "SCAVIA_SOURCE_CHECK.md",
+    "bytes": 11765,
+    "sha256": "b9ae11efafc9a30308098a89b20576e0648352bf817dca4070043686563bd7d4"
+  },
+  "own_additional_events": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/CHECK_EVENTS_citation_stronger.tsv",
+    "bytes": 23067,
+    "sha256": "fc1dffdf111091cfcc5e9a6ec4a9d22a4d44dbda83a4b502d5037e414a8fbaa8"
+  },
+  "referee_late_literature": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/LATE_LITERATURE_REFEREE_ADDENDUM.md",
+    "filename": "LATE_LITERATURE_REFEREE_ADDENDUM.md",
+    "bytes": 10281,
+    "sha256": "910f7c3e1b866f63774bff41d91b4ce153b073817f08ff9d910846a6209425d8"
+  },
+  "remaining_manuscript_gate": "None for citation scope at the two exact listed hashes; full independent theorem and production gates are owned by root/referee. Later textual changes require an appropriate addendum.",
+  "previous_provenance_before_final_targeted_check": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_SOURCE_PROVENANCE.json",
+    "bytes": 76786,
+    "sha256": "ec93f45b53321d5c6a5812a2db9e71ad094cd7a0ecacd65e47df8ceff6e338ee"
+  },
+  "previous_narrative_before_final_targeted_check": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+    "bytes": 36343,
+    "sha256": "fb55e518fa40b224905e0fba4c73a3f71f0e2ca00d1bbd7aad4f3fd4f9324620"
+  },
+  "final_targeted_check_utc": "2026-12-07T02:24:56+00:00",
+  "current_candidates_checked": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_MANUSCRIPT_CANDIDATE_3.tex",
+      "bytes": 94060,
+      "sha256": "8df2148c8b97e6225ea3b1c480d231a3311eef561e7fbef3a61032bffa7233a2"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_MANUSCRIPT_CANDIDATE_4.tex",
+      "bytes": 94194,
+      "sha256": "0d3d085e79dbfa3e2288bd9ab6ce1fbb91f473c804f3a5b8cff1f83d0c16f748"
+    }
+  ],
+  "final_targeted_status": "PASS_CITATION_SOURCE_HYPOTHESES_VERSION_AND_PRIORITY_SCOPE",
+  "citation_key_coverage": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_CITATION_KEY_COVERAGE.json",
+    "bytes": 125051,
+    "sha256": "0208f0abe1d73b585d91ee3645caa1d21b21741d048a530e36f3160a76df6443"
+  },
+  "structured_findings": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_FINDINGS_STRUCTURED.json",
+    "bytes": 54039,
+    "sha256": "98d41ea6eb743d9542155f92eaf21e68b8566a155ff78e45874ee66826dcc910"
+  },
+  "own_additional_event_count": 39,
+  "original_source_and_global_register_bytes_preserved": true
+}

@@ -1,0 +1,45 @@
+{
+  "paper": "08_albanese_equivalence",
+  "kind": "protected statement-only proof of stronger rational range",
+  "model": "GPT-6 Astra Pro",
+  "reasoning_effort": "inherited; exact value not exposed by runtime",
+  "frozen_at_utc": "2026-12-07T01:56:32.917593+00:00",
+  "report": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/STRONGER_D_STATEMENT_ONLY_REPROOF.md",
+    "sha256": "4831b5d587dd9168d3be5c3331fef157db6274061ad445bb80087b6329849c8f",
+    "bytes": 19845
+  },
+  "new_statement": "Over C, for every i >= 4 and d >= i+2 there is a smooth projective rational d-fold R, an elliptic curve E with origin 0, and a normalized Z in CH^i(E×R) with Z_0=0 and entire integral singular cycle class cl(Z)=0, such that e -> [Z_e] in P^i(R)=CH^i_alg(R)/N^i(R) has nonzero image after tensoring Q. In particular there is a rational sixfold in codimension four.",
+  "new_statement_utf8_sha256": "c8f8fac6652190d691bbf5ac93f63ad5222d000f5e741794a412ea6d6a0803a4",
+  "new_statement_source": "Parent task message after completed A-D freeze; no proposed proof supplied.",
+  "permitted_prior_independent_input": {
+    "report_path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/INDEPENDENT_REPROOF.md",
+    "sha256": "257fd11f30527546681058be90d287a622dd8ef3f2bd86c611015285b78196e9",
+    "freeze_sha256": "9fecb7342a4c0cfe431be6f29968e6fcd2ea75d43fb3511bd26c749f763bc4ae",
+    "used_sections": [
+      "5",
+      "6"
+    ]
+  },
+  "exposure": {
+    "paper08_manuscript_read": false,
+    "author_or_root_proof_read": false,
+    "other_worker_report_read": false,
+    "new_proof_hint_received": false,
+    "independent_public_source_research": true,
+    "construction_sent_to_parent_before_freeze": true,
+    "mathematical_reply_used": false
+  },
+  "verdict": "Proved for every i>=4 and d>=i+2, including rational sixfold/codimension four, with entire integral cycle class zero.",
+  "actual_check_types": [
+    "independent literature-assisted proof",
+    "source statement and selected proof reads",
+    "adverse mathematical controls",
+    "provenance hash operations"
+  ],
+  "deep_import": "Characteristic-zero embedded resolution; statement rechecked in Wlodarczyk Theorem1.0.2.",
+  "math_code_written_or_run": false,
+  "formal_prover_used": false,
+  "earlier_frozen_inputs_verified_unchanged": true,
+  "post_freeze_rule": "Preserve exact bytes; all later exposure/comparison/correction must be separate."
+}

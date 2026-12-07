@@ -1,0 +1,27 @@
+{
+  "paper": "08_albanese_equivalence",
+  "scope": "Partial independent proof freeze: A, B, and projective-bundle clause of C only; C/D existence attack remains protected and unfinished",
+  "model": "GPT-6 Astra Pro",
+  "effort": "inherited; exact value not exposed by runtime",
+  "statement_packet": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/MAIN_STATEMENTS_ONLY.tex",
+  "statement_packet_bytes": 3313,
+  "statement_packet_sha256": "95bb5643c8b5eb52dc9f197707d5393fa5bf0e197efe2e15887b6284baaf3c16",
+  "first_statement_access_utc": "2026-12-07T00:54:27Z",
+  "frozen_at_utc": "2026-12-07T01:23:23.924765+00:00",
+  "report": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/INDEPENDENT_AB_BUNDLE_REPROOF.md",
+  "report_sha256": "28cb564cdf9504cbb015dea7167fb071015f01ba571c739021c04d3bc643a969",
+  "report_bytes": 34244,
+  "manuscript_or_draft_proofs_read": false,
+  "other_paper08_audit_proofs_read": false,
+  "proof_hints_received": false,
+  "independent_primary_literature_research": true,
+  "mathematical_code_or_numerical_checks": false,
+  "status": {
+    "A": "proved independently with imported alteration and Weil extension theorems",
+    "B": "proved independently with imported Bloch/Roitman compatibilities",
+    "C_projective_bundle": "proved independently using ordinary integral Chow formula",
+    "C_existence": "not completed in this partial freeze",
+    "D_existence": "not completed in this partial freeze"
+  },
+  "immutability": "Do not modify this report or JSON after freeze. Subsequent independent work and any later exposure belong in separate records."
+}

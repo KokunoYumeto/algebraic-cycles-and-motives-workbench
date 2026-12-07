@@ -1,0 +1,225 @@
+{
+  "record_type": "protected_statement_only_independent_reproof_sources",
+  "agent": "/root/albanese_cd_independent",
+  "model": "GPT-6 Astra Pro",
+  "exact_reasoning_effort": "Inherited; exact value not exposed by runtime",
+  "prepared_utc": "2026-12-07 01:44:06 UTC",
+  "proof_imports": [
+    {
+      "id": "F2000",
+      "apa": "Friedlander, E. M. (2000). Relative Chow correspondences and the Griffiths group. Annales de l'Institut Fourier, 50(4), 1073–1098.",
+      "doi": "https://doi.org/10.5802/aif.1785",
+      "primary_landing_page": "https://www.numdam.org/articles/10.5802/aif.1785/",
+      "primary_published_pdf": "https://aif.centre-mersenne.org/item/10.5802/aif.1785.pdf",
+      "primary_author_preprint": "https://dornsife.usc.edu/ericmfriedlander/wp-content/uploads/sites/233/2023/06/17.pdf",
+      "inspected_locators": [
+        {
+          "location": "Conventions 1.2",
+          "journal_page": 1075,
+          "published_pdf_page": 4,
+          "scope": "Smooth high-degree hypersurface-section parameter space."
+        },
+        {
+          "location": "Definition 3.1",
+          "journal_page": 1081,
+          "published_pdf_page": 10,
+          "scope": "Integral topological filtration; S_2 is the integral homological kernel and S_1 is the one-step s-map kernel for two-cycles."
+        },
+        {
+          "location": "Theorem 3.4",
+          "journal_page": 1082,
+          "published_pdf_page": 11,
+          "scope": "Nonzero rational penultimate filtration quotient on a smooth hypersurface section of a complete-intersection sixfold with middle algebraic homology rank at least two."
+        }
+      ],
+      "import_as_used": "Existence of a smooth fivefold Y contained as a hypersurface in Q^6 and an integral two-cycle gamma with integral homological class zero and s(gamma) nonzero over Q.",
+      "inspection": "Downloaded published PDF and inspected original extracted pages; also inspected author preprint and publisher/archive metadata.",
+      "temporary_pdf": "/tmp/albanese_cd_independent_sources/friedlander_2000_published.pdf",
+      "downloaded_pdf_sha256": "e814b99fd79f41e1715e300ae271cf9c845acd4cdc19f27030e974aa65ce56f5",
+      "web_references": [
+        "turn972529072view2",
+        "turn972529072view3",
+        "turn392212857view0"
+      ],
+      "numbering_caution": "Walker 2007 Theorem 6.1 cites [Fri00b, 4.5], but the existence result in the inspected published article is Theorem 3.4, p. 1082. Published Proposition 4.5 is about relative characteristic classes.",
+      "independent_reproof_of_import_claimed": false
+    },
+    {
+      "id": "W2007",
+      "apa": "Walker, M. E. (2007). The morphic Abel–Jacobi map. Compositio Mathematica, 143(4), 909–944.",
+      "doi": "https://doi.org/10.1112/S0010437X07002278",
+      "primary_landing_page": "https://www.cambridge.org/core/journals/compositio-mathematica/article/morphic-abelajacobi-map/4A44146CE680F4F3C857048FDEDD9F48",
+      "primary_pdf": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4A44146CE680F4F3C857048FDEDD9F48/S0010437X07002278a.pdf/div-class-title-the-morphic-abel-jacobi-map-div.pdf",
+      "inspected_locators": [
+        {
+          "location": "Definition 3.1",
+          "journal_pages": [
+            915,
+            916
+          ],
+          "pdf_pages": [
+            7,
+            8
+          ],
+          "scope": "Countable ind-mixed-Hodge structures and exactness of Hodge filtration functors."
+        },
+        {
+          "location": "Proposition 3.3",
+          "journal_pages": [
+            916,
+            917
+          ],
+          "pdf_pages": [
+            8,
+            9
+          ],
+          "scope": "Jacobian quotient by Hodge filtration and the integral period image."
+        },
+        {
+          "location": "Theorem 4.22 and its proof",
+          "journal_pages": [
+            925,
+            926
+          ],
+          "pdf_pages": [
+            17,
+            18
+          ],
+          "scope": "Weight bounds, mixed-Hodge naturality, and correspondence/exterior-product structure."
+        },
+        {
+          "location": "Example 5.5",
+          "journal_page": 928,
+          "pdf_page": 20,
+          "scope": "Morphic Abel–Jacobi on zero-cycles equals the ordinary Albanese map for smooth projective varieties."
+        },
+        {
+          "location": "Theorem 5.7(2),(4), with proof",
+          "journal_pages": [
+            930,
+            931
+          ],
+          "pdf_pages": [
+            22,
+            23
+          ],
+          "scope": "Descent to Chow groups and naturality for all Chow correspondences, used to annihilate every defining N generator."
+        },
+        {
+          "location": "Theorem 6.2 proof, cap-product calculation",
+          "journal_pages": [
+            933,
+            934
+          ],
+          "pdf_pages": [
+            25,
+            26
+          ],
+          "scope": "A loop exterior product with gamma is detected by s(gamma); no Lawson Kunneth formula required."
+        }
+      ],
+      "import_as_used": "Morphic Abel–Jacobi, its full Chow-correspondence naturality, its countable ind-Hodge target, and the explicit cup/cap identity.",
+      "inspection": "Publisher PDF downloaded; original text inspected at all listed locators. The proof does not substitute the finite-dimensional coniveau/Walker isogeny for the morphic target.",
+      "temporary_pdf": "/tmp/albanese_cd_independent_sources/walker_2007_morphic_abel_jacobi.pdf",
+      "downloaded_pdf_sha256": "43bf7e882cb69d67f9b68230342b35d5e6e3bead944e5e11508e46d7245c6302",
+      "web_references": [
+        "turn240091654view0",
+        "turn463537245view1",
+        "turn903071291view2",
+        "turn392212857view2",
+        "turn392212857view3",
+        "turn800659351view0",
+        "turn800659351view1"
+      ],
+      "scope_caution": "Theorem 5.3 only covers equidimensional correspondences; the full generated relation subgroup requires Theorem 5.7(4). The printed latter statement has an r/t notation mismatch, but the relative-dimension application CH_0(T) to CH_2(S) is fixed by the cycle dimension and its preceding theorem.",
+      "independent_reproof_of_import_claimed": false
+    },
+    {
+      "id": "FU1998",
+      "apa": "Fulton, W. (1998). Intersection theory (2nd ed.). Springer.",
+      "doi": "https://doi.org/10.1007/978-1-4612-1700-8",
+      "official_publisher_page": "https://link.springer.com/book/10.1007/978-1-4612-1700-8",
+      "original_book_text_hosted_at": "https://djvu.online/file/Pl4avuZzLcI6I",
+      "official_chapter_pages": [
+        "https://link.springer.com/chapter/10.1007/978-1-4612-1700-8_4",
+        "https://link.springer.com/chapter/10.1007/978-1-4612-1700-8_7",
+        "https://link.springer.com/chapter/10.1007/978-1-4612-1700-8_17"
+      ],
+      "inspected_locators": [
+        {
+          "location": "Proposition 3.1(a)",
+          "pages": [
+            48,
+            49
+          ],
+          "scope": "Top relative hyperplane power pushes to the identity."
+        },
+        {
+          "location": "Theorem 3.3",
+          "pages": [
+            64,
+            65
+          ],
+          "scope": "Integral Chow projective bundle decomposition."
+        },
+        {
+          "location": "Theorem 6.2 and Corollary 6.3",
+          "pages": [
+            97,
+            98,
+            99,
+            103
+          ],
+          "scope": "Refined Gysin compatibility and self-intersection."
+        },
+        {
+          "location": "Definition 16.1.1 and Propositions 16.1.1–16.1.2",
+          "pages": [
+            305,
+            306,
+            307,
+            308
+          ],
+          "scope": "Composition/action of correspondences and graph correspondences."
+        }
+      ],
+      "inspection": "Official publisher metadata/chapter descriptions and original book text at the hosted scan/transcription were inspected; no complete book PDF was saved.",
+      "web_references": [
+        "turn308489269view0",
+        "turn350755585view0",
+        "turn350755585view1",
+        "turn350755585view2",
+        "turn316134443view0",
+        "turn873622749view0",
+        "turn274954544view0",
+        "turn274954544view1"
+      ],
+      "independent_reproof_of_import_claimed": false
+    }
+  ],
+  "independent_deductions_in_attempt": [
+    "The morphic detector annihilates the entire generated N, by applying naturality to each arbitrary projective parameter and correspondence.",
+    "Correspondence operations preserve every N generator through the composed family.",
+    "Two linear three-spaces in the split quadric sixfold have independent middle homology classes, checked by normal-bundle self-intersection and a transverse intersection.",
+    "An explicit normalized elliptic family has total integral singular class zero.",
+    "A nonzero elliptic Hodge map is rationally injective; strictness and countability then show all but countably many parameter points have nontorsion morphic image.",
+    "The specific family consequently has nontorsion image in P, without saturation or finite-dimensional representability assumptions.",
+    "The codimension-two blowup of Q^6 x P^2 along Y x E is rational and has an integral P-level splitting via -q_* j^*.",
+    "Explicit projective-factor retractions give exactly the requested ranges, and projective space has zero P."
+  ],
+  "exploratory_sources_not_used_as_proof_imports": [
+    {
+      "title": "Generalized Abel–Jacobi map on Lawson homology",
+      "author": "Wenchuan Hu",
+      "url": "https://arxiv.org/abs/math/0608294",
+      "inspection": "Primary arXiv text opened during route search; no lemma from it is used in the proof."
+    },
+    {
+      "title": "Higher Chow groups and étale cohomology",
+      "author": "Andrei A. Suslin",
+      "url": "https://www.math.ias.edu/Voevodsky/files/files-original/Dropbox/Published_papers/Motives/Collection/s6.pdf",
+      "inspection": "Search result for Theorem 3.2 inspected as an upstream reference; direct download returned HTTP 403. No independent proof of Walker's moving argument is claimed from this search result."
+    }
+  ],
+  "third_party_source_material_in_deliverables": false
+}

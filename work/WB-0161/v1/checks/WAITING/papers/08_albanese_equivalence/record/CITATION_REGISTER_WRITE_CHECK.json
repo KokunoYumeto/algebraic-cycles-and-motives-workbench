@@ -1,0 +1,55 @@
+{
+  "recorded_utc": "2026-12-07T01:28:34.568667+00:00",
+  "sources": 27,
+  "cited_keys": 23,
+  "old_global_entries": 52,
+  "new_global_rows": 27,
+  "old_global_rows_preserved_byte_for_byte": true,
+  "foreign_rows_preserved_field_for_field": true,
+  "total_global_entries": 79,
+  "citation_events": 38,
+  "source_files_in_deliverables": false,
+  "manuscript_unchanged": true,
+  "outputs": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/CITATION_AUDIT.md",
+      "bytes": 55937,
+      "sha256": "9541fcd7cdf24f672d35478a3ed9d718853eab43ab2b24f65a27d9ba6ae332ba"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/SOURCE_PROVENANCE.json",
+      "bytes": 124222,
+      "sha256": "0a187bf13077a2bc8b2cf85b61faabb31d70bae0b8d466f435685446b1c07dcc"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/CITATION_SEARCH.json",
+      "bytes": 4271,
+      "sha256": "3a83f96fc1e2e326ab584c5327e5ff019e3fa056cb78130e674b0ff77be4b8c6"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/EXTERNAL_SOURCE_CORRECTIONS.json",
+      "bytes": 5850,
+      "sha256": "fbc3b384ae2529c4c7a1843ae52f1d49cc21abb401d98f39918f3fc57dcd00a7"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/CHECK_EVENTS_citation.tsv",
+      "bytes": 35273,
+      "sha256": "82914a51d850123dbb19430d1ce72e470203a35d31f2f28fad748851af3d2d9f"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/LITERATURE.tsv",
+      "bytes": 182836,
+      "sha256": "4ad6a908a4fde2c51a12d9e9de0f2e763e21f11ba7879ca1aaf993b1d89f5eae"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/LITERATURE.md",
+      "bytes": 101418,
+      "sha256": "ca0c7c41fadc41dbfaaa0f9a2cd51ab187161f74a70dc503c12bce73bcd6224a"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/AUDIT_GEOMETRY_PAPERS_20261206_references.bib",
+      "bytes": 61699,
+      "sha256": "251efe5a9b9fbd6b6221bf89db448b2e63d22e44a63bf8ed9667d427f07002f1"
+    }
+  ]
+}

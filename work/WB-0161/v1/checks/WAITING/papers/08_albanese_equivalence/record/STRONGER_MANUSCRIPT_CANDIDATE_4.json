@@ -1,0 +1,7 @@
+{
+  "created_utc": "2026-12-07T02:17:17.369943+00:00",
+  "sha256": "0d3d085e79dbfa3e2288bd9ab6ce1fbb91f473c804f3a5b8cff1f83d0c16f748",
+  "bytes": 94194,
+  "change": "Promote the already targeted-checked explicit Fermat choice from its proof paragraph to the full mainC statement. Protected separate reproof from only this new statement is also being frozen. All proofs and other text unchanged.",
+  "status": "Awaiting exact one-clause review; no posting-ready edit yet."
+}

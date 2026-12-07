@@ -1,0 +1,41 @@
+{
+  "checked_utc": "2026-12-07T02:13:55+00:00",
+  "previous_rows": 96,
+  "added_rows": 1,
+  "total_rows": 97,
+  "previous96_tsv_bytes_preserved": true,
+  "previous_md_preserved": true,
+  "previous_bib_preserved": true,
+  "outputs": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/LITERATURE.tsv",
+      "filename": "LITERATURE.tsv",
+      "bytes": 237375,
+      "sha256": "19747ea68a5f8e97ba81f62aa28efd9304fb2b629b8d54b3d651f08032bc2d7d"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/LITERATURE.md",
+      "filename": "LITERATURE.md",
+      "bytes": 134993,
+      "sha256": "7654b29a0c0d18b58fb1a34ccd7c45915ce9425e8cc957f00176e7d13f83aa28"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/AUDIT_GEOMETRY_PAPERS_20261206_references.bib",
+      "filename": "AUDIT_GEOMETRY_PAPERS_20261206_references.bib",
+      "bytes": 71327,
+      "sha256": "77e866d6679817994c9dd4cb4716bdce5a997ba3105d189689845b55f4182c79"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_SOURCE_PROVENANCE.json",
+      "filename": "STRONGER_RANGE_SOURCE_PROVENANCE.json",
+      "bytes": 74907,
+      "sha256": "fd2bd0f703c05b524a2f5d14ebfa5d2e497105d1fbe4f56882c953f34300e8f6"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_LITERATURE_ENTRIES.json",
+      "filename": "STRONGER_RANGE_LITERATURE_ENTRIES.json",
+      "bytes": 67595,
+      "sha256": "29b8d1e0d71cfc35eef3f4621aaf472cdff4ed2edc558a24f7e5f7e81d251c6d"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "frozen_utc": "2026-12-07T02:08:53.205405+00:00",
+  "review_started_utc": "2026-12-07T01:58:04+00:00",
+  "reviewer": "GPT-6 Astra Pro /root/albanese_cd_independent",
+  "effort": "inherited; exact setting not exposed",
+  "phase": "Literal preintegration review after protected C/D phase ended",
+  "decision": "PASS for changed mathematics relative to explicit primary imports; closing scope editorial correction recommended",
+  "input_hashes_reverified_at_freeze": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_MANUSCRIPT_CANDIDATE.tex",
+      "bytes": 90987,
+      "sha256": "bca66bbc6dbc6160e2b3b23a88b4b349ec1ee2a05c0101c96cdecda41db76ab2"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/posting_ready/AUDIT_GEOMETRY_PAPERS_20261206_08.tex",
+      "bytes": 79632,
+      "sha256": "5fe08fab7cb0a2bb096ce5b359a38c73373d197c4fb0da4d04a07c1cfb766752"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_LITERAL_REVIEW.md",
+      "bytes": 22550,
+      "sha256": "9dbc047e45f829f1cbb4cad0403ec62ccb6e9c9866a4389f2c0cdf85f9e046bd"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_LITERAL_CHECK_ROWS.json",
+      "bytes": 16080,
+      "sha256": "93b7b9edeedc6fb9152059e891bc83865efee06031893ed07e0abb9aa5e7eb50"
+    }
+  ],
+  "check_rows": 52,
+  "exposure_boundary": {
+    "protected_prior_freeze_unchanged": true,
+    "current_candidate_and_full_diff_read": true,
+    "whole_candidate_source_read": true,
+    "other_reports_read": [
+      "record/FOURFOLD_SEED_INDEPENDENT_TARGETED_CHECK.md",
+      "record/RATIONALIZATION_ONE_CYCLES_TARGETED_CHECK.md",
+      "record/STRONGER_RANGE_SOURCE_PROVENANCE.json",
+      "record/STRONGER_MANUSCRIPT_CANDIDATE.json"
+    ],
+    "communications": "Only /root; no other worker contacted; no hints requested",
+    "future_seed_lead": "/root supplied Scavia Theorem 1.2 lead after the current mathematical reading. No Scavia source opened and no substitution used in this frozen review."
+  },
+  "verification_limits": {
+    "human_check": false,
+    "different_model_check": false,
+    "formal_proof_check": false,
+    "new_numerical_mathematical_experiment": false,
+    "static_reference_scan": "passed",
+    "retained_blocks_exact_comparison": "passed",
+    "pdf_build": "attempted in own /tmp directory; failed before source processing because pdflatex.fmt missing",
+    "rendered_pdf_inspected": false
+  },
+  "manuscript_edited": false,
+  "third_party_source_files_in_deliverables": false
+}

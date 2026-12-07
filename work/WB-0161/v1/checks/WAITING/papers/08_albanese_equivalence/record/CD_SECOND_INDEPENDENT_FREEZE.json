@@ -1,0 +1,43 @@
+{
+  "record_type": "protected_independent_complete_attempt_freeze",
+  "agent": "/root/albanese_cd_independent",
+  "model": "GPT-6 Astra Pro",
+  "exact_reasoning_effort": "Inherited; exact value not exposed by runtime",
+  "frozen_at_utc": "2026-12-07T01:44:39+00:00",
+  "statement_packet_sha256": "95bb5643c8b5eb52dc9f197707d5393fa5bf0e197efe2e15887b6284baaf3c16",
+  "exposure_boundary": "Only MAIN_STATEMENTS_ONLY.tex was read as manuscript material. Incidental independent-web-search snippets are disclosed in the exposure file. No draft comparison, other audit report, or other worker mathematics was opened before this freeze.",
+  "claims": {
+    "Theorem_C_existence": "PROVED_FROM_STATEMENTS_AND_IDENTIFIED_PUBLISHED_IMPORTS",
+    "Theorem_D_rational_full_range": "PROVED_FROM_STATEMENTS_AND_IDENTIFIED_PUBLISHED_IMPORTS",
+    "Theorem_D_dimension_eight_nontorsion": "PROVED_FROM_STATEMENTS_AND_IDENTIFIED_PUBLISHED_IMPORTS",
+    "Theorem_D_birational_distinction": "PROVED_FROM_STATEMENTS_AND_IDENTIFIED_PUBLISHED_IMPORTS",
+    "Theorem_C_general_projective_bundle_isomorphism": "OUTSIDE_ASSIGNED_SCOPE",
+    "Theorem_A": "NOT_ASSUMED_NOT_AUDITED",
+    "Theorem_B": "NOT_ASSUMED_NOT_AUDITED"
+  },
+  "unresolved_clauses_in_assigned_scope": [],
+  "published_imports_independently_reproved": false,
+  "formal_verification": false,
+  "human_check": false,
+  "different_model_check": false,
+  "files": [
+    {
+      "filename": "CD_SECOND_INDEPENDENT_PROOF.md",
+      "absolute_path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/CD_SECOND_INDEPENDENT_PROOF.md",
+      "bytes": 22278,
+      "sha256": "5444cdd783eb6ed14db9b1d46e2013be6474cde2c531c5144d45573a36088c72"
+    },
+    {
+      "filename": "CD_SECOND_INDEPENDENT_SOURCES.json",
+      "absolute_path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/CD_SECOND_INDEPENDENT_SOURCES.json",
+      "bytes": 10230,
+      "sha256": "7d313abece9602c6d3f7a4d39cceaf130f5f53944f27a7b18bddc6ab64f16d09"
+    },
+    {
+      "filename": "CD_SECOND_INDEPENDENT_EXPOSURE.json",
+      "absolute_path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/CD_SECOND_INDEPENDENT_EXPOSURE.json",
+      "bytes": 3487,
+      "sha256": "caf224b4b98089e0914dbea4368a6fdf496db796c06b83618d754d99d8924c9d"
+    }
+  ]
+}

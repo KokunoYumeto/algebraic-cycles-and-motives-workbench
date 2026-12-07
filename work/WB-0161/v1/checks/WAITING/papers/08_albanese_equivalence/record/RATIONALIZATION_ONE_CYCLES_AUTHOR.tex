@@ -1,0 +1,62 @@
+% Author candidate for a separate preintegration proof check.
+% GPT-6 Astra Pro; inherited effort setting, exact value not exposed by runtime.
+% Origin: root considered the new independently announced fourfold seed and
+% the already checked stable-birationality of the one-cycle defect.
+\begin{proposition}
+Let X be a smooth projective complex n-fold, n\geq2, and let E be an
+elliptic curve. Suppose that a normalized integral codimension-(n-1)
+family Z on E\times X has zero rational singular cylinder and that its
+map u_Z:E(\mathbf C)\to P^{n-1}(X) has nontorsion image.
+Then there exist a smooth projective rational (n+2)-fold R and a
+normalized integral codimension-n family on E\times R with zero
+rational singular cylinder and nontorsion image in P^n(R).
+\end{proposition}
+\begin{proof}
+The ordinary Abel--Jacobi map of the given family is a homomorphism
+E\to J_a^{n-1}(X), whose map on rational first homology is its cylinder.
+It is zero. Consequently every value of u_Z belongs to the full defect
+D^{n-1}(X), the kernel of P^{n-1}(X)\to J_a^{n-1}(X)(\mathbf C).
+
+Choose a separating transcendence basis of \mathbf C(X), and a primitive
+element for the resulting finite separable extension of the rational
+function field. The corresponding hypersurface in affine (n+1)-space
+has function field \mathbf C(X). Let H\subset\mathbf P^{n+1} be its
+integral projective closure. Embedded resolution of this hypersurface
+in characteristic zero gives a sequence of blow-ups with smooth centres
+M\to\mathbf P^{n+1}, with M smooth projective and with smooth strict
+transform Y of H. Thus M is rational, Y is a smooth projective n-fold,
+and Y is birational to X. Only embedded desingularization of the
+hypersurface is used, not a purported embedding of X itself by projection.
+
+Apply weak factorization to the birational map X\dashrightarrow Y.
+It connects X to Y by blow-ups and blow-downs along smooth centres,
+with every intermediate variety smooth projective of dimension n.
+For each blow-up \pi:\widetilde T\to T, the integral correspondence
+splitting already proved for the full defect shows that
+\pi^*:D^{n-1}(T)\to D^{n-1}(\widetilde T) is an isomorphism:
+the exceptional summands have index at least the centre dimension
+and hence are zero-cycle or outside-range endpoints. Since
+\pi_*\pi^*=1, the inverse is \pi_* on these groups.
+Compose \pi^* or \pi_* as appropriate along the factorization.
+The resulting integral Chow correspondence \Gamma from X to Y
+induces an isomorphism of their one-cycle defects. Apply \Gamma
+relatively over E to Z. Refined fibres commute with each operation,
+so the resulting family Z_Y is normalized, still has zero rational
+cylinder, and has nontorsion image in P^{n-1}(Y).
+
+Embed Y as Y\times\{o\} in the smooth rational (n+2)-fold M\times\mathbf P^1.
+It is a smooth codimension-two centre. Let R be its blow-up, j:D\to R
+its exceptional divisor, and p:D\to Y its projective-line bundle.
+The relative correspondence j_*p^* sends Z_Y to a codimension-n family.
+It has integral left inverse -p_*j^*, since j^*j_*=-\xi and p_*\xi=1.
+All these correspondences preserve the generated Albanese relations.
+Thus the new family has nontorsion quotient image. Its singular cylinder
+remains zero by functoriality, and R is smooth projective and rational.
+\end{proof}
+
+% Conditional application, not yet integrated or certified:
+% A validated fourfold seed in codimension3 would give a rational sixfold
+% in codimension4. Projective-bundle propagation would then give all
+% i>=4,d>=i+2 on rational targets, and a fourfold seed itself all
+% i>=3,d>=i+1 without rationality. The independent seed proof and all
+% primary inputs must be checked before either strengthening is integrated.

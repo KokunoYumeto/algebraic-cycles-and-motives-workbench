@@ -1,0 +1,37 @@
+{
+  "frozen_utc": "2026-12-07T02:11:34.551259+00:00",
+  "reviewer": "GPT-6 Astra Pro /root/albanese_cd_independent",
+  "effort": "inherited; exact setting not exposed",
+  "phase": "Post-literal-freeze targeted mathematical substitution check",
+  "report": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_SCAVIA_SUBSTITUTION_SECOND_CHECK.md",
+    "bytes": 10041,
+    "sha256": "5d57dc4837f6c1bf0a0c20d07b4b0d4817b8f9371380e8a0aff2bb1f987de211"
+  },
+  "primary_pdf": {
+    "path": "/tmp/audit_geometry_inputs/sources/Scavia_Chow_mod_primes_2024.pdf",
+    "bytes": 300559,
+    "sha256": "d0853e4e4592c733b23f59378a4fe7776b27c8f76b0152a9e8225fdfa537b1e6",
+    "version": "arXiv:2307.05729v2, 28 January 2024",
+    "pages": 17,
+    "locators_read": [
+      "Theorem 1.1 p.1",
+      "Theorem 1.2 p.2",
+      "Corollary 1.4 p.2",
+      "proofs of Theorem 1.2 and Corollary 1.4 p.16"
+    ]
+  },
+  "decision": "PASS for k=Qbar, A=Fermat cubic cubed, and ell>5; keep integral extraction and full-N generic-relation proof",
+  "credit_qualifications": [
+    "ell7 already belongs to Schoen2002 range as explicitly attributed by Scavia Theorem1.1",
+    "Scavia Corollary1.4 already states ordinary Chow product consequence",
+    "extracted z and complete family cycle remain existential"
+  ],
+  "proof_scope": "Scavia Theorem1.2 imported as a published theorem; its full arithmetic proof not independently reconstructed",
+  "candidate2_text_read_before_this_freeze": false,
+  "manuscript_edited": false,
+  "human_check": false,
+  "other_model_check": false,
+  "formal_proof_check": false,
+  "third_party_source_in_deliverables": false
+}

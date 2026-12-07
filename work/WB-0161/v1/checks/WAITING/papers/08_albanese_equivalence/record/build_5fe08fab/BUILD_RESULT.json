@@ -1,0 +1,39 @@
+{
+  "source_sha256": "5fe08fab7cb0a2bb096ce5b359a38c73373d197c4fb0da4d04a07c1cfb766752",
+  "pdf_sha256": "3865d7d0c98feb63bafe7a0d4e87cea95f62de0a87dc8734c9f9036dad5e9471",
+  "pdf_bytes": 481482,
+  "pages": 20,
+  "passes": [
+    {
+      "pass": 1,
+      "start_utc": "2026-12-07T01:33:21.309191+00:00",
+      "exit_code": 0,
+      "undefined": 2,
+      "overfull_widths_pt": [],
+      "warnings": [
+        "Package natbib Warning: Citation `ghosh-krishna' on page 4 undefined on input l",
+        "Package natbib Warning: There were undefined citations.",
+        "Package natbib Warning: Citation(s) may have changed.",
+        "LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right."
+      ]
+    },
+    {
+      "pass": 2,
+      "start_utc": "2026-12-07T01:33:25.312716+00:00",
+      "exit_code": 0,
+      "undefined": 0,
+      "overfull_widths_pt": [],
+      "warnings": []
+    },
+    {
+      "pass": 3,
+      "start_utc": "2026-12-07T01:33:28.726043+00:00",
+      "exit_code": 0,
+      "undefined": 0,
+      "overfull_widths_pt": [],
+      "warnings": []
+    }
+  ],
+  "all_pages_viewed": false,
+  "protected_C_D_reproof_complete": false
+}

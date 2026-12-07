@@ -1,0 +1,18 @@
+{
+  "before_sha256": "7465dae770855db53aef94b7fa6e20467d5ddc5ed88e6e07bedb3aee3a4776d7",
+  "after_sha256": "5fe08fab7cb0a2bb096ce5b359a38c73373d197c4fb0da4d04a07c1cfb766752",
+  "bytes": 79632,
+  "date_utc": "2026-12-07T01:22:34.029145+00:00",
+  "changes": [
+    "Referee-proposed all-integral-Hdg4-algebraic source condition, separately root-checked before integration",
+    "Known Z4 invariance proof replaced by exact citation; full argument retained in prior candidate and author proof record",
+    "Integral projective-bundle endpoint computation kept",
+    "Fulton precise Proposition6.7(e) locator",
+    "Ghosh-Krishna exact compactification-scope comparison and verified primary citation"
+  ],
+  "pending": [
+    "Protected independent proof C/D and frozen report",
+    "Full referee final report and literal post-edit check",
+    "Three final pdfLaTeX passes and final page-by-page visual coverage"
+  ]
+}

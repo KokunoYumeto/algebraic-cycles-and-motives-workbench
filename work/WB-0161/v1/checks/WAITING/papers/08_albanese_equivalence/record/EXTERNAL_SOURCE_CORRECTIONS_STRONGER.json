@@ -1,0 +1,143 @@
+{
+  "checked_utc": "2026-12-07T02:17:38+00:00",
+  "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+  "records": [
+    {
+      "id": "T08-TOTARO-ISOGENY",
+      "kind": "mathematics",
+      "source": "Totaro2016",
+      "locator": "Lemma3.2,p372/PDF10",
+      "correction": "f_*f^*=d id on CH(B); f^*f_* is the multiplicity-weighted sum of kernel translations on CH(A).",
+      "proof_record": "TOTARO_SOURCE_PROOF_REPAIR_v3.md"
+    },
+    {
+      "id": "T08-TOTARO-COSETS",
+      "kind": "mathematics",
+      "source": "Totaro2016",
+      "locator": "p372/PDF10",
+      "correction": "Sp(6,Q)/Sp(6,Z), as correctly used on p373.",
+      "proof_record": "TOTARO_SOURCE_PROOF_REPAIR_v3.md"
+    },
+    {
+      "id": "T08-TOTARO-WEIGHT",
+      "kind": "mathematics",
+      "source": "Totaro2016",
+      "locator": "p369/PDF7",
+      "correction": "q^(m/2), hence q^(-1/2) for m=-1.",
+      "proof_record": "TOTARO_SOURCE_PROOF_REPAIR_v3.md"
+    },
+    {
+      "id": "T08-TOTARO-FIELDS",
+      "kind": "mathematics with presentation subcase",
+      "source": "Totaro2016",
+      "locator": "p371/PDF9",
+      "correction": "Use a field defining the actual Ceresa representative before literal invariance; Eprime replaces undefined Lprime.",
+      "proof_record": "TOTARO_SOURCE_PROOF_REPAIR_v3.md"
+    },
+    {
+      "id": "T08-TOTARO-CONIVEAU-BRIDGE",
+      "kind": "compressed proof completed",
+      "source": "Totaro2016",
+      "locator": "pp367–369",
+      "correction": "Identify finite-level coniveau with C[ell^r], use finite-corank classification for proper rational Tate span and uniform exponent; use only the needed degree-one inverse-limit comparison.",
+      "proof_record": "TOTARO_SOURCE_PROOF_REPAIR_v3.md"
+    },
+    {
+      "id": "T08-OWN-TOTARO-V1-LATTICE",
+      "kind": "error in this worker initial repair, not published source",
+      "source": "TOTARO_SOURCE_PROOF_REPAIR.md SHA41d00882...",
+      "locator": "§2",
+      "correction": "Do not infer H1(M) equality from Chow equality when M=P_*N may be nonsaturated. Use AJ_N(P_*cycle) in full N throughout.",
+      "proof_record": "TOTARO_SOURCE_PROOF_REPAIR_v3.md; independent targeted acceptance70bcac84..."
+    },
+    {
+      "id": "T08-STACKS-02TX-DIMENSION",
+      "kind": "mathematics",
+      "source": "Stacks02TX",
+      "locator": "Lemma42.36.2 localization paragraph",
+      "correction": "k-cycle must be (k+r−1)-cycle because every displayed projective-bundle summand has that dimension.",
+      "proof_record": "STRONGER_RANGE_CITATION_ADDENDUM.md §3"
+    },
+    {
+      "id": "T08-SCAVIA-CH-DEGREE",
+      "kind": "mathematics",
+      "source": "Scavia arXivv2 only",
+      "locator": "p2",
+      "correction": "Introductory CH³(E³)/ell must be CH²(E³)/ell.",
+      "proof_record": "SCAVIA_SOURCE_CHECK.md"
+    },
+    {
+      "id": "T08-SCAVIA-GALOIS-ACTION",
+      "kind": "mathematics",
+      "source": "Scavia arXivv2 only",
+      "locator": "p5 §4.1",
+      "correction": "G_k conjugates individual finite-field terms; use its action on the full direct limit, and the normalizer action on a fixed term.",
+      "proof_record": "SCAVIA_SOURCE_CHECK.md"
+    },
+    {
+      "id": "T08-SCAVIA-DIAGRAM-ARROW",
+      "kind": "mathematics",
+      "source": "Scavia arXivv2 only",
+      "locator": "p5 after(4.1)",
+      "correction": "The right vertical cohomology map has invariant image, not the left Chow map.",
+      "proof_record": "SCAVIA_SOURCE_CHECK.md"
+    },
+    {
+      "id": "T08-SCAVIA-ELL5-SCOPE",
+      "kind": "local proof endpoint unsupported, not refuted theorem",
+      "source": "Scavia arXivv2 only",
+      "locator": "Lemma5.2/Prop5.4 pp8–9",
+      "correction": "The supplied proof establishes ell>5; Theorem2.1 cannot be applied at ell=5 with i=3. Main Theorem1.2 already has strict bound.",
+      "proof_record": "SCAVIA_SOURCE_CHECK.md"
+    },
+    {
+      "id": "T08-SCAVIA-RESTRICTION-TARGET",
+      "kind": "mathematics",
+      "source": "Scavia arXivv2 only",
+      "locator": "Def6.1(v)p11",
+      "correction": "Restriction target is H1(F_i,N), not H1(F_j,N), when j<i.",
+      "proof_record": "SCAVIA_SOURCE_CHECK.md"
+    },
+    {
+      "id": "T08-SCAVIA-FIELD-DEGREE",
+      "kind": "mathematics; nearby purely notational indices separately identified",
+      "source": "Scavia arXivv2 only",
+      "locator": "p13",
+      "correction": "Restriction factor [F_i:F_j], not reversed degree; counting m=[E:F_1]; iteration index i>=1.",
+      "proof_record": "SCAVIA_SOURCE_CHECK.md"
+    },
+    {
+      "id": "T08-SCAVIA-PRIMITIVE-POINT-CHOICE",
+      "kind": "proof choice refinement",
+      "source": "Scavia arXivv2 only",
+      "locator": "p13",
+      "correction": "Choose u_i in Nprime_f(F_i), whose preceding nonemptiness is proved, to preserve full residue field.",
+      "proof_record": "SCAVIA_SOURCE_CHECK.md"
+    },
+    {
+      "id": "T08-SCAVIA-MOD-ELL-INJECTION",
+      "kind": "unverified stronger inference; not asserted false for Fermat",
+      "source": "Scavia arXivv2 only",
+      "locator": "Cor1.4 proofp16",
+      "correction": "Use the sufficient finite-kernel/infinite-corank conclusion of Schoen2000 Prop3.1/Lemma3.2; no unsupported direct G/ell injection is imported.",
+      "proof_record": "SCAVIA_SOURCE_CHECK.md §5"
+    },
+    {
+      "id": "T08-CTS-FINITE-INDEX",
+      "kind": "mathematics",
+      "source": "CTS2026 author/arXivv1",
+      "locator": "TheoremA.1 proofp31",
+      "correction": "Griff² has finitely generated free cycle-class cokernel in A², generally nonzero; delete the false finite-index assertion. Theta² proves its index infinite here.",
+      "proof_record": "STRONGER_RANGE_CITATION_ADDENDUM.md §2.4; LATE_LITERATURE_REFEREE_ADDENDUM.md"
+    },
+    {
+      "id": "T08-SCAVIA-SUZUKI-VARIETY",
+      "kind": "local mathematical-variable formula",
+      "source": "Scavia–Suzuki2023",
+      "locator": "Lemma5.1 proofp14 coefficient/base-change paragraph",
+      "correction": "Use Y in the intermediate Chow/cohomology groups and alpha-prime; X is only later defined as Y×E.",
+      "proof_record": "STRONGER_RANGE_CITATION_ADDENDUM.md §4"
+    }
+  ],
+  "classification_note": "Local unsupported proof endpoints and unverified stronger inferences are not labelled false theorems. One entry is explicitly an error in the audit worker first repair, not in the published source. Scavia findings apply only to the inspected arXivv2."
+}

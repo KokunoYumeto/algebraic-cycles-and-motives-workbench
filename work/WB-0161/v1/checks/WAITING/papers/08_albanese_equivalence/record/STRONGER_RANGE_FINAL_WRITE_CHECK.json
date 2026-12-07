@@ -1,0 +1,55 @@
+{
+  "completed_utc": "2026-12-07T02:17:38+00:00",
+  "additional_event_rows": 37,
+  "total_global_literature_rows": 97,
+  "outputs": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "filename": "STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "bytes": 36343,
+      "sha256": "fb55e518fa40b224905e0fba4c73a3f71f0e2ca00d1bbd7aad4f3fd4f9324620"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_SOURCE_PROVENANCE.json",
+      "filename": "STRONGER_RANGE_SOURCE_PROVENANCE.json",
+      "bytes": 76786,
+      "sha256": "ec93f45b53321d5c6a5812a2db9e71ad094cd7a0ecacd65e47df8ceff6e338ee"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/SCAVIA_SOURCE_CHECK.md",
+      "filename": "SCAVIA_SOURCE_CHECK.md",
+      "bytes": 11765,
+      "sha256": "b9ae11efafc9a30308098a89b20576e0648352bf817dca4070043686563bd7d4"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/EXTERNAL_SOURCE_CORRECTIONS_STRONGER.json",
+      "filename": "EXTERNAL_SOURCE_CORRECTIONS_STRONGER.json",
+      "bytes": 6478,
+      "sha256": "04af6953283c3101762854d9948ebe91b68638baf2f5bee107c9abe5b7e89ca3"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_SEARCH.json",
+      "filename": "STRONGER_RANGE_SEARCH.json",
+      "bytes": 2338,
+      "sha256": "975fd6e63681941f3bf727e9ca49dedb382d9aef313cd5f4e2032028403fbbea"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/CHECK_EVENTS_citation_stronger.tsv",
+      "filename": "CHECK_EVENTS_citation_stronger.tsv",
+      "bytes": 21533,
+      "sha256": "556606978c4e5e3f03a989ded31102ed4c6d438583112de656c9f62ddbc80f7e"
+    }
+  ],
+  "original_accepted_report": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/CITATION_AUDIT.md",
+    "filename": "CITATION_AUDIT.md",
+    "bytes": 55937,
+    "sha256": "9541fcd7cdf24f672d35478a3ed9d718853eab43ab2b24f65a27d9ba6ae332ba"
+  },
+  "original_accepted_provenance": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/SOURCE_PROVENANCE.json",
+    "filename": "SOURCE_PROVENANCE.json",
+    "bytes": 124222,
+    "sha256": "0a187bf13077a2bc8b2cf85b61faabb31d70bae0b8d466f435685446b1c07dcc"
+  }
+}

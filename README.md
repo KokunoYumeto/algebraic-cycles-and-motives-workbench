@@ -20,6 +20,7 @@ motives, much of it in answer to questions and programmes of Grothendieck, Weil 
 | [WB-0083](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0083.md) | [Every finite Artin--Mazur height over prime fields, after Kawakami, Takamatsu and Yoshikawa](https://hexagonmath.org/2612.00470) | deposited, version 1 | [`work/WB-0083/v1`](work/WB-0083/v1/README.md) |
 | [WB-0155](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0155.md) | [Rational Frobenius lifts: Hodge numbers, Galois images and Brauer periods](https://hexagonmath.org/2612.00542) | deposited, version 1 | [`work/WB-0155/v1`](work/WB-0155/v1/README.md) |
 | [WB-0158](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0158.md) | [Kerr and Yang's uniform cyclotomic formula is not closed](https://hexagonmath.org/2612.00631) | deposited, version 1 | [`work/WB-0158/v1`](work/WB-0158/v1/README.md) |
+| [WB-0161](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0161.md) | [Grothendieck's cohomological test for Albanese equivalence fails on rational sixfolds](https://hexagonmath.org/2612.00654) | deposited, version 1 | [`work/WB-0161/v1`](work/WB-0161/v1/README.md) |
 
 ## How this repository works
 

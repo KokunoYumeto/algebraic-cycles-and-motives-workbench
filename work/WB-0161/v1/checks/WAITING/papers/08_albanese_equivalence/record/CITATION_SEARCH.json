@@ -1,0 +1,61 @@
+{
+  "status": "BOUNDED_SEARCH_COMPLETED; NOT_AN_EXHAUSTIVE_PRIORITY_CERTIFICATION",
+  "updated_utc": "2026-12-07T01:28:34.568667+00:00",
+  "researcher": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+  "engines": "Primary-source web search; stronger system1 used for recent and authoritative coverage; arXiv and publisher versions opened. Nonprimary search hits were not used as mathematical evidence.",
+  "queries": [
+    "\"Albanese equivalence\" \"Grothendieck\"",
+    "\"Albanese equivalence\" \"rational\" \"Walker\"",
+    "\"morphic Abel-Jacobi\" \"rational\"",
+    "site:arxiv.org \"Albanese equivalence\"",
+    "\"Albanese equivalence\" \"surface\"",
+    "\"Albanese equivalence\" \"semiabelian\"",
+    "\"Albanese equivalence\" \"regular homomorphisms\"",
+    "\"Albanese equivalence\" \"positive characteristic\"",
+    "\"Derived log Albanese sheaves\" arxiv",
+    "site:hexagonmath.org \"Albanese\" [recency365]",
+    "site:hexagonmath.org \"Walker\" \"Albanese\" [recency365]",
+    "site:hexagonmath.org \"incidence equivalence\" [recency365]",
+    "Earlier same-run searches under higher Albanese sheaf, incidence equivalence, regular representative, morphic Abel–Jacobi, and the cited author/title names; not all earlier raw outputs survived context compaction."
+  ],
+  "primary_comparisons": [
+    "PetersIncidence2026",
+    "BindaMericiSaitoLog2023",
+    "SaitoIntermediate1979",
+    "BindaKrishnaSuslin2023",
+    "GhoshKrishnaNormal2023"
+  ],
+  "fresh_referee_lead": "Ghosh–KrishnaTheorem1.7 and Binda–KrishnaTheorem1.4 were located by the fresh referee; the citation worker independently inspected the actual hypotheses and nearest arguments in the downloaded primaries. A final system1 query for the Binda–Krishna title on ams.org and arxiv.org verified publisher metadata.",
+  "hexagon": {
+    "attempted_native_url": "https://hexagonmath.org/search?q=Albanese",
+    "result": "Web open returned inaccessible/internal-error. Domain-restricted indexed searches surfaced an all-works listing and unrelated Albanese-geometry material, but no matching rational-family or integral-parameter theorem.",
+    "limit": "Native full-index query not completed; absence of indexed hits is not evidence that no matching work exists."
+  },
+  "uploaded_overlap": {
+    "read": [
+      "/tmp/audit_geometry_inputs/unpacked/RH_AND_AFTER/ours/BY_SUBJECT.md:68",
+      "/tmp/audit_geometry_inputs/unpacked/RH_AND_AFTER/ours/NAMES_RH.tsv:279–280",
+      "/tmp/audit_geometry_inputs/unpacked/RH_AND_AFTER/ours/STATEMENTS.tsv:1047"
+    ],
+    "finding": "The same-project ALPOGE_BRIDGES AQ-14 forward/converse and SER_ALPOGE_II_L_FUNCTIONS movement statements are antecedent workbench material. They were treated as provenance leads, never as independent proof. The archive index led to a fresh visual reading of Grothendieck Definition1.1 at physicalscan024.",
+    "rh_scope": "No Riemann-hypothesis premise is needed for paper08; unrelated analytic Friedlander/Schoen-name matches were excluded."
+  },
+  "conclusion": "Among the inspected sources, the starting elliptic Lawson obstruction, the one-motivic Chow-sheaf object, Saito's characteristic-zero surface/connected-kernel methods, and Suzuki's finite torsion obstructions are prior work. The exact integral parameter comparison, the generated-quotient interpretation, the rational exceptional-divisor realization and its full stated range, and the specified full-defect deductions were not located as already stated in the bounded search. This is a literature comparison, not proof of global novelty.",
+  "uploaded_index_provenance": [
+    {
+      "path": "/tmp/audit_geometry_inputs/unpacked/RH_AND_AFTER/ours/BY_SUBJECT.md",
+      "bytes": 34440,
+      "sha256": "8eb54987ff3ec752d99ca49fcb9a7c6a7536ce39d94a12e6b617d845a754aa45"
+    },
+    {
+      "path": "/tmp/audit_geometry_inputs/unpacked/RH_AND_AFTER/ours/NAMES_RH.tsv",
+      "bytes": 1870473,
+      "sha256": "6cc40e2fbf879a6d8e373d87d384ea44f988a922304129b60744eac16d6d3da9"
+    },
+    {
+      "path": "/tmp/audit_geometry_inputs/unpacked/RH_AND_AFTER/ours/STATEMENTS.tsv",
+      "bytes": 1689745,
+      "sha256": "622520f4eab978464cae7ba9e3a5f5319eca955bfdc7bddea36be571bd7febe6"
+    }
+  ]
+}

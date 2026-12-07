@@ -1,0 +1,21 @@
+{
+  "current_source_sha256": "5fe08fab7cb0a2bb096ce5b359a38c73373d197c4fb0da4d04a07c1cfb766752",
+  "labels_to_printed_numbers": {
+    "thm-albanese-parameters": "A",
+    "thm-albanese-torsion": "B",
+    "thm-albanese-bundle": "C",
+    "thm-albanese-rational": "D",
+    "lem-albanese-open-movement": "3.1",
+    "prop-albanese-divisibility": "4.1",
+    "ex-albanese-rationalized-premise": "6.1",
+    "prop-albanese-surface-generators": "11.1",
+    "thm-albanese-sheaf": "11.2",
+    "prop-albanese-rectangles": "12.1",
+    "thm-albanese-defect": "13.1",
+    "prop-albanese-families-walker": "13.2",
+    "prop-albanese-support": "13.3",
+    "prop-albanese-even-degree": "13.4",
+    "cor-albanese-arbitrary-product-degree": "13.5"
+  },
+  "normalization": "Raw referee descriptive full proof check normalized to targeted proof check; source comparison normalized to used and rechecked. This does not turn a manuscript-available reading into an independent re-proof. Component ids retained in outcomes; immutable original sidecars retained."
+}

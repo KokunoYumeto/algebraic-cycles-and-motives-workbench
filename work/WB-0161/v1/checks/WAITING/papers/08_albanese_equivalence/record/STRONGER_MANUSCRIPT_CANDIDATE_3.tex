@@ -1,0 +1,1154 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage{enumitem}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{2em}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\C}{\mathbf C}
+\newcommand{\PP}{\mathbf P}
+\newcommand{\CH}{\operatorname{CH}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\NS}{\operatorname{NS}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/algebraic-cycles-and-motives-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newcommand{\Alb}{\operatorname{Alb}}
+\newcommand{\sa}{\mathrm{sa}}
+\newcommand{\ab}{\mathrm{ab}}
+\hypersetup{pdftitle={Grothendieck's cohomological test for Albanese equivalence fails on rational sixfolds},pdfauthor={}}
+\title{Grothendieck's cohomological test for Albanese equivalence fails on rational sixfolds\thanks{The original mathematics and manuscript were produced by GPT-6 Astra and GPT-6 Astra Pro (OpenAI), in ChatGPT Pro mode; their exact effort settings are unavailable in the source records. This audit and revision used GPT-6 Astra Pro with the inherited effort setting, whose exact value was not exposed by the runtime. Separate instances of that same model checked the work. No human has checked it. The original text is dedicated to the public domain under CC0~1.0. Records: \href{\workbenchurl}{algebraic cycles and motives workbench} and \href{\recordurl}{workbench catalogue}.}}
+\author{}\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Grothendieck proposed that an abelian family of cycles is zero modulo Albanese equivalence exactly when its cohomological transpose vanishes. Using Totaro's Chow groups and Schoen's exterior-product theorem, we show that the converse fails on an abelian fourfold and on a rational sixfold. The normalized elliptic families have zero entire integral cohomology class and nontorsion image in the relation quotient. Projective bundles give every codimension at least three with dimension at least one greater, and rational examples in every codimension at least four with dimension at least two greater. A generic-relation lemma proves survival modulo all Albanese-kernel relations; a general rationalization correspondence gives the rational targets. We prove the forward implication with its integral premise over every algebraically closed field, using Bloch's torsion map. Smooth affine, quasiprojective, separated finite-type and projective parameters define the same integral subgroup for ordinary and semiabelian Albanese maps. We also obtain surface generation and stable birationality of the Abel--Jacobi defect in codimension two and for one-cycles. Produced by GPT-6 Astra and GPT-6 Astra Pro and checked by GPT-6 Astra Pro (original effort unrecorded; audit effort inherited, exact value not exposed); no human has checked this work.
+\end{abstract}
+
+\section{Grothendieck's question and the main results}
+Grothendieck asks whether the cohomology of a family recognizes its values
+modulo Albanese equivalence. In \emph{Th\'eorie des motifs II}, cote~14,
+scans~038--039 (folios~37--38), he associates to a family $Z$ on an abelian
+variety $A$ both a homomorphism $u_Z$ on its points and a cohomological
+transpose, and proposes that one vanishes exactly when the other does
+\cite{groth}. The test concerns the whole family. A single algebraically
+trivial fibre difference already has zero ordinary cycle class.
+
+We prove the forward implication with its integral premise in every characteristic. The converse fails over $\C$ already in codimension three on an abelian fourfold, and in codimension four on a rational sixfold. Totaro's infinite Chow groups modulo a prime and Schoen's exterior-product injection supply the prior Chow construction \cite[Theorem~3.1 and Corollary~0.2]{totaro}\cite[Theorem~0.2]{schoen-w}. Schoen's tensor argument and its homological-kernel form in Colliot-Th\'el\`ene--Schreieder \cite[Proposition~3.1 and Lemma~3.2]{schoen-w}\cite[Theorem~A.1]{ct-schreieder} supply the prior extraction step. We prove that a generic relation modulo the full subgroup $N$ would force all torsion values of the elliptic family to vanish. An integral correspondence then transfers the obstruction to a rational variety of two greater dimensions. Projective bundles give the ranges below. The integral comparison of parameter classes makes the answer independent of the chosen properness and Albanese conventions.
+
+Let $k$ be algebraically closed. For a connected smooth separated scheme $T$ of finite type over $k$, write $A_T$ for its ordinary abelian Albanese and $G_T$ for its generalized semiabelian Albanese. These pointed universal varieties depend only up to canonical translation on a base point when applied to degree-zero cycles. A finite sum $v=\sum m_t[t]$ of closed points of degree zero determines $a_T(v)\in A_T(k)$ and $g_T(v)\in G_T(k)$. If $X$ is smooth projective and $W\in\CH^i(T\times X)$, put $W_*(v)=\sum m_tW_t$, using the refined fibre class in $\CH^i(X)$. All Chow groups in this paper have integral coefficients unless indicated otherwise. A variety is integral. Quotient groups in codimensions outside $0,\ldots,\dim X$ are taken to be zero.
+
+For a class $\mathcal C$ of parameters define $N^{i,\ab}_{\mathcal C}(X)$ as the subgroup generated by $W_*v$ with $T\in\mathcal C$ and $a_T(v)=0$. Requiring $g_T(v)=0$ gives $N^{i,\sa}_{\mathcal C}(X)$. Members of a smooth connected family have algebraically equivalent fibres, so all these groups lie in $\CH^i(X)_{\rm alg}$. For a projective $T$ the two kernels agree. Denote the projective subgroup by $N^i(X)$ and set
+\[
+ P^i(X)=\CH^i(X)_{\rm alg}/N^i(X).
+\]
+For an abelian variety $A$ and $Z\in\CH^i(A\times X)$ define
+$u_Z:A(k)\to P^i(X)$ by $a\mapsto[Z_a-Z_0]$. This is a homomorphism because $[a+b]-[a]-[b]+[0]$ has Albanese sum zero. Replacing $Z$ by $Z-\operatorname{pr}_X^*Z_0$ gives a normalized family with the same map.
+
+\begin{mainthm}\label{thm-albanese-parameters}
+For every smooth projective $X$, each of the smooth affine, quasiprojective, separated finite-type and projective parameter classes gives $N^i(X)$, for either Albanese convention. The equality holds integrally in every characteristic.
+\end{mainthm}
+\begin{mainthm}\label{thm-albanese-torsion}
+For every prime $\ell$ invertible in $k$, Bloch's map kills $N^i(X)\cap\CH^i(X)[\ell^\infty]$. If $u_Z=0$, the transpose of $Z$ vanishes on
+\[
+ H^{2(d-i)+1}_{\rm et}(X,\Z_\ell(d-i))\longrightarrow H^1_{\rm et}(A,\Z_\ell),\qquad d=\dim X .
+\]
+\end{mainthm}
+\begin{mainthm}\label{thm-albanese-bundle}
+If $p:\PP(V)\to X$ is the projective bundle of a vector bundle of rank $r\geq1$, and $\xi=c_1(\mathcal O(1))$, then
+\[
+  \bigoplus_{j=0}^{r-1}P^{i-j}(X)\ \xrightarrow{\ (x_j)\mapsto\sum\xi^jp^*x_j\ }\ P^i(\PP(V))
+\]
+is an isomorphism of integral groups. For all $i\geq3$ and $d\geq i+1$ there are a smooth projective complex $d$-fold $X$, an elliptic curve $E$, and a normalized integral codimension-$i$ family on $E\times X$ whose entire integral singular cycle class is zero but $u_Z\otimes\Q\ne0$. In particular its cohomological transpose vanishes. For $(i,d)=(3,4)$ the target can be chosen to be an abelian fourfold.
+\end{mainthm}
+\begin{mainthm}\label{thm-albanese-rational}
+For every $i\geq4$ and $d-i\geq2$ the complex counterexample in Theorem~\ref{thm-albanese-bundle} can be chosen with $X$ a smooth projective rational $d$-fold. Already in dimension six the family can have nontorsion image in $P^4(X)$, with zero entire integral singular cycle class. This quotient group distinguishes $X$ from projective space although the two are birational.
+\end{mainthm}
+Thus Grothendieck's proposed reverse implication is false even after
+rationalizing the values of the family. The forward theorem retains its
+integral premise: Example~\ref{ex-albanese-rationalized-premise} shows why
+one cannot weaken it uniformly over algebraically closed fields.
+The earlier Friedlander--Walker route, retained as an alternative proof in the record, uses the morphic Abel--Jacobi map to a Lawson-homology Jacobian. The later sections of this paper use the regular Walker map to the finite-dimensional coniveau Jacobian. These are different maps.
+
+The later sections place these results among the existing descriptions
+of algebraically trivial cycles. Saito's surface-generation and
+connected-kernel arguments \cite[\S\S6--7]{saito-product} are compared
+with their integral and parameter-relation forms. Ayoub--Barbieri-Viale's
+one-motivic Chow sheaf \cite[Remark~3.3.6]{abv-sheaf} receives an explicit
+point-group interpretation. Suzuki's finite Walker obstruction is
+separated from the full Abel--Jacobi defect, whose divisible subgroup
+also enters the fixed-target converse. The final example uses the
+Enriques pencil of Ottem and Suzuki and Schoen's exterior-product
+injection to obtain an explicit element of order two and a restriction
+on degrees of rational covers.
+
+\section{Proof overview}
+The parameter may be nonproper. We first move a zero-cycle to an affine open without changing its Suslin homology class. An alteration then transports the family to a smooth projective parameter at the cost of its degree. This degree works for every class on the fixed parameter. To cancel it integrally, we lift torsion through a curve which keeps one finite \'etale isogeny connected. When the torsion order is divisible by the characteristic, the connected part of multiplication must be separated before applying Bertini.
+
+For the cohomological implication, a torsion cycle in the relation subgroup need not be a sum of torsion generators. We specialize the entire relation to the algebraic closure of a finite field, where the prime-to-characteristic theorem of Roitman applies to its individual terms. For the converse, a torsion value of the Totaro--Schoen elliptic family is nonzero in the Chow group. If a generic value were torsion modulo $N$, spreading all relation witnesses to a curve and compactifying their parameter spaces would force every torsion value to vanish by Roitman's theorem. This gives a fourfold counterexample. To rationalize it, a finite birational projection makes the fourfold the normalization of a hypersurface; embedded resolution provides a smooth model in a rational fivefold. A codimension-two blow-up of its product with a projective line supplies the rational sixfold and an integral left inverse.
+
+\section{Moving cycles into an affine parameter}
+Write $H_T=H_0^S(T,\Z)^0$ for degree-zero integral Suslin homology and $K_T=\ker(H_T\to A_T(k))$. In degree zero the Suslin relations are generated by differences of the fibres at $0$ and $1$ of integral finite correspondences from $\mathbb A^1$ to $T$. For smooth affine curves one has $H_0^S(C,\Z)=\Pic(\overline C,D)$ with $D=\overline C\setminus C$ reduced \cite[Theorem 3.1]{sv}. We use both the reduced modulus and the functorial pushforward for arbitrary morphisms.
+
+\begin{lemma}\label{lem-albanese-open-movement}
+For a dense affine open $U\subset T$, the maps $A_U\to A_T$, $H_U\to H_T$ and $K_U\to K_T$ are respectively an isomorphism, a surjection and a surjection. Evaluation by every correspondence to a smooth projective $X$ is preserved by moving a zero-cycle on $T$ to $U$ with its Suslin class fixed.
+\end{lemma}
+The ordinary Albanese is unchanged by removing a proper closed subset.
+The zero-cycle argument needs the stronger statement that one can move
+support while preserving its Suslin class. On a curve this is an
+interpolation problem with a prescribed boundary trivialization; the
+Suslin--Voevodsky description then permits pushforward to the parameter.
+\begin{proof}
+The ordinary Albanese of the smooth affine variety exists by the generalized Albanese and passage to its abelian quotient \cite[\S3]{ss}. Weil's extension theorem \cite[Theorem~3.1]{milne-av} extends any rational map from the smooth $T$ to an abelian variety throughout $T$. Extending the map $U\to A_U$ and applying uniqueness to every abelian target proves the assertion about $A_T$.
+
+For each $t\in T(k)$ take an affine neighborhood $V$ and an integral curve in $V$ through $t$ which meets $U$. In positive dimension take the curve through $t$ and another point of $V\cap U$ by successive high-degree Bertini sections through the two points; in dimension one use $V$. The needed irreducibility statements come from \cite[Tags 0FD5, 0G4F]{stacks}. Normalize, lift $t$, and take a smooth affine open curve $C$ around the chosen point $c$ which meets the inverse image of $U$. Write $\overline C$ for its smooth projective completion and $D=\overline C\setminus C$ reduced. Choose $q$ above $U$. For $M$ large, the complete linear system of $c+Mq$ has a section with its trivialization at $D$ prescribed to equal the canonical section there, and avoiding every point of $C$ outside the preimage of $U$. Indeed this is a finite interpolation problem on a curve, with $H^1$ of the kernel zero for large $M$. Its zero divisor $F$ is supported over $U$. Then $[c]=[F]-M[q]$ in $\Pic(\overline C,D)$. Pushing into $T$ and summing moves any free zero-cycle with its degree and Suslin class fixed. Dimension zero is immediate. Albanese sums descend to Suslin classes (on the curve, to its generalized Jacobian, hence also to its ordinary Albanese). This proves the two surjections.
+
+For the assertion about $W$, normalize an integral finite correspondence from $\mathbb A^1$ to $T$. The resulting smooth curve $C$ is finite over $\mathbb A^1$. Pull $W$ back to $C\times X$ and take a closure of a representative on $\overline C\times X$. The divisor of $t/(t-1)$ on $\overline C$ is the difference of the fibres at $0$ and $1$, with their multiplicities. It has no term over infinity. Applying the extended correspondence to this principal divisor gives zero on $X$; refined pullback and the normalization projection formula identify the two terms with the original face evaluations. Thus every Suslin boundary has zero evaluation.
+\end{proof}
+
+\section{Integral torsion lifting}
+For a smooth quasiprojective parameter admitting a smooth projective
+compactification, Ghosh and Krishna prove that the Serre--Albanese map
+is an isomorphism on the entire torsion subgroup
+\cite[Theorem~1.7]{ghosh-krishna}. The ordinary Albanese
+surjectivity proved below does not require that compactification
+hypothesis, which is not available in arbitrary dimension in positive
+characteristic.
+
+\begin{proposition}\label{prop-albanese-divisibility}
+In every characteristic, for every smooth connected separated finite-type $T$, both $H_T$ and $K_T$ are divisible and $H_T[n]\to A_T(k)[n]$ is surjective for every positive integer $n$.
+\end{proposition}
+Choose an auxiliary coefficient prime invertible in $k$ for the Bertini theorem below. By Lemma~\ref{lem-albanese-open-movement} it suffices to prove the three assertions for smooth affine parameters: surjectivity of the map on $n$-torsion for $T$ follows by composing that for $U$ with pushforward from $U$. We give the argument for any smooth connected quasiprojective $T$, since it also explains the role of the connected part of $A_T[n]$.
+Divisibility of curve Jacobians first divides the Suslin class. To keep
+the division in the Albanese kernel, one must also lift every $n$-torsion
+Albanese point to $n$-torsion Suslin homology. Albanese universality makes
+an isogeny pullback connected; Katz's theorem keeps that one cover
+connected on a curve. Separating the connected part of $A_T[n]$ is what
+makes the argument apply when the characteristic divides $n$.
+\begin{proof}
+\emph{1. Curve classes make $H_T$ divisible.}
+First, any finite set of points in an integral
+quasiprojective variety over $k$ lies on an integral
+curve, unless the variety has dimension zero.
+Here is the precise Bertini reduction used for this fact.
+Take an integral projective closure $Y$, let $F$ be the
+finite set, and use sections of
+$\mathcal I_F\otimes\mathcal L^{\otimes m}$ for $m$
+sufficiently large and $\mathcal L$ ample.
+Tag 0FD5 of \cite{stacks} says that this linear system has no
+base points outside $F$ and gives an immersion there.
+The base locus on $Y$ is exactly $F$, because the ideal
+sheaf is generated after a sufficiently high twist.
+If $\dim Y\geq2$, this base locus has codimension at least
+two.  At a smooth point outside $F$, immersion gives one
+section nonzero at that point and two sections whose
+local equations have independent differentials.
+Their intersection has a codimension-two component
+through that point, not contained in the first section.
+These verify conditions (3) and (4), as well as (1) and
+(2), of Tag 0G4F.  Thus a general member is
+geometrically irreducible.  Its reduction contains $F$
+and has dimension one less.  Iterating gives an
+integral curve through $F$ in the projective closure;
+its nonempty intersection with the original variety
+is the required integral curve.
+
+Normalize this curve and choose one preimage of each
+point of $F$.  Normalization is finite, and a normal
+curve over the perfect field $k$ is smooth.  If necessary
+remove a finite set disjoint from the chosen preimages
+so that the resulting curve $C$ is affine.  Thus every
+free degree-zero cycle on $T$ is the image of a
+degree-zero cycle on some smooth affine curve $C$.
+All residue fields are $k$, so the degree is unchanged.
+
+Let $\overline C$ be the smooth projective completion,
+let $D=\overline C\setminus C$ with its reduced structure,
+and put $J=\operatorname{Pic}^0(\overline C)$.
+The curve calculation in the curve theorem of Suslin--Voevodsky \cite[Theorem 3.1]{sv} and the elementary exact sequence for line
+bundles with a trivialization on $D$ give
+\[
+ 0\longrightarrow (k^\times)^{|D|-1}
+ \longrightarrow H^S_0(C,\mathbb Z)^0
+ \longrightarrow J(k)\longrightarrow0.             \tag{D2}
+\]
+Indeed, a line bundle restricts to a trivial line bundle
+on the finite reduced set $D$; two choices of
+trivialization differ by an element of
+$(k^\times)^D/k^\times$.
+Both outer groups in (D2) are divisible:
+this is immediate for $k^\times$, and multiplication
+by $n$ on an abelian variety is surjective.
+An extension of divisible groups is divisible: divide
+the image in the quotient, lift the division, and
+correct the remaining error by division in the kernel.
+The functorial pushforward to $H_T$ therefore divides
+each degree-zero cycle class by any prescribed $n$.
+This proves divisibility of $H_T$.  If $\dim T=0$,
+both $H_T$ and $A_T$ are zero and all assertions follow.
+We henceforth suppose $\dim T\geq1$.
+
+\emph{2. Albanese universality makes isogeny pullbacks
+connected.}
+Put $A=A_T$ and normalize $a(t_0)=0$.
+Let $\pi:B\to A$ be any finite \'{e}tale isogeny of
+abelian varieties.  Its kernel is the constant finite
+abelian group scheme associated with a group $G$.
+The pullback
+\[
+ P=T\times_{A,\pi}B
+\]
+is a finite \'{e}tale $G$-torsor.
+Suppose it is disconnected.  Its connected components
+are permuted transitively by $G$: each component maps
+surjectively to the connected base $T$, and the action
+on each geometric fibre is simply transitive.
+Translate a chosen component so that it contains
+$(t_0,0)$, and let $G_0\subsetneq G$ be its stabilizer.
+The chosen component is then a $G_0$-torsor over $T$.
+Its map to $B/G_0$ descends to a pointed morphism
+\[
+ b:T\longrightarrow B/G_0,\qquad \overline\pi b=a,
+\]
+where $\overline\pi:B/G_0\to A$ is an \'{e}tale isogeny
+with nontrivial kernel $G/G_0$.
+
+The target $B/G_0$ is an abelian variety.
+The universal property used is precisely that of the
+\emph{ordinary abelian} Albanese, so it supplies a
+homomorphism $r:A\to B/G_0$ such that $ra=b$.
+Uniqueness in that property gives
+$\overline\pi r=\operatorname{id}_A$.
+This is impossible for a nontrivial isogeny:
+$r$ has trivial kernel and closed image of dimension
+$\dim A=\dim(B/G_0)$, hence is surjective;
+a point of $\ker\overline\pi$ then has the form $r(x)$,
+and applying $\overline\pi$ forces $x=0$.
+The nontrivial \'{e}tale group $G/G_0$ has nonzero
+$k$-points, giving a contradiction.
+Consequently $P$ is connected.
+As $T$ and $P$ are smooth, they are also irreducible.
+
+\emph{3. Separate the connected part of multiplication.}
+Fix $n\geq1$ and let $F_n=A[n]^\circ$ be the connected
+component of the identity in the finite group scheme
+$A[n]$.  The fppf quotient theorem for a subgroup of a quasi-projective group \cite[Theorem 7.35 of the author manuscript]{milne} and its universal property give
+the factorization
+\[
+ A\xrightarrow{r_n}B_n=A/F_n
+   \xrightarrow{\pi_n}A,\qquad
+ \pi_n r_n=[n]_A.                                  \tag{D3}
+\]
+The quotient $B_n$ is a smooth connected proper
+commutative group, hence an abelian variety.
+The map $r_n$ is finite faithfully flat with geometrically
+connected, single-point fibres, so it is a universal
+homeomorphism.  The kernel of $\pi_n$ is the finite
+\'{e}tale group scheme $A[n]/F_n$.  Thus $\pi_n$ is a
+finite \'{e}tale isogeny.  These assertions also hold
+when this kernel is trivial.
+Step 2 shows that $T\times_A B_n$ is connected and
+irreducible.
+
+\emph{4. Keep this one cover connected on a curve.}
+Choose a nonempty affine open $V\subset T$ and embed
+it into affine space.  The restricted cover
+$V\times_A B_n$ remains irreducible.  If $\dim V>1$,
+apply Corollary 3.4.3 of \cite{katz} with $f=0$ and the closed
+immersion $V\hookrightarrow\mathbb A^N$ as its
+unramified morphism.  A choice in the nonempty
+intersection of the two open parameter sets gives a
+smooth irreducible affine hyperplane section whose
+pullback cover is irreducible.  Iterate until obtaining
+a smooth affine curve $C\subset V$ with
+$C\times_A B_n$ connected.  If $\dim V=1$, take
+$C=V$.  This is a finite sequence of choices for the
+single specified $n$; no simultaneous choice for
+infinitely many covers is claimed.
+
+Let $\overline C$ be its smooth projective completion.
+Properness of $A$ extends $a|_C$ over $\overline C$.
+Choose $c_0\in C(k)$ and replace this map by
+$a|_{\overline C}-a(c_0)$.  Translation by a lift of
+$a(c_0)$ in $B_n(k)$ identifies the old and new
+pullbacks, so connectedness is unchanged.
+The universal property of the Jacobian gives
+\[
+ f:J=\operatorname{Jac}(\overline C)\longrightarrow A
+\]
+whose composite with $c\mapsto[c-c_0]$ is the
+normalized map.  The finite \'{e}tale cover
+$J\times_A B_n$ is connected as well.
+Indeed, if it were disconnected, each of its
+nonempty open-and-closed components would map
+surjectively to the connected variety $J$.
+Their pullbacks to $C$ would be nonempty disjoint
+open-and-closed pieces, contradicting the preceding
+connectedness.
+
+\emph{5. Compute the components and obtain torsion
+surjectivity.}
+Consider
+\[
+ Q=J\times_{A,[n]_A}A
+   =\{(x,z):f(x)=[n]_A z\}.
+\]
+The map $Q\to J\times_A B_n$ induced by $r_n$ is
+the base change of the universal homeomorphism
+$r_n$ along the projection to $B_n$.  Hence $Q$ is
+connected, even though it may be nonreduced.
+For each $t\in A[n](k)$, let $L_t$ be the image,
+on underlying topological spaces, of the proper
+morphism
+\[
+ J\longrightarrow Q,\qquad
+ y\longmapsto\bigl([n]_J y,\ f(y)+t\bigr).           \tag{D4}
+\]
+Every $L_t$ is closed and connected.
+These finitely many sets cover $Q$: given a
+$k$-point $(x,z)$, choose $y$ with $[n]_J y=x$;
+then $t=z-f(y)\in A[n](k)$.
+This covers every closed point, hence all of the
+finite-type $k$-scheme $Q$.
+Moreover,
+\[
+ L_t=L_{t'}
+ \quad\Longleftrightarrow\quad
+ t-t'\in f(J[n](k)),                               \tag{D5}
+\]
+and any two intersecting $L_t,L_{t'}$ are equal.
+For the latter assertion, an intersection contains
+a closed point; two preimages $y,y'$ then have
+$[n](y-y')=0$ and $f(y-y')=t'-t$.
+Conversely translation by any such element of
+$J[n](k)$ identifies the two images.
+Thus the distinct $L_t$ are a finite disjoint closed
+cover and are exactly the connected components.
+Connectedness of $Q$ proves
+\[
+ f:J[n](k)\twoheadrightarrow A[n](k).               \tag{D6}
+\]
+
+The exact sequence (D2) for this curve gives a
+surjection
+$H^S_0(C,\mathbb Z)^0[n]\twoheadrightarrow J[n](k)$:
+lift an $n$-torsion point of $J(k)$, then subtract
+an $n$-division of the lift's $n$-multiple in the
+torus kernel.  Functorial pushforward along $C\to T$
+and (D6) prove the asserted torsion surjectivity.
+Translations introduced by the choice of $c_0$ vanish
+on degree-zero cycles, so this is exactly the original
+ordinary Albanese homomorphism.
+
+\emph{6. Divide inside the kernel.}
+Let $x\in K_T$ and let $n\geq1$.  By Step 1 choose
+$y\in H_T$ with $ny=x$.
+Then $\operatorname{alb}_T(y)\in A_T(k)[n]$.
+By torsion surjectivity choose $z\in H_T[n]$ with the same
+Albanese image.  The element $y-z$ belongs to $K_T$
+and satisfies $n(y-z)=x$.  This proves divisibility
+of $K_T$.
+\end{proof}
+
+\section{A uniform alteration degree}
+The alteration is chosen for the fixed parameter, before choosing its
+Albanese-kernel class. Its degree therefore annihilates the entire
+comparison group. The preceding divisibility proposition cancels this
+single degree integrally. A complement with one ample boundary component
+then gives the same conclusion for the semiabelian convention.
+\begin{proof}[Proof of Theorem~\ref{thm-albanese-parameters}]
+By Lemma~\ref{lem-albanese-open-movement} every ordinary separated-parameter generator comes from a smooth affine open, with $W$ restricted to that open. We compare a fixed smooth affine $T$ and $W$ with projective parameters. Choose a projective compactification of $T$. In characteristic zero take a smooth projective resolution, isomorphic over a dense open. In positive characteristic use a generically \'etale projective alteration from a smooth projective $S$, by \cite[Expos\'e X, Theorem 3.5(iii)]{alt}. Write $U\subset T$ for a nonempty affine open over which $f:S\to\overline T$ is finite \'etale of degree $e$. The pullback of $W|_{U\times X}$ to $f^{-1}U\times X$ extends by cycle closure to $W'$ on $S\times X$.
+
+Let $v\in K_T$. Choose a representative $v_U$ supported in $U$ as in Lemma~\ref{lem-albanese-open-movement}. The fibre-sum $t\mapsto\sum_{s\in f^{-1}t}a_S(s)$ is a morphism $U\to A_S$ by finite \'etale descent; changing the origin adds a constant. It extends across the smooth variety $T$ and therefore factors up to translation through $A_T$. Thus $f^*v_U$ has Albanese sum zero on $S$. Evaluation fibre by fibre gives
+\[
+ W'_*(f^*v_U)=e W_*v_U=e W_*v .
+\]
+In characteristic zero $e=1$. In positive characteristic, $e$ is independent of $v$ and $K_T$ is divisible. Choosing $v=e w$ in $K_T$ shows $W_*v=eW_*w\in N^i(X)$. The alteration theorem even allows $e$ prime to any one prescribed $\ell\ne p$. Before using divisibility this already shows that the comparison quotient is $p$-primary. If a smooth projective compactification of $T$ exists, one may use closure on it and take $e=1$. This proves equality for all the ordinary parameter classes, including projective ones.
+
+All semiabelian generators are ordinary generators. Conversely let $S$ be a smooth connected projective parameter of positive dimension. Choose a single smooth irreducible ample divisor $D$ on $S$ (a single point for a curve). Its affine complement $V$ has $G_V=A_S$. Indeed the character lattice of the torus in $G_V$ is the group of algebraically trivial divisors supported on $D$, by the Picard--Albanese duality description \cite[\S4]{ss}. No nonzero multiple of $D$ is algebraically trivial, since intersection against a complementary power of an ample class gives nonzero degree. Lemma~\ref{lem-albanese-open-movement} now moves any given projective-parameter relation into this affine $V$, preserving zero semiabelian sum there. Zero-dimensional projective parameters give no relations. This proves the semiabelian equality for all four classes.
+\end{proof}
+
+\section{Prime-to-characteristic torsion}
+Bloch's torsion cycle-class homomorphism is
+\[
+ \lambda^i_X:\CH^i(X)[\ell^\infty]\longrightarrow
+ H^{2i-1}_{\mathrm{et}}(X,\Q_\ell/\Z_\ell(i)).
+\]
+Here $i\geq1$; the extreme degrees with zero group are immediate.
+
+To use Roitman's theorem, specialize the entire torsion relation at
+once. Its individual parameter zero-cycles may have infinite order
+before specialization. Bloch's specialization compatibility transports
+the resulting vanishing back, and his correspondence functoriality
+converts it into the cohomological statement for the family.
+\begin{proof}[Proof of Theorem~\ref{thm-albanese-torsion}]
+Take $z\in N^i(X)$ killed by $\ell^r$. Use Theorem~\ref{thm-albanese-parameters} to write $z=\sum W_{j*}v_j$ with smooth projective parameters $T_j$ and ordinary Albanese sum zero for each $v_j$. The individual $v_j$ may have infinite order. Choose finite data defining the cycles, the rational equivalences expressing the displayed sum and $\ell^r z=0$, the pointed Albanese morphisms $b_j:T_j\to B_j$, and the equalities $b_j(v_j)=0$. These data descend to a finitely generated subfield. In characteristic $p>0$ spread over a smooth integral variety over a finite field. In characteristic zero spread over an integral finite-type $\Z[1/\ell]$-model, and shrink to a nonempty regular locus smooth over an open of $\operatorname{Spec}\Z$. We may shrink so the varieties are smooth projective, the $B_j$ are abelian schemes, and the chosen cycle data specialize. This last assertion also follows from the specialization homomorphism on Chow groups over discrete valuation rings, commuting with intersection on smooth schemes and proper pushforward \cite[\S20.3]{ful}.
+
+Choose a closed point $s$ in this good model and a regular flag there, successively specializing to its geometric residue field $\overline{\mathbb F}_q$. Since $\ell$ is invertible, smooth proper base change preserves the isomorphisms $b_j^*:H^1(B_j,\Z_\ell)\to H^1(T_j,\Z_\ell)$ on geometric fibres. Indeed this cohomology is dual to the integral Tate module of the abelian Albanese. Consequently $\Alb(T_{j,s})\to B_{j,s}$ is an isogeny of degree prime to $\ell$. The Albanese sum of $v_{j,s}$ has order prime to $\ell$, since it maps to zero in $B_{j,s}$.
+
+Over $\overline{\mathbb F}_q$ every degree-zero Chow class on a smooth connected projective variety is torsion: a representative comes from a normalized curve through its finite support, and the points on its Jacobian are all defined over finite fields. Roitman's theorem identifies the $\ell$-primary part of $\CH_0^0$ with that of its Albanese \cite[Theorem 4.2]{bloch}. Hence every $v_{j,s}$ has finite order prime to $\ell$. Their correspondence sum $z_s$ has order prime to $\ell$ and is annihilated by $\ell^r$, so $z_s=0$. By Bloch's specialization compatibility \cite[Proposition 3.8]{bloch} and smooth proper base change the generic $\lambda_X^i(z)$ is zero. Extension back to $k$ preserves the vanishing.
+
+If $u_Z=0$, every $\ell$-primary torsion zero-cycle $v$ on $A$ has $Z_*v\in N^i(X)[\ell^\infty]$. The first part gives $\lambda_X^iZ_*v=0$. On zero-cycles of $A$, $\lambda_A^{\dim A}$ identifies with the torsion Albanese isomorphism \cite[Propositions 3.5, 3.9 and Theorem 4.2]{bloch}. Correspondence functoriality then implies that the cohomological action on the corresponding $\Q_\ell/\Z_\ell$ source is zero. Taking Tate modules and inverting $\ell$ gives zero on
+\[
+ Z_*:H^{2\dim A-1}(A,\Q_\ell(\dim A))\longrightarrow H^{2i-1}(X,\Q_\ell(i)).
+\]
+Indeed finite cohomological torsion has zero Tate module. By Poincar\'e duality its transpose vanishes rationally. The integral transpose has torsion-free target $H^1(A,\Z_\ell)$ and therefore vanishes integrally.
+\end{proof}
+
+\begin{example}\label{ex-albanese-rationalized-premise}
+Over $\overline{\mathbb F}_5$, take $X=A$ the elliptic curve $y^2=x^3-x$ and $Z=\Delta_A-A\times[0]$. Here $P^1(A)=\Pic^0(A)(k)$. In fact a divisor family induces a morphism to a translate of $\Pic^0(A)$, so all relations in $N^1$ vanish. The map $u_Z$ is the identity of the torsion group $A(k)$; its rationalization is zero. The transpose on $H^1$ is the identity for every $\ell\ne5$. Thus tensoring the premise with $\Q$ loses precisely the type of information used by the argument.
+\end{example}
+
+\section{Abelian parametrization and regular invariants}
+We record how the relation quotient interacts with the usual algebraic
+parameters and regular cycle invariants.
+Every algebraically trivial cycle on a smooth projective $X$ over $\C$ is an integral fibre difference with an abelian parameter. Indeed, write it as a sum of families on smooth projective curves evaluated on degree-zero divisors. For each curve $C$, compose its correspondence with the normalized Poincar\'e divisor on $J(C)\times C$. Its fibre gives exactly the specified degree-zero divisor class. Pull these new families to the product of their Jacobians and add them. In particular, every member of $P^i(X)$ is the value of some $u_Z$.
+
+If $\rho:\CH^i(X)_{\rm alg}\to B(k)$ is a regular homomorphism to an abelian variety, then it kills $N^i(X)$: each regular family map from a pointed smooth projective $T$ to $B$ factors through $A_T$. This gives one reason for distinguishing a universal algebraic representative, when it exists, from the quotient $P^i(X)$ defined by generators and relations. Our arguments need only the latter group.
+
+\section{Functoriality and the projective bundle}
+The comparison maps used below are integral Chow correspondences, so
+the same parameter relations pass through all of them.
+A graded Chow correspondence $L$ between smooth projective varieties preserves algebraic equivalence and carries $N$ into $N$ in the appropriate degree. Indeed, if $W_*v$ is a generator one has $L_*W_*v=(L\circ W)_*v$ for the same projective parameter and the same zero-cycle. Thus compositions and integral sums of correspondences act on $P$. In particular flat pullback, proper pushforward and multiplication by an integral Chow class act whenever the corresponding varieties are smooth projective.
+
+\begin{proof}[Proof of the first assertion of Theorem~\ref{thm-albanese-bundle}]
+The integral Chow projective bundle formula \cite[Theorem 3.3]{ful} has forward maps $x\mapsto\xi^jp^*x$. Its inverse also consists of correspondences with integral coefficients. To extract the coefficients of $y=\sum_{j=0}^{r-1}\xi^jp^*x_j$, start with $x_{r-1}=p_*y$. Given $x_{j+1},\ldots,x_{r-1}$, set
+\[
+ x_j=p_*\!\left(\xi^{r-1-j}
+  \Bigl(y-\sum_{t=j+1}^{r-1}\xi^t p^*x_t\Bigr)\right).
+\]
+The formula follows from $p_*\xi^a=0$ for $a<r-1$ and $p_*\xi^{r-1}=1$. Each expression uses only integral correspondences, and the two inverse maps preserve the algebraically trivial groups and their relation subgroups. They descend to inverse isomorphisms of the quotients.
+\end{proof}
+
+\section{A fourfold family with zero integral cycle class}
+Totaro proved that a very general principally polarized abelian threefold has infinitely many codimension-two Chow classes modulo a prime. His Corollary~0.2 already combines this result with Schoen's exterior-product injection to produce higher-codimension Chow torsion \cite[Theorem~3.1 and Corollary~0.2]{totaro}\cite[Theorem~0.2]{schoen-w}. We use that construction and the known tensor argument to impose integral homological triviality, then prove that the resulting family has nontorsion image modulo the full subgroup $N$. The last assertion requires the following lemma; nonvanishing in the ordinary Chow group alone would not prove it.
+
+\begin{lemma}[A generic relation forces torsion vanishing]\label{lem-albanese-generic-survival}
+Let $X/\C$ be smooth projective, let $E/\C$ be an elliptic curve with origin $0$, and let $Z\in\CH^i(E\times X)$. Put $w(e)=Z_e-Z_0\in\CH^i(X)$. Choose a countable algebraically closed subfield $k_0\subset\C$ over which these data are defined. If $e\in E(\C)$ is generic over $k_0$ and $nw(e)\in N^i(X)$ for some integer $n>0$, then $w$ vanishes on every torsion point of $E(\C)$. Consequently, a single nonzero torsion value of $w$ implies that $[w(e)]\in P^i(X)$ has infinite order for every such generic $e$.
+\end{lemma}
+\begin{proof}
+The idea is to spread every witness to the purported generic relation, then restrict to a curve and compactify its varying parameter spaces. The resulting fixed projective parameters send torsion into Albanese kernels, where Roitman's theorem makes it zero. Two uses of divisibility remove both the degree of the curve and the integer multiplying the relation.
+
+The map $w$ is a homomorphism in the actual Chow group: $e\mapsto[e]-[0]$ identifies $E(\C)$ with $\CH_0(E)^0$. Write the assumed finite relation as
+\[
+ nw(e)=\sum_j(W_j)_*v_j,\qquad
+ v_j=\sum_\nu m_{j\nu}[t_{j\nu}],\quad
+ \sum_\nu m_{j\nu}=0,\quad a_{T_j}(v_j)=0,
+\]
+with $T_j$ smooth connected projective. A finitely generated field $K/k_0$ inside $\C$ contains the coordinates of $e$, all the parameters, correspondences, support points and pointed Albanese maps, and the finitely many subvarieties and rational functions witnessing this equality in the Chow group. Since $e$ is generic, $K$ contains $k_0(E)$.
+
+Choose a smooth integral model $B/k_0$ of $K$. After shrinking it, $e$ gives a dominant map $f:B\to E$, the $T_j$ give smooth projective families $\mathcal T_j\to B$ with geometrically connected fibres, and their support points and base points give sections. The Albanese maps spread to pointed morphisms $\mathcal T_j\to\mathcal A_j$, with $\mathcal A_j\to B$ abelian schemes. Their zero-sum equations persist. The cycles and the rational-equivalence witness also spread; continuity and localization of Chow groups give the displayed equality on $B\times X$ after another shrink. Refined fibre pullback preserves this equality. Spreading only the cycle representatives would not suffice.
+
+The specialized section sums vanish in the actual fibre Albanese. To verify this without losing a finite kernel, for each prime $\ell$ consider
+\[
+ R^1(\mathcal A_j/B)_*\Z_\ell
+       \longrightarrow R^1(\mathcal T_j/B)_*\Z_\ell.
+\]
+This map of lisse sheaves is an isomorphism at the original geometric generic point and hence on connected $B$. On every geometric fibre the induced homomorphism from its Albanese to $(\mathcal A_j)_b$ is therefore an isogeny with no $\ell$-primary kernel. This holds for every $\ell$ on the same already chosen base; no intersection of infinitely many newly chosen opens is involved. In characteristic zero a finite group scheme with no primary kernel points is trivial. Thus these are the fibre Albanese maps.
+
+A closed point of the nonempty generic fibre of $B\to E$ has residue field finite over $k_0(E)$. Normalize its closure and remove finitely many points to obtain a smooth curve $C^0\to B$ dominating $E$. Its smooth projective completion $C$ admits a finite nonconstant extension $f_C:C\to E$. Base change to $\C$ from now on.
+Each pulled-back $\mathcal T_j$ is smooth and projective over $C^0$. Compactify its total space projectively over $C$ and resolve the boundary, preserving the original smooth open, by characteristic-zero embedded resolution \cite[Theorem~1.0.2]{wlodarczyk}. We obtain a smooth projective $S_j$ containing that total space. Localization extends $W_j$ to $\overline W_j\in\CH^i(S_j\times X)$. The support sections $\sigma_{j\nu}:C^0\to S_j$ extend over $C$ because $C$ is smooth of dimension one and $S_j$ is proper.
+
+Set $V_{j,*}=\sum_\nu m_{j\nu}(\sigma_{j\nu})_*$ on zero-cycles. For $t\in C^0$ its point value has Albanese sum zero in the corresponding smooth fibre, hence in $S_j$ by functoriality. The morphism
+\[
+ C\longrightarrow\Alb(S_j),\qquad
+ t\longmapsto\sum_\nu m_{j\nu}\alpha_{S_j}(\sigma_{j\nu}(t))
+\]
+vanishes on $C^0$, hence everywhere. Therefore $V_{j,*}$ maps $\CH_0(C)^0$ into the Albanese kernel of $S_j$. For $\tau\in J(C)[\ell^\infty]$, its value is also $\ell$-primary torsion, so Roitman's theorem \cite[Theorem~4.2]{bloch} gives $V_{j,*}\tau=0$ in the Chow group.
+
+On degree-zero zero-cycles of $C$ the spread relation gives the homomorphism identity
+\[
+ n\,w\circ f_{C,*}=\sum_j\overline W_{j,*}\circ V_{j,*}.
+\]
+Indeed every degree-zero divisor class on $C$ has a representative supported in $C^0$ by Riemann--Roch. Evaluate the fibre equality there; its constant $Z_0$ terms cancel. Thus no boundary fibre or extension ambiguity affects the identity.
+If $\delta=\deg f_C$, then $f_{C,*}f_C^*=[\delta]$. Divisibility of $E[\ell^\infty]$ shows that $f_{C,*}:J(C)[\ell^\infty]\to E[\ell^\infty]$ is surjective, even when $\ell\mid\delta$. The preceding identity gives $nw(a)=0$ for every $a\in E[\ell^\infty]$. Write $a=nb$ in that divisible group to obtain $w(a)=nw(b)=0$. This holds for every prime and proves the assertion.
+\end{proof}
+The lemma concerns a relation at a generic point, not at a fixed torsion point. It neither asserts that $N$ is torsion-free nor identifies $P$ with the points of an algebraic group. Its use of characteristic-zero resolution is confined to the complex counterexamples.
+
+The following relative form of Schoen's tensor argument \cite[Proposition~3.1 and Lemma~3.2]{schoen-w} isolates the homologically trivial factor. For a very general complex genus-three Jacobian, Colliot-Th\'el\`ene--Schreieder explicitly prove tensor nonvanishing for every subgroup of its codimension-two Chow group with finitely generated cokernel \cite[Theorem~A.1]{ct-schreieder}. That includes the complex homological subgroup. We give the short group formulation needed here to keep track of the specific order-$\ell$ tensor and its inclusion into the full Chow tensor over a countable field.
+
+\begin{lemma}[An infinite quotient and a nonzero torsion tensor]\label{lem-albanese-torsion-tensor}
+Let $G$ be an abelian group, let $c:G\to L$ have finite-rank free abelian image, and let $\ell$ be prime. If $G/\ell G$ is infinite and $G[\ell]$ is finite, then there is $z\in\ker c$ with
+\[
+ z\otimes(1/\ell)\ne0\quad\hbox{in }G\otimes\Q_\ell/\Z_\ell.
+\]
+\end{lemma}
+\begin{proof}
+The free quotient splits off, and the mod-$\ell$ classes lost in the tensor product come from primary torsion. We show that the finite fixed-order torsion bounds that loss. Put $K=\ker c$. The free image makes $K$ a direct summand of $G$. Hence $K/\ell K$ is infinite and $K[\ell]$ is finite. For $T=K[\ell^\infty]$, the direct-limit description of the tensor product gives
+\[
+ \ker\bigl(K/\ell K\xrightarrow{\ z\mapsto z\otimes(1/\ell)\ }
+                 K\otimes\Q_\ell/\Z_\ell\bigr)
+       =(\ell K+T)/\ell K.
+\]
+Indeed the tensor is zero exactly when $\ell^{r-1}z\in\ell^rK$ for some $r\geq1$, equivalently when $z$ differs from an $\ell$-multiple by a primary torsion element. This kernel is a quotient of the finite group $T/\ell T$: every finite independent collection in $T/\ell T$ has representatives in a finite $\ell$-subgroup $T_0$. Its cardinality is at most $\dim_{\mathbf F_\ell}(T_0/\ell T_0)=\dim_{\mathbf F_\ell}T_0[\ell]$, hence at most $\dim_{\mathbf F_\ell}K[\ell]$. Thus the displayed map has finite kernel and infinite domain. Its nonzero value remains nonzero after inclusion into $G\otimes\Q_\ell/\Z_\ell$, because $K$ is a direct summand.
+\end{proof}
+
+\begin{proof}[Completion of Theorem~\ref{thm-albanese-bundle}]
+We apply the two lemmas to the Totaro--Schoen construction. Fix a prime $\ell$; $\ell=2$ suffices. Totaro's proof gives a principally polarized abelian threefold $A$ over a countable algebraically closed $k\subset\C$ for which $\CH^2(A)/\ell$ is infinite \cite[\S1 and Theorem~3.1]{totaro}. Precisely, $k$ can be an algebraic closure of the function field of the appropriate level moduli space over a number field. Merkurjev--Suslin's Corollary~18.1 gives finiteness of $\CH^2(A)[\ell]$ \cite{merkurjev-suslin}. The integral cohomology $H^4(A_\C,\Z)$ is free of finite rank. Apply Lemma~\ref{lem-albanese-torsion-tensor} to the integral cycle map to obtain $z\in\CH^2(A)$ such that
+\[
+ \cl(z)=0,\qquad
+ z\otimes(1/\ell)\ne0\text{ in }\CH^2(A)\otimes\Q_\ell/\Z_\ell.
+\]
+
+Choose $E/\C$ with $j(E)$ transcendental over $k$. Schoen's theorem makes exterior product with the torsion of $\CH(E)$ injective \cite[Theorem~0.2]{schoen-w}. Identify a summand $\Q_\ell/\Z_\ell$ of $E[\ell^\infty]$ and let $a$ correspond to $1/\ell$. Consequently
+\[
+ ([a]-[0])\times z\ne0\quad\text{in }\CH^3(E\times A_\C).
+\]
+On the fourfold $X_0=E\times A_\C$ take the family
+\[
+ Z^{(0)}=(\Delta_E-E_{\rm param}\times\{0\})\times z
+          \in\CH^3(E_{\rm param}\times X_0).
+\]
+Its origin fibre is zero, and its entire integral cycle class is zero because $\cl(z)=0$. Its Chow value at $a$ is nonzero. After Schoen's theorem has been applied over $k$, choose a countable algebraically closed field $k_0$ containing the defining data of $E,X_0,Z^{(0)}$. Lemma~\ref{lem-albanese-generic-survival} then gives infinite order in $P^3(X_0)$ at every point generic over $k_0$. The enlargement from $k$ to $k_0$ is used only for that lemma; it does not reapply Schoen with a now algebraic $j$-invariant. This proves $u_{Z^{(0)}}\otimes\Q\ne0$.
+
+For $i\geq3$ and $d\geq i+1$, set $m=d-4$ and $j=i-3$, so $0\leq j\leq m$. On $X_0\times\PP^m$ multiply the pulled-back family by $h^j$. The projective-bundle formula includes $P^3(X_0)$ as a direct summand of $P^i(X_0\times\PP^m)$; multiplication by $h^{m-j}$ followed by integration is an integral left inverse. Normalization, zero whole integral cycle class and nontorsion quotient image all persist.
+\end{proof}
+\paragraph{An explicit choice of the abelian threefold.}
+Let $F\subset\PP^2_{\overline{\Q}}$ be the Fermat cubic $x_0^3+x_1^3+x_2^3=0$. Schoen's Fermat-cube theorem, recalled in \cite[\S3, before Corollary~3.4]{schoen-w} and restated in \cite[Theorem~1.1]{scavia}, gives infinitude of $\CH^2(F^3)/\ell$ for $\ell\equiv1\pmod3$. Thus the same proof takes $A=F^3$, $k=\overline{\Q}$ and $\ell=7$, and works for every elliptic $E/\C$ whose $j$-invariant is transcendental over $\overline{\Q}$. This is the abelian-fourfold product construction of \cite[Corollary~3.4]{schoen-w}. The target $X_0=E\times F^3_\C$ is explicit, although the extracted class $z$ remains existential. Scavia extends the Chow-group input to every prime $\ell>5$ and records the ordinary-Chow torsion consequence \cite[Theorem~1.2 and Corollary~1.4]{scavia}; survival modulo $N$ still uses Lemma~\ref{lem-albanese-generic-survival}.
+
+An alternative construction using Friedlander's cycles and Walker's morphic Abel--Jacobi map \cite[Theorem~3.4]{friedlander}\cite[Example~5.5 and Theorems~5.7,6.2]{walker}, including its complete sixfold and rational eightfold proofs, is retained in the mathematical record linked at the end of the paper. It supplies the originally considered smaller range by a different detector.
+
+\section{Smooth rational targets}
+The preceding fourfold need not itself embed in a rational sixfold. Instead we resolve a finite birational hypersurface image and then use its exceptional divisor. The following proposition applies to every smooth projective target and every codimension.
+\begin{proposition}[Rationalization by two additional dimensions]\label{prop-albanese-rationalization}
+Let $X$ be a smooth projective connected complex variety of dimension $n\geq1$.
+There is a smooth projective rational variety $R$ of dimension $n+2$ and integral algebraic correspondences inducing split injections
+\[
+ \mathrm{CH}^r(X)\longrightarrow\mathrm{CH}^{r+1}(R),\qquad
+ P^r(X)\longrightarrow P^{r+1}(R)
+\]
+for every $0\leq r\leq n$. The correspondences act relatively over every smooth projective parameter and preserve normalized families and zero integral singular cycle class.
+\end{proposition}
+\begin{proof}
+The idea is to project $X$ finitely and birationally onto a hypersurface, resolve that hypersurface inside a rational ambient variety, and use an exceptional divisor to obtain a split correspondence. Finiteness of the projection is essential: it makes $X$ the normalization of the image, so that the resolved hypersurface maps to $X$ by a morphism and no birational invariance assertion for $P^r$ is required.
+
+Choose a very ample line bundle $L$ and $n+1$ general sections $s_0,\ldots,s_n$ with no common zero. The resulting morphism $f_0:X\to\mathbf P^n$ is finite: $L=f_0^*\mathcal O(1)$ is ample, whereas its restriction to a positive-dimensional fibre would be trivial. Its image has dimension $n$ and hence is all of $\mathbf P^n$. Thus $\mathbf C(X)$ is a finite separable extension of $K=\mathbf C(s_1/s_0,\ldots,s_n/s_0)$.
+Extend the chosen sections to a basis of $H^0(X,L)$. The ratios of the remaining sections to $s_0$ generate $\mathbf C(X)$ over $K$, since the complete linear system embeds $X$. A general complex linear combination $\theta$ of these ratios is primitive for that finite extension. Indeed, the finitely many distinct $K$-embeddings into a normal closure impose finitely many proper complex linear subspaces where two values of that combination agree. If the extension is trivial, take $\theta=0$ and $s=0$. Write $\theta=s/s_0$ for the resulting section $s$.
+The $n+2$ sections $s_0,\ldots,s_n,s$ define a finite morphism $f:X\to\mathbf P^{n+1}$, by the same ampleness argument, whose image $H$ has function field $K(\theta)=\mathbf C(X)$. Therefore $H$ is an integral hypersurface and $f:X\to H$ is finite and birational. Since $X$ is normal, it is the normalization of $H$. The projection and normalization facts also follow from \cite[Tags 0B1P, 0B1Q and 035Q]{stacks-projection}.
+
+Apply embedded resolution in characteristic zero to $H\subset\mathbf P^{n+1}$, using W\l odarczyk's Theorem~1.0.2 \cite{wlodarczyk}. A sequence of smooth-center ambient blow-ups gives a smooth projective rational $(n+1)$-fold $M$ in which the strict transform $Y$ of $H$ is smooth. The proper birational morphism $Y\to H$ factors through its normalization, giving a proper birational morphism $a:Y\to X$. For clarity, this factorization follows locally because an element integral over $\mathcal O_H$ pulls back to an element integral over the normal local rings of $Y$, and is consequently regular there. Since $X$ and $Y$ are smooth, refined pullback and the projection formula give
+\[
+ a_*a^*=1\quad\hbox{on }\mathrm{CH}^r(X)
+\]
+for every $r$. The same identity holds after quotienting algebraically trivial cycles by $N^r$, because both graph correspondences preserve every defining relation.
+
+Fix $o\in\mathbf P^1$ and put $R=\operatorname{Bl}_{Y\times\{o\}}(M\times\mathbf P^1)$. This is a smooth projective rational $(n+2)$-fold; its center has codimension two. Let $j:D\hookrightarrow R$ be the exceptional divisor, let $q:D\to Y$ be its $\mathbf P^1$-bundle, and set $\xi=c_1\mathcal O_D(1)$. Define
+\[
+ I=j_*q^*a^*,\qquad L_R=-a_*q_*j^*.
+\]
+The self-intersection formula $j^*j_*=-\xi$ and the projective-bundle identity $q_*\xi=1$ yield $L_RI=a_*a^*=1$, integrally. These operations are algebraic correspondences, so they preserve algebraic equivalence and the full subgroup $N$. After taking their products with the identity of a parameter, they commute with refined fibres. Hence a zero origin fibre remains zero, and naturality of the integral cycle class preserves zero whole cohomology class. This proves all assertions.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-albanese-rational}]
+Apply Proposition~\ref{prop-albanese-rationalization} to the fourfold $X_0$ and its codimension-three family. It gives a rational sixfold $R$ with a normalized codimension-four family of zero whole integral cycle class and nontorsion image in $P^4(R)$. The integral left inverse retains the nonzero rational image. In contrast $\CH^4(\PP^6)_{\rm alg}=0$, so $P^4(R)$ distinguishes these birational varieties.
+For $i\geq4$ and $d\geq i+2$, put $m=d-6$ and $j=i-4$. The inequalities give $0\leq j\leq m$. The family on the rational variety $R\times\PP^m$ obtained by multiplication by $h^j$ has all the required properties, by the same projective-space left inverse as above.
+\end{proof}
+
+\section{Surface parameters and the one-motivic Chow sheaf}
+The relation subgroup has generators of dimension two, and its quotient
+is the connected point group of an existing one-motivic reflection.
+\begin{proposition}\label{prop-albanese-surface-generators}
+Over any algebraically closed field, $N^i(X)$ is generated,
+integrally, by the images of the Albanese kernels of smooth
+projective surfaces under correspondences in $\CH^i(S\times X)$.
+\end{proposition}
+In characteristic zero, Saito proves the surface-generation predecessor
+for $\langle\mathcal H^{*2}\rangle_0$ \cite[Lemma~7.1.1]{saito-product};
+its identification with $N$ is given below. Here $\mathcal H$ denotes
+integral homological equivalence, and the indicated relation is generated
+by correspondence images of its top-degree self-product. The following
+argument works integrally in every characteristic. Cut through the finite
+point support while preserving the Albanese variety itself. Uniform
+vanishing on the Picard variety rules out an infinitesimal kernel in
+positive characteristic, which an isomorphism on rational Tate modules
+alone would not exclude.
+\begin{proof}
+By Theorem~\ref{thm-albanese-parameters} each generator has the form
+$W_*z$ with $T$ smooth projective connected and $z$ a finite
+degree-zero cycle with zero Albanese class. A curve or a point has
+zero Albanese kernel. If $\dim T>2$, choose a smooth sufficiently
+ample hypersurface $H$ through the finite support of $z$. In a high
+Veronese embedding the linear system through those points separates
+first jets away from them and spans their cotangent spaces at them.
+Bertini and the finite set of nonvanishing differential conditions
+give such an $H$ over the infinite ground field.
+
+We check the integral Albanese comparison at each cut. The restriction
+$f:\operatorname{Pic}^0(T)_{\rm red}\to\operatorname{Pic}^0(H)_{\rm red}$
+has source and target of the same dimension by weak Lefschetz on
+$H^1_{\rm et}(-,\Q_\ell)$ for $\ell$ invertible in the field
+and $\dim H\ge2$. For a sufficiently high degree one has
+$H^1(T,M(-H))=0$ for \emph{every} $M\in\operatorname{Pic}^0(T)(k)$.
+Indeed Serre duality replaces this group by the dual of
+$H^{\dim T-1}(T,\omega_T\otimes M^{-1}(H))$; relative Serre
+vanishing for the Poincar\'e bundle on the product with the projective
+Picard variety gives one bound for all fibres (equivalently use
+uniform Castelnuovo--Mumford regularity in this bounded flat family).
+If $M|_H$ is trivial, its unit section lifts to $T$. A numerically
+trivial line bundle with a nonzero section is trivial, since a
+nonempty effective divisor has positive degree for an ample class.
+The tangent map of $f$ is injective by the same vanishing with
+$M=\mathcal O_T$ and the tangent-space description of the Picard
+scheme. Its kernel group scheme is consequently trivial: it has a
+single geometric point and zero tangent space there. Equal dimensions
+then make $f$ an isomorphism of abelian varieties. Dually,
+$\operatorname{Alb}(H)\to\operatorname{Alb}(T)$ is an isomorphism.
+
+Iterate to a smooth surface $S$ containing the support. The same
+zero-cycle viewed on $S$ has zero Albanese class. Refined pullback
+of $W$ along $S\times X\to T\times X$ has the same point fibres
+at its support, by composition of refined pullbacks. It gives
+$W_*z$ as the required surface image. The reverse inclusion is the
+definition.
+\end{proof}
+
+Let $e=1$ in characteristic zero and $e=\operatorname{char} k$
+otherwise, and put $B=\Z[1/e]$. Denote by $\mathcal C$ the
+\'etale sheaf with transfers associated to
+$T\mapsto \CH^i(T\times X)\otimes B$ on smooth schemes. Finite
+correspondences act through pullback, intersection and pushforward.
+Write $\mathcal E=\operatorname{Alb}_{\rm sh}(\mathcal C)$ for the
+Ayoub--Barbieri-Viale left adjoint to the inclusion of the large
+category of one-motivic \'etale sheaves with transfers, and
+$\mathcal E^0=\ker(\mathcal E\to\pi_0\mathcal E)$.
+Ayoub and Barbieri-Viale already consider this reflection of the Chow
+sheaf and its proposed relation with Walker's morphic Abel--Jacobi map
+\cite[Remark~3.3.6]{abv-sheaf}. The next theorem identifies its point
+groups. It is a statement in their large sheaf category; representability
+by a finite-dimensional abelian variety is a separate issue.
+\begin{theorem}\label{thm-albanese-sheaf}
+Over every algebraically closed field,
+\[
+ \ker\bigl(\CH^i(X)\otimes B\to\mathcal E(k)\bigr)
+       =N^i(X)\otimes B,\qquad
+ \mathcal E^0(k)\simeq P^i(X)\otimes B.
+\]
+In characteristic zero both identifications are integral.
+\end{theorem}
+The universal map from a representable sheaf to its Serre--Albanese
+sheaf specifies exactly which parameter relations every one-motivic
+quotient must annihilate. The closure properties proved by
+Ayoub--Barbieri-Viale allow these kernels to be summed. Evaluation at an
+algebraically closed point then reduces the sheaf statement to the
+integral parameter comparison already proved.
+\begin{proof}
+For a smooth quasi-projective parameter $T$ let $B_{\rm tr}(T)$
+be its sheaf of finite correspondences with coefficients $B$ and
+$\mathcal K_T$ the kernel of its map to the Serre--Albanese scheme with
+these coefficients. This map is an epimorphism and is universal for
+maps to one-motivic sheaves. These sheaves form a cocomplete Serre
+subcategory \cite[Lemma~1.3.3, Corollary~1.3.5, Proposition~1.3.11
+and Lemma~1.3.12]{abv-sheaf}. For each pair
+$(T,W)$ with $W$ a class in the displayed Chow presheaf there is an
+evaluation map $B_{\rm tr}(T)\to\mathcal C$. The sum of the maps
+is an epimorphism: the presheaf sections generate its sheafification
+and smooth affine schemes cover the site. Let $D$ be the sheaf sum
+of the images of all $\mathcal K_T$. Then $\mathcal C/D$ is a quotient of a
+sum of Serre--Albanese sheaves, hence one-motivic, and the universal
+property of each $\mathcal K_T$ implies it is the required reflection of
+$\mathcal C$.
+
+Evaluation at $k$ is exact and commutes with sums and sheafification,
+since any \'etale cover of $\operatorname{Spec} k$ splits. Thus
+$D(k)$ is the sum of the values of the parameter relations: degree
+zero on each connected component and Serre--Albanese value zero
+with coefficients $B$. Localization at $e$ is flat; any class in
+the localized kernel is represented by an integral relation divided
+by a power of $e$, after multiplying its numerator and denominator
+by the same power if necessary. The integral parameter comparison
+of Theorem~\ref{thm-albanese-parameters} now identifies the sum with
+$N^i(X)\otimes B$. Finally the two universal adjunctions identify
+$\pi_0\mathcal E$ with $\pi_0\mathcal C$. The latter on the point
+is $(\CH^i(X)/\CH^i(X)_{\rm alg})\otimes B$ by
+\cite[Theorem~3.1.4(a),(b)]{abv-sheaf}. Taking its kernel on points
+proves the second equality. This argument uses the large sheaf
+category; the identifications impose no finite-dimensionality on
+the group $P^i(X)$.
+\end{proof}
+
+\section{Rectangle relations over two algebraically closed fields}
+\label{sec-albanese-rectangles}
+Grothendieck's questions at cote 14, scan 126, compare bilinearity of the intersection of algebraically trivial cycles with additivity of the point-to-zero-cycle map on an abelian variety. A rectangle is the exterior product $([x]-[x_0])\times([y]-[y_0])$ on a product of connected varieties.
+
+\begin{proposition}\label{prop-albanese-rectangles}
+Over $\overline{\mathbf F}_p$, the internal and external products of two algebraically trivial Chow classes vanish integrally. Over $\mathbf C$, let $E:y^2=x^3-x$ have origin $O$. If the abscissae of $P,Q\in E(\mathbf C)$ are algebraically independent over $\overline{\mathbf Q}$, the rectangle $z=([P]-[O])\times([Q]-[O])$ has zero Albanese class and infinite order in $\CH_0(E\times E)$. Over any algebraically closed field, universal additivity of $a\mapsto[a]-[0]$ on abelian varieties implies that every rectangle on a product of smooth projective connected varieties vanishes.
+\end{proposition}
+Over the algebraic closure of a finite field, torsion and divisibility
+force the product to vanish. Over $\C$, Mumford's differential-form
+obstruction \cite[\S2]{mumford} gives the opposite result at the generic
+point of the product of two elliptic curves. We spell out the supported
+correspondence argument so that its integral and rational consequences
+are both visible.
+\begin{proof}
+Algebraically trivial cycles on a smooth projective variety are sums of images of points of Jacobians of smooth projective parameter curves. The points form a divisible group over an algebraically closed field, including for multiplication by the characteristic. Over $\overline{\mathbf F}_p$ they are also torsion, since each point lies over a finite field of definition. In any bilinear product $\alpha\beta$, kill $\alpha$ by $m>0$ and write $\beta=m\gamma$ in the divisible subgroup. Then $\alpha\beta=0$. This works equally with exterior products. The full Albanese isomorphism for degree-zero cycles over this field follows from \cite[Theorem 1.2]{ss}: for smooth proper varieties Suslin homology equals ordinary zero-cycles.
+
+Over $\mathbf C$ put $S=E\times E$. The stated pair $(P,Q)$ represents the geometric generic point of $S$ over $\overline{\mathbf Q}$. Its rectangle has zero coordinate sums in $\operatorname{Alb}(S)=E\times E$. A torsion relation on it over $\mathbf C$ would spread and specialize to the algebraic closure of $\overline{\mathbf Q}(S)$: a rational equivalence consists of finitely many data on a nonempty open, which admits a point over the smaller algebraically closed field. Descend to a finite extension of the function field and take its norm. Some positive multiple of the rectangle thus vanishes over the function field itself. Consider the correspondence
+\[
+              G=\Delta_S-\Gamma_{(x,y)\mapsto(x,O)}
+                  -\Gamma_{(x,y)\mapsto(O,y)}+\Gamma_{(x,y)\mapsto(O,O)} .
+\]
+Its restriction over the first generic point is that rectangle. Localization makes a positive multiple of $G$ rationally equivalent to a cycle on $D\times S$ for a divisor $D\subset S$. As a correspondence acting from the second factor to the first, its image on $H^2$ is supported on $D$, hence is spanned by divisor classes: resolve the curve components and apply their codimension-one Gysin maps; the finite intersections have no $H^2$ with support. But on $H^{2,0}(S)$ the first graph is the identity and all the other graphs kill the nonzero exterior product of the two invariant one-forms. This contradiction proves the assertion, by Mumford's differential-form obstruction in its generic-point form.
+
+Finally take two smooth projective curves $C,D$, apply universal additivity on $J(C)\times J(D)$, and choose points $(a,0),(0,b)$ there. The resulting zero rectangle pushes under the exterior product of the normalized Poincar\'e divisors to the exterior product of the corresponding degree-zero divisors on $C,D$. On connected smooth projective targets two closed points can be joined by a chain of integral curves. Normalization and pushforward reduce each of their differences to the curve case; bilinearity now proves the last implication.
+\end{proof}
+For the specified complex rectangle, the two coordinate pullbacks of $[P]-[O]$ and $[Q]-[O]$ have product $z$. Both projections of $z$ vanish, and additivity on $S$ at $(P,O),(O,Q)$ would make $z=0$. The same example therefore refutes every universal product, rectangle, kernel-injectivity and abelian additivity assertion numbered $1^\circ$--$6^\circ$ in that letter over $\mathbf C$, including after tensoring with $\mathbf Q$. Over $\overline{\mathbf F}_p$ vanishing of products, the Albanese isomorphism and the product formula for Albanese varieties give all the indicated relations integrally.
+
+\section{The Walker isogeny and the degree of a rational cover}
+We now use the regular Walker map and its finite isogeny to the algebraic
+intermediate Jacobian, rather than the Lawson-homology morphic map.
+Work over $\C$. Write $A^i(X)=\CH^i(X)_{\rm alg}$, and use
+$J_a^i(X)$ for its image under the ordinary Abel--Jacobi map.
+The Walker map factors this homomorphism as
+\[
+ A^i(X)\xrightarrow{\psi_W}J_W^i(X)(\C)
+       \xrightarrow{\alpha}J_a^i(X)(\C).
+\]
+Here $J_W^i$ is the Jacobian of the torsion-free quotient of the
+integral coniveau lattice $N^{i-1}H^{2i-1}(X,\Z(i))$.
+The first map is regular and surjective and the second map is an
+isogeny \cite[Theorem~1.1 and Corollaries~2.5--2.6]{suz-fac}.
+For each regular homomorphism from $A^i(X)$ to an abelian variety,
+the associated morphism on a pointed smooth projective parameter
+factors through its Albanese. It therefore kills $N^i(X)$.
+The two Abel--Jacobi maps descend to $P^i(X)$. Write
+\[
+ D^i(X)=\ker\bigl(P^i(X)\longrightarrow J_a^i(X)(\C)\bigr).
+\]
+
+Suzuki already proves stable invariance of the finite one-cycle Walker
+kernel and the torsion kernel of the ordinary Abel--Jacobi map, and
+draws the corresponding stably rational vanishing conclusion
+\cite[Lemma~4.1 and Corollary~4.3]{suz-remark}. The argument below
+works on the entire quotient by parameter relations; it keeps its
+possibly nonzero divisible subgroup. For the explicit torsion class,
+transfer can equivalently be applied to Suzuki's invariant.
+
+\begin{theorem}\label{thm-albanese-defect}
+The maximal divisible subgroup of $D^i(X)$ is
+$\ker(P^i(X)\to J_W^i(X)(\C))$. Its quotient is canonically
+$\ker\alpha(\C)$. For $n=\dim X\ge2$, the two groups
+$D^2(X)$ and $D^{n-1}(X)$ are stable birational invariants, with
+the one-cycle index adjusted to the dimension. If a smooth projective
+$n$-fold $Y$ dominates $X$ by a rational map of finite degree $d$
+and $tD^i(Y)=0$, then $dtD^i(X)=0$ in each of these two degrees.
+\end{theorem}
+The divisibility theorem for the Walker kernel identifies the part of
+the defect invisible to the finite isogeny. Integral correspondence
+splittings then reduce birational invariance to the divisor and
+zero-cycle endpoints. The final degree assertion is the projection
+formula after resolving the rational map.
+\begin{proof}
+The kernel of $\psi_W$ is divisible by
+\cite[Theorem~2.3]{acmv-w}. Its image modulo $N^i(X)$ is still
+divisible, and surjectivity of $\psi_W$ identifies the quotient
+of $D^i$ by this image with the finite group $\ker\alpha(\C)$.
+Every map from a divisible group to a finite one is zero. This
+gives the intrinsic maximal subgroup and its canonical quotient.
+
+Let $\widetilde X$ be the blow-up of a smooth projective centre
+$T\subset X$ of codimension $c\ge2$. The usual integral Chow
+blow-up decomposition, with inclusions given by pullback and the
+exceptional powers, is an isomorphism by algebraic correspondences
+with inverse also given by correspondences \cite[Proposition~6.7(e) and
+Theorem~3.3]{ful}. One can recover the exceptional
+coefficients by restricting to the exceptional projective bundle,
+expanding in the hyperplane basis and subtracting the pulled-back
+ambient coefficient. All maps preserve algebraic equivalence and
+$N$ by composition. Their maps on algebraic intermediate Jacobians
+give the same direct sum, by functoriality of ordinary Abel--Jacobi,
+since every Jacobian point there is the image of an algebraically
+trivial class. Thus
+\[
+ D^i(\widetilde X)=D^i(X)\oplus\bigoplus_{j=1}^{c-1}D^{i-j}(T).
+\]
+In all dimensions $D^1=0$, as the divisor map is the identification
+with $\operatorname{Pic}^0$, and $D^{\dim T}(T)=0$: in top degree
+$N$ contains the full Albanese kernel by the diagonal family and is
+contained in it by regularity of Albanese. In degrees outside the
+range $1,\ldots,\dim T$ the algebraically trivial group is zero.
+For $i=2$ the only possibly nonzero exceptional summand would have
+index one. For $i=n-1$, $i-j\ge n-c=\dim T$ in every summand.
+It follows that the two pullbacks from $X$ are isomorphisms.
+Weak factorization \cite[Theorem~0.1.1]{akmw} gives birational
+invariance. Under product with $\PP^a$ the projective bundle
+formula, including Theorem~\ref{thm-albanese-bundle}, gives the
+same isomorphism in degree two, and in degree $n+a-1$ leaves only
+the term $D^{n-1}(X)$. This proves stable invariance.
+
+Resolve the indeterminacy of the rational map by blowing up smooth
+centres in $Y$, obtaining a morphism $g:Y'\to X$ of degree $d$.
+The group in either of the indicated degrees on $Y'$ is still
+killed by $t$. Pullback and pushforward act on the kernels by
+ordinary Abel--Jacobi functoriality. The projection formula gives
+$g_*g^*=d$ on the Chow groups, hence on $D^i(X)$, proving the
+degree bound.
+\end{proof}
+
+\subsection{The converse for a fixed target}
+Write $\mathcal A$ for algebraically trivial cycles and
+$\mathcal H$ for cycles whose integral Betti class vanishes. Saito's
+product $(\mathcal A*\mathcal H)^i(X)$ is generated by
+$(p_X)_*(a b)$ for a smooth projective $T$ and classes on
+$T\times X$ with $a\in\mathcal A$, $b\in\mathcal H$ and
+$\operatorname{codim}a+\operatorname{codim}b=\dim T+i$.
+Write $\langle\mathcal H^{*2}\rangle_0$ for the relation generated
+by correspondence images of the top-degree part of
+$\mathcal H*\mathcal H$ on all smooth projective parameters.
+
+\begin{proposition}\label{prop-albanese-families-walker}
+Fix $X/\C$ and $i$. Then the following assertions are equivalent:
+every abelian family with zero rational cohomological cylinder has
+zero $u_Z$; the same assertion holds for $u_Z\otimes\Q$;
+$P^i(X)\to J_W^i(X)(\C)$ is an isomorphism; and
+$\langle\mathcal H^{*2}\rangle_0^i(X)=(\mathcal A*\mathcal H)^i(X)$.
+In testing whether an individual $u_Z\otimes\Q$ vanishes, it
+suffices to test the fibre at one complex point generic over a
+finitely generated common field of definition of $(X,A,Z)$.
+\end{proposition}
+We adapt Saito's connected-kernel argument
+\cite[Lemma~6.2.1 and proof of Theorem~6.2]{saito-product} to the quotient
+by parameter relations. First a finite relation witness is spread from
+a generic point to an open set. This converts the rational vanishing
+test into integral vanishing. A family surjecting to the Walker variety
+then controls all other families, while Saito's product identities
+identify the remaining kernel.
+\begin{proof}
+Every algebraically trivial cycle is a sum of differences of fibres
+from smooth projective curves. Composing their correspondences
+with the Poincar\'e divisor on $J(C)\times C$ expresses the sum
+as a value of a family on a product of Jacobians. The composite of
+any abelian family $u_A$ with the Walker map gives a homomorphism
+of abelian varieties $\phi_A:A\to J_W^i(X)$. The ordinary
+Abel--Jacobi homomorphism of the family has the rational cylinder
+as its map on first homology: integration around a loop pairs each
+form with the swept cycle. Since $J_W^i\to J_a^i$ is an isogeny
+and a homomorphism of complex tori is determined by its action
+on rational first homology, the cylinder vanishes exactly when
+$\phi_A=0$.
+
+Here is the generic-point test, which avoids parameterizing every
+possible rational-equivalence witness at once. Enlarge the common
+field of definition to its algebraic closure $k_0$ in $\C$, which
+is countable. Suppose that for one point of $A(\C)$ generic over
+$k_0$ a positive integer $m$ kills $u_A(a)$. This gives a finite
+witness for membership of $m(Z_a-Z_0)$ in $N^i(X)$: smooth
+projective parameter varieties with marked zero-cycles of
+Albanese sum zero, correspondences, and finitely many rational
+equivalences. The witness descends to the algebraic closure of
+$k_0(A)$ in $\C$. Indeed it is defined on an integral variety
+of finite type over that algebraic closure; after shrinking,
+smooth properness, the marked points, the relative Picard and
+Albanese varieties, and the Chow identities all specialize. In
+characteristic zero the identity Picard components in a smooth
+projective family with a section are abelian schemes after shrinking,
+dual to the Albanese schemes, and zero in these schemes specializes
+to zero. A closed point of this nonempty open has residue field
+the algebraically closed base. The descended finite data then
+spread over an open in the normalization of $A$ in a finite
+extension of $k_0(A)$. After shrinking the image, every fibre
+therefore satisfies $m u_A=0$, also on complex points. Refined
+fibres at the origin are constant in this spreading argument.
+A nonempty open $U$ in the irreducible group $A$ satisfies
+$U(\C)-U(\C)=A(\C)$. Thus $m u_A=0$ on all points.
+Since $A(\C)$ is divisible, $u_A=0$. In particular a
+torsion-valued abelian family already vanishes integrally.
+
+Suppose that vanishing of $\phi_A$ kills every such family.
+Choose one family $u_B$ with $\phi_B$ onto $J_W^i$. This is
+possible since the family images generate it and finite sums of
+abelian subvarieties stabilize in dimension. For any $u_A$, put
+$K=(\ker(\phi_B+\phi_A))^0$ in $B\times A$. The sum family
+on this connected abelian subvariety has zero cylinder. Thus its
+point map factors through $(B\times A)/K$, an abelian variety
+isogenous to $J_W^i$. The map from $B$ to this quotient is onto,
+since its image maps onto $J_W^i$ and has the same dimension.
+Consequently $u_A(A(\C))$ is contained in $u_B(B(\C))$.
+All of $P^i$ is the latter image. The kernel of $P^i\to J_W^i$
+is finite, since $u_B$ kills $(\ker\phi_B)^0$. It is divisible
+by Theorem~\ref{thm-albanese-defect}, hence zero. Conversely
+injectivity makes every family with $\phi_A=0$ vanish.
+
+Finally Saito proves that $\ker(\mathcal A^i\to J_a^i)/
+(\mathcal A*\mathcal H)^i$ is finite
+\cite[Lemma~6.2.1, proof of Theorem~6.2 and Remark~6.4,
+pp.~321--325]{saito-product}. The product group is divisible,
+by divisibility of its first factor, so its image under the
+Walker map in the finite isogeny kernel is zero. The remaining
+quotient of the divisible Walker kernel is finite and divisible,
+hence zero. This proves $\ker\psi_W=(\mathcal A*\mathcal H)^i$.
+On zero-cycles Saito's Corollary~6.3 identifies the latter product
+with the Albanese kernel. It is contained in $\mathcal H^{*2}$,
+which is Abel--Jacobi trivial by his Example~1.11, pp.~297--298.
+Therefore $\langle\mathcal H^{*2}\rangle_0^i(X)=N^i(X)$.
+These identities give the last equivalence.
+\end{proof}
+
+\begin{proposition}\label{prop-albanese-support}
+Let $X$ be a smooth projective complex variety of dimension $n\ge2$.
+If $\CH_0(X)$ is supported on a closed subset of dimension at
+most two, then $P^{n-1}(X)\simeq J_W^{n-1}(X)(\C)$ and
+$P^2(X)\simeq J_W^2(X)(\C)\simeq J_a^2(X)(\C)$ integrally.
+Each integer $M>0$ giving a diagonal decomposition through that
+support and a divisor, with resolved supports as in the proof, kills
+the kernel of the ordinary one-cycle map on $P^{n-1}(X)$.
+\end{proposition}
+Bloch and Srinivas's decomposition of the diagonal factors the relevant
+cycle actions through zero-cycles and divisors. These endpoint groups
+have no defect. The diagonal multiplier consequently bounds the defect,
+so its divisible subgroup vanishes. The argument includes the
+finite-extension and support-resolution multipliers explicitly.
+\begin{proof}
+The decomposition-of-the-diagonal argument of Bloch--Srinivas
+\cite[Proposition~1]{bsdiag} gives
+$M\Delta=Z_1+Z_2$ with support respectively on $D\times X$ and
+$X\times S$, where $D$ is a divisor and $\dim S\le2$.
+For the generic-point step descend to a countable algebraically
+closed field of definition inside $\C$. Embed an algebraic closure
+of its function field of $X$ into $\C$. The assumed support
+expresses the point as a zero-cycle on $S$ modulo rational
+equivalence there. Spread the finitely many points, functions and
+divisors in that equality, specialize the auxiliary parameters,
+and take the norm from a finite extension of the function field.
+After multiplying the generic point by a positive integer one has
+the required equality over the function field. Chow localization
+puts the remaining cycle over a divisor in the first factor.
+Resolve the supports of $Z_1,Z_2$. Each of their finitely many
+irreducible components lifts through the resolution after multiplying
+by a positive integer: take a closed point of the generic fibre over
+that component and close it. Incorporate these degrees in $M$.
+
+On one-cycles, the $D\times X$ part acts first through zero-cycles
+on the smooth $(n-1)$-folds resolving $D$, by refined pullback.
+The $X\times S$ part acts first through divisors on each resolved
+surface and through codimension zero or less on smaller components.
+For an algebraically trivial input of zero ordinary Abel--Jacobi
+class, every resulting zero-cycle has zero Albanese class and every
+resulting algebraically trivial divisor is zero. By composition of
+correspondences their returns to $X$ lie in $N^{n-1}(X)$. Thus $M$
+kills $D^{n-1}(X)$. Transpose the same diagonal decomposition.
+In codimension two the corresponding groups are zero-cycles on the
+surfaces and divisors on the resolutions of $D$. The same argument
+gives $MD^2(X)=0$. In either codimension the divisible subgroup of
+Theorem~\ref{thm-albanese-defect} is zero. Hence $P^i\to J_W^i$
+is an isomorphism. In codimension two the Walker and ordinary
+abelian varieties coincide \cite[Introduction and \S2]{acmv-w},
+giving the last identification.
+\end{proof}
+For such a target the converse to the family test for one-cycles
+holds integrally: if the singular cylinder is zero, the homomorphism
+on $J_a$ is zero. The image of the divisible source $A(\C)$ in the
+finite kernel of $J_W\to J_a$ is therefore zero. A single
+torsion cycle in this kernel may nevertheless be nonzero.
+
+\begin{proposition}\label{prop-albanese-even-degree}
+There is an explicit smooth complex fourfold $X=W\times E$ on
+which $D^3(X)$ has an element of order two. For every $a\ge0$,
+a generically finite dominant rational map from a smooth projective
+variety birational to a projective bundle over a smooth curve or
+surface onto $X\times\PP^a$ has even degree.
+\end{proposition}
+Ottem and Suzuki's parity obstruction supplies a two-primary defect in
+the integral Hodge lattice. Schoen's injection turns it into an explicit
+nonzero two-torsion cycle after taking a product with a suitably general
+elliptic curve. Suzuki's torsion theorem shows that this cycle survives
+our parameter relations. The degree bound then follows from the entire
+defect invariant proved above.
+\begin{proof}
+Use two rows of three independent generic forms on
+$\PP^1\times\PP^2\times\PP^2$ of respective multidegrees
+$(1,2,0)$ and $(1,0,2)$. Let $k$ be the algebraic closure of the
+rational field with their 72 coefficients as algebraically
+independent indeterminates. Let $W$ be the locus where the resulting
+two-by-three matrix has rank at most one. Take the Legendre curve
+$E:y^2=x(x-1)(x-t)$ with $t$ transcendental over $k$, and its
+two-torsion divisor class $\tau=[(0,0)]-[\infty]$.
+Embed $\overline{k(t)}$ in $\C$.
+
+Ottem and Suzuki construct a smooth rational-coefficient member
+$W_0$ in this family with $\CH_0(W_0)=\Z$, torsion-free integral
+cohomology, and the parity obstruction
+\[
+ \deg(C/\PP^1)-D\cdot C\equiv0\pmod2
+\]
+for every one-cycle. Here $D$ is the sum of the twelve planes
+given by vanishing of the first row. There is a topological integral
+two-class having degree one and intersection zero with $D$
+\cite[Lemmas~2.3--2.7 and proof of Theorem~3.1]{os}.
+Use the smooth parameter open over $\overline\Q$ on which the first
+row has twelve distinct zeros, with $D$ relative Cartier. It contains
+$W_0$ and the geometric generic fibre. Every curve on the latter
+belongs to a component of a relative Hilbert scheme dominating the
+open. Properness supplies a member over $W_0$, and the two
+intersection degrees stay constant in a connected flat family.
+Thus the parity obstruction persists. Parallel transport on the
+connected smooth open gives an integral cohomology class
+$\beta\in H^4(W,\Z)$ with odd difference of these pairings.
+It is nonalgebraic. All $H^4(W,\Q)$ is algebraic: the source
+$H^2(W,\Q)$ of hard Lefschetz consists of divisor classes since
+$H^2(W,\mathcal O)=0$ by the cited computation.
+Write $B\subset H^4(W,\Z)$ for its algebraic lattice, and take
+the least $m>0$ with $m\beta\in B$. It is even by parity.
+Choose a cycle $\gamma\in\CH^2(W)$ of this class, defined over $k$
+by specializing its components on their Hilbert schemes over $k$.
+In $B\otimes\Q/\Z$, the element $m\beta\otimes(1/2)$ is nonzero,
+since $m\beta\in2B$ would contradict minimality in the torsion-free
+ambient lattice. Thus $\gamma\otimes(1/2)$ is nonzero in
+$\CH^2(W)\otimes\Q/\Z$.
+
+The $j$-invariant of $E$ is transcendental over $k$. Identify
+$1/2$ with $\tau$ in a direct summand of $E(\C)_{\rm tors}$.
+Schoen's exterior product theorem \cite[Theorem~(0.2)]{schoen-w}
+makes $z=\gamma\times\tau$ nonzero. It is algebraically trivial
+of order two. Its Deligne class vanishes: the kernel of the map
+from degree-four Deligne cohomology to integral Hodge classes is
+the divisible Jacobian group. Tensoring with the torsion of $E$,
+it contributes zero, while the image $m\beta\otimes\tau$ vanishes
+in integral Hodge classes tensored with that torsion. Compatibility
+of the Deligne class with products now gives $\operatorname{AJ}(z)=0$.
+The geometric generic Enriques-pencil threefold satisfies
+$\CH_0(W)=\Z$ by the same fibre and fibration computation
+\cite[Lemma~2.4]{os}. Hence $\CH_0(X)$ is supported on
+$\{w_0\}\times E$. Suzuki's theorem
+\cite[Theorem~1.1 and Proposition~3.1]{suz-remark} makes the
+one-cycle Walker map injective on algebraically trivial torsion in
+this setting. Therefore $z$ survives in $P^3(X)$ and gives the
+claimed element. In this last step the Walker isogeny and the
+ordinary map on a family serve different purposes.
+
+For a base of dimension at most two all its $D^j$ vanish since only
+the divisor and zero-cycle endpoints can occur. The projective
+bundle formula gives vanishing on its projective bundles. Apply
+stable invariance and the degree assertion of
+Theorem~\ref{thm-albanese-defect} to the surviving element of order
+two.
+\end{proof}
+
+\begin{corollary}\label{cor-albanese-arbitrary-product-degree}
+Let $W$ be the threefold in Proposition~\ref{prop-albanese-even-degree}.
+Let $V$ be any nonempty smooth projective complex variety, and let
+$Y$ be a smooth projective complex variety on which every integral
+Hodge class of degree four, including torsion, is algebraic.
+Every generically finite dominant rational map
+$Y\dashrightarrow W\times V$ has even degree.
+This applies in particular when $Y$ is birational to a projective
+bundle over a smooth projective variety of dimension at most two.
+It also applies with any elliptic curve in place of the chosen $E$.
+\end{corollary}
+The degree obstruction uses only Ottem and Suzuki's integral Hodge class. The stable birational invariant $Z^4$ used below is recalled by Suzuki \cite[Remark~4.5]{suz-remark}.
+It therefore does not require the transcendental $j$-invariant that Schoen's
+injection uses to construct the explicit two-torsion cycle.
+\begin{proof}
+For a smooth projective complex variety $R$, let
+\[
+ Z^4(R)=\frac{\operatorname{Hdg}^4(R,\Z)}
+ {\cl(\CH^2(R))},\qquad
+ \operatorname{Hdg}^4(R,\Z)
+ =\{v\in H^4(R,\Z):v_\C\in H^{2,2}(R)\}.
+\]
+This definition includes all torsion classes. The group $Z^4$ is a
+known stable birational invariant \cite[Remark~4.5]{suz-remark}.
+The accompanying audit record retains the elementary verification
+and the variant in which an odd integer annihilates $Z^4(Y)$.
+
+For a projective bundle over a smooth projective base of dimension
+at most two, the projective-bundle decomposition of $H^4$ has only
+$H^4$, $H^2(-1)$ and $H^0(-2)$ of the base. Integral Hodge
+classes in the middle and last terms are algebraic by the integral
+Lefschetz $(1,1)$ theorem, including torsion, and component classes; the
+first is either zero or the top cohomology of a surface, generated
+by point classes. Hence $Z^4$ of such a bundle, and of every smooth
+projective variety birational to it, is zero.
+
+Let $\beta\in H^4(W,\Z)$ be the integral Hodge class for which
+Ottem and Suzuki's parity functional has odd value. Every algebraic
+class has even value. Pull $\beta$ back to $W\times V$. Resolve
+the rational map to a generically finite morphism
+$g:R\to W\times V$ of degree $d$ from a smooth projective $R$.
+Its $Z^4$ vanishes by the hypothesis on $Y$ and birational
+invariance. Consequently
+$g^*\operatorname{pr}_W^*\beta$ is algebraic. Integral pushforward
+and the projection formula make
+$d\operatorname{pr}_W^*\beta$ algebraic. Restriction to
+$W\times\{v\}$ for any complex point $v$ of $V$ makes $d\beta$
+algebraic on $W$. Its parity functional has value $d$ modulo two,
+so $d$ is even.
+\end{proof}
+
+\section*{Scope of the examples}
+The Totaro--Schoen construction, with the generic-relation lemma, disproves the converse in every codimension $i\geq3$ and dimension $d\geq i+1$. The rationalization proposition gives rational counterexamples for $i\geq4$ and $d\geq i+2$. These are construction ranges; no minimality is asserted. The finite-field elliptic example concerns the forward implication with a weakened premise, whereas the complex examples refute the converse with nontorsion quotient image. No classification outside these construction ranges is asserted. For an individual target, Proposition~\ref{prop-albanese-families-walker} gives the exact Walker-kernel criterion, and Proposition~\ref{prop-albanese-support} proves affirmative cases under its support hypothesis.
+
+\paragraph{Method and records.}
+The original mathematics and text were produced by GPT-6 Astra and
+GPT-6 Astra Pro (OpenAI), in ChatGPT Pro mode; their exact effort settings
+are unavailable in the source records. The audit begun on 6 December
+2026 used GPT-6 Astra Pro with the inherited effort setting, whose exact
+value was not exposed by the runtime. The check includes separate
+same-model statement-only reproofs, line-by-line proof and source checks,
+and a complete manuscript review. It clarified the Friedlander--Walker, Totaro--Schoen,
+Colliot-Th\'el\`ene--Schreieder, Saito and Ayoub--Barbieri-Viale credits, supplied precise source locators,
+and strengthened the examples from sixfolds and rational eightfolds to
+fourfolds and rational sixfolds through independently checked proofs.
+The arbitrary-product degree consequence was also checked before integration.
+Finite calculations check the projective-bundle extraction, exceptional
+sign, dimension ranges, torsion-tensor distinctions and explicit adverse controls; the geometric
+existence inputs are the cited theorems and the proofs above. No human
+has reviewed this work. The original text is dedicated to the public
+domain under CC0~1.0. Supporting records and programs are indexed by the
+\href{\workbenchurl}{algebraic cycles and motives workbench} and the
+\href{\recordurl}{workbench catalogue}.
+
+\begingroup\small\begin{thebibliography}{99}
+\bibitem{ct-schreieder} J.-L. Colliot-Th\'el\`ene and S. Schreieder, \emph{Divisibility phenomena in motivic Bloch--Ogus theory}, \href{https://arxiv.org/abs/2605.22494v1}{arXiv:2605.22494v1}, 21 May 2026, Appendix~A, Theorem~A.1, pp.~30--31. \url{https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/CTSchreieder21May26.pdf}.
+\bibitem{scavia} F. Scavia, Varieties over $\overline{\Q}$ with infinite Chow groups modulo almost all primes, \emph{J. London Math. Soc.} 110 (2024), e12994, Theorems~1.1--1.2 and Corollary~1.4. \href{https://doi.org/10.1112/jlms.12994}{doi:10.1112/jlms.12994}; author version \href{https://arxiv.org/abs/2307.05729v2}{arXiv:2307.05729v2}, 28 January 2024. Theorem~1.1 restates Schoen's 2002 Fermat-cube theorem.
+\bibitem{totaro} B. Totaro, Complex varieties with infinite Chow groups modulo 2, \emph{Ann. of Math.} 183 (2016), 363--375, \S1, Theorem~3.1 and Corollary~0.2. \href{https://doi.org/10.4007/annals.2016.183.1.7}{doi:10.4007/annals.2016.183.1.7}.
+\bibitem{merkurjev-suslin} A. S. Merkurjev and A. A. Suslin, K-cohomology of Severi--Brauer varieties and the norm residue homomorphism, \emph{Math. USSR-Izv.} 21 (1983), 307--340, Corollary~18.1. \href{https://doi.org/10.1070/IM1983v021n02ABEH001793}{doi:10.1070/IM1983v021n02ABEH001793}.
+\bibitem{wlodarczyk} J. W\l odarczyk, Simple Hironaka resolution in characteristic zero, \emph{J. Amer. Math. Soc.} 18 (2005), 779--822, Theorem~1.0.2. \href{https://doi.org/10.1090/S0894-0347-05-00493-5}{doi:10.1090/S0894-0347-05-00493-5}.
+\bibitem{stacks-projection} The Stacks Project Authors, \emph{The Stacks Project}, Tags \href{https://stacks.math.columbia.edu/tag/0B1P}{0B1P}, \href{https://stacks.math.columbia.edu/tag/0B1Q}{0B1Q} and \href{https://stacks.math.columbia.edu/tag/035Q}{035Q}: finite projection, birational projection and normalization.
+\bibitem{bloch} S. Bloch, Torsion algebraic cycles and a theorem of Roitman, \emph{Compositio Math.} 39 (1979), 107--127, Propositions 3.5, 3.8, 3.9 and Theorem 4.2.
+\bibitem{groth} A. Grothendieck, \emph{Th\'eorie des motifs II}, Montpellier manuscripts, cote 14, scans 038--039 and 126 (folios 37--38 and 125). \url{https://grothendieck.umontpellier.fr/14.pdf}.
+\bibitem{ful} W. Fulton, \emph{Intersection Theory}, 2nd ed., Springer, 1998, Theorem~3.3, Proposition~6.7(e) and \S20.3.
+\bibitem{alt} L. Illusie and M. Temkin, Expos\'e X, Gabber's modification theorem (log smooth case), in \emph{Travaux de Gabber sur l'uniformisation locale et la cohomologie \'etale des sch\'emas quasi-excellents}, Ast\'erisque 363--364 (2014), Theorem 3.5(iii).
+\bibitem{katz} N. M. Katz, Affine cohomological transforms, perversity, and monodromy, \emph{J. Amer. Math. Soc.} 6 (1993), 149--222, Corollary 3.4.3.
+\bibitem{milne} J. S. Milne, \emph{Algebraic Groups}, Cambridge University Press, 2017. For the quotient theorem we use the author manuscript, version 2.00, Theorem 7.35. \url{https://www.jmilne.org/math/CourseNotes/iAG200.pdf}.
+\bibitem{ss} M. Spie{\ss} and T. Szamuely, On the Albanese map for smooth quasi-projective varieties, \emph{Math. Ann.} 325 (2003), 1--17; \href{https://arxiv.org/abs/math/0009017}{arXiv:math/0009017}, \S\S3--4.
+\bibitem{stacks} The Stacks Project Authors, \emph{The Stacks Project}, Tags \href{https://stacks.math.columbia.edu/tag/0FD5}{0FD5} and \href{https://stacks.math.columbia.edu/tag/0G4F}{0G4F}.
+\bibitem{sv} A. Suslin and V. Voevodsky, Singular homology of abstract algebraic varieties, \emph{Invent. Math.} 123 (1996), 61--94, Theorem 3.1.
+\bibitem{friedlander} E. M. Friedlander, Relative Chow correspondences and the Griffiths group, \emph{Ann. Inst. Fourier} 50 (2000), 1073--1098, Theorem~3.4 and \S5. \url{https://www.numdam.org/item/AIF_2000__50_4_1073_0/}.
+\bibitem{mumford} D. Mumford, Rational equivalence of 0-cycles on surfaces, \emph{J. Math. Kyoto Univ.} 9 (1969), 195--204, \S2. \url{https://www.dam.brown.edu/people/mumford/alg_geom/papers/1969e--0-cycles-Euclid.pdf}.
+\bibitem{ghosh-krishna} M. Ghosh and A. Krishna, Zero-cycles on normal projective varieties, \emph{J. Inst. Math. Jussieu} 22 (2023), 2241--2295, Theorem~1.7 and \S9.2; \href{https://arxiv.org/abs/2012.11249v3}{arXiv:2012.11249v3}, 14 January 2022. \href{https://doi.org/10.1017/S1474748022000032}{doi:10.1017/S1474748022000032}.
+\bibitem{milne-av} J. S. Milne, Abelian varieties, in G. Cornell and J. H. Silverman (eds.), \emph{Arithmetic Geometry}, Springer, 1986, 103--150, Theorem~3.1. \url{https://jmilne.org/math/articles/1986b.pdf}.
+\bibitem{walker} M. E. Walker, The morphic Abel--Jacobi map, \emph{Compositio Math.} 143 (2007), 909--944, Example 5.5 and Theorems 5.7, 6.1 and 6.2, \href{https://doi.org/10.1112/S0010437X07002278}{doi:10.1112/S0010437X07002278}.
+\bibitem{suz-fac} F. Suzuki, Factorization of the Abel--Jacobi maps, Épijournal Géom. Algébrique 5 (2021), article 20, Theorem 1.1 and Corollaries 2.5--2.6. \url{https://epiga.episciences.org/8881/pdf}.
+\bibitem{acmv-w} J. D. Achter, S. Casalaina-Martin and C. Vial, The Walker Abel--Jacobi map descends, Math. Z. 300 (2022), Theorem 2.3. \url{https://doi.org/10.1007/s00209-021-02833-4}.
+\bibitem{os} J. C. Ottem and F. Suzuki, A pencil of Enriques surfaces with non-algebraic integral Hodge classes, Math. Ann. 377 (2020), 183--197, Lemmas 2.3--2.7, Theorem 3.1 and Corollary 4.2. \url{https://arxiv.org/abs/1906.08994}.
+\bibitem{suz-remark} F. Suzuki, A remark on a 3-fold constructed by Colliot-Thélène and Voisin, Math. Res. Lett. 27 (2020), 301--317, Theorem 1.1, Proposition 3.1, Lemma 4.1 and Corollary 4.3. \url{https://arxiv.org/abs/1805.01067}.
+\bibitem{schoen-w} C. Schoen, On certain exterior product maps of Chow groups, Math. Res. Lett. 7 (2000), 177--194, Theorem~0.2, Proposition~3.1, Lemma~3.2 and Corollary~3.4. \url{https://doi.org/10.4310/MRL.2000.v7.n2.a4}.
+\bibitem{akmw} D. Abramovich, K. Karu, K. Matsuki and J. Włodarczyk, Torification and factorization of birational maps, J. Amer. Math. Soc. 15 (2002), 531--572, Theorem 0.1.1. \url{https://arxiv.org/abs/math/9904135}.
+\bibitem{bsdiag} S. Bloch and V. Srinivas, Remarks on correspondences and algebraic cycles, Amer. J. Math. 105 (1983), 1235--1253, Proposition 1. \url{https://doi.org/10.2307/2374341}.
+\bibitem{abv-sheaf} J. Ayoub and L. Barbieri-Viale, \emph{1-motivic sheaves and the Albanese functor}, J. Pure Appl. Algebra 213 (2009), 809--839, \S\S1.3,3.1. \url{https://arxiv.org/abs/math/0607738}.
+\bibitem{saito-product} H. Saito, \emph{Generalization of Abel's theorem and some finiteness property of zero-cycles on surfaces}, Compositio Math. 84 (1992), 289--332. \url{https://www.numdam.org/item/CM_1992__84_3_289_0/}.
+\end{thebibliography}\endgroup
+\end{document}

@@ -1,0 +1,55 @@
+% Candidate proof, not integrated at creation. Origin: the alternative argument
+% in the supplied referee notes, using the Ottem--Suzuki parity class.
+% GPT-6 Astra Pro; inherited effort setting, exact value not exposed by runtime.
+\begin{corollary}\label{cor-albanese-arbitrary-product-degree}
+Let $W$ be the threefold in Proposition~\ref{prop-albanese-even-degree}.
+For every nonempty smooth projective complex variety $V$, every generically
+finite dominant rational map from a smooth projective variety birational
+to a projective bundle over a smooth projective variety of dimension at
+most two onto $W\times V$ has even degree. In particular this degree
+obstruction holds for every elliptic curve in place of the chosen $E$.
+\end{corollary}
+The degree obstruction uses only Ottem and Suzuki's integral Hodge class.
+It therefore does not require the transcendental $j$-invariant that Schoen's
+injection uses to construct the explicit two-torsion cycle.
+\begin{proof}
+For a smooth projective complex variety $R$, let
+\[
+ Z^4(R)=\frac{\operatorname{Hdg}^4(R,\Z)}
+ {\cl(\CH^2(R))},\qquad
+ \operatorname{Hdg}^4(R,\Z)
+ =\{v\in H^4(R,\Z):v_\C\in H^{2,2}(R)\}.
+\]
+This definition includes all torsion classes. The integral blow-up
+formula in degree four adds only the groups $H^2(T,\Z)(-1)$ and,
+when present, $H^0(T,\Z)(-2)$ of the smooth centre $T$.
+Their integral Hodge classes are algebraic: this is the integral
+Lefschetz $(1,1)$ theorem, including torsion, for the first group,
+and the class of each connected component for the second.
+The cohomological decomposition and its inverse are induced by
+integral algebraic correspondences and agree with the Chow
+blow-up formula. Thus pullback identifies $Z^4$ before and after
+a smooth blow-up. Weak factorization makes $Z^4$ a birational
+invariant of smooth projective complex varieties.
+
+For a projective bundle over a smooth projective base of dimension
+at most two, the projective-bundle decomposition of $H^4$ has only
+$H^4$, $H^2(-1)$ and $H^0(-2)$ of the base. Integral Hodge
+classes in the middle and last terms are algebraic as above; the
+first is either zero or the top cohomology of a surface, generated
+by point classes. Hence $Z^4$ of such a bundle, and of every smooth
+projective variety birational to it, is zero.
+
+Let $\beta\in H^4(W,\Z)$ be the integral Hodge class for which
+Ottem and Suzuki's parity functional has odd value. Every algebraic
+class has even value. Pull $\beta$ back to $W\times V$. Resolve
+the rational map to a generically finite morphism
+$g:R\to W\times V$ of degree $d$ from a smooth projective $R$.
+Its $Z^4$ vanishes by the preceding birational invariance. Consequently
+$g^*\operatorname{pr}_W^*\beta$ is algebraic. Integral pushforward
+and the projection formula make
+$d\operatorname{pr}_W^*\beta$ algebraic. Restriction to
+$W\times\{v\}$ for any complex point $v$ of $V$ makes $d\beta$
+algebraic on $W$. Its parity functional has value $d$ modulo two,
+so $d$ is even.
+\end{proof}

@@ -1,0 +1,58 @@
+{
+  "checked_utc": "2026-12-07T02:24:56+00:00",
+  "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+  "automatic_check_scope": "File identities, candidate single-clause diff, exact citation-key/bibliography sets, global-key mapping, preserved source/global files, append-only event prefix; these checks do not prove the mathematics.",
+  "cited_keys": 29,
+  "bibliography_keys": 29,
+  "stronger_event_rows": 39,
+  "global_register_rows": 97,
+  "historical_reports_and_global_files_preserved": {
+    "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/CITATION_AUDIT.md": "9541fcd7cdf24f672d35478a3ed9d718853eab43ab2b24f65a27d9ba6ae332ba",
+    "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/SOURCE_PROVENANCE.json": "0a187bf13077a2bc8b2cf85b61faabb31d70bae0b8d466f435685446b1c07dcc",
+    "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/CHECK_EVENTS_citation.tsv": "82914a51d850123dbb19430d1ce72e470203a35d31f2f28fad748851af3d2d9f",
+    "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/LITERATURE.tsv": "19747ea68a5f8e97ba81f62aa28efd9304fb2b629b8d54b3d651f08032bc2d7d",
+    "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/LITERATURE.md": "7654b29a0c0d18b58fb1a34ccd7c45915ce9425e8cc957f00176e7d13f83aa28",
+    "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/AUDIT_GEOMETRY_PAPERS_20261206_references.bib": "77e866d6679817994c9dd4cb4716bdce5a997ba3105d189689845b55f4182c79"
+  },
+  "earlier_event_bytes_preserved": {
+    "bytes": 21533,
+    "sha256": "556606978c4e5e3f03a989ded31102ed4c6d438583112de656c9f62ddbc80f7e"
+  },
+  "outputs": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_CITATION_KEY_COVERAGE.json",
+      "bytes": 125051,
+      "sha256": "0208f0abe1d73b585d91ee3645caa1d21b21741d048a530e36f3160a76df6443"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_CITATION_KEY_COVERAGE.md",
+      "bytes": 14010,
+      "sha256": "127ab818caa6d877f3d3f0ace206786ceaca4917d6c9f4eff8c4aa0cf772a889"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_FINDINGS_STRUCTURED.json",
+      "bytes": 54039,
+      "sha256": "98d41ea6eb743d9542155f92eaf21e68b8566a155ff78e45874ee66826dcc910"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_FINDINGS_STRUCTURED.md",
+      "bytes": 14318,
+      "sha256": "ceaca23a33184b09807446af6a286bba03c769157361a6f302a53835f29ad9ab"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_CITATION_ADDENDUM.md",
+      "bytes": 39510,
+      "sha256": "419a418b962fce0bd4e910adacdd65079b3cab154e5cbb22b56390b767dd9e1b"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_RANGE_SOURCE_PROVENANCE.json",
+      "bytes": 78821,
+      "sha256": "7bce76d5a5185d0fae72141727760912434f2f9340f2eb504aacb9184f154bf8"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/CHECK_EVENTS_citation_stronger.tsv",
+      "bytes": 23067,
+      "sha256": "fc1dffdf111091cfcc5e9a6ec4a9d22a4d44dbda83a4b502d5037e414a8fbaa8"
+    }
+  ]
+}

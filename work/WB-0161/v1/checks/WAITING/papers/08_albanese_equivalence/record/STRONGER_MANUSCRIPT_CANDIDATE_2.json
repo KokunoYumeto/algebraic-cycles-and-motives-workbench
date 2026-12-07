@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-07T02:10:46.116060+00:00",
+  "sha256": "892206785ae15f39115e1d3d2228996d78a66b9db11451e220f7dc20c5e0faa0",
+  "bytes": 92706,
+  "base_sha256": "bca66bbc6dbc6160e2b3b23a88b4b349ec1ee2a05c0101c96cdecda41db76ab2",
+  "changes": "Apply literal-review E1--E5; add separately checked explicit Fermat-cube input, with Schoen priority via Scavia1.1 and precise existential-cycle qualification; no main proof replaced.",
+  "status": "Awaiting literal final-diff confirmation; all underlying new proofs separately accepted."
+}

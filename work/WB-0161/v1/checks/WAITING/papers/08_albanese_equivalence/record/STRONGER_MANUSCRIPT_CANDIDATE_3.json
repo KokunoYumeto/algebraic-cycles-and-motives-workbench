@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-12-07T02:14:33.106979+00:00",
+  "sha256": "8df2148c8b97e6225ea3b1c480d231a3311eef561e7fbef3a61032bffa7233a2",
+  "bytes": 94060,
+  "base_sha256": "892206785ae15f39115e1d3d2228996d78a66b9db11451e220f7dc20c5e0faa0",
+  "changes": "Explicit prior credit to Schoen2000 Prop3.1/Lemma3.2/Cor3.4 and CTS2026A.1, including complex/countable-field scope distinction. Mathematical statements/proofs unchanged.",
+  "status": "Awaiting exact credit-diff acceptance; source primary pages checked byrootandtwootherworkers."
+}

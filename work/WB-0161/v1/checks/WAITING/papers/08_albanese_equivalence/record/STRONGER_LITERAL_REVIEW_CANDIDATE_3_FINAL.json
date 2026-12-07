@@ -1,0 +1,65 @@
+{
+  "frozen_utc": "2026-12-07T02:16:19.520865+00:00",
+  "reviewer": "GPT-6 Astra Pro /root/albanese_cd_independent",
+  "effort": "inherited; exact setting not exposed",
+  "candidate": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_MANUSCRIPT_CANDIDATE_3.tex",
+    "bytes": 94060,
+    "sha256": "8df2148c8b97e6225ea3b1c480d231a3311eef561e7fbef3a61032bffa7233a2"
+  },
+  "report": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_LITERAL_REVIEW_CANDIDATE_3_FINAL.md",
+    "bytes": 6073,
+    "sha256": "9494adfa9758e229e4bc9c3cefd583ff1be421625367fa23ee57d0e1ad3a8fd0"
+  },
+  "decision": "PASS_FOR_INTEGRATION_AT_MATHEMATICAL_ATTRIBUTION_AND_LITERAL_SOURCE_SCOPE",
+  "remaining_math_or_credit_requirements": [],
+  "rows": [
+    {
+      "id": "C3-01",
+      "claim": "Introduction extraction credit",
+      "status": "PASS"
+    },
+    {
+      "id": "C3-02",
+      "claim": "Known tensor argument wording",
+      "status": "PASS"
+    },
+    {
+      "id": "C3-03",
+      "claim": "Relative abstract formulation and complex/countable-field scope",
+      "status": "PASS"
+    },
+    {
+      "id": "C3-04",
+      "claim": "Schoen Fermat input and abelian-fourfold predecessor",
+      "status": "PASS_PRIMARY_VERIFIED"
+    },
+    {
+      "id": "C3-05",
+      "claim": "Method and bibliography credits",
+      "status": "PASS"
+    },
+    {
+      "id": "C3-06",
+      "claim": "All statements and 18 proof environments unchanged",
+      "status": "PASS_MECHANICAL"
+    },
+    {
+      "id": "C3-07",
+      "claim": "No undefined labels/citations or control-character corruption",
+      "status": "PASS_MECHANICAL"
+    }
+  ],
+  "complete_diff_verified": true,
+  "proof_environments_unchanged": 18,
+  "statement_environments_unchanged": true,
+  "actual_pdf_build_claimed": false,
+  "rendered_pdf_review_claimed": false,
+  "root_planned_followup": "Integration, three-pass build, and all-page visual inspection",
+  "human_check": false,
+  "different_model_check": false,
+  "formal_proof_check": false,
+  "manuscript_edited": false,
+  "previous_freezes_unchanged": true
+}

@@ -1,0 +1,291 @@
+{
+  "consolidated_utc": "2026-12-07T02:32:37.039176+00:00",
+  "consolidator": "GPT-6 Astra Pro; inherited effort (exact setting not exposed by runtime); /root/recover_archive",
+  "candidate_source_sha256": "0d3d085e79dbfa3e2288bd9ab6ce1fbb91f473c804f3a5b8cff1f83d0c16f748",
+  "pdf_sha256": "37038700f5a43ffbb1c725fbeb4226031326f8f144f6b03152861074e8bddc71",
+  "production_state": "mathematical/literal/build/every-page visual accepted; coordinator workflow completion recorded separately",
+  "old_paper_events_preserved": 97,
+  "old_global_events_preserved": 241,
+  "old_paper_findings_preserved": 23,
+  "old_global_findings_preserved": 53,
+  "new_paper_events": 173,
+  "paper_event_total": 270,
+  "global_event_total": 414,
+  "new_findings": 22,
+  "paper_findings_total": 45,
+  "global_findings_total": 75,
+  "paper_finding_kinds": {
+    "credit and citation": 9,
+    "presentation": 10,
+    "mathematics": 26
+  },
+  "paper_math_findings_origin": {
+    "original_main_statements_refuted": 0,
+    "external_source_steps": 25,
+    "rejected_audit_created_proposal": 1
+  },
+  "event_source_groups": {
+    "CHECK_EVENTS_rationalization.tsv": 3,
+    "CHECK_EVENTS_fourfold_seed.tsv": 6,
+    "CHECK_EVENTS_general_rationalization.tsv": 3,
+    "CHECK_EVENTS_totaro_repair.tsv": 6,
+    "CHECK_EVENTS_late_literature.tsv": 4,
+    "CHECK_EVENTS_computation_v2.tsv": 4,
+    "CHECK_EVENTS_citation_stronger.tsv": 39,
+    "CHECK_EVENTS_second_source_correction.tsv": 3,
+    "CHECK_EVENTS_scavia_literal.tsv": 3,
+    "CHECK_EVENTS_production.tsv": 3,
+    "completed_independent": 6,
+    "second_independent": 4,
+    "stronger_independent": 2,
+    "explicit_fermat_independent": 1,
+    "literal_first": 1,
+    "literal_52_rows": 52,
+    "scavia_second_check": 1,
+    "candidate2": 1,
+    "candidate2_components": 11,
+    "C3_overall": 1,
+    "C3_components": 7,
+    "C4_overall": 1,
+    "C4_components": 10,
+    "final_integration": 1
+  },
+  "source_sidecars": [
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/CHECK_EVENTS_rationalization.tsv",
+      "bytes": 1138,
+      "sha256": "22d1628bad8bad519d1b96bcf95717c81a86a6d068beff95525f9a7da0b33d3c"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/CHECK_EVENTS_fourfold_seed.tsv",
+      "bytes": 2124,
+      "sha256": "8544a5b0ba19a9b0570fa0b62eadd39064384026365bb834378f88783a6e4a04"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/CHECK_EVENTS_general_rationalization.tsv",
+      "bytes": 1150,
+      "sha256": "66b2716166c7b3266d094f45f53c5d4b9deb24db035ed319b8efdb3f368f2972"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/CHECK_EVENTS_totaro_repair.tsv",
+      "bytes": 1991,
+      "sha256": "5c35423f60001b4e76e7ceda8dd0e91fdab8a896e50b18fbb3d47423e60397dc"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/CHECK_EVENTS_late_literature.tsv",
+      "bytes": 1404,
+      "sha256": "14459ba1327ac6a6da618976276738dedb6194b04f19237eb676717aabe0b98f"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/CHECK_EVENTS_computation_v2.tsv",
+      "bytes": 1663,
+      "sha256": "6224b33112e5f04b5ea513c9f636db5a68e6dca8d46b7cc21dacaf2fe4d65a9a"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/CHECK_EVENTS_citation_stronger.tsv",
+      "bytes": 23067,
+      "sha256": "fc1dffdf111091cfcc5e9a6ec4a9d22a4d44dbda83a4b502d5037e414a8fbaa8"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/CHECK_EVENTS_second_source_correction.tsv",
+      "bytes": 1149,
+      "sha256": "b92a72c08d528129e185dd2ea3730a2667a6c88761e47bb13192909b28ad194b"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/CHECK_EVENTS_scavia_literal.tsv",
+      "bytes": 2473,
+      "sha256": "ac3e00d3f607954aa0ea7002943878d3272c48a621197977b52c101fe7051329"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/CHECK_EVENTS_production.tsv",
+      "bytes": 1315,
+      "sha256": "da40b7a48308ea6558de667e932a1cda42b13005d6bfab7b6e084b2a975e29e9"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/INDEPENDENT_FREEZE.json",
+      "bytes": 3085,
+      "sha256": "9fecb7342a4c0cfe431be6f29968e6fcd2ea75d43fb3511bd26c749f763bc4ae"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/INDEPENDENT_REPROOF.md",
+      "bytes": 50770,
+      "sha256": "257fd11f30527546681058be90d287a622dd8ef3f2bd86c611015285b78196e9"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/CD_SECOND_INDEPENDENT_FREEZE.json",
+      "bytes": 2423,
+      "sha256": "c21429076ef6784f3fb53bd8ffe86a840487cf439e78e693f3e60c79eadadfc5"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/CD_SECOND_INDEPENDENT_PROOF.md",
+      "bytes": 22278,
+      "sha256": "5444cdd783eb6ed14db9b1d46e2013be6474cde2c531c5144d45573a36088c72"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/STRONGER_D_STATEMENT_ONLY_FREEZE.json",
+      "bytes": 2519,
+      "sha256": "b850936988983e82c3bc487bb07cf6081f4accafe22d8bd84c8ec0c5a1d39319"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/STRONGER_D_STATEMENT_ONLY_REPROOF.md",
+      "bytes": 19845,
+      "sha256": "4831b5d587dd9168d3be5c3331fef157db6274061ad445bb80087b6329849c8f"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/EXPLICIT_FERMAT_STATEMENT_ONLY_FREEZE.json",
+      "bytes": 2572,
+      "sha256": "f79c9fd603793c969c0237d88846333771fb74ab376570cd72bae9c07e71a844"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/EXPLICIT_FERMAT_STATEMENT_ONLY_REPROOF.md",
+      "bytes": 11019,
+      "sha256": "bf06d299e469e4bea3b3110b3da38cc45e339fc2c244c1a475e2d6f727b1497e"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/STRONGER_LITERAL_CHECK_ROWS.json",
+      "bytes": 16080,
+      "sha256": "93b7b9edeedc6fb9152059e891bc83865efee06031893ed07e0abb9aa5e7eb50"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/STRONGER_LITERAL_REVIEW_FREEZE.json",
+      "bytes": 2801,
+      "sha256": "7704f1aea1e4c06e5fbdf7a51113e20d41c4f0062009eb05bd954187874b0f25"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/STRONGER_SCAVIA_SUBSTITUTION_SECOND_CHECK.json",
+      "bytes": 1705,
+      "sha256": "941c36fc7792fb941df7ddca1d9ab5e059eb07691d7bf2bc21988b265a0514d0"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/STRONGER_LITERAL_REVIEW_CANDIDATE_2.json",
+      "bytes": 1102,
+      "sha256": "6d2f30857c5b472c267ca258a2b74636de0835032b8fa5fefd80c0ce9ecd864d"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/STRONGER_LITERAL_REVIEW_CANDIDATE_3_FINAL.json",
+      "bytes": 2216,
+      "sha256": "ecfd5f190c1317108b8562c773259ec18d4385f50940c712a0c4f06639a14bea"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/STRONGER_LITERAL_REVIEW_CANDIDATE_4_FINAL.json",
+      "bytes": 3782,
+      "sha256": "cdec090462fbb94998069814f6753772166f2a4af1181fea9d6fe8cd5ad8bca5"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/build_final_0d3d085e/BUILD_RESULT.json",
+      "bytes": 9318,
+      "sha256": "84551cfade5ea7249255657c6fb4f8b10c701de54fd64903bb3e7bc381c7cb39"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/FINAL_INTEGRATION.json",
+      "bytes": 389,
+      "sha256": "a4c29085a474e5608999119b100ddd8c58b99983a235f4c1dd0631a7199761a1"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/STRONGER_FINDINGS_STRUCTURED.json",
+      "bytes": 54039,
+      "sha256": "98d41ea6eb743d9542155f92eaf21e68b8566a155ff78e45874ee66826dcc910"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/ROOT_SCAVIA_LITERAL_CORRECTIONS_CHECK.json",
+      "bytes": 5999,
+      "sha256": "0be41edda1be344f887cb5c31bebe4e8ebb37c9afa57eaf1e45cb7791e2aa714"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/VISUAL_CHECK.md",
+      "bytes": 11837,
+      "sha256": "6c9a6d0072b800f6b8b5135bf540d9160dc8cb394e83e85e8ae5b156149d4709"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/SECOND_SOURCE_CORRECTION_CHECK.md",
+      "bytes": 6811,
+      "sha256": "1950d901aaecc6d98859aae0d6c5edf82ab6fa76a7be135c8dae42ef98d2e7b0"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/STRONGER_CITATION_KEY_COVERAGE.json",
+      "bytes": 125051,
+      "sha256": "0208f0abe1d73b585d91ee3645caa1d21b21741d048a530e36f3160a76df6443"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/REVIEW.md",
+      "bytes": 52194,
+      "sha256": "850cd816543edc6a258c3916c04aea6f3ed7bebf7dbd5e65784078e45425cbf2"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/CHANGES.md",
+      "bytes": 11415,
+      "sha256": "a55065581dc5eb14ea87238971216c09a107cc4384c941ca87034dddf35ac3ad"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/DEPOSIT.md",
+      "bytes": 6728,
+      "sha256": "b411b67da6e8a3052b9d82c5bf7867af6f9bfca58da703e879362add90793f5f"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/CHECK_EVENTS.tsv",
+      "bytes": 154259,
+      "sha256": "38ac7285d12ca4d2419f85924c6588dc8142909f884692d888e4576aa5915d0f"
+    },
+    {
+      "path": "CHECK_EVENTS.tsv",
+      "bytes": 223021,
+      "sha256": "651bd85c7e33b12eff928858c93c2048ae7a6e59dca51b1e7d392b2c9559b38e"
+    },
+    {
+      "path": "WAITING/FINDINGS.tsv",
+      "bytes": 39384,
+      "sha256": "96a747ca70d8da93d19c7a00680b2c2f3571ce880e83d68d49b194ae5d164381"
+    },
+    {
+      "path": "WAITING/papers/08_albanese_equivalence/record/ORIGINAL_TO_FINAL.diff",
+      "bytes": 68563,
+      "sha256": "a58883bee22dc04e434b68f9a7c43caeee5ceec08c65c9bbe215c7cb8843d76e"
+    }
+  ],
+  "checks": {
+    "all_52_literal_rows_retained": true,
+    "all_39_stronger_citation_rows_retained": true,
+    "all17_stronger_findings_retained": true,
+    "all3_final_scavia_findings_retained": true,
+    "all3_production_events_retained": true,
+    "global_and_paper08_events_identical": true,
+    "paper01_07_rows_unchanged": true,
+    "original97_events_byte_prefix_preserved": true,
+    "original53_findings_byte_prefix_preserved": true,
+    "all29_bibliography_keys_covered": true,
+    "source_and_pdf_unchanged": true,
+    "no_visual_result_fabricated": true,
+    "all43_previous_paper_findings_unchanged": true,
+    "two_final_findings_audit_created_not_original": true,
+    "events_unchanged_at_270_and_414": true
+  },
+  "final_administrative_edit_utc": "2026-12-07T02:34:18.686029+00:00",
+  "final_administrative_edits": [
+    "FORMAT Kind values normalized; change nature retained in reasons",
+    "Public provenance internal input filename replaced by descriptive manuscript wording",
+    "Later source credit and U06 closing-scope decisions made explicit; two recorded defects subsequently added under their audit-created preintegration origin",
+    "Simple prose spacing and descent-check path clarified",
+    "Final coverage correction: preserve all43 previous paper08 findings and append exactly one grouped extraction/product credit defect plus one closing-scope presentation defect; events unchanged."
+  ],
+  "final_findings_append_utc": "2026-12-07T02:36:10.601808+00:00",
+  "final_findings_append": [
+    {
+      "paper": "albanese_equivalence",
+      "location": "OWN08-CREDIT-EXTRACTION [audit-created preintegration revision]: stronger candidate2, introduction, Lemma9.2 and Fermat product context",
+      "kind": "credit and citation",
+      "what_was_wrong": "The stronger preintegration revisions through candidate2 did not yet give complete precise extraction/product priority: Schoen Proposition3.1, Lemma3.2 and Corollary3.4 and Colliot-Thélène–Schreieder TheoremA.1 needed their exact distinction from the full-relation survival argument. Candidate2 still required the CTS geometric extraction credit before integration.",
+      "correction": "Group the related prior-credit repairs: expressly credit Schoen Proposition3.1/Lemma3.2/Corollary3.4 and CTS TheoremA.1 at the extraction/product uses, retain the abstract-group lemma without a novelty claim, and distinguish imported ordinary-Chow results from full-relation survival and rationalization. The complete repair is accepted in candidate3.",
+      "how_checked": "Audit-created preintegration defect, not an original-draft error. Exact candidate2 report record/STRONGER_LITERAL_REVIEW_CANDIDATE_2.md (SHA0482e4c8c5f3e3373e98f12afb69d446e82ad0f705585dff9568c9b402ddc210), frozen2026-12-07T02:14:29.083288+00:00, held integration for attribution; candidate3 record/STRONGER_LITERAL_REVIEW_CANDIDATE_3_FINAL.md (SHA9494adfa9758e229e4bc9c3cefd583ff1be421625367fa23ee57d0e1ad3a8fd0), frozen02:16:19.520865+00:00, accepts the exact repair. Existing source comparisons and literal events cover this single grouped finding; no new proof/event claimed."
+    },
+    {
+      "paper": "albanese_equivalence",
+      "location": "OWN08-CLOSING-SCOPE [audit-created preintegration revision]: stronger candidate1 closing section, literal row U06",
+      "kind": "presentation",
+      "what_was_wrong": "The closing claim that outside the proved ranges remains open here was too broad: it could include affirmative fixed-target and support cases already established in the article, rather than only the unclassified construction range.",
+      "correction": "Replace the broad open-range wording by the actual construction ranges, explicitly retain the affirmative fixed-target/support cases, and avoid a classification or optimality claim. The scope wording is repaired in candidate2 and preserved through the accepted final source.",
+      "how_checked": "Audit-created preintegration presentation defect, not an original-draft defect or a refuted main theorem. Literal row U06 in record/STRONGER_LITERAL_CHECK_ROWS.json and complete report record/STRONGER_LITERAL_REVIEW.md identify the scope issue; record/STRONGER_LITERAL_REVIEW_CANDIDATE_2.md (SHA0482e4c8c5f3e3373e98f12afb69d446e82ad0f705585dff9568c9b402ddc210), frozen2026-12-07T02:14:29.083288+00:00, checks the exact correction. Existing candidate2–4 events cover its acceptance; no new event added."
+    }
+  ]
+}

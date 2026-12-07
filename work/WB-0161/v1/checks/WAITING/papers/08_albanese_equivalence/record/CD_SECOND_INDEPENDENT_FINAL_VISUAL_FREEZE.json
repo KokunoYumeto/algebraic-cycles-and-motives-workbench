@@ -1,0 +1,23 @@
+{
+  "frozen_utc": "2026-12-07T02:27:58.483544+00:00",
+  "reviewer": "/root/albanese_cd_independent",
+  "model": "GPT-6 Astra Pro",
+  "effort": "inherited; exact setting not exposed",
+  "status": "PASS",
+  "pages_actually_viewed": 23,
+  "pdf_sha256": "37038700f5a43ffbb1c725fbeb4226031326f8f144f6b03152861074e8bddc71",
+  "source_sha256": "0d3d085e79dbfa3e2288bd9ab6ce1fbb91f473c804f3a5b8cff1f83d0c16f748",
+  "report": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/VISUAL_CHECK.md",
+    "bytes": 11837,
+    "sha256": "6c9a6d0072b800f6b8b5135bf540d9160dc8cb394e83e85e8ae5b156149d4709"
+  },
+  "rows": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/CD_SECOND_INDEPENDENT_FINAL_VISUAL_ROWS.json",
+    "bytes": 17679,
+    "sha256": "cfe3723da59b04e87be0513bf0ba81833c4963c18ec3a6009dbfee86bb266802"
+  },
+  "no_preexisting_record_overwritten": true,
+  "source_edited": false,
+  "all_other_frozen_records_preserved": true
+}

@@ -1,0 +1,23 @@
+{
+  "frozen_utc": "2026-12-07T02:14:29.083288+00:00",
+  "reviewer": "GPT-6 Astra Pro /root/albanese_cd_independent",
+  "effort": "inherited; exact setting not exposed",
+  "candidate": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_MANUSCRIPT_CANDIDATE_2.tex",
+    "bytes": 92706,
+    "sha256": "892206785ae15f39115e1d3d2228996d78a66b9db11451e220f7dc20c5e0faa0"
+  },
+  "report": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_LITERAL_REVIEW_CANDIDATE_2.md",
+    "bytes": 7436,
+    "sha256": "0482e4c8c5f3e3373e98f12afb69d446e82ad0f705585dff9568c9b402ddc210"
+  },
+  "decision": "All mathematical changes PASS; additional CT-Schreieder geometric extraction credit required before integration",
+  "complete_stored_diff_matches_actual": true,
+  "undefined_labels_or_citations": false,
+  "manuscript_edited": false,
+  "candidate3_read_before_freeze": false,
+  "human_check": false,
+  "other_model_check": false,
+  "formal_proof_check": false
+}

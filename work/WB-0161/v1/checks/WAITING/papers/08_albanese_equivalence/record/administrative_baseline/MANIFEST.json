@@ -1,0 +1,30 @@
+{
+  "created_utc": "2026-12-07T02:24:52.563600+00:00",
+  "reason": "Preserve exact preconsolidation records; no previous rows will be removed.",
+  "files": [
+    {
+      "source": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/REVIEW.md",
+      "snapshot": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/administrative_baseline/REVIEW.md",
+      "bytes": 21827,
+      "sha256": "0ea7771a79d93d346f5f2cc383b42ee315cd58d0e8185bf3db910bd744aa390a"
+    },
+    {
+      "source": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/CHECK_EVENTS.tsv",
+      "snapshot": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/administrative_baseline/PAPER_CHECK_EVENTS.tsv",
+      "bytes": 64926,
+      "sha256": "89b8a0bdaaff77edb6ac44f244d8b1e22d14be419a58bac6c705391c199acb3f"
+    },
+    {
+      "source": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/CHECK_EVENTS.tsv",
+      "snapshot": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/administrative_baseline/GLOBAL_CHECK_EVENTS.tsv",
+      "bytes": 133688,
+      "sha256": "dd9ec9b0f04640d9e8bc4ed4a1e87f7a13a9241d380518b222a80602f35b8e0f"
+    },
+    {
+      "source": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/FINDINGS.tsv",
+      "snapshot": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/administrative_baseline/FINDINGS.tsv",
+      "bytes": 21127,
+      "sha256": "c7c1f9c9e810f06fcaf38ce5db61f6441ba566b1c742303f6f7da7fd7969a5bc"
+    }
+  ]
+}

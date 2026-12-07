@@ -1,0 +1,89 @@
+{
+  "frozen_utc": "2026-12-07T02:22:43.213011+00:00",
+  "reviewer": "GPT-6 Astra Pro /root/albanese_cd_independent",
+  "effort": "inherited; exact setting not exposed",
+  "candidate": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_MANUSCRIPT_CANDIDATE_4.tex",
+    "bytes": 94194,
+    "sha256": "0d3d085e79dbfa3e2288bd9ab6ce1fbb91f473c804f3a5b8cff1f83d0c16f748"
+  },
+  "accepted_comparison_sha256": "8df2148c8b97e6225ea3b1c480d231a3311eef561e7fbef3a61032bffa7233a2",
+  "report": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/STRONGER_LITERAL_REVIEW_CANDIDATE_4_FINAL.md",
+    "bytes": 6360,
+    "sha256": "4c2a57e37ddebe1c4c7608e3d5a32e3f5cffe36b6426cd86376f203c1f3a22cc"
+  },
+  "decision": "PASS_FOR_INTEGRATION_AT_MATHEMATICAL_ATTRIBUTION_AND_LITERAL_SOURCE_SCOPE",
+  "remaining_math_or_credit_requirements": [],
+  "rows": [
+    {
+      "id": "C4-01",
+      "claim": "Candidate identity and complete actual diff",
+      "status": "PASS",
+      "evidence": "Recomputed 94194 bytes and stated SHA; supplied diff equals actual c3-to-c4 unified diff."
+    },
+    {
+      "id": "C4-02",
+      "claim": "Entire remaining source byte-identical",
+      "status": "PASS_MECHANICAL",
+      "evidence": "Raw bytes equal accepted candidate3 with the sole old clause replaced once by the new clause."
+    },
+    {
+      "id": "C4-03",
+      "claim": "Every E with transcendental j over Qbar",
+      "status": "PASS",
+      "evidence": "The fixed A=F\u00b3 and ell7 extraction is independent of E; Schoen0.2 applies to every specified E."
+    },
+    {
+      "id": "C4-04",
+      "claim": "Same elliptic curve is parameter and target factor",
+      "status": "PASS",
+      "evidence": "The displayed diagonal-difference family on E_param\u00d7(E\u00d7F\u00b3_C) uses precisely that E."
+    },
+    {
+      "id": "C4-05",
+      "claim": "Integral normalization and whole cycle-class zero",
+      "status": "PASS",
+      "evidence": "Origin fibre of the diagonal difference is zero; the entire class is an external product with cl(z)=0."
+    },
+    {
+      "id": "C4-06",
+      "claim": "Nontorsion in quotient by all generated relations",
+      "status": "PASS",
+      "evidence": "The unchanged Lemma9.1 handles arbitrary finite relation witnesses; it is applied after Schoen, over countable k0."
+    },
+    {
+      "id": "C4-07",
+      "claim": "Abelian fourfold and coefficient-field notation",
+      "status": "PASS",
+      "evidence": "F is a smooth rationally pointed plane cubic; E\u00d7F\u00b3_C is abelian of dimension4, with unambiguous complex base change."
+    },
+    {
+      "id": "C4-08",
+      "claim": "Prior credits and subsequent rational conclusions",
+      "status": "PASS_UNCHANGED",
+      "evidence": "Source-credit text, bibliography, all 18 proofs, rationalization, mainD, and later uses are byte-identical."
+    },
+    {
+      "id": "C4-09",
+      "claim": "Static references and source encoding",
+      "status": "PASS_MECHANICAL",
+      "evidence": "No duplicate labels, undefined references/citations, or unexpected control characters."
+    },
+    {
+      "id": "C4-10",
+      "claim": "Rendered build/page review",
+      "status": "NOT_CLAIMED_BY_THIS_REVIEWER",
+      "evidence": "Root retains separate planned build and all-page review; no new compilation attempted here."
+    }
+  ],
+  "entire_remaining_source_byte_identical": true,
+  "proof_environments_unchanged": 18,
+  "other_protected_worker_report_read": false,
+  "new_literature_search": false,
+  "human_check": false,
+  "different_model_check": false,
+  "formal_proof_check": false,
+  "manuscript_edited": false,
+  "previous_freezes_unchanged": true
+}

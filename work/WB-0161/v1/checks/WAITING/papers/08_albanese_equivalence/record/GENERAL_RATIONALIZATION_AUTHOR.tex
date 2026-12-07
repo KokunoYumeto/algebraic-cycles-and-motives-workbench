@@ -1,0 +1,28 @@
+\begin{proposition}[Rationalization by two additional dimensions]\label{prop-albanese-rationalization}
+Let $X$ be a smooth projective connected complex variety of dimension $n\geq1$.
+There is a smooth projective rational variety $R$ of dimension $n+2$ and integral algebraic correspondences inducing split injections
+\[
+ \mathrm{CH}^r(X)\longrightarrow\mathrm{CH}^{r+1}(R),\qquad
+ P^r(X)\longrightarrow P^{r+1}(R)
+\]
+for every $0\leq r\leq n$. The correspondences act relatively over every smooth projective parameter and preserve normalized families and zero integral singular cycle class.
+\end{proposition}
+\begin{proof}
+The idea is to project $X$ finitely and birationally onto a hypersurface, resolve that hypersurface inside a rational ambient variety, and use an exceptional divisor to obtain a split correspondence. Finiteness of the projection is essential: it makes $X$ the normalization of the image, so that the resolved hypersurface maps to $X$ by a morphism and no birational invariance assertion for $P^r$ is required.
+
+Choose a very ample line bundle $L$ and $n+1$ general sections $s_0,\ldots,s_n$ with no common zero. The resulting morphism $f_0:X\to\mathbf P^n$ is finite: $L=f_0^*\mathcal O(1)$ is ample, whereas its restriction to a positive-dimensional fibre would be trivial. Its image has dimension $n$ and hence is all of $\mathbf P^n$. Thus $\mathbf C(X)$ is a finite separable extension of $K=\mathbf C(s_1/s_0,\ldots,s_n/s_0)$.
+Extend the chosen sections to a basis of $H^0(X,L)$. The ratios of the remaining sections to $s_0$ generate $\mathbf C(X)$ over $K$, since the complete linear system embeds $X$. A general complex linear combination $\theta$ of these ratios is primitive for that finite extension. Indeed, the finitely many distinct $K$-embeddings into a normal closure impose finitely many proper complex linear subspaces where two values of that combination agree. If the extension is trivial no additional generator is needed. Write $\theta=s/s_0$ for the resulting section $s$.
+The $n+2$ sections $s_0,\ldots,s_n,s$ define a finite morphism $f:X\to\mathbf P^{n+1}$, by the same ampleness argument, whose image $H$ has function field $K(\theta)=\mathbf C(X)$. Therefore $H$ is an integral hypersurface and $f:X\to H$ is finite and birational. Since $X$ is normal, it is the normalization of $H$.
+
+Apply embedded resolution in characteristic zero to $H\subset\mathbf P^{n+1}$, using W\l odarczyk's Theorem~1.0.2. A sequence of smooth-center ambient blow-ups gives a smooth projective rational $(n+1)$-fold $M$ in which the strict transform $Y$ of $H$ is smooth. The proper birational morphism $Y\to H$ factors through its normalization, giving a proper birational morphism $a:Y\to X$. For clarity, this factorization follows locally because an element integral over $\mathcal O_H$ pulls back to an element integral over the normal local rings of $Y$, and is consequently regular there. Since $X$ and $Y$ are smooth, refined pullback and the projection formula give
+\[
+ a_*a^*=1\quad\hbox{on }\mathrm{CH}^r(X)
+\]
+for every $r$. The same identity holds after quotienting algebraically trivial cycles by $N^r$, because both graph correspondences preserve every defining relation.
+
+Fix $o\in\mathbf P^1$ and put $R=\operatorname{Bl}_{Y\times\{o\}}(M\times\mathbf P^1)$. This is a smooth projective rational $(n+2)$-fold; its center has codimension two. Let $j:D\hookrightarrow R$ be the exceptional divisor, let $q:D\to Y$ be its $\mathbf P^1$-bundle, and set $\xi=c_1\mathcal O_D(1)$. Define
+\[
+ I=j_*q^*a^*,\qquad L_R=-a_*q_*j^*.
+\]
+The self-intersection formula $j^*j_*=-\xi$ and the projective-bundle identity $q_*\xi=1$ yield $L_RI=a_*a^*=1$, integrally. These operations are algebraic correspondences, so they preserve algebraic equivalence and the full subgroup $N$. After taking their products with the identity of a parameter, they commute with refined fibres. Hence a zero origin fibre remains zero, and naturality of the integral cycle class preserves zero whole cohomology class. This proves all assertions.
+\end{proof}

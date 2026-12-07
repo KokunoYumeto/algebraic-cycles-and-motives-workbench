@@ -1,0 +1,97 @@
+{
+  "updated_utc": "2026-12-07T01:28:34.568667+00:00",
+  "reviewer": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+  "findings": [
+    {
+      "id": "EXT08-WALKER-LOCATOR",
+      "kind": "credit and citation",
+      "source": "Walker2007",
+      "locator": "Theorem6.1, printedp.933",
+      "printed_issue": "Fri00b,4.5 is not the published existence statement used.",
+      "corrected": "Friedlander2000, Theorem3.4, printedp.1082, with conventions1.2 and proof§5.",
+      "verification": "The actual published statement supplies existence; publishedProposition4.5 concerns characteristic classes. Root independently read Friedlander3.4/§5."
+    },
+    {
+      "id": "EXT08-WALKER-VARIETY",
+      "kind": "mathematics",
+      "source": "Walker2007",
+      "locator": "Corollary6.3, printedp.934",
+      "printed_issue": "First sentence uses CH_r(Y) for the conclusion about the constructed product.",
+      "corrected": "Use CH_r(X), with X=Y×C as in Theorem6.2 and the following display.",
+      "verification": "The proof and displayed target identify X. Root independently confirmed."
+    },
+    {
+      "id": "EXT08-SUZUKI-TWIST",
+      "kind": "mathematics",
+      "source": "SuzukiFactorization2021",
+      "locator": "p.6, cap/pushforward chain in proof of Lemma2.2",
+      "printed_issue": "Final H^{2p+1}(C×X−Y'',Z(p)) has the wrong twist.",
+      "corrected": "H^{2p+1}(C×X−Y'',Z(p+1)).",
+      "verification": "The preceding exact sequence and Poincaré-duality degree/twist give p+1. Personally viewed; root separately viewed and checked by the verified completion bound2026-12-07T01:19:28UTC."
+    },
+    {
+      "id": "EXT08-SUZUKI-CODIM",
+      "kind": "mathematics",
+      "source": "SuzukiFactorization2021",
+      "locator": "p.6, top cycle terms of the two pushforward diagrams, including(2.3)",
+      "printed_issue": "The superscript2p+1 is a cohomological degree mistakenly placed on the cycle group.",
+      "corrected": "Both Z_{Y''}^{2p+1}(C×X) terms must be Z_{Y''}^{p+1}(C×X), with the same homological/algebraic subscript.",
+      "verification": "Γ produces codimensionp+1 cycles on C×X and projection to X reduces codimension by1. Personally and independently by root visually checked."
+    },
+    {
+      "id": "EXT08-ABV-ALPHA",
+      "kind": "mathematics",
+      "source": "AyoubBarbieriViale2009",
+      "locator": "arXivv2p.48, proof of Proposition3.1.3",
+      "printed_issue": "The first equation for the chosen base cycle begins β=Σ_i….",
+      "corrected": "α=Σ_i n_i(t_i×id_X)_*(t_i×id_X)^*β.",
+      "verification": "α belongs to CH^r(U×X), β to CH^r(V×X); Definition3.1.2 and the page's final formula already use α. Root independently viewed and checked."
+    },
+    {
+      "id": "EXT08-ABV-FACTOR",
+      "kind": "mathematics",
+      "source": "AyoubBarbieriViale2009",
+      "locator": "arXivv2p.49, final display in proof of Theorem3.1.4",
+      "printed_issue": "The second intersection uses u×U×X.",
+      "corrected": "[W∩(Δ×X)]−[W∩(U×u×X)]=[Z]−[U×Z_u], with projection to the first U understood.",
+      "verification": "V=U×U is over the first factor and the degree-zero relative correspondence is Δ−U×u. W=pr_23^*Z restricts on the corrected second component to U×Z_u. Root independently viewed and checked."
+    },
+    {
+      "id": "EXT08-ACMV-CONIVEAU",
+      "kind": "mathematics",
+      "source": "ACMV2022",
+      "locator": "printedp.1812/PDF14, proof of Lemma3.1",
+      "printed_issue": "The supports are said to have codimension≤i.",
+      "corrected": "The supports have codimension≥i.",
+      "verification": "This is the defining coniveau condition. The printed inequality admits the whole X for every i and would collapse the construction. Adjacent-source check only, not a used lemma; root independently viewed by the verified completion bound2026-12-07T01:19:28UTC."
+    },
+    {
+      "id": "EXT08-BLOCH-PAIRING",
+      "kind": "mathematics",
+      "source": "Bloch1979",
+      "locator": "printedp.125/PDF20, proof of Theorem4.2",
+      "printed_issue": "The q-selection sentence requires ⟨δ1,δ1⟩ to be invertible.",
+      "corrected": "Choose q with ⟨δ1,δq⟩ invertible; this is the pairing in the following displayed transvection formula.",
+      "verification": "The self-pairing is zero for the alternating form. If every generator fixed δ1 moduloell, its monodromy orbit could not span the nonzero even-rank vanishing module. The corrected unit pairing permits the displayed choice of r. High-resolution image personally viewed; root independently viewed by the verified completion bound2026-12-07T01:19:28UTC."
+    },
+    {
+      "id": "EXT08-ABV-NAME",
+      "kind": "presentation",
+      "source": "AyoubBarbieriViale2009",
+      "locator": "Remark3.3.6, arXivv2p.52",
+      "printed_issue": "The name is printed Walter.",
+      "corrected": "Walker.",
+      "verification": "The cited reference19 is Walker's morphic Abel–Jacobi work; no mathematical consequence."
+    },
+    {
+      "id": "EXT08-GROTH-DEGREE",
+      "kind": "mathematics",
+      "source": "Grothendieckcote14",
+      "locator": "physicalscan038/folio37, lower proposed-Theorem3.1 display",
+      "printed_issue": "The lower source-degree abbreviation omits the factor2 compared with the correctly graded preceding paragraph.",
+      "corrected": "H^{2(m−i)+1}(X)(m−i)→H^1(A), as in the preceding correspondence definition.",
+      "verification": "The cohomological correspondence degree determines the exponent; the manuscript uses the correctly graded form. The handwritten sheet is a work-in-progress question, not a published proved theorem."
+    }
+  ],
+  "note": "Source-copy images remain outside deliverables; hashes and page provenance are in SOURCE_PROVENANCE.json."
+}

@@ -1,0 +1,44 @@
+{
+  "paper": "08_albanese_equivalence",
+  "kind": "protected statement-only proof of explicit Fermat fourfold clause",
+  "model": "GPT-6 Astra Pro",
+  "reasoning_effort": "inherited; exact value not exposed by runtime",
+  "frozen_at_utc": "2026-12-07T02:18:25.915064+00:00",
+  "report": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/EXPLICIT_FERMAT_STATEMENT_ONLY_REPROOF.md",
+    "sha256": "bf06d299e469e4bea3b3110b3da38cc45e339fc2c244c1a475e2d6f727b1497e",
+    "bytes": 11019
+  },
+  "statement": "Let F/Qbar be the Fermat cubic x0^3+x1^3+x2^3=0. For every elliptic E/C whose j-invariant is transcendental over Qbar, the abelian fourfold X=E×F_C^3 admits a normalized Z∈CH³(E×X) with entire integral cycle class cl(Z)=0 and u_Z⊗Q≠0 in the same full quotient P³(X).",
+  "statement_utf8_sha256": "3e65acc2814b8f4ab612f9c72a174b91694e68ee29c58cca537220fecf03ead8",
+  "statement_source": "Parent message; no proposed proof or source hint supplied.",
+  "permitted_prior_independent_results": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/INDEPENDENT_REPROOF.md",
+    "sha256": "257fd11f30527546681058be90d287a622dd8ef3f2bd86c611015285b78196e9",
+    "sections": [
+      "6.2 generic-point quotient-survival lemma",
+      "6.3 elementary tensor argument"
+    ]
+  },
+  "exposure": {
+    "paper08_manuscript_read": false,
+    "root_proof_read": false,
+    "other_worker_report_or_notes_read": false,
+    "new_proof_hint_received": false,
+    "public_primary_source_research": true,
+    "candidate_proof_sent_to_parent_before_freeze": true,
+    "mathematical_reply_used": false
+  },
+  "verdict": "Proved for every elliptic E/C with j(E) transcendental over Qbar; X=E×F_C³, normalized integral family, zero entire integral class, nontorsion image in full P³.",
+  "prime_used": 11,
+  "new_deep_input": "Scavia 2024, author version arXiv:2307.05729v2 Theorem 1.2 p.2, proof p.16; published JLMS110(4),e12994 DOI10.1112/jlms.12994.",
+  "source_access_limits": [
+    "Deep source theorems imported, not fully independently re-proved.",
+    "Schoen2000 theorem read through primary publisher index.",
+    "Schoen2002 original direct open failed; not needed because Scavia Theorem1.2 supplies the arithmetic input."
+  ],
+  "math_code_written_or_run": false,
+  "formal_prover_used": false,
+  "earlier_main_freeze_verified_unchanged": true,
+  "post_freeze_rule": "Preserve exact bytes; subsequent comparison or correction must be separate."
+}

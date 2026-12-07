@@ -1,0 +1,90 @@
+{
+  "recorded_utc": "2026-12-07T02:28:15+00:00",
+  "status": "ALL_THREE_TARGETED_CORRECTIONS_ACCEPTED",
+  "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+  "primary_source": {
+    "path": "/tmp/audit_geometry_inputs/sources/Scavia_Chow_mod_primes_2024.pdf",
+    "bytes": 300559,
+    "sha256": "d0853e4e4592c733b23f59378a4fe7776b27c8f76b0152a9e8225fdfa537b1e6"
+  },
+  "actual_images_viewed": [
+    {
+      "path": "/tmp/audit_geometry_inputs/sources/Scavia_Chow_mod_primes_2024_page009.png",
+      "bytes": 192206,
+      "sha256": "a4bb94ea3528f995f843d00768e994b861c9778d06db551d8221c914462ff999"
+    },
+    {
+      "path": "/tmp/paper08_root_source_details/scavia12.png",
+      "bytes": 286436,
+      "sha256": "41def21d36fcead2866d1a9667ea737e2fe48d37893cf3c742321085c188ed29"
+    }
+  ],
+  "proof_record": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/08_albanese_equivalence/record/ROOT_SCAVIA_LITERAL_CORRECTIONS_CHECK.md",
+    "bytes": 6713,
+    "sha256": "14d03831630f8d7e0332346e84693129edce9a044208e72321ad0a6957dde334"
+  },
+  "records": [
+    {
+      "id": "T08-SCAVIA-FIXED-FIELD",
+      "location": "arXiv2307.05729v2, physical/printed p12, paragraph constructing rho:C→P¹_E",
+      "kind": "mathematics: field/subgroup type error",
+      "wrong_statement": "E(C)=Ker(kappa).",
+      "correct_statement": "E(C)=(E(P¹)^sep)^(Ker(kappa)); Gal(E(C)/E(P¹)) ≅ im(kappa)=Gamma.",
+      "evidence": "Actual p12 image personally viewed; continuous finite-image representation has open normal kernel, whose fixed field is the required finite Galois extension. Normalizing P¹ gives a normal projective curve, regular and smooth over the perfect finite field E. The separately stated constant-field condition(1) gives geometric integrality.",
+      "scope": "External local formula repair in inspected arXivv2 only; no claim that the journal retains the defect or that the theorem is false.",
+      "event_type": "refuted, with the refined statement's id",
+      "source": "Scavia2024, mathematical copy arXiv2307.05729v2 (28January2024)",
+      "source_url": "https://arxiv.org/pdf/2307.05729v2",
+      "origin": "external source",
+      "discovery_and_check": "Proposed by /root, independently checked against actual images and context by /root/cyclotomic_citations",
+      "is_supplied_manuscript_defect": false,
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_by_utc": "2026-12-07T02:27:10+00:00",
+      "recorded_utc": "2026-12-07T02:28:15+00:00",
+      "evidence_record": "record/ROOT_SCAVIA_LITERAL_CORRECTIONS_CHECK.md"
+    },
+    {
+      "id": "T08-SCAVIA-FROBENIUS-POINT",
+      "location": "arXiv2307.05729v2, physical/printed p12, condition(6), final clause",
+      "kind": "presentation: undefined point label",
+      "wrong_statement": "The final Frobenius conjugacy class is indexed by x.",
+      "correct_statement": "Use the Frobenius conjugacy class of the just-chosen unramified E-rational point u; sigma belongs to Frob_u in Gal(E(check C)/E(P¹)).",
+      "evidence": "Actual p12 image personally viewed. The same clause introduces u and asserts unramifiedness at u; it introduces no x. Frobenius convention and existence assertion remain unchanged.",
+      "scope": "Pure label correction in inspected arXivv2; not a new proof of the imported finite-field existence theorem.",
+      "event_type": "targeted proof check",
+      "source": "Scavia2024, mathematical copy arXiv2307.05729v2 (28January2024)",
+      "source_url": "https://arxiv.org/pdf/2307.05729v2",
+      "origin": "external source",
+      "discovery_and_check": "Proposed by /root, independently checked against actual images and context by /root/cyclotomic_citations",
+      "is_supplied_manuscript_defect": false,
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_by_utc": "2026-12-07T02:27:10+00:00",
+      "recorded_utc": "2026-12-07T02:28:15+00:00",
+      "evidence_record": "record/ROOT_SCAVIA_LITERAL_CORRECTIONS_CHECK.md"
+    },
+    {
+      "id": "T08-SCAVIA-DECOMPOSITION-FIELD",
+      "location": "arXiv2307.05729v2, physical/printed p9, Proposition5.6 second bullet",
+      "kind": "presentation: undefined base-field label",
+      "wrong_statement": "D is a subgroup of G_(Kprime), although Kprime is undefined.",
+      "correct_statement": "D={sigma in G_K : sigma(pbar)=pbar} is the decomposition subgroup in G_K of the chosen place pbar above p.",
+      "evidence": "Actual p9 image personally viewed, notationp3 and contextpp7–9 re-read. Both lower diagram arrows are induced by D⊂G_K: restriction H¹(K,−)→H¹(D,−) and inclusion of G_K-invariants into D-invariants. Kprime has no other uppercase occurrence in the extracted PDF text; the previous finite extension is K1.",
+      "scope": "Extraneous prime removed in inspected arXivv2; specialization theorem and assumptions unchanged. Underlying Schoen specialization proof was not newly opened.",
+      "event_type": "targeted proof check",
+      "source": "Scavia2024, mathematical copy arXiv2307.05729v2 (28January2024)",
+      "source_url": "https://arxiv.org/pdf/2307.05729v2",
+      "origin": "external source",
+      "discovery_and_check": "Proposed by /root, independently checked against actual images and context by /root/cyclotomic_citations",
+      "is_supplied_manuscript_defect": false,
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_by_utc": "2026-12-07T02:27:10+00:00",
+      "recorded_utc": "2026-12-07T02:28:15+00:00",
+      "evidence_record": "record/ROOT_SCAVIA_LITERAL_CORRECTIONS_CHECK.md"
+    }
+  ],
+  "previous_frozen_files_modified": false,
+  "global_literature_rows_added": 0,
+  "global_literature_row_count_unchanged": 97,
+  "searches_performed": 0
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "environment": "mainthm",
+    "label": "thm-albanese-parameters",
+    "start_line": 61,
+    "statement": "\\label{thm-albanese-parameters}\nFor every smooth projective $X$, each of the smooth affine, quasiprojective, separated finite-type and projective parameter classes gives $N^i(X)$, for either Albanese convention. The equality holds integrally in every characteristic.\n"
+  },
+  {
+    "environment": "mainthm",
+    "label": "thm-albanese-torsion",
+    "start_line": 64,
+    "statement": "\\label{thm-albanese-torsion}\nFor every prime $\\ell$ invertible in $k$, Bloch's map kills $N^i(X)\\cap\\CH^i(X)[\\ell^\\infty]$. If $u_Z=0$, the transpose of $Z$ vanishes on\n\\[\n H^{2(d-i)+1}_{\\rm et}(X,\\Z_\\ell(d-i))\\longrightarrow H^1_{\\rm et}(A,\\Z_\\ell),\\qquad d=\\dim X .\n\\]\n"
+  },
+  {
+    "environment": "mainthm",
+    "label": "thm-albanese-bundle",
+    "start_line": 70,
+    "statement": "\\label{thm-albanese-bundle}\nIf $p:\\PP(V)\\to X$ is the projective bundle of a vector bundle of rank $r\\geq1$, and $\\xi=c_1(\\mathcal O(1))$, then\n\\[\n  \\bigoplus_{j=0}^{r-1}P^{i-j}(X)\\ \\xrightarrow{\\ (x_j)\\mapsto\\sum\\xi^jp^*x_j\\ }\\ P^i(\\PP(V))\n\\]\nis an isomorphism of integral groups. For all $i\\geq4$ and $d\\geq i+2$ there are a smooth projective complex $d$-fold $X$, an elliptic curve $E$, and a normalized integral codimension-$i$ family on $E\\times X$ whose singular cohomological transpose is zero but $u_Z\\otimes\\Q\\ne0$.\n"
+  },
+  {
+    "environment": "mainthm",
+    "label": "thm-albanese-rational",
+    "start_line": 77,
+    "statement": "\\label{thm-albanese-rational}\nFor every $i\\geq5$ and $d-i\\geq3$ the complex counterexample in Theorem~\\ref{thm-albanese-bundle} can be chosen with $X$ a smooth projective rational $d$-fold. Already in dimension eight the family can have nontorsion image in $P^5(X)$, with zero singular cylinder. This quotient group distinguishes $X$ from projective space although the two are birational.\n"
+  },
+  {
+    "environment": "lemma",
+    "label": "lem-albanese-open-movement",
+    "start_line": 89,
+    "statement": "\\label{lem-albanese-open-movement}\nFor a dense affine open $U\\subset T$, the maps $A_U\\to A_T$, $H_U\\to H_T$ and $K_U\\to K_T$ are respectively an isomorphism, a surjection and a surjection. Evaluation by every correspondence to a smooth projective $X$ is preserved by moving a zero-cycle on $T$ to $U$ with its Suslin class fixed.\n"
+  },
+  {
+    "environment": "proposition",
+    "label": "prop-albanese-divisibility",
+    "start_line": 101,
+    "statement": "\\label{prop-albanese-divisibility}\nIn every characteristic, for every smooth connected separated finite-type $T$, both $H_T$ and $K_T$ are divisible and $H_T[n]\\to A_T(k)[n]$ is surjective for every positive integer $n$.\n"
+  },
+  {
+    "environment": "example",
+    "label": "ex-albanese-rationalized-premise",
+    "start_line": 365,
+    "statement": "\\label{ex-albanese-rationalized-premise}\nOver $\\overline{\\mathbb F}_5$, take $X=A$ the elliptic curve $y^2=x^3-x$ and $Z=\\Delta_A-A\\times[0]$. Here $P^1(A)=\\Pic^0(A)(k)$. In fact a divisor family induces a morphism to a translate of $\\Pic^0(A)$, so all relations in $N^1$ vanish. The map $u_Z$ is the identity of the torsion group $A(k)$; its rationalization is zero. The transpose on $H^1$ is the identity for every $\\ell\\ne5$. Thus tensoring the premise with $\\Q$ loses precisely the type of information used by the argument.\n"
+  },
+  {
+    "environment": "proposition",
+    "label": "prop-albanese-surface-generators",
+    "start_line": 414,
+    "statement": "\\label{prop-albanese-surface-generators}\nOver any algebraically closed field, $N^i(X)$ is generated,\nintegrally, by the images of the Albanese kernels of smooth\nprojective surfaces under correspondences in $\\CH^i(S\\times X)$.\n"
+  },
+  {
+    "environment": "theorem",
+    "label": "thm-albanese-sheaf",
+    "start_line": 468,
+    "statement": "\\label{thm-albanese-sheaf}\nOver every algebraically closed field,\n\\[\n \\ker\\bigl(\\CH^i(X)\\otimes B\\to\\mathcal E(k)\\bigr)\n       =N^i(X)\\otimes B,\\qquad\n \\mathcal E^0(k)\\simeq P^i(X)\\otimes B.\n\\]\nIn characteristic zero both identifications are integral.\n"
+  },
+  {
+    "environment": "proposition",
+    "label": "prop-albanese-rectangles",
+    "start_line": 516,
+    "statement": "\\label{prop-albanese-rectangles}\nOver $\\overline{\\mathbf F}_p$, the internal and external products of two algebraically trivial Chow classes vanish integrally. Over $\\mathbf C$, let $E:y^2=x^3-x$ have origin $O$. If the abscissae of $P,Q\\in E(\\mathbf C)$ are algebraically independent over $\\overline{\\mathbf Q}$, the rectangle $z=([P]-[O])\\times([Q]-[O])$ has zero Albanese class and infinite order in $\\CH_0(E\\times E)$. Over any algebraically closed field, universal additivity of $a\\mapsto[a]-[0]$ on abelian varieties implies that every rectangle on a product of smooth projective connected varieties vanishes.\n"
+  },
+  {
+    "environment": "theorem",
+    "label": "thm-albanese-defect",
+    "start_line": 561,
+    "statement": "\\label{thm-albanese-defect}\nThe maximal divisible subgroup of $D^i(X)$ is\n$\\ker(P^i(X)\\to J_W^i(X)(\\C))$. Its quotient is canonically\n$\\ker\\alpha(\\C)$. For $n=\\dim X\\ge2$, the two groups\n$D^2(X)$ and $D^{n-1}(X)$ are stable birational invariants, with\nthe one-cycle index adjusted to the dimension. If a smooth projective\n$n$-fold $Y$ dominates $X$ by a rational map of finite degree $d$\nand $tD^i(Y)=0$, then $dtD^i(X)=0$ in each of these two degrees.\n"
+  },
+  {
+    "environment": "proposition",
+    "label": "prop-albanese-families-walker",
+    "start_line": 628,
+    "statement": "\\label{prop-albanese-families-walker}\nFix $X/\\C$ and $i$. Then the following assertions are equivalent:\nevery abelian family with zero rational cohomological cylinder has\nzero $u_Z$; the same assertion holds for $u_Z\\otimes\\Q$;\n$P^i(X)\\to J_W^i(X)(\\C)$ is an isomorphism; and\n$\\langle\\mathcal H^{*2}\\rangle_0^i(X)=(\\mathcal A*\\mathcal H)^i(X)$.\nIn testing whether an individual $u_Z\\otimes\\Q$ vanishes, it\nsuffices to test the fibre at one complex point generic over a\nfinitely generated common field of definition of $(X,A,Z)$.\n"
+  },
+  {
+    "environment": "proposition",
+    "label": "prop-albanese-support",
+    "start_line": 709,
+    "statement": "\\label{prop-albanese-support}\nIf $\\CH_0(X)$ is supported on a closed subset of dimension at\nmost two, then $P^{n-1}(X)\\simeq J_W^{n-1}(X)(\\C)$ and\n$P^2(X)\\simeq J_W^2(X)(\\C)\\simeq J_a^2(X)(\\C)$ integrally.\nEach integer $M>0$ giving a diagonal decomposition through that\nsupport and a divisor, with resolved supports as in the proof, kills\nthe kernel of the ordinary one-cycle map on $P^{n-1}(X)$.\n"
+  },
+  {
+    "environment": "proposition",
+    "label": "prop-albanese-even-degree",
+    "start_line": 760,
+    "statement": "\\label{prop-albanese-even-degree}\nThere is an explicit smooth complex fourfold $X=W\\times E$ on\nwhich $D^3(X)$ has an element of order two. For every $a\\ge0$,\na generically finite dominant rational map from a smooth projective\nvariety birational to a projective bundle over a smooth curve or\nsurface onto $X\\times\\PP^a$ has even degree.\n"
+  }
+]

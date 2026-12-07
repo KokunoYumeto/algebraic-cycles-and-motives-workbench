@@ -1,0 +1,90 @@
+{
+  "date_utc": "2026-12-07",
+  "who": "GPT-6 Astra Pro; inherited effort (exact setting not exposed by runtime)",
+  "scope": "Bounded follow-up of the tensor inference in Scavia Corollary1.4; ended after exact Schoen and CTS source checks, no further broad sweep.",
+  "queries": [
+    {
+      "engine": "system2",
+      "q": "\"CH^2\" \"torsion\" \"divisible\" \"abelian\" variety"
+    },
+    {
+      "engine": "system2",
+      "q": "\"Fermat\" \"torsion\" \"Chow\" \"Schoen\" divisible"
+    },
+    {
+      "engine": "system2",
+      "q": "\"Griffiths\" \"torsion\" \"divisible\" \"codimension 2\""
+    },
+    {
+      "engine": "system1",
+      "q": "\"Fermat\" \"CH\" \"torsion\" \"divisible\" Schoen Scavia"
+    },
+    {
+      "engine": "system1",
+      "q": "\"Torsion\" \"codimension 2\" \"abelian\" \"characteristic zero\" divisible"
+    },
+    {
+      "engine": "system1",
+      "q": "\"abelian varieties\" \"torsion\" \"algebraically equivalent to zero\" characteristic zero"
+    },
+    {
+      "engine": "system1",
+      "q": "\"Fermat\" \"Griffiths\" \"torsion-free\""
+    },
+    {
+      "engine": "system1",
+      "q": "\"Chow\" \"abelian\" \"torsion subgroup\" \"divisible\" characteristic zero"
+    },
+    {
+      "engine": "system2",
+      "q": "Schoen Complex varieties Chow mod n not finite pdf 2002 torsion CH2 E3"
+    },
+    {
+      "engine": "system2",
+      "q": "\"CH2\" \"Fermat\" \"divisible\" \"torsion\" Schoen 2002"
+    },
+    {
+      "engine": "system2",
+      "q": "\"Griff\" \"Fermat\" \"torsion\" \"characteristic zero\""
+    }
+  ],
+  "primary_sources": [
+    {
+      "name": "Colliot-Thelene-Schreieder2026",
+      "url": "https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/CTSchreieder21May26.pdf",
+      "refs": [
+        "turn879975956search31",
+        "turn332108109view0",
+        "turn329633983view0",
+        "turn329633983view1",
+        "turn305850572view0"
+      ],
+      "actual_scope": "TheoremA.1 and full AppendixA read; actual p31 image viewed; unrelated sections not fully reviewed.",
+      "local_pdf": "/tmp/audit_geometry_inputs/sources/ColliotThelene_Schreieder_divisibility_2026.pdf",
+      "sha256": "b5bee6f48365dbb903ec9acd12d78475bd9284062a51bbcde632fe0f150762c9"
+    },
+    {
+      "name": "Schoen2000",
+      "url": "https://intlpress.com/site/pub/files/_fulltext/journals/mrl/2000/0007/0002/MRL-2000-0007-0002-a004.pdf",
+      "refs": [
+        "turn164274730search30"
+      ],
+      "actual_scope": "Fresh local full text pp184-186; exact Proposition3.1/Lemma3.2/corollaries p185; earlier0.2/2 proof reading recorded separately.",
+      "local_pdf": "/tmp/audit_geometry_inputs/sources/Schoen_exterior_2000.pdf",
+      "sha256": "bb6aba1d21fd89d901a4e1ed93d6fc56702ae82d85d4489a9fc8fad60791fc07"
+    },
+    {
+      "name": "Scavia2024v2",
+      "url": "https://arxiv.org/abs/2307.05729",
+      "actual_scope": "Local introduction statements and p16 proofCorollary1.4; not a new whole-paper audit.",
+      "local_pdf": "/tmp/audit_geometry_inputs/sources/Scavia_Chow_mod_primes_2024.pdf",
+      "sha256": "d0853e4e4592c733b23f59378a4fe7776b27c8f76b0152a9e8225fdfa537b1e6"
+    }
+  ],
+  "limits": [
+    "No verified theorem establishing the exact torsion-divisibility premise for Scavias particular Fermat-product groups was found in this bounded search.",
+    "This absence does not prove that premise or the asserted particular injection false.",
+    "The infinitude conclusion needed here follows from the separately checked finite-kernel/tensor argument.",
+    "No complete current-literature census or absence of all other prior work is claimed."
+  ]
+}
