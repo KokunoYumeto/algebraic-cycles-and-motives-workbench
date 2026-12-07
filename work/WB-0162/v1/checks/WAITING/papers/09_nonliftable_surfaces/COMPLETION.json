@@ -1,0 +1,1285 @@
+{
+  "paper": "09_nonliftable_surfaces",
+  "state": "posting-ready",
+  "completed_utc": "2026-12-07T04:23:38.810409+00:00",
+  "model": "GPT-6 Astra Pro",
+  "effort": "Inherited setting; exact value not exposed by runtime",
+  "source_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713",
+  "pdf_sha256": "2aec3eeefe0157bc07fe4819d7c5e1105f104d336788df11a6307574970514d2",
+  "pages": 28,
+  "formal_statements": 18,
+  "proof_environments": 18,
+  "original_formal_statements_checked": 17,
+  "protected_main_final_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "abstract_words_whitespace": 182,
+  "bibliography_keys": 28,
+  "check_events": 296,
+  "global_check_events_after_completion": 711,
+  "findings": {
+    "mathematics": 39,
+    "credit and citation": 7,
+    "presentation": 15
+  },
+  "finding_origins": {
+    "supplied manuscript": 18,
+    "supplied notes": 1,
+    "supplied program": 1,
+    "audit-created": 4,
+    "external source": 37
+  },
+  "original_formal_assertions_refuted": 0,
+  "gates": {
+    "all_original_and_added_proofs": "PASS",
+    "nine_main_statement_only_reproofs": "PASS",
+    "separate_nonconical_density_proof": "PASS",
+    "new_proofs_checked_before_integration": "PASS",
+    "primary_citation_scope_and_bounded_literature_search": "PASS",
+    "scientific_checkers_and_all_replay_drivers_fresh_input_only_runs": "PASS",
+    "operational_helpers_and_driver_fresh_input_only_runs": "PASS",
+    "manuscript_nonauthor_referees_and_final_literal_acceptance": "PASS",
+    "whole_source_expert_and_newcomer_readings": "PASS",
+    "editorial_deposit_and_administrative_readback": "PASS",
+    "three_pass_build_zero_final_warnings_and_overfull": "PASS",
+    "every_final_PDF_page_actually_viewed": "PASS",
+    "complete_canonical_records_and_root_final_readback": "PASS"
+  },
+  "limits": [
+    "Same-model checks only; exact inherited effort setting not exposed; no human or different-model verification.",
+    "No external formal kernel or recursive reproof of every imported deep theorem is claimed.",
+    "AZ and van Dobben de Bruyn defects are restricted to inspected arXiv versions; Rössler–Schröer2022 published pages105–106 were inspected.",
+    "The SGA6 scan lacks printed580; the exact used rational formulas on578–579 were actually inspected.",
+    "The first geometry worker disclosed incidental public-mechanism snippet exposure; a further protected nonconical-density proof closes that part of the independence limitation.",
+    "The final expert/newcomer basis is whole candidate01 readings plus actual reading of every final diff, with18formal/proof blocks checked for preservation under the four named normalizations.",
+    "General full-Tate input is imported at its inspected contemporary scope; the fivefold arithmetic realization only requires the separate fourfold theorem.",
+    "The symbolic-rank fallback and second random seed were not needed by the table; their code was inspected, not falsely reported as executed.",
+    "Operational acquisition/compiler reruns are package/provenance checks, not new source-proof readings; failed current remote fetches do not invalidate or replace the earlier pinned primary readings."
+  ],
+  "artifacts": {
+    "WAITING/papers/09_nonliftable_surfaces/CHANGES.md": {
+      "bytes": 57881,
+      "sha256": "7746e38d2351ba0a8791146f55e8dd4998d0f83376f9ad094ef5d1c11e4d0223"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/CHECK_EVENTS.tsv": {
+      "bytes": 214168,
+      "sha256": "19a862af2e4ea1c2bbd7d92042e5eeca3bcdf0daf2798625d272117f907d60a6"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/DEPOSIT.md": {
+      "bytes": 4902,
+      "sha256": "23fe5cac4d238a692076005bd6c45217b69f96002279ad54a86b8621a0fff669"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/REFEREE_09_nonliftable_surfaces.md": {
+      "bytes": 47081,
+      "sha256": "ffea5791c0e95be9832e78a4e100098c1c053a68b4621586863564d2c63a119e"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/REVIEW.md": {
+      "bytes": 88817,
+      "sha256": "37ced0ae55329c9d235ffe23ad38636581a25149918f8f5111e2441cf7fc5323"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/VISUAL_CHECK.md": {
+      "bytes": 12461,
+      "sha256": "a33bfb5c9e3d53bddb47ea70b08b045906cbaedf648134e514f0f7cf4def6dd1"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/posting_ready/AUDIT_GEOMETRY_PAPERS_20261206_09.aux": {
+      "bytes": 7568,
+      "sha256": "7005a7891f6d403eecc5d7f4925e53b6d34c87e32f2b400cdd5299a500b2d482"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/posting_ready/AUDIT_GEOMETRY_PAPERS_20261206_09.log": {
+      "bytes": 25392,
+      "sha256": "53bdee9d05a14bd5b0b06277e01b31015670ffc3059fc037c529f69bb18d1c6a"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/posting_ready/AUDIT_GEOMETRY_PAPERS_20261206_09.out": {
+      "bytes": 5103,
+      "sha256": "8b026512e9c595d4d3243188b3f4e4ef03fced995e0b1ca73496b2dcc4a13f56"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/posting_ready/AUDIT_GEOMETRY_PAPERS_20261206_09.pdf": {
+      "bytes": 532837,
+      "sha256": "2aec3eeefe0157bc07fe4819d7c5e1105f104d336788df11a6307574970514d2"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/posting_ready/AUDIT_GEOMETRY_PAPERS_20261206_09.tex": {
+      "bytes": 113767,
+      "sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/posting_ready/BUILD.md": {
+      "bytes": 2350,
+      "sha256": "6432996d5d36635836ac388773db3b150f0204496a5d95854c4d67b9e9c2a866"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/posting_ready/BUILD_CHECK.json": {
+      "bytes": 2217,
+      "sha256": "972556b00c965e62ecf73e47ad52dc3089305ef4ff1dbf558754c319680bafd7"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/posting_ready/build_pass_1.txt": {
+      "bytes": 14468,
+      "sha256": "9aca11c4df9dccd37593e6f6ca387f1694f4a7de72172cfc74dbf0bb5ce84569"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/posting_ready/build_pass_2.txt": {
+      "bytes": 6447,
+      "sha256": "3e378a271c37eec293d30738f2db9308991c5a34769bf7cd7022691d3c54e7f0"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/posting_ready/build_pass_3.txt": {
+      "bytes": 6447,
+      "sha256": "3e378a271c37eec293d30738f2db9308991c5a34769bf7cd7022691d3c54e7f0"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/ANTONYAN_SOURCE_PROVENANCE.json": {
+      "bytes": 328,
+      "sha256": "b2999cedffa413dae5146fc9d549f00f38760c25c7d27309f29256374d9baf16"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md": {
+      "bytes": 2494,
+      "sha256": "3add6fad2e3e24987bdbe91f75fe340dc94fbf57e7c53690680c98f63c91cd86"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/BIBLIOGRAPHY_09_ADDITIONS.bib": {
+      "bytes": 19574,
+      "sha256": "56ff8a6e91f63de35c12a2626e9904357369e7c4240c9b6ca26af81c42fc8115"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/BIBLIOGRAPHY_STATUS_NORMALIZATION.json": {
+      "bytes": 6261,
+      "sha256": "4db494f8dab16f8cb9e9a8119dcb87e0752ddcba65116067ac3a5df43b0f8e0a"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/BIBLIOGRAPHY_STATUS_NORMALIZATION.md": {
+      "bytes": 2835,
+      "sha256": "b0869ab0e9109075b629d89790d2a0385573e45e467120ff0dcb7fe3b8c29f0b"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CANDIDATE_01_MANIFEST.json": {
+      "bytes": 1729,
+      "sha256": "cfd4d34cf926ccb3afaf933ba05db8b17b88ce81a38aa7861ad6a4a1eadc52bb"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CANDIDATE_02.diff": {
+      "bytes": 17020,
+      "sha256": "db5292f0d3d74b646a4c8e3370532dac06e3ae7d9ec2d83c04971acfdebf7b31"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CANDIDATE_02_MANIFEST.json": {
+      "bytes": 726,
+      "sha256": "6b85f5102f375869a9a9ff26ca3a53b93ce47db745a40293aefeff97d636f3e2"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CANDIDATE_03.diff": {
+      "bytes": 7306,
+      "sha256": "fc9e3f089713f2a425c932e00e39a2426caf814425ebb7b3a49607c14e92a7c5"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CANDIDATE_03_MANIFEST.json": {
+      "bytes": 576,
+      "sha256": "2230a786077852b950a1cf76dd3cc510b52be92cc0de76d05322ddc35b0195ea"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CANONICAL_FINDINGS.json": {
+      "bytes": 55084,
+      "sha256": "ea858602f54bf696d823f4cc6944a8722c30cc315896c1332c633d8b258bbf33"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CHANGES_DRAFT.md": {
+      "bytes": 33570,
+      "sha256": "c5926d04e1c3542da3bac8719c0d86946c591a1bb84432b17e58193e4d495d8b"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CHECK_EVENTS_CONSOLIDATION_MANIFEST.json": {
+      "bytes": 381847,
+      "sha256": "0c9d02e6b96afd89a487c059bdb0aedf0af28b1a111d13c137890a58edf83f0f"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CHECK_EVENTS_CONSOLIDATION_MANIFEST_REVISION_01.json": {
+      "bytes": 359696,
+      "sha256": "017c7023c5831bccb830b9e98e57fe0b7bfd1a25cb5d0055a722457d89f01ac8"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CHECK_EVENTS_CONSOLIDATION_MANIFEST_REVISION_02.json": {
+      "bytes": 372601,
+      "sha256": "4b23bc5e68f5f50cbe3cc26fcd432046b7eb86400ecfb8c045e0d7dd55dc326b"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CHECK_EVENTS_citations.tsv": {
+      "bytes": 77214,
+      "sha256": "5b149f8454eacc60273aee3fdc0de7ace8d7878c993f9dbc28a2c7c3df26e063"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CHECK_EVENTS_final_administrative_readback.tsv": {
+      "bytes": 2380,
+      "sha256": "6dd161ddb4c09badfecc812b4c6e13f4b0f4b400c5192617bd9b19b6156edbcd"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CHECK_EVENTS_operational_programs.tsv": {
+      "bytes": 3913,
+      "sha256": "f3aa848d1a5963033ba29a5a3af2377bdaf744386e6b11ad690667effac0f1a3"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CHECK_EVENTS_referee_candidate_01.tsv": {
+      "bytes": 23719,
+      "sha256": "12ee2a93c0637a3043db3071513470ba7ce5f395b0436ddd13e12c154d4dbdb6"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CHECK_EVENTS_referee_final_literal.tsv": {
+      "bytes": 1186,
+      "sha256": "191e2f62ea4f343048252be72a99ae402da739f7a57a844197c1605729486b0d"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CHECK_EVENTS_root_final.tsv": {
+      "bytes": 4491,
+      "sha256": "e80f2b4154d8d0b3405b044864a3d3bd5a4721e83e64cbbbf87023c84400d713"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CITATIONS_PROPOSED_ADDITIONS_CHECK.md": {
+      "bytes": 5464,
+      "sha256": "1cc8b0eb776f066a433dbe60bb963450b5ba834d74179b28ba5f80ddeba5c93d"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CITATION_KEY_COVERAGE.json": {
+      "bytes": 29453,
+      "sha256": "1432f83425d12402b305befd028137ad483b31f222689495329a09dfb5e88fd8"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/CITATION_KEY_COVERAGE.tsv": {
+      "bytes": 22449,
+      "sha256": "7c3a4ba99ec49359d29f1631ff8713a538fa2120a8cb18d305e59187aaf4bbc2"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/COMPUTATION_REVIEW_FINAL_CANDIDATE_01.md": {
+      "bytes": 17066,
+      "sha256": "69a25dd2cfaefb2a57f0fd36c215f92e9121308a2a151fdc20caff194f29f789"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/DEPOSIT_AND_CODE_MANIFEST.json": {
+      "bytes": 1879,
+      "sha256": "25703fbe6f7f7d0dcf97982bf3023d7e02c76f362f6866283d7b76193608f119"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/FINAL_ADMINISTRATIVE_READBACK.json": {
+      "bytes": 799,
+      "sha256": "eec70293c1ee595280795a78479a4a7b71d545027375dd22c0f9dcb8927fa7eb"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/FINAL_ADMINISTRATIVE_READBACK.md": {
+      "bytes": 8842,
+      "sha256": "b388fbb62888614dadb6130c1c9b4e29a80b06bdb86989963bc28de3dc36e848"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/FINAL_CITATION_ACCEPTANCE.md": {
+      "bytes": 3296,
+      "sha256": "37e9142b5232ee65faf1d65a15b3e1a06cd610e1a100897a8aa24d00f20fd000"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/GEOMETRY_STATEMENT_ONLY_REPROOF.md": {
+      "bytes": 48758,
+      "sha256": "54c81713da3cc42afa1ae5b786b31d8ef11480d8d527810e795c203cc7a4e92a"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/GEOMETRY_STATEMENT_ONLY_REPROOF_FREEZE.json": {
+      "bytes": 3279,
+      "sha256": "202f7d3adb17acd4da3d8c863c7c61624ae15492a12c2e5be0168c22df50f312"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/LITERATURE_APPEND_09_PROVENANCE.json": {
+      "bytes": 1641,
+      "sha256": "083fa583bb651257fdb56f12ecca089a74e786aa92980c4a42293ca181160c1c"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/MAIN_STATEMENTS_GEOMETRY_ONLY.md": {
+      "bytes": 5557,
+      "sha256": "95f11f99b627ad30922d9ae5d8d335b0b6c5a0133b477daf8981576079e7ed2b"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/MAIN_STATEMENTS_NEWTON_ONLY.md": {
+      "bytes": 5934,
+      "sha256": "33f3bd8cf2f0f2aff44dbf1a21cdb4d6e52d91a50a5776bfd109b9cdc5b7c7a3"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/NEWTON_STATEMENT_ONLY_FREEZE.json": {
+      "bytes": 3986,
+      "sha256": "c45de1a7bb65a761cd749dc48edeb25eb8a6d784322c2b4d60611ad87796b3f9"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/NEWTON_STATEMENT_ONLY_REPROOF.md": {
+      "bytes": 51309,
+      "sha256": "b3a23b969a2e3f3e17479223ebc64ce1c983bf52be16fa4a4b4d00588ff8d854"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OORT_SOURCE_INDEX_CORRECTION.json": {
+      "bytes": 2349,
+      "sha256": "8ea181ff99d5469d20f95bfb8163f85ded5d4df3ddc47c221f6d7f3fbfc17889"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OORT_SOURCE_INDEX_CORRECTION.md": {
+      "bytes": 5208,
+      "sha256": "318751e1adbd11be5a3257bd9216cfb3b0e06121cbed5011fa7693442b8eee4a"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/COMMANDS.json": {
+      "bytes": 2424,
+      "sha256": "6c3576180f4da2a2ecb03537fb47b75e72a1d9788bd52e702b2c5aa26e5808b2"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/DELIVERED_INPUT_INVENTORY.json": {
+      "bytes": 6222,
+      "sha256": "ba7fab46c1c1a328cca24164510e98bf82e726892df86ef1614ee440df152a11"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/DRIVER_INVOCATION.json": {
+      "bytes": 1629,
+      "sha256": "92e2993b7a93d35d73de2b97e7d4ddff4c9c0077eb198d39f248773e99f86954"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/FRESH_ACQUISITION_RESULTS.json": {
+      "bytes": 30110,
+      "sha256": "d59d0f7499d32db044e46b376f21cbad3f4e679553f8a0d2711d58213403363a"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/LITERATURE_SEED_DERIVATION.json": {
+      "bytes": 833,
+      "sha256": "844a44b6880931e387c1531d41bcedc9530861d8d33479c7490cdf2672a2b0c6"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/MANIFEST.json": {
+      "bytes": 7532,
+      "sha256": "b1868512ebe3871ffbfbf0e6f5a0120937fc85e62703e97dd45e780f490c87f2"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/README.md": {
+      "bytes": 4055,
+      "sha256": "d720277bee27582e06acbb57a670dad6b5654fcb3d3527470f1642865f349fe0"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/REPLAY_RESULT.json": {
+      "bytes": 4804,
+      "sha256": "594c8ab4b7e0cdc763786ef1fae71b78c935acba23d8c4b47ef73e0b35a9d3c5"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/VALIDATION.json": {
+      "bytes": 1679,
+      "sha256": "192951a2bdbd4a98b0f95acae1bf8068bc7ca33b73e0fa5c7fe72f3f742733fa"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/driver_stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/driver_stdout.txt": {
+      "bytes": 4804,
+      "sha256": "594c8ab4b7e0cdc763786ef1fae71b78c935acba23d8c4b47ef73e0b35a9d3c5"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/fetch_INPUTS.json": {
+      "bytes": 376,
+      "sha256": "12984f266514eccf45dbfe081f43d6d28cea15b664bd0e52ea151b27cc0cf426"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/fetch_OUTPUTS.json": {
+      "bytes": 582,
+      "sha256": "775b761c08ae0628009c7d691790d2cc0dbace20829e8bccc8b799d8052d2558"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/fetch_stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/fetch_stdout.txt": {
+      "bytes": 6975,
+      "sha256": "d317acaadcbdc4e974d4ce23d75ec9ab8705cf2fb48eb2e034f5cd2a24ae4a08"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/findings_INPUTS.json": {
+      "bytes": 2442,
+      "sha256": "c5b47ac501f65d97fa0a8a74bdc3fb495a61d39a4ed4fb0bca69a786d64369ee"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/findings_OUTPUTS.json": {
+      "bytes": 2825,
+      "sha256": "2b0906c6edcef6adbc90420bea293eff67d1021c186ba9d6205800a8b671a67c"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/findings_stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/findings_stdout.txt": {
+      "bytes": 545,
+      "sha256": "b18f36287420c97f24136ffff200f74952c3954a997a1ea421d53cae415e5068"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/generated_outputs/fetch/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_REACQUISITION_20261207.json": {
+      "bytes": 30110,
+      "sha256": "d59d0f7499d32db044e46b376f21cbad3f4e679553f8a0d2711d58213403363a"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/generated_outputs/findings/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json": {
+      "bytes": 89720,
+      "sha256": "c1c34ca0e10c00f825f35d5bd776aa2cce0fe1ca7012d8eb720b78f785fc377a"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/generated_outputs/findings/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.tsv": {
+      "bytes": 66124,
+      "sha256": "bdfafbd909209e922c46c61bced277c92ed32507e8bf1b401b5c7481e2a9194b"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/generated_outputs/literature/AUDIT_GEOMETRY_PAPERS_20261206_references.bib": {
+      "bytes": 91434,
+      "sha256": "c6af60065c7f4a30c70e40b2d5238728b796590e774e1d83e1afc978fb295ad9"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/generated_outputs/literature/LITERATURE.md": {
+      "bytes": 179010,
+      "sha256": "58c470038336534d64da67bb975a625901acfffdd2eca86b1c17d37da0249ab3"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/generated_outputs/literature/LITERATURE.tsv": {
+      "bytes": 359370,
+      "sha256": "a5e3ca040602cdb7fb836c5ca92c5a71b73d7f1ccee871d7225e4e6608ac8158"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/BIBLIOGRAPHY_09_ADDITIONS.bib": {
+      "bytes": 19574,
+      "sha256": "56ff8a6e91f63de35c12a2626e9904357369e7c4240c9b6ca26af81c42fc8115"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/CHECK_EVENTS_citations.tsv": {
+      "bytes": 77214,
+      "sha256": "5b149f8454eacc60273aee3fdc0de7ace8d7878c993f9dbc28a2c7c3df26e063"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/CITATION_KEY_COVERAGE.json": {
+      "bytes": 29453,
+      "sha256": "1432f83425d12402b305befd028137ad483b31f222689495329a09dfb5e88fd8"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/CITATION_KEY_COVERAGE.tsv": {
+      "bytes": 22449,
+      "sha256": "7c3a4ba99ec49359d29f1631ff8713a538fa2120a8cb18d305e59187aaf4bbc2"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/LITERATURE_APPEND_09_PROVENANCE.json": {
+      "bytes": 1641,
+      "sha256": "f33919b5aa71c6c245b8eebf0fa0f0030e2361e56659191e491d31b39a768f45"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCES_AND_PRIOR_ART.md": {
+      "bytes": 12025,
+      "sha256": "702eec0db235253b2e60e7e50dcf223cae8ea1615d87b340258a071e552e701d"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_FINAL_MANIFEST.json": {
+      "bytes": 2192,
+      "sha256": "29199c4bf1b59401e037b86dd12823f421bf62351dcafb5473f3f5d378311f14"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_PROVENANCE.json": {
+      "bytes": 190007,
+      "sha256": "a85470c887eac26837d1a53b7ec211ff7cfd183688ccb60f2a904f043227727b"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_SEARCH_LIMITS.json": {
+      "bytes": 2011,
+      "sha256": "83501cd79690d4414069ecce74360de1dd730890c10aebdd6420ee9d8003cdd7"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/literature_INPUTS.json": {
+      "bytes": 3698,
+      "sha256": "854e8bec2a627c3edbc0d92d473d0b5fef6d9f3f6e1a176202d7812bbdeed239"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/literature_OUTPUTS.json": {
+      "bytes": 5489,
+      "sha256": "4a23b1824920ae055288e939eaa177f71777d4e9566346e4ba022ed0475a993e"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/literature_stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_PROGRAM_REPLAY/literature_stdout.txt": {
+      "bytes": 2192,
+      "sha256": "29199c4bf1b59401e037b86dd12823f421bf62351dcafb5473f3f5d378311f14"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_SOURCE_ACQUISITION_INPUTS.json": {
+      "bytes": 24568,
+      "sha256": "5b56316b896ab7dd02d8c2f3e6ad210c1094d51011e0ebba5fcee1dec519ee2b"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/ORIGINAL_STATEMENT_INVENTORY.json": {
+      "bytes": 13743,
+      "sha256": "125fd54c4ea6dc3fca9c7b5ae20cb607dfcad03d57a47530102b6ebf8de3a73f"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/PROP16_STATEMENT_ONLY_FREEZE.json": {
+      "bytes": 1799,
+      "sha256": "c33610fcfacf60f9ffbfc07f02da118cdde1efb4aadb3d2b37b81cdf56cbe64e"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/PROP16_STATEMENT_ONLY_REPROOF.md": {
+      "bytes": 11380,
+      "sha256": "a52ccf28e88337b45b2afbbbf382f56e354bce1d74adc4caa96d9d6906637aae"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/PROPOSED_ABSTRACT.txt": {
+      "bytes": 1287,
+      "sha256": "fd18c564bac4360946327604ef2e2ec478bd6ab29f37908756a6245186d406e9"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/PROPOSED_SCIENTIFIC_ADDITIONS.md": {
+      "bytes": 4741,
+      "sha256": "c054f257f89d39fc1e9668c61731d3e765fe1f1820efd7f051350af5f4dfe630"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/PROPOSITION17_STATEMENT_ONLY_REPROOF.md": {
+      "bytes": 27667,
+      "sha256": "e10a1406f9914d5aa32bc4a6e30d2e4db1477ffe8bb192029f7160c8fb7a621b"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/PROPOSITION17_STATEMENT_ONLY_REPROOF_FREEZE.json": {
+      "bytes": 4232,
+      "sha256": "1515d6110295836bfd831e24e395c4630122c723cb66382e1abd4eb8c3a8f08b"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE09_CHECK_ROWS.json": {
+      "bytes": 12255,
+      "sha256": "415cfa4b929eab85706c28dc0d1c49de555fa59bcf811ac1b85482a25cd940f7"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE09_FINAL_REPLAY/MANIFEST.json": {
+      "bytes": 2715,
+      "sha256": "bc32a2cfdf432d74d9160dbfe7a33be98b2b4ed869cf3b9839bccf68f93657b6"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE09_FINAL_REPLAY/REPLAY_RESULT.json": {
+      "bytes": 328020,
+      "sha256": "9be686b0a32d9469c6ca483153583f2c7e5ca2614f00ed65d3a252909b530d93"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE09_FINAL_REPLAY/stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE09_FINAL_REPLAY/stdout.txt": {
+      "bytes": 1919,
+      "sha256": "d5e03a4bdf335b5ea7e6c9822188b41eb741bd9ae5775700d795a54467de6a12"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE09_FINAL_SOURCE_ADDENDUM.md": {
+      "bytes": 7826,
+      "sha256": "5ede8539fdaf5949d29a33a36e15249495fd2f697eeb265e10a575cfa95cc27e"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE09_FINAL_SOURCE_FREEZE.json": {
+      "bytes": 772,
+      "sha256": "a1d9346042170c39c5f2edf44bf36ab1a72b2d28275a7010b603725fcdca1e60"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE09_FINAL_SOURCE_ROWS.json": {
+      "bytes": 1410,
+      "sha256": "c1f0eab14bea0cb2228168f03737f3521cfbdd855d091d983e904915089ab48a"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE09_FINAL_VISUAL_INPUTS.json": {
+      "bytes": 7444,
+      "sha256": "43d1bfded556cc6e83a142b4304ed9b3f23c29a2a8f4d112127a21974b33b553"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE09_FREEZE.json": {
+      "bytes": 2197,
+      "sha256": "209ebc1a5e20b3ac449b24068d5855aab1c913b432ccef3917e2066b4431d1d0"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE09_INDEPENDENT_EXACT_CHECKS.py": {
+      "bytes": 9260,
+      "sha256": "b5eb8c3d035c565085bf05259bb6ee1027bd88094b5c8707725b9bfab2ad6250"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE09_INDEPENDENT_EXACT_RESULTS.json": {
+      "bytes": 328019,
+      "sha256": "2bd5952d2b01f18109b2df7cb8a0bdb6ed992c74ec66d5fa96388f654a5a8b43"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE09_REPLAY.py": {
+      "bytes": 1366,
+      "sha256": "d0f16d1e856a7e39292649b83199d1250d962fa34e1180619abb2b949e00c3b6"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE09_VISUAL_CHECK_ROWS.json": {
+      "bytes": 20318,
+      "sha256": "4f9a4cbd7dfaeef7dd4ae459dd98cacae9a38df7c81b9402a9bc1f2dd607cb3d"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE_CANDIDATE_01.md": {
+      "bytes": 27255,
+      "sha256": "ae4ec11481b86f732aa1175dfcd74b8a17895d46125d94b42d80607c636d25b7"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE_CANDIDATE_01_FREEZE.json": {
+      "bytes": 7631,
+      "sha256": "810a4777a46404db65b295791f7a1c3fe00963b16dd0088dabacfb60b25cdc12"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE_FINAL_LITERAL_ACCEPTANCE.json": {
+      "bytes": 1316,
+      "sha256": "97249717f9f57a7eacd92e143ed2d01216436f9f41212c9c6694ca7ce7283302"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE_FINAL_LITERAL_ACCEPTANCE.md": {
+      "bytes": 7621,
+      "sha256": "6281c4921b655f93871624e345927ffa4ead8e1bf4745fc811d29318ef5e8223"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REFEREE_FINAL_LITERAL_COMPARISON.json": {
+      "bytes": 1359,
+      "sha256": "a39aa7b8ccb716328122d0f67c9310058bee1d1cf6dc22e2847cf5d5327d64d2"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/REVIEW_DRAFT.md": {
+      "bytes": 50740,
+      "sha256": "99140ae7f3442ed2e1f0ca20c5a3d7dc03d31d1e628989876eddf39e2201f257"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/ROOT_FINAL_READBACK_09.json": {
+      "bytes": 789,
+      "sha256": "fdb6d69f8566bb0fb798a7f9f42f2af362fe507fd2f37a3f8eadc92e2725df5c"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/ROOT_FINDINGS.json": {
+      "bytes": 13538,
+      "sha256": "dc695260891f119b80de3fd90c33b1a545593869a178a2c0ae791d725388bde9"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/ROOT_FROZEN_REPORT_ACCEPTANCE.md": {
+      "bytes": 8339,
+      "sha256": "b5448934af227ec0227771a06a987d7c8388ddd1afc2183dba8366dff2421a56"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/ROOT_OPERATIONAL_REPLAY_ACCEPTANCE.md": {
+      "bytes": 1991,
+      "sha256": "adb9cab3dacbe239516d1cce8e287b3408900d4bbc131ba95dc4cd50c69d639e"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/ROOT_ORIGINAL_PROOF_CHECK.md": {
+      "bytes": 29012,
+      "sha256": "097ec59f717281bae38ceda7d807307bda76e0770752286a2853f55fa7b155f2"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/ROOT_REVIEW_CHANGES_READBACK.json": {
+      "bytes": 704,
+      "sha256": "e1c02b1e740b69d6716c659084899c827c5946a245906dab2579bd1d5a27bd21"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/ROOT_SOURCE_CORRECTION_CHECKS.md": {
+      "bytes": 18714,
+      "sha256": "00dbda4f9ae2bae61460a2ac32171b87476c2874093446d773df410d70c02db6"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SMOOTH_DENSITY_STATEMENT_ONLY_FREEZE.json": {
+      "bytes": 2351,
+      "sha256": "ebb0fe95c2a93e0fb9d4fec458428ce127461549ead29193b56d362a1b60134e"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SMOOTH_DENSITY_STATEMENT_ONLY_REPROOF.md": {
+      "bytes": 23601,
+      "sha256": "e9a85816cfebb0933cfcf0d17020d3babbd980a8221c2ff1f529deaa80d6995d"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCES_AND_PRIOR_ART.md": {
+      "bytes": 12025,
+      "sha256": "702eec0db235253b2e60e7e50dcf223cae8ea1615d87b340258a071e552e701d"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_CONSISTENCY_CHECK.json": {
+      "bytes": 931,
+      "sha256": "81c3dc8cb773292a742133ffd6e3fd9e48ea7e5e3864f7817b09153235719256"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_FINAL_MANIFEST.json": {
+      "bytes": 2232,
+      "sha256": "f638c18df414f9e28beff32213d37a371d67620e7b1a97ddd66fbce1f19aa52b"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md": {
+      "bytes": 6193,
+      "sha256": "6cc6bcd3abd0ef127f043ec948ef8c977e150e0baf1b4f1217e94b5339e41ebc"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md": {
+      "bytes": 15672,
+      "sha256": "7d53d74680f5ac0d8c7642de4ab52682f07c5b45d417b54b6141e2b71f6f7605"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md": {
+      "bytes": 12005,
+      "sha256": "724df6c759965fe2de16bb8170a6d362e0f9d6a5131131ff6e8438d8d720a67b"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md": {
+      "bytes": 19417,
+      "sha256": "4e38e34a19239b0eecac3757d88e8a1574fdb6555726168ee50607f724f1e021"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json": {
+      "bytes": 63708,
+      "sha256": "548848c828ae52b955292db98bbd9d06d776b8245b70983ed47bf505c13e8899"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.tsv": {
+      "bytes": 43651,
+      "sha256": "0a7a9ed511cdc283d48bd145e2e9d33389e29480595d041908c8aa55553e9a3a"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md": {
+      "bytes": 1978,
+      "sha256": "e9d785634e962c97a4939bf034878456039c33f989631368fd4ca265dc408992"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md": {
+      "bytes": 9419,
+      "sha256": "1d7234e4eeff61da2d153fb4c69ce854e701013acce2eddd3c213ab93967480d"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md": {
+      "bytes": 16899,
+      "sha256": "f44a80acf5a309e744ca5b00a51247e2ebf834df1764c8dc842bc2fd165cf695"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_PROVENANCE.json": {
+      "bytes": 189351,
+      "sha256": "3f473248201511ed12622aca8393da9607b93799bef8fca1cdf4fc5d7c343433"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_PROVENANCE_INITIAL_FROZEN.json": {
+      "bytes": 18363,
+      "sha256": "5e28eed2129d618a284d3b052afdfcd2e5dcb2c2ca4b6b7097a3fce0fe95f518"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_REACQUISITION_20261207.json": {
+      "bytes": 29030,
+      "sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_REACQUISITION_REQUESTS.json": {
+      "bytes": 5219,
+      "sha256": "640abc7ff2ceb306d4019b872e9bcd5ed44e9796c1fc19845edf43e2d1cf85be"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_SEARCH_LIMITS.json": {
+      "bytes": 2011,
+      "sha256": "83501cd79690d4414069ecce74360de1dd730890c10aebdd6420ee9d8003cdd7"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/VISUAL_CHECK_FREEZE.json": {
+      "bytes": 1961,
+      "sha256": "ba5fdee9787ed9a15f4b961078c20f20bd5912d29983ad34e68691699826e5a5"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/build_candidate02/AUDIT_GEOMETRY_PAPERS_20261206_09.aux": {
+      "bytes": 7568,
+      "sha256": "7005a7891f6d403eecc5d7f4925e53b6d34c87e32f2b400cdd5299a500b2d482"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/build_candidate02/AUDIT_GEOMETRY_PAPERS_20261206_09.log": {
+      "bytes": 25392,
+      "sha256": "1ab32d8d80ae5e91fdd3f6df513e989fe21e9fe6ee41efba9ec2f109287fafd4"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/build_candidate02/AUDIT_GEOMETRY_PAPERS_20261206_09.out": {
+      "bytes": 5103,
+      "sha256": "8b026512e9c595d4d3243188b3f4e4ef03fced995e0b1ca73496b2dcc4a13f56"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/build_candidate02/AUDIT_GEOMETRY_PAPERS_20261206_09.pdf": {
+      "bytes": 532786,
+      "sha256": "4de5a277181b660d5c969cb78cfc61094752a258f2a79a084d3154179faa6514"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/build_candidate02/AUDIT_GEOMETRY_PAPERS_20261206_09.tex": {
+      "bytes": 113707,
+      "sha256": "118a423345fa0d9531e31e538a13ca9b64df1f88d7eda1840ffe347846a0e7e2"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/build_candidate02/BUILD_CHECK.json": {
+      "bytes": 1709,
+      "sha256": "5ae539ce8476654aeadf4a40d5031a18a9c9336efdd5d029220241fef2fc2822"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/build_candidate02/build_pass_1.txt": {
+      "bytes": 14468,
+      "sha256": "98bb048810361203b5d6df7f374806e7c94c8e683d645950d30b38a0ca4866c1"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/build_candidate02/build_pass_2.txt": {
+      "bytes": 6447,
+      "sha256": "1142847ec3f7597b9e7c01d386d9ce2fc562432223f8e54291ca863a917d992f"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/build_candidate02/build_pass_3.txt": {
+      "bytes": 6447,
+      "sha256": "1142847ec3f7597b9e7c01d386d9ce2fc562432223f8e54291ca863a917d992f"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/independent_newton_sources/DOWNLOADS.json": {
+      "bytes": 3105,
+      "sha256": "3fa21b556720b57770dfa41cdfc1892885aa42a7258f0fe9b1be798357fd04d3"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/manuscript_candidate_01.tex": {
+      "bytes": 111881,
+      "sha256": "b1e61b0b4f414f4be63f3f1aa8e4828214bf83d5ecaaefa2563c420337097f6c"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/manuscript_candidate_02.tex": {
+      "bytes": 113707,
+      "sha256": "118a423345fa0d9531e31e538a13ca9b64df1f88d7eda1840ffe347846a0e7e2"
+    },
+    "WAITING/papers/09_nonliftable_surfaces/record/manuscript_candidate_03.tex": {
+      "bytes": 113767,
+      "sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    "code/nonliftable_surfaces/ADVERSE_REPLAY.json": {
+      "bytes": 1024,
+      "sha256": "843b6b0834ed2e3b9c6bc06117796a7a71cfbcc757a5cc57d5233442fe1edd81"
+    },
+    "code/nonliftable_surfaces/ADVERSE_REPLAY_01.json": {
+      "bytes": 920,
+      "sha256": "dd8c69de5e432694d7516566047253e3e8904674d45de7e626a00b3c6859fb95"
+    },
+    "code/nonliftable_surfaces/MISSING_HISTORICAL_INPUT.md": {
+      "bytes": 795,
+      "sha256": "53d7cf13fe43fccc462b493740cadd6e3205c29e38359e1f46268e513753a433"
+    },
+    "code/nonliftable_surfaces/README_operational.md": {
+      "bytes": 4055,
+      "sha256": "d720277bee27582e06acbb57a670dad6b5654fcb3d3527470f1642865f349fe0"
+    },
+    "code/nonliftable_surfaces/REPLAY_AFTER_RECONNECTION.json": {
+      "bytes": 22535,
+      "sha256": "ace089d08674cd86638f92d26029e502141a9a99a9f31595de76d82de63fcf47"
+    },
+    "code/nonliftable_surfaces/adverse_checks.py": {
+      "bytes": 11703,
+      "sha256": "c3a1509a1eb56f6dff9c89543768dc17f079b5b4cc3881bfd6bffa203633a832"
+    },
+    "code/nonliftable_surfaces/adverse_checks_results.json": {
+      "bytes": 6652,
+      "sha256": "45a1b1b31f0577b4e069e4a111b070385af2e358ca7d592e4f78a6d22f70c214"
+    },
+    "code/nonliftable_surfaces/check_four_forms.py": {
+      "bytes": 2186,
+      "sha256": "9cbe71ff541cdbdae1d959b3dab7eb18146e720bf79994fb26a07ca13d573f68"
+    },
+    "code/nonliftable_surfaces/compile_literature09.py": {
+      "bytes": 54885,
+      "sha256": "ff938320b2bcc00495c23782229abc60be27be47d46cc075f64916e5764eec72"
+    },
+    "code/nonliftable_surfaces/compile_source_findings09.py": {
+      "bytes": 30973,
+      "sha256": "6886440668de31b49ac35765b49652a313eff455e9d69c7c3cae4c50f6ffb4f9"
+    },
+    "code/nonliftable_surfaces/fivefold_profiles.py": {
+      "bytes": 1793,
+      "sha256": "a5de4912a78a68045efe26a3c3087361aa7da4cd4d95168565b438c6ced7115a"
+    },
+    "code/nonliftable_surfaces/fourfold_newton.py": {
+      "bytes": 2161,
+      "sha256": "50351958e846414e846942b3b7db255a6abbeb3b6d1cf371b7bd4cb7461fc50a"
+    },
+    "code/nonliftable_surfaces/frobenius_examples.py": {
+      "bytes": 903,
+      "sha256": "1dc808c52af920bcac6ef804ad52a571ba21f26903907fcd36496f8615d13bdf"
+    },
+    "code/nonliftable_surfaces/frobenius_incidence.py": {
+      "bytes": 2720,
+      "sha256": "b8989fcd8853eaf740b090dbad48f1ae30349f42500b142b5d7edb89da404bf0"
+    },
+    "code/nonliftable_surfaces/higher_surface_null_planes.py": {
+      "bytes": 1425,
+      "sha256": "6281e8f0c401b1d4e27ef0dc4382fb3b6f039b2e0b5cc65f485d8f0cffb032d4"
+    },
+    "code/nonliftable_surfaces/independent_newton/README.md": {
+      "bytes": 1755,
+      "sha256": "27baa6681bf205fa2fccf4b328d51d75bee8e2202da7dad2a5b49d5916b20468"
+    },
+    "code/nonliftable_surfaces/independent_newton/REPLAY.json": {
+      "bytes": 3724,
+      "sha256": "fb78bd412ddbd5beb5c4633feabd013bca55fa79dd9d1f9df26b6c923d948bfe"
+    },
+    "code/nonliftable_surfaces/independent_newton/cases.json": {
+      "bytes": 90,
+      "sha256": "e29f78853ec68170f2513224707d9f65141f00b3d0970848d1dc8d9261b177d4"
+    },
+    "code/nonliftable_surfaces/independent_newton/independent_newton.py": {
+      "bytes": 7290,
+      "sha256": "68e2d292ff4146d2faf13e741d9334101aaf98cc47730277bc72dd352cf8dd80"
+    },
+    "code/nonliftable_surfaces/independent_newton/replay.py": {
+      "bytes": 924,
+      "sha256": "1be7eba7989a5297aeb083c164e9d57d30ecdca5b7abc8d12294072dc79c0704"
+    },
+    "code/nonliftable_surfaces/independent_newton/replay_driver_output.json": {
+      "bytes": 674,
+      "sha256": "b711caa06c7958625c9170bc1709d5adf2b06a588abf539e76391df1e8094af2"
+    },
+    "code/nonliftable_surfaces/independent_newton/requirements.txt": {
+      "bytes": 39,
+      "sha256": "0b36fab23669707766c31885214c6c2ad2e081bafc3b31aa6b8d7e80594ed55c"
+    },
+    "code/nonliftable_surfaces/independent_newton/results.json": {
+      "bytes": 108634,
+      "sha256": "4d718e0988f6fbc33875ab7bda2e8de1ca70b53f521b2eedb3ce8b5b1e00a442"
+    },
+    "code/nonliftable_surfaces/independent_referee/README.md": {
+      "bytes": 1115,
+      "sha256": "7fa608e1a8712e3b8e7bba8cf5ea2e7ea6ca9f3ecd1d5d0dcdb486e8608b7e41"
+    },
+    "code/nonliftable_surfaces/independent_referee/REFEREE09_INDEPENDENT_EXACT_CHECKS.py": {
+      "bytes": 9260,
+      "sha256": "b5eb8c3d035c565085bf05259bb6ee1027bd88094b5c8707725b9bfab2ad6250"
+    },
+    "code/nonliftable_surfaces/independent_referee/REFEREE09_INDEPENDENT_EXACT_RESULTS.json": {
+      "bytes": 328019,
+      "sha256": "2bd5952d2b01f18109b2df7cb8a0bdb6ed992c74ec66d5fa96388f654a5a8b43"
+    },
+    "code/nonliftable_surfaces/independent_referee/REFEREE09_REPLAY.py": {
+      "bytes": 1366,
+      "sha256": "d0f16d1e856a7e39292649b83199d1250d962fa34e1180619abb2b949e00c3b6"
+    },
+    "code/nonliftable_surfaces/independent_referee/final_replay/MANIFEST.json": {
+      "bytes": 2715,
+      "sha256": "bc32a2cfdf432d74d9160dbfe7a33be98b2b4ed869cf3b9839bccf68f93657b6"
+    },
+    "code/nonliftable_surfaces/independent_referee/final_replay/REPLAY_RESULT.json": {
+      "bytes": 328020,
+      "sha256": "9be686b0a32d9469c6ca483153583f2c7e5ca2614f00ed65d3a252909b530d93"
+    },
+    "code/nonliftable_surfaces/independent_referee/final_replay/stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/independent_referee/final_replay/stdout.txt": {
+      "bytes": 1919,
+      "sha256": "d5e03a4bdf335b5ea7e6c9822188b41eb741bd9ae5775700d795a54467de6a12"
+    },
+    "code/nonliftable_surfaces/newton_incidence.py": {
+      "bytes": 6404,
+      "sha256": "352d76de1b2f592525ff1267ebe1daff43a22c63055e59071c97a64b671c9be2"
+    },
+    "code/nonliftable_surfaces/null_planes_schur_mod.py": {
+      "bytes": 2317,
+      "sha256": "de91619944d5141d6d59fa91d7e07fafd59a59d23847ca7defc26cc9f87b06f5"
+    },
+    "code/nonliftable_surfaces/outputs/fivefold_profiles.json": {
+      "bytes": 11243,
+      "sha256": "0012576afcf3023fa3d7dc6b72e4ef1417298d5e92a7614e30669f9d8128dd90"
+    },
+    "code/nonliftable_surfaces/outputs/fivefold_profiles.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/four_forms.json": {
+      "bytes": 11307,
+      "sha256": "78599a76718bc01920539033d395a795240a74b9b4a742314b4b42791ebd4e7d"
+    },
+    "code/nonliftable_surfaces/outputs/four_forms.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/fourfold_newton.json": {
+      "bytes": 1250,
+      "sha256": "a56fe3a0554e4ba06f4b25e4c5d8882b7be504b52311ff007d4d96ae0a3a8570"
+    },
+    "code/nonliftable_surfaces/outputs/fourfold_newton.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/frobenius_direct_different_CM_field.json": {
+      "bytes": 453,
+      "sha256": "0c62607b78eba2f19d3873d12db9c08696ab22af960880de434d781659e69998"
+    },
+    "code/nonliftable_surfaces/outputs/frobenius_direct_different_CM_field.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/frobenius_direct_same_CM_field.json": {
+      "bytes": 327,
+      "sha256": "f7c818f2675dcfcdc46b29ea49c5d20c748856a8c7c0c5a2bdc62af85b98b305"
+    },
+    "code/nonliftable_surfaces/outputs/frobenius_direct_same_CM_field.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/frobenius_examples.json": {
+      "bytes": 956,
+      "sha256": "b3e642b69fd3470bd8684aecfe9639b68ace40f6bf738e0a0b4119519ccef6b3"
+    },
+    "code/nonliftable_surfaces/outputs/frobenius_examples.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/higher_surface_null_planes.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/higher_surface_null_planes.txt": {
+      "bytes": 225,
+      "sha256": "d6f09c71a863daa289f66d2266116013978222db97fc6c5b3df934d12683eb9f"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g10.json": {
+      "bytes": 32666,
+      "sha256": "7bb644f0ec623504c1c79fc46f381c9d1a06d030fdea16becc702acf015d3ea2"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g10.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g10_divisors.json": {
+      "bytes": 35433,
+      "sha256": "2523558d52576180088c7e642af5e5054fab8cbb51139fcfe965e5e81768ff30"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g10_divisors.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g4.json": {
+      "bytes": 3022,
+      "sha256": "64047dafdbefe8e90ff25238973392118b2402e93c932f8a80a41ca4da266b2a"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g4.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g4_divisors.json": {
+      "bytes": 2983,
+      "sha256": "a6a6ef87f4c1c6b9b98c40a8f7b16508753e224713547370939b85f39437d4df"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g4_divisors.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g5.json": {
+      "bytes": 3987,
+      "sha256": "2bcaa9ce73f3e84cecfdcdd5618e97893ef018d8577af0827d40554ecc9b8342"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g5.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g5_divisors.json": {
+      "bytes": 4256,
+      "sha256": "b5bfc75e8046733c47753e52b245567cc2eba5c06b4a62c9631004e1408fda6d"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g5_divisors.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g6.json": {
+      "bytes": 6104,
+      "sha256": "5227bf23f66267ac41d20a85950a457e4238543198e6debdfaca36e2538a5d20"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g6.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g6_divisors.json": {
+      "bytes": 6622,
+      "sha256": "24b9209cf6d6a0ec4ef2e09741355211f6a78906a9cfd8a66abc6f8ad7273c19"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g6_divisors.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g7.json": {
+      "bytes": 9616,
+      "sha256": "51c10271d328622b4f8306386a8d5bdd51d0111132aacfccf8032a3f2dd7a5f2"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g7.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g7_divisors.json": {
+      "bytes": 10301,
+      "sha256": "1fabbc928ba8f110856623834f006656acc447d0d0784e9688510b7dbcdf3d0b"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g7_divisors.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g8.json": {
+      "bytes": 14802,
+      "sha256": "d36e6a844dc114d1a2118966de03b681d31b31ab5d17568b5365fb38027f9ebd"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g8.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g8_divisors.json": {
+      "bytes": 15855,
+      "sha256": "c946cf7f5b08b2368d2c5bb691adb3ed9f2c126b258221576608c815353e04bf"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g8_divisors.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g9.json": {
+      "bytes": 22192,
+      "sha256": "5cc67aaa3974eefe8a3747886807ade584f86d947c92c7d75b167b60711f406e"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g9.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g9_divisors.json": {
+      "bytes": 23826,
+      "sha256": "b04b55fd184ac33572dc60b878a92bf21c22541da39f54114320121c35ca0139"
+    },
+    "code/nonliftable_surfaces/outputs/newton_incidence_g9_divisors.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/null_planes_schur_mod.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/outputs/null_planes_schur_mod.txt": {
+      "bytes": 71,
+      "sha256": "bbf9126446900a647687598c9a1655078058f51481dafb119675ae325ad414fb"
+    },
+    "code/nonliftable_surfaces/outputs/small_factor_counts.json": {
+      "bytes": 1201,
+      "sha256": "9ec22f1507c968286a2c8a822f2b9db7bd85239b3bab81beea0926d7f091196d"
+    },
+    "code/nonliftable_surfaces/outputs/small_factor_counts.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/REFEREE_FINAL_REPLAY.json": {
+      "bytes": 8944,
+      "sha256": "d0c0db7e8924a92f1886c98dc2562b6c198fc51d917615bc4e84eb6c625917e8"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/adverse_checks/RUN.json": {
+      "bytes": 1018,
+      "sha256": "60e7547dcb14c06f85191b19988f3ab7a5fff7e6d5e462f869cfc69b401cb387"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/adverse_checks/stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/adverse_checks/stdout.txt": {
+      "bytes": 6652,
+      "sha256": "45a1b1b31f0577b4e069e4a111b070385af2e358ca7d592e4f78a6d22f70c214"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/independent_checker/RUN.json": {
+      "bytes": 1329,
+      "sha256": "6f65e5c5132f8478855242a6145bfa6fadaa6bae4042d1a8f1a99e4a3485afe3"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/independent_checker/stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/independent_checker/stdout.txt": {
+      "bytes": 108634,
+      "sha256": "4d718e0988f6fbc33875ab7bda2e8de1ca70b53f521b2eedb3ce8b5b1e00a442"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/independent_driver/RUN.json": {
+      "bytes": 2202,
+      "sha256": "c4d93155b948f0badee281e2fff2fa33c7f997110e640b6d7811738f1ec00ee6"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/independent_driver/stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/independent_driver/stdout.txt": {
+      "bytes": 674,
+      "sha256": "6bbef6effb7d68744e5fa3aa3f72334e8f7e7285ca69a8f4368d69074df51128"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/REPLAY.json": {
+      "bytes": 22536,
+      "sha256": "1daf5467f0d9361ba3c95b41410df1b4e3ef97563ca31bd6c53c91bb49b08f8d"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/RUN.json": {
+      "bytes": 2736,
+      "sha256": "c47c39065346a431a810c43b07996dbdb8f45a78f31677373a56bb12b9680684"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/fivefold_profiles.json": {
+      "bytes": 11243,
+      "sha256": "0012576afcf3023fa3d7dc6b72e4ef1417298d5e92a7614e30669f9d8128dd90"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/fivefold_profiles.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/four_forms.json": {
+      "bytes": 11307,
+      "sha256": "78599a76718bc01920539033d395a795240a74b9b4a742314b4b42791ebd4e7d"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/four_forms.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/fourfold_newton.json": {
+      "bytes": 1250,
+      "sha256": "a56fe3a0554e4ba06f4b25e4c5d8882b7be504b52311ff007d4d96ae0a3a8570"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/fourfold_newton.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/frobenius_direct_different_CM_field.json": {
+      "bytes": 453,
+      "sha256": "0c62607b78eba2f19d3873d12db9c08696ab22af960880de434d781659e69998"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/frobenius_direct_different_CM_field.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/frobenius_direct_same_CM_field.json": {
+      "bytes": 327,
+      "sha256": "f7c818f2675dcfcdc46b29ea49c5d20c748856a8c7c0c5a2bdc62af85b98b305"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/frobenius_direct_same_CM_field.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/frobenius_examples.json": {
+      "bytes": 956,
+      "sha256": "b3e642b69fd3470bd8684aecfe9639b68ace40f6bf738e0a0b4119519ccef6b3"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/frobenius_examples.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/higher_surface_null_planes.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/higher_surface_null_planes.txt": {
+      "bytes": 225,
+      "sha256": "d6f09c71a863daa289f66d2266116013978222db97fc6c5b3df934d12683eb9f"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g10.json": {
+      "bytes": 32666,
+      "sha256": "7bb644f0ec623504c1c79fc46f381c9d1a06d030fdea16becc702acf015d3ea2"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g10.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g10_divisors.json": {
+      "bytes": 35433,
+      "sha256": "2523558d52576180088c7e642af5e5054fab8cbb51139fcfe965e5e81768ff30"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g10_divisors.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g4.json": {
+      "bytes": 3022,
+      "sha256": "64047dafdbefe8e90ff25238973392118b2402e93c932f8a80a41ca4da266b2a"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g4.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g4_divisors.json": {
+      "bytes": 2983,
+      "sha256": "a6a6ef87f4c1c6b9b98c40a8f7b16508753e224713547370939b85f39437d4df"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g4_divisors.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g5.json": {
+      "bytes": 3987,
+      "sha256": "2bcaa9ce73f3e84cecfdcdd5618e97893ef018d8577af0827d40554ecc9b8342"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g5.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g5_divisors.json": {
+      "bytes": 4256,
+      "sha256": "b5bfc75e8046733c47753e52b245567cc2eba5c06b4a62c9631004e1408fda6d"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g5_divisors.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g6.json": {
+      "bytes": 6104,
+      "sha256": "5227bf23f66267ac41d20a85950a457e4238543198e6debdfaca36e2538a5d20"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g6.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g6_divisors.json": {
+      "bytes": 6622,
+      "sha256": "24b9209cf6d6a0ec4ef2e09741355211f6a78906a9cfd8a66abc6f8ad7273c19"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g6_divisors.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g7.json": {
+      "bytes": 9616,
+      "sha256": "51c10271d328622b4f8306386a8d5bdd51d0111132aacfccf8032a3f2dd7a5f2"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g7.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g7_divisors.json": {
+      "bytes": 10301,
+      "sha256": "1fabbc928ba8f110856623834f006656acc447d0d0784e9688510b7dbcdf3d0b"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g7_divisors.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g8.json": {
+      "bytes": 14802,
+      "sha256": "d36e6a844dc114d1a2118966de03b681d31b31ab5d17568b5365fb38027f9ebd"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g8.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g8_divisors.json": {
+      "bytes": 15855,
+      "sha256": "c946cf7f5b08b2368d2c5bb691adb3ed9f2c126b258221576608c815353e04bf"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g8_divisors.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g9.json": {
+      "bytes": 22192,
+      "sha256": "5cc67aaa3974eefe8a3747886807ade584f86d947c92c7d75b167b60711f406e"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g9.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g9_divisors.json": {
+      "bytes": 23826,
+      "sha256": "b04b55fd184ac33572dc60b878a92bf21c22541da39f54114320121c35ca0139"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/newton_incidence_g9_divisors.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/null_planes_schur_mod.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/null_planes_schur_mod.txt": {
+      "bytes": 71,
+      "sha256": "bbf9126446900a647687598c9a1655078058f51481dafb119675ae325ad414fb"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/small_factor_counts.json": {
+      "bytes": 1201,
+      "sha256": "9ec22f1507c968286a2c8a822f2b9db7bd85239b3bab81beea0926d7f091196d"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/outputs/small_factor_counts.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "code/nonliftable_surfaces/referee_final_replay/main_driver/stdout.txt": {
+      "bytes": 683,
+      "sha256": "6452d29c41074eadc54da7b30ace5e6b1fcfd1440c434059406301fba73d75d1"
+    },
+    "code/nonliftable_surfaces/replay.py": {
+      "bytes": 4076,
+      "sha256": "de7644dceda847df60dc1a083d241cfab28943fb1b740bda9513b09c93e7740e"
+    },
+    "code/nonliftable_surfaces/replay_inputs.json": {
+      "bytes": 12711,
+      "sha256": "26a65ac184dd990768f80bf45b29ec15fa866fd2098fca1a8b808beba694147c"
+    },
+    "code/nonliftable_surfaces/replay_operational09.py": {
+      "bytes": 11861,
+      "sha256": "2db3a97fd5561473cfdcf00104afd738b5dbf37230bd48a67457b3967596f981"
+    },
+    "code/nonliftable_surfaces/small_factor_counts.py": {
+      "bytes": 987,
+      "sha256": "d040a8359037104df5eabd25cfdd375a3d21af2cd8fda564695c600eea22bcbf"
+    },
+    "code/nonliftable_surfaces/source_fetch09.py": {
+      "bytes": 4127,
+      "sha256": "ac27885da947ec8501848fb5ab838e73442e0eb8ef6f3a77e9ac66b37899dbc8"
+    }
+  }
+}

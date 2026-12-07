@@ -1,0 +1,13 @@
+{
+  "checked_utc": "2026-12-07T04:18:49.624629+00:00",
+  "all61canonical_ids_present_once": true,
+  "evidence_text_matches_after_only_named_rendering_normalizations": true,
+  "normalizations": [
+    "Escape vertical bars for Markdown table cells",
+    "EXT10 descriptor Presentation-level display error rendered Exact-sequence display error, consistent with the accepted mathematics kind."
+  ],
+  "noncanonical_changes": "Root read all final additions to previously wholly read drafts; accepted scope, versions, actual evidence and chronology.",
+  "unfinished_template_tokens": false,
+  "public_source_changed": false,
+  "remaining_gate": "Operational-helper fresh replay and final event append only."
+}

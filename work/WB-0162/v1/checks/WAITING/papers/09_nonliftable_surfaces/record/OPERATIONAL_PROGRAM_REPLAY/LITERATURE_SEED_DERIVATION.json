@@ -1,0 +1,13 @@
+{
+  "method": "First97 delivered TSV rows; verified original Markdown prefix; current bibliography prefix before the paper09 marker. Existing status annotations are retained.",
+  "seed_hashes": {
+    "LITERATURE.tsv": "19747ea68a5f8e97ba81f62aa28efd9304fb2b629b8d54b3d651f08032bc2d7d",
+    "LITERATURE.md": "7654b29a0c0d18b58fb1a34ccd7c45915ce9425e8cc957f00176e7d13f83aa28",
+    "AUDIT_GEOMETRY_PAPERS_20261206_references.bib": "a01d2a0e88a08eed8578f67a131f23340a01f24bde0c115479d1b152d26d3e13"
+  },
+  "source_global_hashes": {
+    "LITERATURE.tsv": "1cf48cb368d2d804b28576e4d58acca033834f3736ea988a840aa44ac054e1bb",
+    "LITERATURE.md": "dac1e59bff916c20f3e6cafffc10a6a16ef422edade1ef702cda733e47aae8a7",
+    "AUDIT_GEOMETRY_PAPERS_20261206_references.bib": "2a01c2126ae046aa353f85bbfdb17052ee764e262c8b45b9796a1d1db2524b25"
+  }
+}

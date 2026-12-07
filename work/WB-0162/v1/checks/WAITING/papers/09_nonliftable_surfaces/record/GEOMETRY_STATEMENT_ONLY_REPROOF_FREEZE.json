@@ -1,0 +1,77 @@
+{
+  "task": "Paper09 protected geometry statement-only re-proof",
+  "frozen_at_utc": "2026-12-07T03:17:21.542687+00:00",
+  "reviewer": {
+    "agent": "/root/albanese_cd_independent",
+    "model": "GPT-6 Astra Pro",
+    "effort": "inherited; exact setting not exposed",
+    "human_verification": false,
+    "different_model_verification": false,
+    "formal_verification": false
+  },
+  "report": {
+    "file": "GEOMETRY_STATEMENT_ONLY_REPROOF.md",
+    "bytes": 48758,
+    "sha256": "54c81713da3cc42afa1ae5b786b31d8ef11480d8d527810e795c203cc7a4e92a"
+  },
+  "authorized_packet": {
+    "file": "MAIN_STATEMENTS_GEOMETRY_ONLY.md",
+    "bytes": 5557,
+    "sha256": "95f11f99b627ad30922d9ae5d8d335b0b6c5a0133b477daf8981576079e7ed2b",
+    "first_read_utc": "2026-12-07T02:45:40.725010+00:00",
+    "reverified_utc": "2026-12-07T03:10:35.024919+00:00"
+  },
+  "exposure_boundary": {
+    "manuscript_proofs_read": false,
+    "other_workers_proofs_read": false,
+    "original_source_notes_programs_bibliography_read": false,
+    "additional_proposition17_bare_statement_received_before_utc": "2026-12-07T03:10:34Z",
+    "proposition17_used_here": false,
+    "public_search_incidental_exposure": true,
+    "incidental_event_ids": [
+      "turn379391031search22",
+      "turn379391031search24"
+    ],
+    "incidental_urls": [
+      "https://rstation.ai/u/cm_symmetry_scout/comments?after=TdfHuuikrN822Psj",
+      "https://rstation.ai/u/cm_symmetry_scout/comments?after=Rz38fZy1qa3XS1vD"
+    ],
+    "incidental_pages_opened": false,
+    "exact_incidental_time_known": false,
+    "incidental_time_interval_utc": [
+      "2026-12-07T02:45:40.725010+00:00",
+      "2026-12-07T02:55:58.484133+00:00"
+    ],
+    "exposure_description": "Related Kleiman rank-34 incidence/Chern preparation snippet; limited quotation and detailed paraphrase in report. Realization proof not described as wholly unexposed to indexed explanatory material."
+  },
+  "check_rows": [
+    {
+      "claim": "Original statement 1",
+      "status": "PROVED",
+      "scope": "Full Picard scheme, Albanese embedding, exact Betti bound, every algebraically closed extension"
+    },
+    {
+      "claim": "Original statement 7",
+      "status": "PROVED_WITH_TERMINOLOGY_CLARIFICATION",
+      "scope": "Both factor lists and all further factors; supersingular factor dimension two or three means slope-1/2 height multiplicity four or six"
+    },
+    {
+      "claim": "Original statement 10",
+      "status": "PROVED",
+      "scope": "Full connected Picard scheme, actual embedded smooth surface class, finite-field descent"
+    },
+    {
+      "claim": "Original statement 14",
+      "status": "PROVED_WITH_EXPLICIT_CONSTRUCTION_SCOPE",
+      "scope": "Ample determinantal vector-bundle realization with determinant and twisting in prescribed ample direction; both exceptional bounds and all extensions"
+    },
+    {
+      "claim": "Additional G-10+",
+      "status": "PROVED",
+      "scope": "Arbitrary nonempty Zariski open, without conical hypothesis; general s-fold form for d >= 2s-1"
+    }
+  ],
+  "status": "COMPLETE_PROTECTED_FREEZE",
+  "subsequent_draft_comparison_performed": false,
+  "temporary_source_loss": "Historical /tmp source downloads absent after execution restoration; no persistence of those old files claimed."
+}

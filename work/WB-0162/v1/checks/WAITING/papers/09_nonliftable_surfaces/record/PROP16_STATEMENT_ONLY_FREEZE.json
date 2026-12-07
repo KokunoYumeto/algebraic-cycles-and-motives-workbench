@@ -1,0 +1,29 @@
+{
+  "frozen_at_utc": "2026-12-07T03:21:26.202845+00:00",
+  "checker": "/root/recover_archive",
+  "model": "GPT-6 Astra Pro",
+  "effort": "Inherited setting; exact value not exposed by the runtime.",
+  "statements": [
+    "16"
+  ],
+  "report": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/PROP16_STATEMENT_ONLY_REPROOF.md",
+    "bytes": 11380,
+    "sha256": "a52ccf28e88337b45b2afbbbf382f56e354bce1d74adc4caa96d9d6906637aae"
+  },
+  "statement_packet": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/MAIN_STATEMENTS_NEWTON_ONLY.md",
+    "bytes": 5934,
+    "sha256": "33f3bd8cf2f0f2aff44dbf1a21cdb4d6e52d91a50a5776bfd109b9cdc5b7c7a3"
+  },
+  "exposure_boundary": "Only the Newton statement packet and separately supplied statements of Proposition 16 and nonconical smooth-surface density; no paper09 draft, original proof, notes, supplied program, root proof report, or other worker proof read before freezing. Public primary sources were independently found.",
+  "verdict": "All assigned clauses proved; deep imported arithmetic theorems are identified rather than recursively reproved.",
+  "code_artifacts": {},
+  "source_provenance": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/independent_newton_sources/DOWNLOADS.json",
+    "bytes": 3105,
+    "sha256": "3fa21b556720b57770dfa41cdfc1892885aa42a7258f0fe9b1be798357fd04d3"
+  },
+  "third_party_sources_outside_deliverables": "/tmp/audit_geometry_inputs/sources/independent_newton/",
+  "protection_continues": "Do not expose paper09 proofs until the additionally assigned smooth-surface density statement-only report freezes."
+}

@@ -1,0 +1,50 @@
+{
+  "catalog_sources": 40,
+  "added_global_rows": 39,
+  "global_rows": 136,
+  "active_keys": 28,
+  "citation_and_source_events": 87,
+  "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713",
+  "files": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/SOURCES_AND_PRIOR_ART.md",
+      "bytes": 12025,
+      "sha256": "702eec0db235253b2e60e7e50dcf223cae8ea1615d87b340258a071e552e701d"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_PROVENANCE.json",
+      "bytes": 189351,
+      "sha256": "3f473248201511ed12622aca8393da9607b93799bef8fca1cdf4fc5d7c343433"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/CITATION_KEY_COVERAGE.tsv",
+      "bytes": 22449,
+      "sha256": "7c3a4ba99ec49359d29f1631ff8713a538fa2120a8cb18d305e59187aaf4bbc2"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/BIBLIOGRAPHY_09_ADDITIONS.bib",
+      "bytes": 18836,
+      "sha256": "c353e828c422c214fcfad2f9fc17b29720e568eb49a821d8163614abcc49e97b"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/CHECK_EVENTS_citations.tsv",
+      "bytes": 77214,
+      "sha256": "5b149f8454eacc60273aee3fdc0de7ace8d7878c993f9dbc28a2c7c3df26e063"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/LITERATURE.tsv",
+      "bytes": 359011,
+      "sha256": "1cf48cb368d2d804b28576e4d58acca033834f3736ea988a840aa44ac054e1bb"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/LITERATURE.md",
+      "bytes": 176595,
+      "sha256": "dac1e59bff916c20f3e6cafffc10a6a16ef422edade1ef702cda733e47aae8a7"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/AUDIT_GEOMETRY_PAPERS_20261206_references.bib",
+      "bytes": 90165,
+      "sha256": "529929fbecc9d86b979a2e233da8bf0f61a188c38467156261ab581652f6a2f1"
+    }
+  ]
+}

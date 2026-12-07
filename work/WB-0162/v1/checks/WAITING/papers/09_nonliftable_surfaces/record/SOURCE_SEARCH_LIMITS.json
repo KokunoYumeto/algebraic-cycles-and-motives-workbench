@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-12-07T04:04:21Z",
+  "retained_exact_queries": [
+    "Buch Thomsen Lauritzen Mehta Frobenius morphisms homogeneous spaces Theorem 6 1997 pdf",
+    "SGA 6 pdf Grothendieck X 7.13.10 7.13.12",
+    "\"The Frobenius morphism on a toric variety\" pdf Theorem 6",
+    "\"SGA6.pdf\"",
+    "\"SGA 6\" \"225\" filetype:pdf",
+    "\"Automorphismes\" \"Demazure\" \"179\" filetype:pdf",
+    "Demazure 1977 automorphismes variétés de drapeaux Théorème 2 H1 tangent pdf",
+    "\"Automorphismes et déformations des variétés de Borel\" pdf Demazure",
+    "\"Über die Automorphismengruppe von Fahnenvarietäten\" Wenzel pdf",
+    "\"Demazure\" \"Théorème 2\" \"H1\" \"Borel\"",
+    "\"Moret-Bailly families and non-liftable schemes\" Rössler Schröer journal 2021",
+    "\"Nori fundamental gerbe of essentially finite covers\" Selecta 2019",
+    "SGA 6 \"7.13.12\""
+  ],
+  "engine": "system1 for the retained source-acquisition/metadata searches",
+  "not_exhaustive": true,
+  "earlier_searches": "Earlier topic/current-literature searches were performed as described in the source notes; their exact original strings are not reconstructed here.",
+  "negative_claim_scope": "No exhaustive literature absence claim.",
+  "current_source_limits": [
+    "No proof/source hints were sent to protected statement-only workers before their freeze.",
+    "Original source text copies remain outside deliverables.",
+    "Local source reacquisition is documented separately;24 historical source hashes matched after the /tmp loss.",
+    "SGA6 scan lacks printed580; no original-image claim for7.13.12.",
+    "AZ/VDB journal proof bytes were unavailable; errors are limited to inspected arXiv versions.",
+    "Knop and Stacks were personally read on the web without local hashes.",
+    "Goldstein–Guralnick/Cardinali–Giuzzi–Pasini and Oort2007 verification is explicitly inherited.",
+    "No exhaustive priority/absence claim; current-literature conclusions are bounded by the opened works."
+  ]
+}

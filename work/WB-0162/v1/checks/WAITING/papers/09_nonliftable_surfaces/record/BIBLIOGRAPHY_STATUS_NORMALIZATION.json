@@ -1,0 +1,86 @@
+{
+  "recorded_utc": "2026-12-07T04:11:06Z",
+  "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort not exposed",
+  "task": "Explicit VERIFIED/UNVERIFIED label normalization only, authorized by root; no new source check",
+  "global_entries_changed": 5,
+  "sidecar_entries_changed": 3,
+  "files": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/AUDIT_GEOMETRY_PAPERS_20261206_references.bib",
+      "before_sha256": "24b5b58e918348f462d7749a2c6f64d6171b2feafe42f709468d360855659d39",
+      "after_sha256": "2a01c2126ae046aa353f85bbfdb17052ee764e262c8b45b9796a1d1db2524b25",
+      "bytes_before": 90308,
+      "bytes_after": 91432,
+      "entries_changed": [
+        {
+          "key": "nonlift-BroeJiang2026",
+          "retained_note_verbatim": true,
+          "appended_status": "Status normalization 2026-12-07: VERIFIED: primary abstract and metadata only. UNVERIFIED: complete theorem proof. No main result here relies on this source; no new source reading in this normalization.",
+          "before_entry_sha256": "5774bb3000e47ff0c5975d0625c682b7e4b20cee4c27880e9235b5f3d35e1583",
+          "after_entry_sha256": "7018b4830a9cc147b86c5e920896e34413f8b5a387e3b8e36cf9ac58d7be0fe2"
+        },
+        {
+          "key": "nonlift-KnopFlagCorrection",
+          "retained_note_verbatim": true,
+          "appended_status": "Status normalization 2026-12-07: VERIFIED: both pages of the primary author-uploaded correction read through web PDF. UNVERIFIED: precise publication venue and date beyond upload metadata. Local download was blocked; no local source hash is claimed. No new source reading in this normalization.",
+          "before_entry_sha256": "b162d0a12c01b7125785bd3bf1578458a3e0b8531f89d80c859550be874604cc",
+          "after_entry_sha256": "0b52b50422412d1fadaca21d25c6deed20a0b8ddcb1b7ec53eb0391234c9df2c"
+        },
+        {
+          "key": "nonlift-AnteiBiswasEmsalemWithdrawn2016",
+          "retained_note_verbatim": true,
+          "appended_status": "Status normalization 2026-12-07: VERIFIED: withdrawal and replacement history in the primary arXiv record. UNVERIFIED: old v1 theorem proofs. Withdrawn claims are not accepted as theorem inputs; no new source reading in this normalization.",
+          "before_entry_sha256": "26a2842f31235bdfa06758382dfb080827407f9645fa7a1877b9291507115385",
+          "after_entry_sha256": "fd8afee6a50164efa37bb15ef53ff723ac28a2e20362132c09f86cffad7de602"
+        },
+        {
+          "key": "k17-catalogue",
+          "retained_note_verbatim": true,
+          "appended_status": "Status normalization 2026-12-07: UNVERIFIED: recorded statements only; full proofs not inspected. Supports no asserted stronger quantitative bound. No new source reading in this normalization.",
+          "before_entry_sha256": "eb9c37c29bd047ed35a91f6bbabc4aca9ff875f7907917c8e1822be4e18bca39",
+          "after_entry_sha256": "9f6d4ebc79d3fc1897c658a3098f707f786e8a6e454af1bb1fabeb06689c435c"
+        },
+        {
+          "key": "ktower-checkpoint-11",
+          "retained_note_verbatim": true,
+          "appended_status": "Status normalization 2026-12-07: UNVERIFIED: recorded statements only; full proofs not inspected. Supports no asserted stronger quantitative bound. No new source reading in this normalization.",
+          "before_entry_sha256": "fb38b469548b476b9d5049f4dad1e0775fdc3d4b811be0bb4fa64eae4893c039",
+          "after_entry_sha256": "eaf0dd46954f979f24534710668b298a917fed65b42d137e07b9dd37dcc318a1"
+        }
+      ],
+      "all_other_bytes_unchanged": true
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/BIBLIOGRAPHY_09_ADDITIONS.bib",
+      "before_sha256": "c353e828c422c214fcfad2f9fc17b29720e568eb49a821d8163614abcc49e97b",
+      "after_sha256": "56ff8a6e91f63de35c12a2626e9904357369e7c4240c9b6ca26af81c42fc8115",
+      "bytes_before": 18836,
+      "bytes_after": 19574,
+      "entries_changed": [
+        {
+          "key": "nonlift-BroeJiang2026",
+          "retained_note_verbatim": true,
+          "appended_status": "Status normalization 2026-12-07: VERIFIED: primary abstract and metadata only. UNVERIFIED: complete theorem proof. No main result here relies on this source; no new source reading in this normalization.",
+          "before_entry_sha256": "5774bb3000e47ff0c5975d0625c682b7e4b20cee4c27880e9235b5f3d35e1583",
+          "after_entry_sha256": "7018b4830a9cc147b86c5e920896e34413f8b5a387e3b8e36cf9ac58d7be0fe2"
+        },
+        {
+          "key": "nonlift-KnopFlagCorrection",
+          "retained_note_verbatim": true,
+          "appended_status": "Status normalization 2026-12-07: VERIFIED: both pages of the primary author-uploaded correction read through web PDF. UNVERIFIED: precise publication venue and date beyond upload metadata. Local download was blocked; no local source hash is claimed. No new source reading in this normalization.",
+          "before_entry_sha256": "b162d0a12c01b7125785bd3bf1578458a3e0b8531f89d80c859550be874604cc",
+          "after_entry_sha256": "0b52b50422412d1fadaca21d25c6deed20a0b8ddcb1b7ec53eb0391234c9df2c"
+        },
+        {
+          "key": "nonlift-AnteiBiswasEmsalemWithdrawn2016",
+          "retained_note_verbatim": true,
+          "appended_status": "Status normalization 2026-12-07: VERIFIED: withdrawal and replacement history in the primary arXiv record. UNVERIFIED: old v1 theorem proofs. Withdrawn claims are not accepted as theorem inputs; no new source reading in this normalization.",
+          "before_entry_sha256": "26a2842f31235bdfa06758382dfb080827407f9645fa7a1877b9291507115385",
+          "after_entry_sha256": "fd8afee6a50164efa37bb15ef53ff723ac28a2e20362132c09f86cffad7de602"
+        }
+      ],
+      "all_other_bytes_unchanged": true
+    }
+  ],
+  "scope": "Substantive prior notes preserved verbatim. Existing LITERATURE.tsv and LITERATURE.md were not edited. Root earlier normalized alb-cts-divisibility; that current content was retained. The initial97-prefix check remains a historical result of the append operation; this subsequently authorized annotation changes two older bibliography notes and does not reassert an unchanged final bibliography prefix."
+}

@@ -1,0 +1,50 @@
+{
+  "catalog_sources": 40,
+  "added_global_rows": 39,
+  "global_rows": 136,
+  "active_keys": 28,
+  "citation_and_source_events": 87,
+  "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713",
+  "files": [
+    {
+      "path": "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCES_AND_PRIOR_ART.md",
+      "bytes": 12025,
+      "sha256": "702eec0db235253b2e60e7e50dcf223cae8ea1615d87b340258a071e552e701d"
+    },
+    {
+      "path": "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_PROVENANCE.json",
+      "bytes": 190007,
+      "sha256": "a85470c887eac26837d1a53b7ec211ff7cfd183688ccb60f2a904f043227727b"
+    },
+    {
+      "path": "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/CITATION_KEY_COVERAGE.tsv",
+      "bytes": 22449,
+      "sha256": "7c3a4ba99ec49359d29f1631ff8713a538fa2120a8cb18d305e59187aaf4bbc2"
+    },
+    {
+      "path": "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/BIBLIOGRAPHY_09_ADDITIONS.bib",
+      "bytes": 19574,
+      "sha256": "56ff8a6e91f63de35c12a2626e9904357369e7c4240c9b6ca26af81c42fc8115"
+    },
+    {
+      "path": "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/CHECK_EVENTS_citations.tsv",
+      "bytes": 77214,
+      "sha256": "5b149f8454eacc60273aee3fdc0de7ace8d7878c993f9dbc28a2c7c3df26e063"
+    },
+    {
+      "path": "/tmp/paper09_operational_20261207_0417_run/literature/LITERATURE.tsv",
+      "bytes": 359370,
+      "sha256": "a5e3ca040602cdb7fb836c5ca92c5a71b73d7f1ccee871d7225e4e6608ac8158"
+    },
+    {
+      "path": "/tmp/paper09_operational_20261207_0417_run/literature/LITERATURE.md",
+      "bytes": 179010,
+      "sha256": "58c470038336534d64da67bb975a625901acfffdd2eca86b1c17d37da0249ab3"
+    },
+    {
+      "path": "/tmp/paper09_operational_20261207_0417_run/literature/AUDIT_GEOMETRY_PAPERS_20261206_references.bib",
+      "bytes": 91434,
+      "sha256": "c6af60065c7f4a30c70e40b2d5238728b796590e774e1d83e1afc978fb295ad9"
+    }
+  ]
+}

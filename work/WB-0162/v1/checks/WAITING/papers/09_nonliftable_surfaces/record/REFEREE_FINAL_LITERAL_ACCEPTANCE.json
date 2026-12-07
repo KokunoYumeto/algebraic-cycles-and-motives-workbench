@@ -1,0 +1,36 @@
+{
+  "completed_at_utc": "2026-12-07T04:02:21.065113+00:00",
+  "model": "GPT-6 Astra Pro",
+  "effort": "inherited; exact setting not exposed",
+  "final_source_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713",
+  "final_source_bytes": 113767,
+  "scope": "Administrative drafts and exact final literal acceptance; no manuscript/global/frozen-report edits. Final production/source/count fields deliberately owned by root.",
+  "artifacts": [
+    {
+      "file": "REVIEW_DRAFT.md",
+      "bytes": 50740,
+      "sha256": "99140ae7f3442ed2e1f0ca20c5a3d7dc03d31d1e628989876eddf39e2201f257"
+    },
+    {
+      "file": "CHANGES_DRAFT.md",
+      "bytes": 33570,
+      "sha256": "c5926d04e1c3542da3bac8719c0d86946c591a1bb84432b17e58193e4d495d8b"
+    },
+    {
+      "file": "REFEREE_FINAL_LITERAL_ACCEPTANCE.md",
+      "bytes": 7621,
+      "sha256": "6281c4921b655f93871624e345927ffa4ead8e1bf4745fc811d29318ef5e8223"
+    },
+    {
+      "file": "REFEREE_FINAL_LITERAL_COMPARISON.json",
+      "bytes": 1359,
+      "sha256": "a39aa7b8ccb716328122d0f67c9310058bee1d1cf6dc22e2847cf5d5327d64d2"
+    },
+    {
+      "file": "CHECK_EVENTS_referee_final_literal.tsv",
+      "bytes": 1186,
+      "sha256": "191e2f62ea4f343048252be72a99ae402da739f7a57a844197c1605729486b0d"
+    }
+  ],
+  "actual_new_event_rows": 3
+}

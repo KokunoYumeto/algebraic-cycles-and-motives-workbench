@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-07T03:51:57.061065+00:00",
+  "source": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/manuscript_candidate_02.tex",
+  "bytes": 113707,
+  "sha256": "118a423345fa0d9531e31e538a13ca9b64df1f88d7eda1840ffe347846a0e7e2",
+  "previous_sha256": "b1e61b0b4f414f4be63f3f1aa8e4828214bf83d5ecaaefa2563c420337097f6c",
+  "formal_statements": 18,
+  "proofs": 18,
+  "mathematical_proof_changes": "None; exact citation corrections, classical credits, bibliography metadata and sentence locating the already separately checked general-transfer record.",
+  "proof_blocks_identical": false,
+  "proof_blocks_identical_after_exact_locator_normalization": true
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "path": "WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+    "bytes": 2494,
+    "sha256": "3add6fad2e3e24987bdbe91f75fe340dc94fbf57e7c53690680c98f63c91cd86"
+  },
+  {
+    "path": "WAITING/papers/09_nonliftable_surfaces/record/OORT_SOURCE_INDEX_CORRECTION.md",
+    "bytes": 5208,
+    "sha256": "318751e1adbd11be5a3257bd9216cfb3b0e06121cbed5011fa7693442b8eee4a"
+  },
+  {
+    "path": "WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_SOURCE_ACQUISITION_INPUTS.json",
+    "bytes": 24568,
+    "sha256": "5b56316b896ab7dd02d8c2f3e6ad210c1094d51011e0ebba5fcee1dec519ee2b"
+  },
+  {
+    "path": "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+    "bytes": 6193,
+    "sha256": "6cc6bcd3abd0ef127f043ec948ef8c977e150e0baf1b4f1217e94b5339e41ebc"
+  },
+  {
+    "path": "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+    "bytes": 15672,
+    "sha256": "7d53d74680f5ac0d8c7642de4ab52682f07c5b45d417b54b6141e2b71f6f7605"
+  },
+  {
+    "path": "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+    "bytes": 12005,
+    "sha256": "724df6c759965fe2de16bb8170a6d362e0f9d6a5131131ff6e8438d8d720a67b"
+  },
+  {
+    "path": "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+    "bytes": 19417,
+    "sha256": "4e38e34a19239b0eecac3757d88e8a1574fdb6555726168ee50607f724f1e021"
+  },
+  {
+    "path": "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json",
+    "bytes": 89720,
+    "sha256": "c1c34ca0e10c00f825f35d5bd776aa2cce0fe1ca7012d8eb720b78f785fc377a"
+  },
+  {
+    "path": "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.tsv",
+    "bytes": 66124,
+    "sha256": "bdfafbd909209e922c46c61bced277c92ed32507e8bf1b401b5c7481e2a9194b"
+  },
+  {
+    "path": "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+    "bytes": 1978,
+    "sha256": "e9d785634e962c97a4939bf034878456039c33f989631368fd4ca265dc408992"
+  },
+  {
+    "path": "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+    "bytes": 9419,
+    "sha256": "1d7234e4eeff61da2d153fb4c69ce854e701013acce2eddd3c213ab93967480d"
+  },
+  {
+    "path": "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+    "bytes": 16899,
+    "sha256": "f44a80acf5a309e744ca5b00a51247e2ebf834df1764c8dc842bc2fd165cf695"
+  },
+  {
+    "path": "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_REACQUISITION_20261207.json",
+    "bytes": 29030,
+    "sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+  },
+  {
+    "path": "code/nonliftable_surfaces/compile_source_findings09.py",
+    "bytes": 30973,
+    "sha256": "6886440668de31b49ac35765b49652a313eff455e9d69c7c3cae4c50f6ffb4f9"
+  }
+]

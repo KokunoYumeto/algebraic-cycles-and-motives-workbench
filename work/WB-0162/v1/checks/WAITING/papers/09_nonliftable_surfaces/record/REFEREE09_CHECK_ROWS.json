@@ -1,0 +1,549 @@
+{
+  "candidate": {
+    "file": "manuscript_candidate_01.tex",
+    "bytes": 111881,
+    "sha256": "b1e61b0b4f414f4be63f3f1aa8e4828214bf83d5ecaaefa2563c420337097f6c",
+    "line_count": 791
+  },
+  "scope": "Entire source actual line-by-line reading; proof audit with declared imports; own exact arithmetic; literature; newcomer reading. No PDF visual inspection yet.",
+  "rows": [
+    {
+      "id": "R01",
+      "lines": [
+        1,
+        22
+      ],
+      "topic": "opening",
+      "result": "PASS",
+      "check": "Preamble, title, abstract, provenance; claims agree with later statements"
+    },
+    {
+      "id": "R02",
+      "lines": [
+        23,
+        37
+      ],
+      "topic": "main1",
+      "result": "PASS",
+      "check": "Prescribed Albanese theorem, full Picard and quantitative domination bound"
+    },
+    {
+      "id": "R03",
+      "lines": [
+        38,
+        46
+      ],
+      "topic": "main2",
+      "result": "PASS",
+      "check": "Smaller supersingular factors, all elliptic configurations and extra factors"
+    },
+    {
+      "id": "R04",
+      "lines": [
+        47,
+        58
+      ],
+      "topic": "definitions",
+      "result": "PASS",
+      "check": "Closed incidence, split closure, trace form, rational algebraic classes"
+    },
+    {
+      "id": "R05",
+      "lines": [
+        59,
+        68
+      ],
+      "topic": "main3",
+      "result": "PASS",
+      "check": "Fourfold Newton equivalences and geometric Tate qualification"
+    },
+    {
+      "id": "R06",
+      "lines": [
+        69,
+        74
+      ],
+      "topic": "main4",
+      "result": "PASS",
+      "check": "Nonconical realization, connectedness, Picard schemes and finite-field descent"
+    },
+    {
+      "id": "R07",
+      "lines": [
+        75,
+        90
+      ],
+      "topic": "main5",
+      "result": "PASS",
+      "check": "Newton convention, exhaustive13 polygons,7 positives and minimal dimension assertion"
+    },
+    {
+      "id": "R08",
+      "lines": [
+        91,
+        98
+      ],
+      "topic": "main6",
+      "result": "PASS",
+      "check": "Finite tests, input separation and full Tate credit"
+    },
+    {
+      "id": "R09",
+      "lines": [
+        99,
+        118
+      ],
+      "topic": "main7",
+      "result": "PASS",
+      "check": "Each defining line bundle in cone, every range and extension"
+    },
+    {
+      "id": "R10",
+      "lines": [
+        119,
+        124
+      ],
+      "topic": "main8",
+      "result": "PASS",
+      "check": "Linear sharpness, real and algebraically closed clauses, no geometric converse"
+    },
+    {
+      "id": "R11",
+      "lines": [
+        125,
+        130
+      ],
+      "topic": "main9",
+      "result": "PASS",
+      "check": "Smooth connected kernel and full domination exclusion"
+    },
+    {
+      "id": "R12",
+      "lines": [
+        131,
+        137
+      ],
+      "topic": "prior_work",
+      "result": "PASS_WITH_EDITORIAL_NOTES",
+      "check": "Comparisons and torsor literature accurate; new E2/E8 credits recorded"
+    },
+    {
+      "id": "R13",
+      "lines": [
+        138,
+        144
+      ],
+      "topic": "overview",
+      "result": "PASS",
+      "check": "Dependency order and explanation of difficult steps"
+    },
+    {
+      "id": "R14",
+      "lines": [
+        145,
+        159
+      ],
+      "topic": "four_plane",
+      "result": "PASS",
+      "check": "Closed proper incidence and pullback control, including n=4"
+    },
+    {
+      "id": "R15",
+      "lines": [
+        160,
+        201
+      ],
+      "topic": "complement",
+      "result": "PASS",
+      "check": "All three b ranges, necessary mixed term at b=1"
+    },
+    {
+      "id": "R16",
+      "lines": [
+        202,
+        204
+      ],
+      "topic": "hodge_setup",
+      "result": "PASS",
+      "check": "Transition and coefficient conventions"
+    },
+    {
+      "id": "R17",
+      "lines": [
+        205,
+        229
+      ],
+      "topic": "hodge1",
+      "result": "PASS",
+      "check": "Dominant pullback injectivity using generic-fibre cycle and rational coefficients"
+    },
+    {
+      "id": "R18",
+      "lines": [
+        230,
+        247
+      ],
+      "topic": "hodge2",
+      "result": "PASS_WITH_EDITORIAL_NOTES",
+      "check": "Albanese rational-map extension, alteration, W and nonzero whole top-product line"
+    },
+    {
+      "id": "R19",
+      "lines": [
+        248,
+        273
+      ],
+      "topic": "hodge3",
+      "result": "PASS",
+      "check": "Constructible transfer, pure Hodge argument, exact inequality and field extensions"
+    },
+    {
+      "id": "R20",
+      "lines": [
+        274,
+        279
+      ],
+      "topic": "realization_setup",
+      "result": "PASS",
+      "check": "Divisor span and notation"
+    },
+    {
+      "id": "R21",
+      "lines": [
+        280,
+        294
+      ],
+      "topic": "symmetric",
+      "result": "PASS",
+      "check": "Dominance and each-bundle cone grid"
+    },
+    {
+      "id": "R22",
+      "lines": [
+        295,
+        311
+      ],
+      "topic": "incidence",
+      "result": "PASS",
+      "check": "Bertini, next rank codimension, closed immersion, Koszul and full Picard"
+    },
+    {
+      "id": "R23",
+      "lines": [
+        312,
+        335
+      ],
+      "topic": "main1proof1",
+      "result": "PASS",
+      "check": "Supersingular End algebra, even-cycle span and isogeny transport"
+    },
+    {
+      "id": "R24",
+      "lines": [
+        336,
+        358
+      ],
+      "topic": "main1proof2",
+      "result": "PASS_WITH_EDITORIAL_NOTES",
+      "check": "Complement tensor and exact Betti bound; E4 notation"
+    },
+    {
+      "id": "R25",
+      "lines": [
+        359,
+        375
+      ],
+      "topic": "smallfactor1",
+      "result": "PASS",
+      "check": "Independent elliptic directions and parameter/codimension estimates"
+    },
+    {
+      "id": "R26",
+      "lines": [
+        376,
+        391
+      ],
+      "topic": "smallfactor2",
+      "result": "PASS",
+      "check": "Repeated CM elliptic directions, mixed matrix classes and extra factors"
+    },
+    {
+      "id": "R27",
+      "lines": [
+        392,
+        400
+      ],
+      "topic": "ordinary_boundary",
+      "result": "PASS_WITH_EDITORIAL_NOTES",
+      "check": "All a=0,1,2,3; established common-isotropic facts require E2 credit"
+    },
+    {
+      "id": "R28",
+      "lines": [
+        401,
+        415
+      ],
+      "topic": "adjacent_binary",
+      "result": "PASS",
+      "check": "Generic complementary solutions, closure and split forms"
+    },
+    {
+      "id": "R29",
+      "lines": [
+        416,
+        437
+      ],
+      "topic": "fourfold_proof",
+      "result": "PASS",
+      "check": "Eight polygons, exceptional normal form, full-field specialization"
+    },
+    {
+      "id": "R30",
+      "lines": [
+        438,
+        440
+      ],
+      "topic": "nonconical_setup",
+      "result": "PASS",
+      "check": "Transition and proof overview"
+    },
+    {
+      "id": "R31",
+      "lines": [
+        441,
+        453
+      ],
+      "topic": "nonconical1",
+      "result": "PASS",
+      "check": "Scaled integral lattice, Kleiman preparation, polynomial root and large integer twist"
+    },
+    {
+      "id": "R32",
+      "lines": [
+        454,
+        467
+      ],
+      "topic": "nonconical2",
+      "result": "PASS",
+      "check": "First jets, singular rank strata, projection, uniform Picard calculation and descent"
+    },
+    {
+      "id": "R33",
+      "lines": [
+        468,
+        480
+      ],
+      "topic": "fivefold1",
+      "result": "PASS",
+      "check": "Exhaustive slope enumeration and negative split cases"
+    },
+    {
+      "id": "R34",
+      "lines": [
+        481,
+        494
+      ],
+      "topic": "fivefold2",
+      "result": "PASS",
+      "check": "Honda-Tate positive examples, fourfold Tate classes, correct profile equations"
+    },
+    {
+      "id": "R35",
+      "lines": [
+        495,
+        506
+      ],
+      "topic": "fivefold3",
+      "result": "PASS",
+      "check": "Complete profile-margin distributions independently reproduced"
+    },
+    {
+      "id": "R36",
+      "lines": [
+        507,
+        532
+      ],
+      "topic": "f27",
+      "result": "PASS",
+      "check": "Exact isogeny classes,50 vs46 dimensions and quadratic-field independence"
+    },
+    {
+      "id": "R37",
+      "lines": [
+        533,
+        546
+      ],
+      "topic": "criterion1",
+      "result": "PASS",
+      "check": "Small-g boundary, slope necessity and full-Tate Honda-Tate realization"
+    },
+    {
+      "id": "R38",
+      "lines": [
+        547,
+        557
+      ],
+      "topic": "criterion2",
+      "result": "PASS",
+      "check": "Divisor variant, proper incidence, generic derivative, individual Frobenius test"
+    },
+    {
+      "id": "R39",
+      "lines": [
+        558,
+        564
+      ],
+      "topic": "newton_table",
+      "result": "PASS",
+      "check": "All counts g4 through10 independently exactly certified, zero unresolved"
+    },
+    {
+      "id": "R40",
+      "lines": [
+        565,
+        572
+      ],
+      "topic": "stabilizer_credit",
+      "result": "PASS",
+      "check": "Scope and classical Antonyan attribution"
+    },
+    {
+      "id": "R41",
+      "lines": [
+        573,
+        602
+      ],
+      "topic": "stabilizer",
+      "result": "PASS",
+      "check": "Integral tensor, row signs, determinants, residues and covariance conversion"
+    },
+    {
+      "id": "R42",
+      "lines": [
+        603,
+        629
+      ],
+      "topic": "higher_count",
+      "result": "PASS",
+      "check": "General2s incidence inequalities and exceptional r=5 cases"
+    },
+    {
+      "id": "R43",
+      "lines": [
+        630,
+        654
+      ],
+      "topic": "higher_realization",
+      "result": "PASS_WITH_EDITORIAL_NOTES",
+      "check": "All L_j in cone, next-rank inequality and full Picard; E3 explicit largeness"
+    },
+    {
+      "id": "R44",
+      "lines": [
+        655,
+        674
+      ],
+      "topic": "sixform1",
+      "result": "PASS",
+      "check": "Bundle section and nonzero top Chern obstruction"
+    },
+    {
+      "id": "R45",
+      "lines": [
+        675,
+        717
+      ],
+      "topic": "sixform2",
+      "result": "PASS",
+      "check": "Localization, exact integers and residues reproduced; coefficient formula checked algebraically"
+    },
+    {
+      "id": "R46",
+      "lines": [
+        718,
+        723
+      ],
+      "topic": "scope",
+      "result": "PASS_WITH_EDITORIAL_NOTES",
+      "check": "Proportional polarizations and g<=3 boundary; E7 wording"
+    },
+    {
+      "id": "R47",
+      "lines": [
+        724,
+        731
+      ],
+      "topic": "saturation1",
+      "result": "PASS",
+      "check": "Every codimension3 W via surjective incidence derivative, including n=8"
+    },
+    {
+      "id": "R48",
+      "lines": [
+        732,
+        735
+      ],
+      "topic": "saturation2",
+      "result": "PASS",
+      "check": "Disjoint pair, real-conjugate component argument and bidegree extension"
+    },
+    {
+      "id": "R49",
+      "lines": [
+        736,
+        744
+      ],
+      "topic": "extension1",
+      "result": "PASS",
+      "check": "VdB seed, transfer setup and hypotheses"
+    },
+    {
+      "id": "R50",
+      "lines": [
+        745,
+        751
+      ],
+      "topic": "extension2",
+      "result": "PASS",
+      "check": "Single torsor, Leray naturality, full Picard, cuts and all dominators"
+    },
+    {
+      "id": "R51",
+      "lines": [
+        752,
+        759
+      ],
+      "topic": "methods",
+      "result": "PASS",
+      "check": "Provenance and method disclosure; no unsupported human/formal claim"
+    },
+    {
+      "id": "R52",
+      "lines": [
+        760,
+        791
+      ],
+      "topic": "bibliography",
+      "result": "PASS_WITH_EDITORIAL_NOTES",
+      "check": "All entries read; E1 known locator and E2 new missing credit; other details reported"
+    }
+  ],
+  "coverage": {
+    "all_lines_covered": true,
+    "covered_lines": 791,
+    "rows": 52
+  },
+  "mathematical_unresolved": [],
+  "required_before_integration": [
+    "E1: already known Milne AV I Theorem3.2 at lines231/779",
+    "E2: Goldstein-Guralnick Cor2.13 and Lemma5.1 credit"
+  ],
+  "recommended_precision": [
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8"
+  ]
+}

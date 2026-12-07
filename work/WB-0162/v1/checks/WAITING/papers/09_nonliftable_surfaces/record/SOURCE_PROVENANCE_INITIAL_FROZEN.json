@@ -1,0 +1,514 @@
+{
+  "audit_status": "IN_PROGRESS; partial source observations, not a final acceptance",
+  "manuscript_path": "/tmp/audit_geometry_inputs/unpacked/WAITING/papers/09_nonliftable_surfaces/source/VOL_III_A_MOTIVES_papers_nonliftable_surfaces.tex",
+  "manuscript_sha256": "4cfc1b22a153df0228826efc49a554b2823e823d043937802de7a124f16565e0",
+  "manuscript_bytes": 93004,
+  "checker": "/root/cyclotomic_citations, GPT-6 Astra Pro; exact inherited effort not exposed",
+  "recorded_utc": "2026-12-07T02:53:35.529547+00:00",
+  "bibliography_entries": 22,
+  "cited_keys": 21,
+  "coverage": [
+    {
+      "key": "Alterations",
+      "uses": [
+        {
+          "line": 135,
+          "locator": "Theorem~4.1"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "KleimanSmooth",
+      "uses": [
+        {
+          "line": 353,
+          "locator": "Theorems 5.2, 5.8"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "SurfMilneTate",
+      "uses": [
+        {
+          "line": 427,
+          "locator": "Theorem~3.1 and \\S3.3"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "SurfCM",
+      "uses": [
+        {
+          "line": 427,
+          "locator": "Theorem~I"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "Broe",
+      "uses": [
+        {
+          "line": 403,
+          "locator": ""
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "TateDiv",
+      "uses": [
+        {
+          "line": 403,
+          "locator": "Theorem~4"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "Waterhouse",
+      "uses": [
+        {
+          "line": 398,
+          "locator": "\\S2, pp.~526--528"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "KatzSlope",
+      "uses": [
+        {
+          "line": 331,
+          "locator": "\\S1.3"
+        },
+        {
+          "line": 342,
+          "locator": "Theorem~2.3.1"
+        },
+        {
+          "line": 394,
+          "locator": "Corollary~2.3.2"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "SGA6Spec",
+      "uses": [
+        {
+          "line": 342,
+          "locator": "expos\\'e X, (7.13.10)--(7.13.12)"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "Agugliaro",
+      "uses": [
+        {
+          "line": 345,
+          "locator": "Theorem~1.3"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "AZ",
+      "uses": [
+        {
+          "line": 38,
+          "locator": "Theorems 2.1 and 3.1"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "HZ",
+      "uses": [
+        {
+          "line": 40,
+          "locator": ""
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "Bott",
+      "uses": [
+        {
+          "line": 582,
+          "locator": "Theorem~3"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "Gysin",
+      "uses": [
+        {
+          "line": 604,
+          "locator": "Theorem~1.1"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "Deligne",
+      "uses": [
+        {
+          "line": 162,
+          "locator": "Corollary~3.2.15(i)"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "AV",
+      "uses": [
+        {
+          "line": 128,
+          "locator": "I, Theorem~3.1"
+        },
+        {
+          "line": 203,
+          "locator": "I, Theorem 11.1(c)"
+        },
+        {
+          "line": 209,
+          "locator": "I, Theorem 12.1"
+        },
+        {
+          "line": 216,
+          "locator": "I, Theorem 10.15"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "Etale",
+      "uses": [
+        {
+          "line": 152,
+          "locator": "\\S\\S20--21"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "Oort",
+      "uses": [
+        {
+          "line": 24,
+          "locator": "\\S\\S6.8--6.11"
+        },
+        {
+          "line": 216,
+          "locator": "\\S6.9"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "RS",
+      "uses": [
+        {
+          "line": 38,
+          "locator": "Theorem A and Theorem 5.1"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "SGA",
+      "uses": [],
+      "status": "UNUSED_ENTRY_PENDING_SOURCE_CHECK"
+    },
+    {
+      "key": "Stacks",
+      "uses": [
+        {
+          "line": 196,
+          "locator": "Tag 0G4G"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    },
+    {
+      "key": "VDB",
+      "uses": [
+        {
+          "line": 38,
+          "locator": ""
+        },
+        {
+          "line": 649,
+          "locator": ""
+        },
+        {
+          "line": 655,
+          "locator": "Theorem~6.3"
+        }
+      ],
+      "status": "SOURCE_CHECK_IN_PROGRESS"
+    }
+  ],
+  "downloads": [
+    {
+      "filename": "Milne_HTS_20261205.pdf",
+      "requested_url": "https://www.jmilne.org/math/xnotes/HTS.pdf",
+      "attempt_utc": "2026-12-07T02:47:25.568870+00:00",
+      "served_url": "https://www.jmilne.org/math/xnotes/HTS.pdf",
+      "content_type": "application/pdf",
+      "bytes": 767471,
+      "sha256": "48ec29354695e1188bb16efbe10065dd132228709f7d80851e9b8c1a96de07b7",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/Milne_HTS_20261205.pdf",
+      "pdf_pages": 11,
+      "text_path": "/tmp/audit_geometry_inputs/sources/Milne_HTS_20261205.txt",
+      "text_sha256": "a357f23e5d0e4830e89aca1e253c7146bc3df13ed2082d8a3a7119f1b788c4af"
+    },
+    {
+      "filename": "VanHoften_Sempliner_CM_2610_00259_v2.pdf",
+      "requested_url": "https://hexagonmath.org/pdf/2610.00259v2",
+      "attempt_utc": "2026-12-07T02:47:25.569974+00:00",
+      "served_url": "https://hexagonmath.org/pdf/2610.00259v2",
+      "content_type": "application/pdf",
+      "bytes": 528565,
+      "sha256": "9be30b902500875b75a47fc828e15f58291a1ea18b55fbeae8da9cc15a3005f9",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/VanHoften_Sempliner_CM_2610_00259_v2.pdf",
+      "pdf_pages": 25,
+      "text_path": "/tmp/audit_geometry_inputs/sources/VanHoften_Sempliner_CM_2610_00259_v2.txt",
+      "text_sha256": "3faa9cba0355652ae2907e3cd915462968ab5c73549780e2e9d0a0e0b8f22291"
+    },
+    {
+      "filename": "Agugliaro_Hodge_type_2026.pdf",
+      "requested_url": "https://ems.press/content/serial-article-files/53071?nt=1",
+      "attempt_utc": "2026-12-07T02:47:25.570543+00:00",
+      "served_url": "https://ems.press/content/serial-article-files/53071?nt=1",
+      "content_type": "application/pdf",
+      "bytes": 632935,
+      "sha256": "2df0c9380e037c977b8efed2f764456c490d1e89e5f81a088741e086b93eaa81",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/Agugliaro_Hodge_type_2026.pdf",
+      "pdf_pages": 50,
+      "text_path": "/tmp/audit_geometry_inputs/sources/Agugliaro_Hodge_type_2026.txt",
+      "text_sha256": "438851882575d55ede28bf322823720d8c90e511f6ba7d78131bdfaa0caf8d98"
+    },
+    {
+      "filename": "Broe_Tate_fourfolds_2608_28651_v1.pdf",
+      "requested_url": "https://arxiv.org/pdf/2608.28651v1",
+      "attempt_utc": "2026-12-07T02:47:25.571259+00:00",
+      "served_url": "https://arxiv.org/pdf/2608.28651v1",
+      "content_type": "application/pdf",
+      "bytes": 434511,
+      "sha256": "43d4632d64ef53504665e944986894ab3cdb99dedcd7725ff8e49b2f2afd8dbd",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/Broe_Tate_fourfolds_2608_28651_v1.pdf",
+      "pdf_pages": 25,
+      "text_path": "/tmp/audit_geometry_inputs/sources/Broe_Tate_fourfolds_2608_28651_v1.txt",
+      "text_sha256": "ca8af545d10c6f237ef78a226513c00b008f868adddca04a3c55bfe1e4e8a858"
+    },
+    {
+      "filename": "Hu_Zhang_nonliftable_2607_18588_v1.pdf",
+      "requested_url": "https://arxiv.org/pdf/2607.18588v1",
+      "attempt_utc": "2026-12-07T02:47:25.572277+00:00",
+      "served_url": "https://arxiv.org/pdf/2607.18588v1",
+      "content_type": "application/pdf",
+      "bytes": 357081,
+      "sha256": "070410c083054abf72c3fa1496825591ac6898205295d492b615dff8c15ed791",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/Hu_Zhang_nonliftable_2607_18588_v1.pdf",
+      "pdf_pages": 14,
+      "text_path": "/tmp/audit_geometry_inputs/sources/Hu_Zhang_nonliftable_2607_18588_v1.txt",
+      "text_sha256": "94a6b5c69f4777e1f118ba5e9a6ad877a82ab9805edf46146d754e4b12b3615a"
+    },
+    {
+      "filename": "Milne_AV_2008_v200.pdf",
+      "requested_url": "https://www.jmilne.org/math/CourseNotes/AV.pdf",
+      "attempt_utc": "2026-12-07T02:47:30.087570+00:00",
+      "served_url": "https://www.jmilne.org/math/CourseNotes/AV.pdf",
+      "content_type": "application/pdf",
+      "bytes": 1291594,
+      "sha256": "f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/Milne_AV_2008_v200.pdf",
+      "pdf_pages": 172,
+      "text_path": "/tmp/audit_geometry_inputs/sources/Milne_AV_2008_v200.txt",
+      "text_sha256": "a027c94d4490ac6090b67408e203800aa4891facb1786d535f44d0099632cf0f"
+    },
+    {
+      "filename": "Milne_LEC_221.pdf",
+      "requested_url": "https://www.jmilne.org/math/CourseNotes/LEC.pdf",
+      "attempt_utc": "2026-12-07T02:47:30.533602+00:00",
+      "served_url": "https://www.jmilne.org/math/CourseNotes/LEC.pdf",
+      "content_type": "application/pdf",
+      "bytes": 1514442,
+      "sha256": "ac4f122f371d38a44c58c296b7dbf88081d89d2de2334070bff3606771c01077",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/Milne_LEC_221.pdf",
+      "pdf_pages": 202,
+      "text_path": "/tmp/audit_geometry_inputs/sources/Milne_LEC_221.txt",
+      "text_sha256": "d79f618799e3c206c039785f6b19608534f2d1efe622ab1c2667a2fc6529d1d0"
+    },
+    {
+      "filename": "Oort_moduli_2013.pdf",
+      "requested_url": "https://webspace.science.uu.nl/~oort0109/OortFinalEdited.pdf",
+      "attempt_utc": "2026-12-07T02:47:30.766628+00:00",
+      "served_url": "https://webspace.science.uu.nl/~oort0109/OortFinalEdited.pdf",
+      "content_type": "application/pdf",
+      "bytes": 698196,
+      "sha256": "af96b2322266d7cb706af56fb3580a410f1aaf2c232bfd357c01f8af05929bf2",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/Oort_moduli_2013.pdf",
+      "pdf_pages": 62,
+      "text_path": "/tmp/audit_geometry_inputs/sources/Oort_moduli_2013.txt",
+      "text_sha256": "083cb2030ee0cf7a8db0f00238293c0e4f6e1f29dc34acfa86029093049c8c5c"
+    },
+    {
+      "filename": "Katz_slope_1979.pdf",
+      "requested_url": "https://www.numdam.org/item/AST_1979__63__113_0.pdf",
+      "attempt_utc": "2026-12-07T02:47:30.814602+00:00",
+      "served_url": "https://www.numdam.org/item/AST_1979__63__113_0.pdf",
+      "content_type": "application/pdf",
+      "bytes": 3395507,
+      "sha256": "dccaa89efa4a65410d9d8d54e45dbd7d72b2f68d7fb86f5f9b834b6f363ebcf5",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/Katz_slope_1979.pdf",
+      "pdf_pages": 52,
+      "text_path": "/tmp/audit_geometry_inputs/sources/Katz_slope_1979.txt",
+      "text_sha256": "e76b5abebb0672ca40bdba5c007a5018f189fdcf86a6d3f1ac31ed608f4fe30c"
+    },
+    {
+      "filename": "Kleiman_smoothing_1969.pdf",
+      "requested_url": "https://www.numdam.org/item/PMIHES_1969__36__281_0.pdf",
+      "attempt_utc": "2026-12-07T02:47:31.225203+00:00",
+      "served_url": "https://www.numdam.org/item/PMIHES_1969__36__281_0.pdf",
+      "content_type": "application/pdf",
+      "bytes": 1895809,
+      "sha256": "4c4821e26183e640f9139184de7df69ef0cb744179091ee683d806d254386d6e",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/Kleiman_smoothing_1969.pdf",
+      "pdf_pages": 18,
+      "text_path": "/tmp/audit_geometry_inputs/sources/Kleiman_smoothing_1969.txt",
+      "text_sha256": "cde31ebe78efabbc6dec05cf4b57b1643b82d8e12600b1aafbd19a5ebb999808"
+    },
+    {
+      "filename": "Waterhouse_1969.pdf",
+      "requested_url": "https://www.numdam.org/item/ASENS_1969_4_2_521_0.pdf",
+      "attempt_utc": "2026-12-07T02:47:34.033774+00:00",
+      "status": "FAILED",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "filename": "Deligne_Hodge_II_1971.pdf",
+      "requested_url": "https://www.numdam.org/item/PMIHES_1971__40__5_0.pdf",
+      "attempt_utc": "2026-12-07T02:47:34.416800+00:00",
+      "served_url": "https://www.numdam.org/item/PMIHES_1971__40__5_0.pdf",
+      "content_type": "application/pdf",
+      "bytes": 5404038,
+      "sha256": "748edefb44fded8af67869abfed87062d66977d25b5d12f7d014f1810a063c3f",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/Deligne_Hodge_II_1971.pdf",
+      "pdf_pages": 54,
+      "text_path": "/tmp/audit_geometry_inputs/sources/Deligne_Hodge_II_1971.txt",
+      "text_sha256": "583edc3329aca7db4ca7e2958265f44cb11b01e8572dc52437c84731a7ce728f"
+    },
+    {
+      "filename": "VanDobbenDeBruyn_nonliftable_1902_07885.pdf",
+      "requested_url": "https://arxiv.org/pdf/1902.07885",
+      "attempt_utc": "2026-12-07T02:47:34.457700+00:00",
+      "served_url": "https://arxiv.org/pdf/1902.07885",
+      "content_type": "application/pdf",
+      "bytes": 845657,
+      "sha256": "c94d84d7e15e2c573ca69f2f288e7c6d27c1417a99a8d20a095690fee19f988f",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/VanDobbenDeBruyn_nonliftable_1902_07885.pdf",
+      "pdf_pages": 26,
+      "text_path": "/tmp/audit_geometry_inputs/sources/VanDobbenDeBruyn_nonliftable_1902_07885.txt",
+      "text_sha256": "0b2db9ecc7d860cb6895eadb6192bcd8c045152b61b279ef1510b91c7cae3f79"
+    },
+    {
+      "filename": "Achinger_Zdanowicz_nonliftable_1606_04027.pdf",
+      "requested_url": "https://arxiv.org/pdf/1606.04027",
+      "attempt_utc": "2026-12-07T02:47:34.468962+00:00",
+      "served_url": "https://arxiv.org/pdf/1606.04027",
+      "content_type": "application/pdf",
+      "bytes": 231617,
+      "sha256": "576886e5f1f02460157a93eee379acc227b1791a3a183a57446e8845378374ea",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/Achinger_Zdanowicz_nonliftable_1606_04027.pdf",
+      "pdf_pages": 10,
+      "text_path": "/tmp/audit_geometry_inputs/sources/Achinger_Zdanowicz_nonliftable_1606_04027.txt",
+      "text_sha256": "8935a920b8b0023a36371494038cbc908b84b911106f9143ea1626eb6c2068d5"
+    },
+    {
+      "filename": "Roessler_Schroeer_MoretBailly.pdf",
+      "requested_url": "https://people.maths.ox.ac.uk/rossler/mypage/pdf-files/MoretBaillyFamilies.pdf",
+      "attempt_utc": "2026-12-07T02:47:36.129562+00:00",
+      "served_url": "https://people.maths.ox.ac.uk/rossler/mypage/pdf-files/MoretBaillyFamilies.pdf",
+      "content_type": "application/pdf",
+      "bytes": 455920,
+      "sha256": "b920ec6bdfa7bff1459acc6e4947c118c808b127f2d0d0db4cca257b0434e3ea",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/Roessler_Schroeer_MoretBailly.pdf",
+      "pdf_pages": 31,
+      "text_path": "/tmp/audit_geometry_inputs/sources/Roessler_Schroeer_MoretBailly.txt",
+      "text_sha256": "aebb4bf4912159347639ab703adea7050ac38d04c796c2ea4148f8e5cb1698bf"
+    },
+    {
+      "filename": "Florence_Izquierdo_LucchiniArteche_2206_14119.pdf",
+      "requested_url": "https://arxiv.org/pdf/2206.14119",
+      "attempt_utc": "2026-12-07T02:47:37.167011+00:00",
+      "served_url": "https://arxiv.org/pdf/2206.14119",
+      "content_type": "application/pdf",
+      "bytes": 295899,
+      "sha256": "d25212b0e10f59d31ef059a8920ebdb9ddfb04a1ab2028ef91be0dd4c38c0892",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/Florence_Izquierdo_LucchiniArteche_2206_14119.pdf",
+      "pdf_pages": 20,
+      "text_path": "/tmp/audit_geometry_inputs/sources/Florence_Izquierdo_LucchiniArteche_2206_14119.txt",
+      "text_sha256": "56903dffba9981e5c597b7ddd506e88dc1a26616d0b50ee5534ec63c0719967f"
+    },
+    {
+      "filename": "Antei_Biswas_Emsalem_1606_08671.pdf",
+      "requested_url": "https://arxiv.org/pdf/1606.08671",
+      "attempt_utc": "2026-12-07T02:47:37.269040+00:00",
+      "status": "FAILED",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "filename": "Edidin_Graham_Bott_alggeom9508001.pdf",
+      "requested_url": "https://arxiv.org/pdf/alg-geom/9508001",
+      "attempt_utc": "2026-12-07T02:47:37.622454+00:00",
+      "served_url": "https://arxiv.org/pdf/alg-geom/9508001",
+      "content_type": "application/pdf",
+      "bytes": 216246,
+      "sha256": "ca72ffd7a41b79ca07ec7cd819fbd4c1e55bb55a1fb4b43ae38f41b7a33d9155",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/Edidin_Graham_Bott_alggeom9508001.pdf",
+      "pdf_pages": 19,
+      "text_path": "/tmp/audit_geometry_inputs/sources/Edidin_Graham_Bott_alggeom9508001.txt",
+      "text_sha256": "6c7fdc3c16075354990d5c384feafd977786f8e03f3e9ce7a09ff959d6e470a0"
+    },
+    {
+      "filename": "Darondeau_Pragacz_Gysin_1510_07852.pdf",
+      "requested_url": "https://arxiv.org/pdf/1510.07852",
+      "attempt_utc": "2026-12-07T02:47:38.524331+00:00",
+      "served_url": "https://arxiv.org/pdf/1510.07852",
+      "content_type": "application/pdf",
+      "bytes": 217265,
+      "sha256": "a1903ee824f3bcd9f1359c2c5d58b647094ca3a3516b612c522afd5110feb257",
+      "status": "DOWNLOADED_PDF",
+      "path": "/tmp/audit_geometry_inputs/sources/Darondeau_Pragacz_Gysin_1510_07852.pdf",
+      "pdf_pages": 16,
+      "text_path": "/tmp/audit_geometry_inputs/sources/Darondeau_Pragacz_Gysin_1510_07852.txt",
+      "text_sha256": "29906d8ae068ee111572c1ba034d5e2c1180591a61ddd471e1fc97e4ed278711"
+    }
+  ],
+  "read_status_note": "Downloaded does not imply inspected. Per-source exact read scopes are maintained in SOURCES_AND_PRIOR_ART.md. No third-party source files are included in deliverables."
+}

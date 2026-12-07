@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "findings": 44,
+  "external_source_findings": 37,
+  "active_keys": 28,
+  "global_rows": 136,
+  "prefixes": {
+    "LITERATURE.tsv": {
+      "preserved_prefix_sha256": "19747ea68a5f8e97ba81f62aa28efd9304fb2b629b8d54b3d651f08032bc2d7d",
+      "current_sha256": "1cf48cb368d2d804b28576e4d58acca033834f3736ea988a840aa44ac054e1bb"
+    },
+    "LITERATURE.md": {
+      "preserved_prefix_sha256": "7654b29a0c0d18b58fb1a34ccd7c45915ce9425e8cc957f00176e7d13f83aa28",
+      "current_sha256": "dac1e59bff916c20f3e6cafffc10a6a16ef422edade1ef702cda733e47aae8a7"
+    },
+    "AUDIT_GEOMETRY_PAPERS_20261206_references.bib": {
+      "preserved_prefix_sha256": "77e866d6679817994c9dd4cb4716bdce5a997ba3105d189689845b55f4182c79",
+      "current_sha256": "529929fbecc9d86b979a2e233da8bf0f61a188c38467156261ab581652f6a2f1"
+    }
+  },
+  "scope": "Record/schema/artifact-hash consistency only; no extra scientific test claimed."
+}

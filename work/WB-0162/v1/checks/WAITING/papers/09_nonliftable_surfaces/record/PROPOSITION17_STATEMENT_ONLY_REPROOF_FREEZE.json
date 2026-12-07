@@ -1,0 +1,115 @@
+{
+  "task": "Paper09 separately protected Proposition17 statement-only re-proof",
+  "frozen_at_utc": "2026-12-07T03:26:31.291778+00:00",
+  "reviewer": {
+    "agent": "/root/albanese_cd_independent",
+    "model": "GPT-6 Astra Pro",
+    "effort": "inherited; exact setting not exposed",
+    "human_verification": false,
+    "different_model_verification": false,
+    "formal_verification": false
+  },
+  "report": {
+    "file": "PROPOSITION17_STATEMENT_ONLY_REPROOF.md",
+    "bytes": 27667,
+    "sha256": "e10a1406f9914d5aa32bc4a6e30d2e4db1477ffe8bb192029f7160c8fb7a621b"
+  },
+  "authorized_statement_message": {
+    "from": "/root",
+    "exact_delivery_timestamp_exposed": false,
+    "received_before_utc": "2026-12-07T03:10:34Z",
+    "normalized_transcription_in_report_section": "1",
+    "author_proof_supplied": false,
+    "source_hint_supplied": false
+  },
+  "prior_protected_packet": {
+    "file": "MAIN_STATEMENTS_GEOMETRY_ONLY.md",
+    "bytes": 5557,
+    "sha256": "95f11f99b627ad30922d9ae5d8d335b0b6c5a0133b477daf8981576079e7ed2b"
+  },
+  "prior_geometry_freeze": {
+    "file": "GEOMETRY_STATEMENT_ONLY_REPROOF.md",
+    "sha256": "54c81713da3cc42afa1ae5b786b31d8ef11480d8d527810e795c203cc7a4e92a",
+    "frozen_at_utc": "2026-12-07T03:17:21.542687Z"
+  },
+  "explicit_import": {
+    "author": "Remy van Dobben de Bruyn",
+    "publication": "Duke Mathematical Journal 170(7) (2021), 1251-1289",
+    "version": "arXiv:1902.07885v2, 2019-03-12",
+    "locators": [
+      "Lemma4.3 p19",
+      "Proposition5.3 p21",
+      "Construction6.1 p22",
+      "Theorem6.3 p22, proof pp22-24"
+    ],
+    "scope": "Any algebraically closed characteristic-p field, any supersingular curve of genus at least two, sufficiently high smooth general divisors in a selected very ample linear series on C^3, every field extension, smooth proper rational dominators",
+    "independently_reproved_seed_theorem_claimed": false,
+    "local_source": "/tmp/paper09_prop17_independent_sources/van_Dobben_de_Bruyn_1902.07885v2.pdf",
+    "retrieved_at_utc": "2026-12-07T03:19:34.580001+00:00",
+    "bytes": 845657,
+    "sha256": "c94d84d7e15e2c573ca69f2f288e7c6d27c1417a99a8d20a095690fee19f988f"
+  },
+  "exposure_boundary": {
+    "paper09_manuscript_proofs_read": false,
+    "other_workers_proofs_read": false,
+    "manuscript_source_notes_programs_bibliography_read": false,
+    "full_seed_paper_read_after_original_geometry_freeze": true,
+    "exact_first_full_text_time_known": false,
+    "first_full_text_time_interval_utc": [
+      "2026-12-07T03:17:21.542687Z",
+      "2026-12-07T03:19:34.580001Z"
+    ],
+    "earlier_incidental_kleiman_exposure_retained": true,
+    "additional_unrequested_public_result": {
+      "url": "https://riemann.tamnd.com/learn/abelian-varieties/",
+      "event_id": "turn250949775search11",
+      "opened": false,
+      "used_as_source": false,
+      "content": "General abelian-variety coherent cohomology and duality background; no Proposition17 statement or proof",
+      "time_interval_utc": [
+        "2026-12-07T03:17:21.542687Z",
+        "2026-12-07T03:20:58Z"
+      ]
+    }
+  },
+  "check_rows": [
+    {
+      "clause": "Prescribed ambient A and actual smooth connected scheme-theoretic kernel",
+      "status": "PROVED",
+      "sections": "5,7"
+    },
+    {
+      "clause": "Smooth connected projective embedded surface",
+      "status": "PROVED",
+      "sections": "4-7"
+    },
+    {
+      "clause": "Full connected Picard scheme isomorphism",
+      "status": "PROVED",
+      "sections": "3-7"
+    },
+    {
+      "clause": "Embedding is the Albanese morphism up to translation",
+      "status": "PROVED",
+      "sections": "7.2"
+    },
+    {
+      "clause": "Universal non-domination by liftable smooth proper varieties",
+      "status": "PROVED_RELATIVE_TO_EXPLICIT_PUBLISHED_SEED",
+      "sections": "2.1,7.1,8"
+    },
+    {
+      "clause": "Every abelian direct factor allowed",
+      "status": "PROVED",
+      "sections": "8"
+    },
+    {
+      "clause": "Additional general transfer for seed dimension at least two",
+      "status": "PROVED",
+      "sections": "9"
+    }
+  ],
+  "status": "COMPLETE_PROTECTED_FREEZE",
+  "subsequent_draft_comparison_performed": false,
+  "third_party_files_in_deliverables": false
+}

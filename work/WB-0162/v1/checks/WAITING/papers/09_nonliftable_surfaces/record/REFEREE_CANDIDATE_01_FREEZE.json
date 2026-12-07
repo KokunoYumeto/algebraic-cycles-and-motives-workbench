@@ -1,0 +1,162 @@
+{
+  "frozen_at_utc": "2026-12-07T03:46:41.029494+00:00",
+  "reviewer": "GPT-6 Astra Pro /root/recover_archive; inherited effort (exact setting not exposed)",
+  "candidate": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/manuscript_candidate_01.tex",
+    "bytes": 111881,
+    "sha256": "b1e61b0b4f414f4be63f3f1aa8e4828214bf83d5ecaaefa2563c420337097f6c"
+  },
+  "verdict": "Mathematics and stated computation evidence accepted; no manuscript edits made. Production gates remain separate.",
+  "formal_statements": 18,
+  "source_lines": 791,
+  "reports": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/REFEREE_CANDIDATE_01.md",
+      "bytes": 27255,
+      "sha256": "ae4ec11481b86f732aa1175dfcd74b8a17895d46125d94b42d80607c636d25b7"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/COMPUTATION_REVIEW_FINAL_CANDIDATE_01.md",
+      "bytes": 17066,
+      "sha256": "69a25dd2cfaefb2a57f0fd36c215f92e9121308a2a151fdc20caff194f29f789"
+    }
+  ],
+  "events": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/CHECK_EVENTS_referee_candidate_01.tsv",
+    "bytes": 23719,
+    "sha256": "12ee2a93c0637a3043db3071513470ba7ce5f395b0436ddd13e12c154d4dbdb6"
+  },
+  "event_rows": 64,
+  "replay_evidence": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/code/nonliftable_surfaces/referee_final_replay/REFEREE_FINAL_REPLAY.json",
+      "bytes": 8944,
+      "sha256": "d0c0db7e8924a92f1886c98dc2562b6c198fc51d917615bc4e84eb6c625917e8"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/code/nonliftable_surfaces/referee_final_replay/main_driver/REPLAY.json",
+      "bytes": 22536,
+      "sha256": "1daf5467f0d9361ba3c95b41410df1b4e3ef97563ca31bd6c53c91bb49b08f8d"
+    }
+  ],
+  "delivered_programs": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/code/nonliftable_surfaces/check_four_forms.py",
+      "bytes": 2186,
+      "sha256": "9cbe71ff541cdbdae1d959b3dab7eb18146e720bf79994fb26a07ca13d573f68"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/code/nonliftable_surfaces/fivefold_profiles.py",
+      "bytes": 1793,
+      "sha256": "a5de4912a78a68045efe26a3c3087361aa7da4cd4d95168565b438c6ced7115a"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/code/nonliftable_surfaces/fourfold_newton.py",
+      "bytes": 2161,
+      "sha256": "50351958e846414e846942b3b7db255a6abbeb3b6d1cf371b7bd4cb7461fc50a"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/code/nonliftable_surfaces/frobenius_examples.py",
+      "bytes": 903,
+      "sha256": "1dc808c52af920bcac6ef804ad52a571ba21f26903907fcd36496f8615d13bdf"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/code/nonliftable_surfaces/frobenius_incidence.py",
+      "bytes": 2720,
+      "sha256": "b8989fcd8853eaf740b090dbad48f1ae30349f42500b142b5d7edb89da404bf0"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/code/nonliftable_surfaces/higher_surface_null_planes.py",
+      "bytes": 1425,
+      "sha256": "6281e8f0c401b1d4e27ef0dc4382fb3b6f039b2e0b5cc65f485d8f0cffb032d4"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/code/nonliftable_surfaces/newton_incidence.py",
+      "bytes": 6404,
+      "sha256": "352d76de1b2f592525ff1267ebe1daff43a22c63055e59071c97a64b671c9be2"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/code/nonliftable_surfaces/null_planes_schur_mod.py",
+      "bytes": 2317,
+      "sha256": "de91619944d5141d6d59fa91d7e07fafd59a59d23847ca7defc26cc9f87b06f5"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/code/nonliftable_surfaces/small_factor_counts.py",
+      "bytes": 987,
+      "sha256": "d040a8359037104df5eabd25cfdd375a3d21af2cd8fda564695c600eea22bcbf"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/code/nonliftable_surfaces/adverse_checks.py",
+      "bytes": 11703,
+      "sha256": "c3a1509a1eb56f6dff9c89543768dc17f079b5b4cc3881bfd6bffa203633a832"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/code/nonliftable_surfaces/replay.py",
+      "bytes": 4076,
+      "sha256": "de7644dceda847df60dc1a083d241cfab28943fb1b740bda9513b09c93e7740e"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/code/nonliftable_surfaces/replay_inputs.json",
+      "bytes": 12711,
+      "sha256": "26a65ac184dd990768f80bf45b29ec15fa866fd2098fca1a8b808beba694147c"
+    }
+  ],
+  "primary_pdf_interfaces_read": [
+    {
+      "path": "/tmp/audit_geometry_inputs/sources/Broe_Tate_fourfolds_2608_28651_v1.pdf",
+      "bytes": 434511,
+      "sha256": "43d4632d64ef53504665e944986894ab3cdb99dedcd7725ff8e49b2f2afd8dbd"
+    },
+    {
+      "path": "/tmp/audit_geometry_inputs/sources/Antonyan_Oeding_translation_2022.pdf",
+      "bytes": 535556,
+      "sha256": "6558227b5ea1b688f0892d4e6accbd75972f3de6e90e27f4209b7b668ec6cea4"
+    },
+    {
+      "path": "/tmp/audit_geometry_inputs/sources/Kleiman_smoothing_1969.pdf",
+      "bytes": 1895809,
+      "sha256": "4c4821e26183e640f9139184de7df69ef0cb744179091ee683d806d254386d6e"
+    },
+    {
+      "path": "/tmp/audit_geometry_inputs/sources/VanDobbenDeBruyn_nonliftable_1902_07885.pdf",
+      "bytes": 845657,
+      "sha256": "c94d84d7e15e2c573ca69f2f288e7c6d27c1417a99a8d20a095690fee19f988f"
+    }
+  ],
+  "protected_reports_preserved": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/NEWTON_STATEMENT_ONLY_REPROOF.md",
+      "bytes": 51309,
+      "sha256": "b3a23b969a2e3f3e17479223ebc64ce1c983bf52be16fa4a4b4d00588ff8d854"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/PROP16_STATEMENT_ONLY_REPROOF.md",
+      "bytes": 11380,
+      "sha256": "a52ccf28e88337b45b2afbbbf382f56e354bce1d74adc4caa96d9d6906637aae"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/SMOOTH_DENSITY_STATEMENT_ONLY_REPROOF.md",
+      "bytes": 23601,
+      "sha256": "e9a85816cfebb0933cfcf0d17020d3babbd980a8221c2ff1f529deaa80d6995d"
+    }
+  ],
+  "external_source_correction": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/OORT_SOURCE_INDEX_CORRECTION.md",
+      "bytes": 5208,
+      "sha256": "318751e1adbd11be5a3257bd9216cfb3b0e06121cbed5011fa7693442b8eee4a"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/OORT_SOURCE_INDEX_CORRECTION.json",
+      "bytes": 2349,
+      "sha256": "8ea181ff99d5469d20f95bfb8163f85ded5d4df3ddc47c221f6d7f3fbfc17889"
+    }
+  ],
+  "limits": [
+    "No unseen final PDF or later source hash accepted.",
+    "No proof-assistant or human verification claimed.",
+    "Deep imported theorems are identified, not recursively reproved.",
+    "Symbolic rank fallback reviewed but not exercised by the delivered g4..10 cases.",
+    "Missing optional historical modulo-five input is not treated as replayed."
+  ]
+}

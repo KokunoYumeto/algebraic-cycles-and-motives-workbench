@@ -1,0 +1,201 @@
+{
+  "status": "PASS",
+  "program_hashes": {
+    "source_fetch09.py": "ac27885da947ec8501848fb5ab838e73442e0eb8ef6f3a77e9ac66b37899dbc8",
+    "compile_source_findings09.py": "6886440668de31b49ac35765b49652a313eff455e9d69c7c3cae4c50f6ffb4f9",
+    "compile_literature09.py": "ff938320b2bcc00495c23782229abc60be27be47d46cc075f64916e5764eec72",
+    "replay_operational09.py": "2db3a97fd5561473cfdcf00104afd738b5dbf37230bd48a67457b3967596f981"
+  },
+  "events": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/CHECK_EVENTS_operational_programs.tsv",
+    "rows": 4,
+    "sha256": "f3aa848d1a5963033ba29a5a3af2377bdaf744386e6b11ad690667effac0f1a3"
+  },
+  "files": [
+    {
+      "path": "COMMANDS.json",
+      "bytes": 2424,
+      "sha256": "6c3576180f4da2a2ecb03537fb47b75e72a1d9788bd52e702b2c5aa26e5808b2"
+    },
+    {
+      "path": "DELIVERED_INPUT_INVENTORY.json",
+      "bytes": 6222,
+      "sha256": "ba7fab46c1c1a328cca24164510e98bf82e726892df86ef1614ee440df152a11"
+    },
+    {
+      "path": "DRIVER_INVOCATION.json",
+      "bytes": 1629,
+      "sha256": "92e2993b7a93d35d73de2b97e7d4ddff4c9c0077eb198d39f248773e99f86954"
+    },
+    {
+      "path": "FRESH_ACQUISITION_RESULTS.json",
+      "bytes": 30110,
+      "sha256": "d59d0f7499d32db044e46b376f21cbad3f4e679553f8a0d2711d58213403363a"
+    },
+    {
+      "path": "LITERATURE_SEED_DERIVATION.json",
+      "bytes": 833,
+      "sha256": "844a44b6880931e387c1531d41bcedc9530861d8d33479c7490cdf2672a2b0c6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4055,
+      "sha256": "d720277bee27582e06acbb57a670dad6b5654fcb3d3527470f1642865f349fe0"
+    },
+    {
+      "path": "REPLAY_RESULT.json",
+      "bytes": 4804,
+      "sha256": "594c8ab4b7e0cdc763786ef1fae71b78c935acba23d8c4b47ef73e0b35a9d3c5"
+    },
+    {
+      "path": "VALIDATION.json",
+      "bytes": 1679,
+      "sha256": "192951a2bdbd4a98b0f95acae1bf8068bc7ca33b73e0fa5c7fe72f3f742733fa"
+    },
+    {
+      "path": "driver_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "driver_stdout.txt",
+      "bytes": 4804,
+      "sha256": "594c8ab4b7e0cdc763786ef1fae71b78c935acba23d8c4b47ef73e0b35a9d3c5"
+    },
+    {
+      "path": "fetch_INPUTS.json",
+      "bytes": 376,
+      "sha256": "12984f266514eccf45dbfe081f43d6d28cea15b664bd0e52ea151b27cc0cf426"
+    },
+    {
+      "path": "fetch_OUTPUTS.json",
+      "bytes": 582,
+      "sha256": "775b761c08ae0628009c7d691790d2cc0dbace20829e8bccc8b799d8052d2558"
+    },
+    {
+      "path": "fetch_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "fetch_stdout.txt",
+      "bytes": 6975,
+      "sha256": "d317acaadcbdc4e974d4ce23d75ec9ab8705cf2fb48eb2e034f5cd2a24ae4a08"
+    },
+    {
+      "path": "findings_INPUTS.json",
+      "bytes": 2442,
+      "sha256": "c5b47ac501f65d97fa0a8a74bdc3fb495a61d39a4ed4fb0bca69a786d64369ee"
+    },
+    {
+      "path": "findings_OUTPUTS.json",
+      "bytes": 2825,
+      "sha256": "2b0906c6edcef6adbc90420bea293eff67d1021c186ba9d6205800a8b671a67c"
+    },
+    {
+      "path": "findings_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "findings_stdout.txt",
+      "bytes": 545,
+      "sha256": "b18f36287420c97f24136ffff200f74952c3954a997a1ea421d53cae415e5068"
+    },
+    {
+      "path": "generated_outputs/fetch/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_REACQUISITION_20261207.json",
+      "bytes": 30110,
+      "sha256": "d59d0f7499d32db044e46b376f21cbad3f4e679553f8a0d2711d58213403363a"
+    },
+    {
+      "path": "generated_outputs/findings/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json",
+      "bytes": 89720,
+      "sha256": "c1c34ca0e10c00f825f35d5bd776aa2cce0fe1ca7012d8eb720b78f785fc377a"
+    },
+    {
+      "path": "generated_outputs/findings/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.tsv",
+      "bytes": 66124,
+      "sha256": "bdfafbd909209e922c46c61bced277c92ed32507e8bf1b401b5c7481e2a9194b"
+    },
+    {
+      "path": "generated_outputs/literature/AUDIT_GEOMETRY_PAPERS_20261206_references.bib",
+      "bytes": 91434,
+      "sha256": "c6af60065c7f4a30c70e40b2d5238728b796590e774e1d83e1afc978fb295ad9"
+    },
+    {
+      "path": "generated_outputs/literature/LITERATURE.md",
+      "bytes": 179010,
+      "sha256": "58c470038336534d64da67bb975a625901acfffdd2eca86b1c17d37da0249ab3"
+    },
+    {
+      "path": "generated_outputs/literature/LITERATURE.tsv",
+      "bytes": 359370,
+      "sha256": "a5e3ca040602cdb7fb836c5ca92c5a71b73d7f1ccee871d7225e4e6608ac8158"
+    },
+    {
+      "path": "generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/BIBLIOGRAPHY_09_ADDITIONS.bib",
+      "bytes": 19574,
+      "sha256": "56ff8a6e91f63de35c12a2626e9904357369e7c4240c9b6ca26af81c42fc8115"
+    },
+    {
+      "path": "generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/CHECK_EVENTS_citations.tsv",
+      "bytes": 77214,
+      "sha256": "5b149f8454eacc60273aee3fdc0de7ace8d7878c993f9dbc28a2c7c3df26e063"
+    },
+    {
+      "path": "generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/CITATION_KEY_COVERAGE.json",
+      "bytes": 29453,
+      "sha256": "1432f83425d12402b305befd028137ad483b31f222689495329a09dfb5e88fd8"
+    },
+    {
+      "path": "generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/CITATION_KEY_COVERAGE.tsv",
+      "bytes": 22449,
+      "sha256": "7c3a4ba99ec49359d29f1631ff8713a538fa2120a8cb18d305e59187aaf4bbc2"
+    },
+    {
+      "path": "generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/LITERATURE_APPEND_09_PROVENANCE.json",
+      "bytes": 1641,
+      "sha256": "f33919b5aa71c6c245b8eebf0fa0f0030e2361e56659191e491d31b39a768f45"
+    },
+    {
+      "path": "generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCES_AND_PRIOR_ART.md",
+      "bytes": 12025,
+      "sha256": "702eec0db235253b2e60e7e50dcf223cae8ea1615d87b340258a071e552e701d"
+    },
+    {
+      "path": "generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_FINAL_MANIFEST.json",
+      "bytes": 2192,
+      "sha256": "29199c4bf1b59401e037b86dd12823f421bf62351dcafb5473f3f5d378311f14"
+    },
+    {
+      "path": "generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_PROVENANCE.json",
+      "bytes": 190007,
+      "sha256": "a85470c887eac26837d1a53b7ec211ff7cfd183688ccb60f2a904f043227727b"
+    },
+    {
+      "path": "generated_outputs/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_SEARCH_LIMITS.json",
+      "bytes": 2011,
+      "sha256": "83501cd79690d4414069ecce74360de1dd730890c10aebdd6420ee9d8003cdd7"
+    },
+    {
+      "path": "literature_INPUTS.json",
+      "bytes": 3698,
+      "sha256": "854e8bec2a627c3edbc0d92d473d0b5fef6d9f3f6e1a176202d7812bbdeed239"
+    },
+    {
+      "path": "literature_OUTPUTS.json",
+      "bytes": 5489,
+      "sha256": "4a23b1824920ae055288e939eaa177f71777d4e9566346e4ba022ed0475a993e"
+    },
+    {
+      "path": "literature_stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "literature_stdout.txt",
+      "bytes": 2192,
+      "sha256": "29199c4bf1b59401e037b86dd12823f421bf62351dcafb5473f3f5d378311f14"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-12-07T04:19:07.164672+00:00",
+  "finished_utc": "2026-12-07T04:19:26.031226+00:00",
+  "base": "/tmp/paper09_operational_20261207_0417_inputs",
+  "work": "/tmp/paper09_operational_20261207_0417_run",
+  "sources": "/tmp/paper09_operational_20261207_0417_sources",
+  "checks": [
+    {
+      "program": "compile_source_findings09.py",
+      "status": "PASS",
+      "findings": 44,
+      "external_findings": 37,
+      "comparison": "Every pre-existing accepted row field agrees exactly; only explicit operational provenance fields are added.",
+      "source_bytes_available": false,
+      "fresh_source_rehash_claims": 0,
+      "historical_hash_rows": 44
+    },
+    {
+      "program": "compile_literature09.py",
+      "status": "PASS",
+      "keys_compared": 28,
+      "exact_coverage_match": true,
+      "input_rows": 97,
+      "output_rows": 136,
+      "events": 87,
+      "unchanged_seed_prefixes": true,
+      "normalized_entries_preserved": [
+        "nonlift-BroeJiang2026",
+        "nonlift-KnopFlagCorrection",
+        "nonlift-AnteiBiswasEmsalemWithdrawn2016",
+        "k17-catalogue",
+        "ktower-checkpoint-11"
+      ],
+      "historical_source_hash_records": 36,
+      "fresh_source_rehash_claims": 0
+    },
+    {
+      "program": "source_fetch09.py",
+      "status": "PASS_ACQUISITION_CONTROL",
+      "requests": 32,
+      "fresh_downloads": 30,
+      "honest_failures": 2,
+      "retries": 0,
+      "cached_external_inputs": 0,
+      "historical_hash_mismatches": [],
+      "scope": "Download success/failure and actual returned-byte hashes only; no mathematical source re-reading or theorem verification."
+    },
+    {
+      "program": "replay_operational09.py",
+      "status": "PASS",
+      "driver_sha256": "2db3a97fd5561473cfdcf00104afd738b5dbf37230bd48a67457b3967596f981",
+      "read_only_input_hashes_unchanged": true,
+      "separate_fresh_case_directories": true,
+      "scope": "Driver itself ran in a new process from the supplied fresh input snapshot; orchestrated all3helpers and the explicit comparisons above."
+    }
+  ],
+  "commands": [
+    {
+      "program": "compile_source_findings09.py",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/tmp/paper09_operational_20261207_0417_run/findings/code/nonliftable_surfaces/compile_source_findings09.py",
+        "--base",
+        "/tmp/paper09_operational_20261207_0417_run/findings",
+        "--sources",
+        "/tmp/paper09_operational_20261207_0417_sources/findings"
+      ],
+      "cwd": "/tmp/paper09_operational_20261207_0417_run/findings",
+      "started_utc": "2026-12-07T04:19:07.168876+00:00",
+      "finished_utc": "2026-12-07T04:19:07.204121+00:00",
+      "exit_code": 0,
+      "stdout": "findings_stdout.txt",
+      "stderr": "findings_stderr.txt",
+      "source_directory_started_empty": true,
+      "input_inventory": "findings_INPUTS.json"
+    },
+    {
+      "program": "compile_literature09.py",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/tmp/paper09_operational_20261207_0417_run/literature/code/nonliftable_surfaces/compile_literature09.py",
+        "--base",
+        "/tmp/paper09_operational_20261207_0417_run/literature",
+        "--sources",
+        "/tmp/paper09_operational_20261207_0417_sources/literature"
+      ],
+      "cwd": "/tmp/paper09_operational_20261207_0417_run/literature",
+      "started_utc": "2026-12-07T04:19:07.218952+00:00",
+      "finished_utc": "2026-12-07T04:19:07.269129+00:00",
+      "exit_code": 0,
+      "stdout": "literature_stdout.txt",
+      "stderr": "literature_stderr.txt",
+      "source_directory_started_empty": true,
+      "input_inventory": "literature_INPUTS.json"
+    },
+    {
+      "program": "source_fetch09.py",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "/tmp/paper09_operational_20261207_0417_run/fetch/code/nonliftable_surfaces/source_fetch09.py",
+        "--base",
+        "/tmp/paper09_operational_20261207_0417_run/fetch",
+        "--sources",
+        "/tmp/paper09_operational_20261207_0417_sources/fetch",
+        "--timeout",
+        "20.0",
+        "--workers",
+        "8"
+      ],
+      "cwd": "/tmp/paper09_operational_20261207_0417_run/fetch",
+      "started_utc": "2026-12-07T04:19:07.282368+00:00",
+      "finished_utc": "2026-12-07T04:19:25.988964+00:00",
+      "exit_code": 0,
+      "stdout": "fetch_stdout.txt",
+      "stderr": "fetch_stderr.txt",
+      "source_directory_started_empty": true,
+      "input_inventory": "fetch_INPUTS.json"
+    }
+  ],
+  "scope": "Operational portability/provenance replay only. Historical mathematical reading claims are not renewed by compiling the records."
+}

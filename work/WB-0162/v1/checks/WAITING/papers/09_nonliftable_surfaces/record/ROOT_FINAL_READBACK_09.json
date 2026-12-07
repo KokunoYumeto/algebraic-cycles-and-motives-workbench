@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-12-07T04:14:34.097799+00:00",
+  "source_match": true,
+  "pdf_match": true,
+  "visual_status_corrected": "PASS: all28 final PDF pages actually viewed; no layout correction required",
+  "final_source_readback": "18formal statements and18proof environments;28cited keys equal28coverage keys; formal main1\u20139 protected reproof events present.",
+  "findings_count": 61,
+  "global_literature_rows": 136,
+  "global_bibliography_status_normalization": "Five previously scoped entries now explicitly VERIFIED/UNVERIFIED; actual recorded reading scopes retained.",
+  "scope": "Administrative literal/hash readback; not a new independent mathematical reproof.",
+  "remaining": "Finalize REVIEW/CHANGES,eventmerge and operationalhelper portable freshinputonly replays."
+}

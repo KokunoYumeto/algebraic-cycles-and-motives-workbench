@@ -1,0 +1,17 @@
+[
+  {
+    "path": "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_REACQUISITION_20261207.json",
+    "bytes": 30110,
+    "sha256": "d59d0f7499d32db044e46b376f21cbad3f4e679553f8a0d2711d58213403363a"
+  },
+  {
+    "path": "WAITING/papers/09_nonliftable_surfaces/record/SOURCE_REACQUISITION_REQUESTS.json",
+    "bytes": 5219,
+    "sha256": "640abc7ff2ceb306d4019b872e9bcd5ed44e9796c1fc19845edf43e2d1cf85be"
+  },
+  {
+    "path": "code/nonliftable_surfaces/source_fetch09.py",
+    "bytes": 4127,
+    "sha256": "ac27885da947ec8501848fb5ab838e73442e0eb8ef6f3a77e9ac66b37899dbc8"
+  }
+]

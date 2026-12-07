@@ -1,0 +1,64 @@
+{
+  "recorded_utc": "2026-12-07T04:04:21Z",
+  "initial_rows": 97,
+  "added_rows": 39,
+  "final_rows": 136,
+  "preserved_prefixes": {
+    "LITERATURE.tsv": {
+      "bytes": 237375,
+      "sha256": "19747ea68a5f8e97ba81f62aa28efd9304fb2b629b8d54b3d651f08032bc2d7d",
+      "preserved_byte_prefix": true
+    },
+    "LITERATURE.md": {
+      "bytes": 134993,
+      "sha256": "7654b29a0c0d18b58fb1a34ccd7c45915ce9425e8cc957f00176e7d13f83aa28",
+      "preserved_byte_prefix": true
+    },
+    "AUDIT_GEOMETRY_PAPERS_20261206_references.bib": {
+      "bytes": 71858,
+      "sha256": "a01d2a0e88a08eed8578f67a131f23340a01f24bde0c115479d1b152d26d3e13",
+      "preserved_byte_prefix": true
+    }
+  },
+  "new_ids": [
+    "Kleiman1969",
+    "MilneHTS2026",
+    "VanHoftenSempliner2026",
+    "OpenAICM2026",
+    "MilneLefschetz1999",
+    "BroeFourfold2026",
+    "BroeJiang2026",
+    "MarkmanWeil2025",
+    "Agugliaro2026",
+    "HuZhang2026",
+    "AchingerZdanowicz2016",
+    "BTLM1997",
+    "Demazure1977",
+    "KnopFlagCorrection",
+    "RosslerSchroer2022",
+    "VanDobbenDeBruyn2019",
+    "BMM2016",
+    "Hazama2003",
+    "Liu2021",
+    "GanQiuTakeda2014",
+    "MilneAV2008",
+    "MilneEtale2013",
+    "DeligneHodgeII1971",
+    "SGA6Specialization1971",
+    "SGA4XIV1973",
+    "StacksBertini09",
+    "Tate1966",
+    "Waterhouse1969",
+    "KatzSlope1979",
+    "OortModuli2013",
+    "OortFiniteFields2007",
+    "EdidinGraham1998",
+    "DarondeauPragacz2017",
+    "FlorenceIzquierdoLucchiniArteche2023",
+    "AnteiBiswasEmsalemWithdrawn2016",
+    "AnteiEtAl2019",
+    "AntonyanOeding2022",
+    "GoldsteinGuralnick2007",
+    "CardinaliGiuzziPasini2017"
+  ]
+}

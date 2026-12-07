@@ -1,0 +1,11 @@
+{
+  "abstract_whitespace_word_count": 182,
+  "abstract_text": "Van Dobben de Bruyn constructed surfaces in positive characteristic that cannot be rationally dominated by any smooth proper variety lifting to characteristic zero. We ask for a prescribed Albanese embedding. If an abelian variety has a supersingular isogeny factor of dimension $a\\ge4$ and a complementary factor of dimension $b$, we construct a smooth surface with the same connected Picard scheme for which every liftable smooth proper dominator has first Betti number at least $4a+2b-6$. Five-dimensional examples also occur with smaller supersingular factors. The trace-four-form obstruction occurs precisely on the supersingular Newton stratum in dimension four and on seven of the thirteen strata in dimension five. A finite rational test decides existence in every dimension, using full Tate for abelian varieties for the general algebraic-cycle direction. Smooth surfaces preserving the connected Picard scheme have Zariski-dense classes among all algebraic surface classes. We extend the construction to higher-dimensional subvarieties and determine the limit of the linear obstruction. GPT-6 Astra produced the original mathematics; GPT-6 Astra Pro, with inherited effort not exposed, revised and checked it through separate same-model reviews; no human has checked it.",
+  "final_title": "Supersingular abelian varieties of dimension at least four are Albanese varieties of nonliftable surfaces",
+  "code_copy_hashes": {
+    "REFEREE09_INDEPENDENT_EXACT_CHECKS.py": "b5eb8c3d035c565085bf05259bb6ee1027bd88094b5c8707725b9bfab2ad6250",
+    "REFEREE09_INDEPENDENT_EXACT_RESULTS.json": "2bd5952d2b01f18109b2df7cb8a0bdb6ed992c74ec66d5fa96388f654a5a8b43",
+    "REFEREE09_REPLAY.py": "d0f16d1e856a7e39292649b83199d1250d962fa34e1180619abb2b949e00c3b6"
+  },
+  "created_utc": "2026-12-07T03:57:33.595060+00:00"
+}

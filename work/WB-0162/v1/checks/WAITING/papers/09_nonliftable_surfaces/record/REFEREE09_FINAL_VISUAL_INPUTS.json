@@ -1,0 +1,289 @@
+{
+  "recorded_at_utc": "2026-12-07T03:57:37.510749+00:00",
+  "pdf_bytes": 532837,
+  "pdf_sha256": "2aec3eeefe0157bc07fe4819d7c5e1105f104d336788df11a6307574970514d2",
+  "source_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713",
+  "dpi": 150,
+  "pages": [
+    {
+      "page": 1,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_01.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 305737,
+      "sha256": "d28c35dbe7b8ae999160e0b2e2d107a6179b8cd6919cab6f08b9de4f436555e0"
+    },
+    {
+      "page": 2,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_02.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 324346,
+      "sha256": "81a0f1c01647457ada3e7b3d9c89e75a634ac6e48022d4be907593698f0119e2"
+    },
+    {
+      "page": 3,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_03.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 393606,
+      "sha256": "0dc6bd5a13eb70b647cee64fdf60e3db206850aeecc2ec157a38e331d91d5177"
+    },
+    {
+      "page": 4,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_04.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 355987,
+      "sha256": "044011773683a9c6f587666267a90802fb2ab23b3ba8c1039dca8114a69221f2"
+    },
+    {
+      "page": 5,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_05.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 369013,
+      "sha256": "0d2fa0828975cdfdd32221a7a2667b18fa5d43207d87afcd39f9f58e566f7b73"
+    },
+    {
+      "page": 6,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_06.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 351917,
+      "sha256": "b001dce97a4f3cf2f65fd2c95cf9eeddfbe829c6f0a0b76d19820c0ebe35adc5"
+    },
+    {
+      "page": 7,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_07.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 401090,
+      "sha256": "47c961f18d79395dba7ad1ba8dbf04cd125cdc97cb33145e1fb5e627edfe0e00"
+    },
+    {
+      "page": 8,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_08.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 353876,
+      "sha256": "febe21496004f46cee4e54588d1595cd46dc6d5a7a37cf2228490fefbd3c0bbd"
+    },
+    {
+      "page": 9,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_09.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 354324,
+      "sha256": "46a715f597553c9bff61911909625831ec80d9717c74131927349e5d1aae7c92"
+    },
+    {
+      "page": 10,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_10.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 378382,
+      "sha256": "c43f3220d42e11efb39c72a0497b0c5580f9a9774110dad260286b38246e38a8"
+    },
+    {
+      "page": 11,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_11.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 380634,
+      "sha256": "ee5431319bcd27dd68ab73cffae6bafa5f309d1523290a618920c91b42ad2a75"
+    },
+    {
+      "page": 12,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_12.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 373420,
+      "sha256": "92d6f559727ffd2a50ec9ba88b1ca7bf5aafbee7dd99f98da7c2be5e99519529"
+    },
+    {
+      "page": 13,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_13.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 361087,
+      "sha256": "1b4d44888fed524b4fe54186c39724f9c60cd264a942dd78a3da452c48c7f96c"
+    },
+    {
+      "page": 14,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_14.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 409679,
+      "sha256": "9f27d190982dd26b5c9ec86e9afa2e135cbf72b596a6c7aa0bb3036e82732bc3"
+    },
+    {
+      "page": 15,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_15.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 374794,
+      "sha256": "4c18d057ce59df6d7777286d907f6427ee5e0a9395edbd7709296579d9bc9823"
+    },
+    {
+      "page": 16,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_16.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 375623,
+      "sha256": "14efe72305ad5c4b18737e69961ce72413d7ecf97be44100eef3099bf21a31c3"
+    },
+    {
+      "page": 17,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_17.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 397623,
+      "sha256": "14efa0090ffd27202576b5f2753b8822c18fc826c7584c77512ff8b62e46de40"
+    },
+    {
+      "page": 18,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_18.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 357568,
+      "sha256": "84d1e0608aac26907cbc21f873ec7f278bac390ab9503325f128056bdd1edaa7"
+    },
+    {
+      "page": 19,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_19.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 367244,
+      "sha256": "5b79b45f10564eddcb338d6c46d7a21adb30e30950eec0f1f724e404ee3bfbf7"
+    },
+    {
+      "page": 20,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_20.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 430445,
+      "sha256": "9c619569f37f57b08f251d78ad4216f5f5d6096517a445c7c8bc4b7ace9bc58a"
+    },
+    {
+      "page": 21,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_21.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 342162,
+      "sha256": "26afa2b27e9590c8fcea709b52ef3223fcd20448133b3ea31bdbc791b0650ce0"
+    },
+    {
+      "page": 22,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_22.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 328325,
+      "sha256": "a0f2bc5b0020b3443b5bd50a445ca99666c326953b7abbafbe6bb92bee889467"
+    },
+    {
+      "page": 23,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_23.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 358098,
+      "sha256": "afda1cfb43b9af4244a71a3f063b110975dce32743581854251b8a6e3d9d33dd"
+    },
+    {
+      "page": 24,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_24.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 331204,
+      "sha256": "93afb99d017594e5f0f68913dc8a1d01faf052906a4d23efe588b5666c0c634b"
+    },
+    {
+      "page": 25,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_25.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 377896,
+      "sha256": "f4c9dd64beb5204459a7a79befd341f38b8a80cb9bce56c7d6c4ae6b94b4422b"
+    },
+    {
+      "page": 26,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_26.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 399414,
+      "sha256": "c1011aa6286cd3054e0e548310ce30da2444fb621f12872d90ede957be11c546"
+    },
+    {
+      "page": 27,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_27.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 403415,
+      "sha256": "778667cbe209721067987e02aae316f2783be1c490289d28c0e1fff6dd490039"
+    },
+    {
+      "page": 28,
+      "file": "/tmp/paper09_final03_pages_ossaeobh/page_28.png",
+      "pixels": [
+        1241,
+        1754
+      ],
+      "bytes": 266028,
+      "sha256": "07fe17581b28e3e66608868b0c8fbcdd0e31437804d922ff57cb554e4410cfb5"
+    }
+  ]
+}

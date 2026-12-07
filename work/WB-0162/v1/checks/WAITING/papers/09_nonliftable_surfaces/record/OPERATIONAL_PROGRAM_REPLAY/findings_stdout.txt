@@ -1,0 +1,15 @@
+{
+  "findings": 44,
+  "files": [
+    {
+      "path": "/tmp/paper09_operational_20261207_0417_run/findings/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json",
+      "sha256": "c1c34ca0e10c00f825f35d5bd776aa2cce0fe1ca7012d8eb720b78f785fc377a",
+      "bytes": 89720
+    },
+    {
+      "path": "/tmp/paper09_operational_20261207_0417_run/findings/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.tsv",
+      "sha256": "bdfafbd909209e922c46c61bced277c92ed32507e8bf1b401b5c7481e2a9194b",
+      "bytes": 66124
+    }
+  ]
+}

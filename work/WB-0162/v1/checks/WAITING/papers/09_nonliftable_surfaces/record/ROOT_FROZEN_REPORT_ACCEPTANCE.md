@@ -1,0 +1,41 @@
+# Root acceptance of the protected paper09 reports
+
+Checker: GPT-6 Astra Pro, `/root`; inherited effort setting, exact value not exposed. Date: 7 December 2026 UTC. This is a targeted check of already frozen same-model independent proofs, not a new statement-only attempt by the root.
+
+## Geometry claims 1, 7, 10 and 14
+
+I read all 48,758 bytes of `GEOMETRY_STATEMENT_ONLY_REPROOF.md`, SHA-256 `54c81713da3cc42afa1ae5b786b31d8ef11480d8d527810e795c203cc7a4e92a`, including its exposure appendix. The arguments pass. The independent proof has a useful alternative treatment of nonprojective dominators: relative Chow's lemma supplies a specializing algebraic cycle whose pushforward is a positive multiple of the target. Its Hodge pairing therefore gives the same incidence bound without lifting the rational map. The original paper's constructible-subspace proof remains valid and is retained.
+
+The realization argument controls the entire connected Picard scheme, not only its reduction. The uniformly twisted Koszul calculation gives H⁰ for every algebraically trivial line bundle and H¹ for the structure sheaf. These independently eliminate geometric and infinitesimal kernels; image dimension equal to tangent dimension proves smoothness of the target. The rank-drop and first-jet codimensions are valid in every characteristic. I checked the supersingular divisor span, each torus case for the two factor lists, the arbitrary-complement mixed term, and every higher-dimensional endpoint.
+
+The report's unsolicited indexed snippet overlaps the realization mechanism. Its exact disclosure remains part of the record. I therefore assigned another still-protected worker the bare realization-density statement, rather than describing the first report as completely unexposed to explanatory material. The other geometric arguments were independently derived from their protected statements and primary inputs. The original line-bundle construction for claim14, stronger in its individual ample-cone control than the alternative vector-bundle formulation, remains subject to the final literal referee check.
+
+## Newton claims 9, 11 and 12
+
+I read all 51,309 bytes of `NEWTON_STATEMENT_ONLY_REPROOF.md`, SHA-256 `b3a23b969a2e3f3e17479223ebc64ce1c983bf52be16fa4a4b4d00588ff8d854`, frozen at 03:21:26.200418 UTC. All clauses pass. The proof independently exhausts eight fourfold and thirteen fivefold polygons, handles the mixed-thirds fourfold by a simultaneous normal form, and proves the equality case in the fivefold incidence directly by fixed exceptional coefficient hyperplanes. I checked the rational-density passage from a scalar-extended algebraic span to rational cycle combinations.
+
+The Honda–Tate product has the stated centres, division-algebra indices and multiplicities, including the scalar supersingular factor over a square finite field. Its normalized eigenvalue relations are exactly the slope relations. The arbitrary-field negative direction specializes within an open set having the same Newton polygon. The independent finite decision method uses rational elimination; the manuscript's sharper generic-rank implementation is separately checked in the root's original proof report and in the forthcoming expert/computation review. The independent proof does not silently identify all Tate classes with divisor products: it exhibits the dimensions30/28 and50/46 as adverse controls.
+
+This independent proof imports the currently available full Tate theorem for its two exceptional positive fivefold cases. The manuscript's original proof uses only Broe's fourfold theorem for those cases. Both are valid; the stronger imported theorem in the independent route does not erase the more economical dependency of the article. Its domination proof for b₁≥2g+2 is an independent cup-algebra argument, with projective modification only after passage to characteristic zero.
+
+## Proposition16
+
+I read all 11,380 bytes of `PROP16_STATEMENT_ONLY_REPROOF.md`, SHA-256 `a52ccf28e88337b45b2afbbbf382f56e354bce1d74adc4caa96d9d6906637aae`, frozen at 03:21:26.202845 UTC. It proves every clause. The derivative to Q*⊕Z* is genuinely surjective: skew forms with zero common radical give the Q* component, and the independent mixed coefficients supply three independent functionals on its kernel of dimension2k≥4. Properness then gives every four-form, rather than only a generic one. The component incidence argument and Zariski density of the conjugation graph supply the real conjugate pair. The monomial allocation and degree-two sign show the real (2,2)-extension exists. The n=7 volume-form counterexample verifies the endpoint's necessity for the universal codimension-three assertion.
+
+## Additional nonconical realization
+
+I read all 23,601 bytes of `SMOOTH_DENSITY_STATEMENT_ONLY_REPROOF.md`, SHA-256 `e9a85816cfebb0933cfcf0d17020d3babbd980a8221c2ff1f529deaa80d6995d`, frozen at 03:27:08.601842 UTC. This report has no original-manuscript, other-worker-proof or indexed explanatory-snippet exposure. It reuses only that worker's own previously frozen K-theoretic construction. Its standard-input searches were restricted to the Stacks Project.
+
+The proof passes in full. For a signed integral class γ it constructs an actual bundle E₀ with lower Chern classes zero and first relevant class cᵣγ, cᵣ=(−1)^(r−1)(r−1)!. Dualizing a generating surjection for a sufficiently twisted dual bundle gives a locally free quotient, so the K-theory replacement is an actual bundle. Twisting produces cᵣγ+binom(N,r)mʳhʳ. The rank N may depend on γ, but the fixed nonzero constant coefficient cᵣ is all the density argument needs. Any polynomial vanishing on the surfaces vanishes on each one-variable family and hence at its constant term; the full signed integral lattice is dense. This proves affine density, not merely density of rays.
+
+The first-jet argument has bad-section codimension N+3 on an (N+2)-fold. The next matrix-rank stratum has codimension2(g−1)>g; the case of one section has an empty lower-rank stratum. The ideal Koszul resolution has no cohomology in degrees0,1,2. Thus it proves nonemptiness, connectedness and the entire Picard-scheme isomorphism, including the g=3 endpoint. The finite-field descent uses only finitely many data and finite-type nonempty opens. None of these geometric arguments uses positive characteristic; the same construction applies to the characteristic-zero clause of the original realization theorem as well. This second proof closes the first report's exposure limitation for the realization mechanism.
+
+## Proposition17 and its general transfer consequence
+
+I read all 27,667 bytes of `PROPOSITION17_STATEMENT_ONLY_REPROOF.md`, SHA-256 `e10a1406f9914d5aa32bc4a6e30d2e4db1477ffe8bb192029f7160c8fb7a621b`, frozen at 03:26:31.291778 UTC. Every clause passes relative to the exactly stated van Dobben de Bruyn seed. I independently checked the full-Picard transfer lemma: translations act trivially on coherent H¹, so the abelian-kernel torsor's R¹ is a constant bundle; dimensional exactness makes its Leray transgression vanish, and naturality gives the same conclusion after base change. The dual exact sequence and pushforward of the structure sheaf separately eliminate every geometric Picard-kernel point.
+
+The high-divisor lemma uses uniform Serre vanishing and Serre duality in ambient dimension at least three, and induction stops at dimension two. The top intersection on the kernel is positive, so the final surface still dominates the seed. Neither a splitting of the extension nor an isogeny replacement of A is used. The smooth connected scheme-theoretic kernel is essential to the asserted argument. The same proof transfers any Picard-preserving seed of dimension at least two; that additional general consequence is completely preserved in the report and may be stated briefly with its proof in the final article.
+
+## Acceptance boundary
+
+All mathematical arguments in these frozen reports have been read and accepted. This does not substitute for the nonauthor referee, exact final-source comparison, active citation coverage, final input-only replays, three-pass final build or actual visual inspection of every final PDF page. Those are separate production gates. No human, different-model, or formal-kernel verification is claimed.

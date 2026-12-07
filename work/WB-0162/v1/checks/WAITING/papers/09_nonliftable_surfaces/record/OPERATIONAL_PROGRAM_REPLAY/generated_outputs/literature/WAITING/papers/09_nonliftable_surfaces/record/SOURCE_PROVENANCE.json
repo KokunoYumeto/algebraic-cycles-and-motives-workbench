@@ -1,0 +1,2867 @@
+{
+  "operational_compilation": {
+    "run_utc": "2026-12-07T04:19:07.243720+00:00",
+    "base": "/tmp/paper09_operational_20261207_0417_run/literature",
+    "sources": "/tmp/paper09_operational_20261207_0417_sources/literature",
+    "new_source_reading": false
+  },
+  "audit_status": "CLOSED_SOURCE_SCOPE; candidate03 citation acceptance subject to stated local repairs and inherited checks",
+  "recorded_utc": "2026-12-07T04:04:21Z",
+  "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+  "original_manuscript_sha256": "4cfc1b22a153df0228826efc49a554b2823e823d043937802de7a124f16565e0",
+  "candidate_path": "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/manuscript_candidate_03.tex",
+  "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713",
+  "active_bibliography_entries": 28,
+  "active_cited_keys": 28,
+  "coverage": [
+    {
+      "key": "Alterations",
+      "source_id": "DeJongAlterations1996",
+      "global_bibkey": "alb-dejong",
+      "uses": [
+        {
+          "line": 238,
+          "locator": "Theorem~4.1"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "Theorem4.1,Remark4.2 and §§4.3–4.10,printed66–67/PDF17–18; actual statement/proof read, printed66 image viewed.",
+      "supported_claim": "Arbitrary integral varieties over a field admit the stated regular alteration; Chow lemma is incorporated in§4.6. For a proper target§4.7 makes the alteration projective. Over a perfect field regular is smooth.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "KleimanSmooth",
+      "source_id": "Kleiman1969",
+      "global_bibkey": "nonlift-Kleiman1969",
+      "uses": [
+        {
+          "line": 134,
+          "locator": "Theorems~5.2 and~5.8"
+        },
+        {
+          "line": 448,
+          "locator": "Theorems 5.2, 5.8"
+        }
+      ],
+      "status": "VERIFIED_WITH_LOCAL_SOURCE_CORRECTION",
+      "locators_inspected": "§§3–5,printed289–297/PDF10–18; Theorem5.2,Lemmas5.3–5.5,Theorem5.8 and proofs; pp296–297 and sign image viewed.",
+      "supported_claim": "Integral signed-cycle preparation with positive factorial, lower Chern classes hyperplane multiples, rank/global generation and all-characteristic smoothing in the needed dimension range. Lemma5.4 sign repaired in P09-EXT-01.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "SurfMilneTate",
+      "source_id": "MilneHTS2026",
+      "global_bibkey": "nonlift-MilneHTS2026",
+      "uses": [
+        {
+          "line": 97,
+          "locator": "Theorem~3.1 and \\S\\S3.4--3.5"
+        },
+        {
+          "line": 538,
+          "locator": "Theorem~3.1 and \\S\\S3.4--3.5"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "Theorem3.1 and §§3.4–3.5,PDF7–9; surrounding pp1–9 read.",
+      "supported_claim": "Full Tate algebraicity over finite fields deduced from CM Hodge and the corrected older Milne reduction; current§3.3 is applications, not the proof.",
+      "limits": "Pinned served PDF is5December2026, superseding the supplied29November locator. The dependence on the new CM-Hodge theorem is explicit; no zeta-zero hypothesis is imported.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "SurfCM",
+      "source_id": "VanHoftenSempliner2026",
+      "global_bibkey": "nonlift-VanHoftenSempliner2026",
+      "uses": [
+        {
+          "line": 97,
+          "locator": "Theorem~I"
+        },
+        {
+          "line": 538,
+          "locator": "Theorem~I"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "TheoremI; complete25-page proof read, including the trace-field lemma, unitary Shimura arguments and Hazama reduction; title/provenance and version history opened.",
+      "supported_claim": "Rational Hodge conjecture for CM abelian varieties. Authors explicitly follow the OpenAI theorem. Nearest BMM,Liu,Hazama source arguments checked with recorded local repairs.",
+      "limits": "Native Hexagon access succeeded. Landing banner15October and v2 history18October are distinct; the initial audit date conflation is corrected. Imported deep results are checked at the relevant locators, not all recursively reproved.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "Broe",
+      "source_id": "BroeFourfold2026",
+      "global_bibkey": "nonlift-BroeFourfold2026",
+      "uses": [
+        {
+          "line": 91,
+          "locator": "Theorem~1.1"
+        },
+        {
+          "line": 487,
+          "locator": ""
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "Theorem1.1 and complete25-page proof read, especially§§5–7; exceptional rank-three motive and cancellation checked.",
+      "supported_claim": "Codimension-two rational ℓ-adic Tate algebraicity for all abelian fourfolds over finite fields,ℓ≠p. The rank-three exceptional case uses a six-dimensional Weil-type lift with discriminant−1 and Markman.",
+      "limits": "No stronger fivefold Tate theorem is inferred; paper09 pulls its exceptional classes from fourfold factors.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "TateDiv",
+      "source_id": "Tate1966",
+      "global_bibkey": "nonlift-Tate1966",
+      "uses": [
+        {
+          "line": 487,
+          "locator": "Theorem~4"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "Main theorem and§2 proof;Theorems3/4 and divisor deduction,printed134–144,especially143–144.",
+      "supported_claim": "Rational endomorphism/Tate-module comparison and divisor Tate algebraicity; pullback along addition minus pure-factor terms and diagonal factor2 give the needed divisor argument.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "Waterhouse",
+      "source_id": "Waterhouse1969",
+      "global_bibkey": "nonlift-Waterhouse1969",
+      "uses": [
+        {
+          "line": 482,
+          "locator": "\\S2, pp.~526--528"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "§2,printed526–528/PDF7–9,complete invoked Honda–Tate classification/index/dimension discussion.",
+      "supported_claim": "Existence and dimension of the simple finite-field isogeny class specified by a Weil number; local invariants justify the division index3 and dimension3 used in paper09.",
+      "limits": "Honda’s existence theorem is an explicit imported theorem; its original proof was not recursively reopened.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "KatzSlope",
+      "source_id": "KatzSlope1979",
+      "global_bibkey": "nonlift-KatzSlope1979",
+      "uses": [
+        {
+          "line": 427,
+          "locator": "\\S1.3"
+        },
+        {
+          "line": 438,
+          "locator": "Theorem~2.3.1"
+        },
+        {
+          "line": 478,
+          "locator": "Corollary~2.3.2"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "§1.3,printed119–123/PDF8–12;Theorem2.3.1 and Corollary2.3.2,printed143–144/PDF32–33,proofs.",
+      "supported_claim": "Simple-isocrystal denominator divisibility and Newton-polygon specialization/constant generic polygon on an open; Frobenius-power normalization checked.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "SGA6Spec",
+      "source_id": "SGA6Specialization1971",
+      "global_bibkey": "nonlift-SGA6Specialization1971",
+      "uses": [
+        {
+          "line": 438,
+          "locator": "expos\\'e X, (7.13.5) and (7.13.10)"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "ExposéX Appendix§7.13.0–10;physical583–587 are printed576–579,581. Original French images personally viewed. Exact(7.13.5),(7.13.10),printed578–579.",
+      "supported_claim": "For smooth proper families and ℓ invertible on the base, rational geometric cycle classes commute with specialization and form sections of the cohomology sheaf. Chern-class naturality and proper base change supply the proof.",
+      "limits": "The original scan omits printed580, containing7.13.12; no original-image reading of that display is claimed. The two inspected formulas suffice for the manuscript’s rational classes. An online working translation was only a lead.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "Agugliaro",
+      "source_id": "Agugliaro2026",
+      "global_bibkey": "nonlift-Agugliaro2026",
+      "uses": [
+        {
+          "line": 134,
+          "locator": "Theorem~1.3"
+        },
+        {
+          "line": 441,
+          "locator": "Theorem~1.3"
+        }
+      ],
+      "status": "VERIFIED_WITH_LOCAL_SOURCE_CORRECTIONS",
+      "locators_inspected": "Theorems1.1/1.3,pp1–7;Proposition3.2 and proof,pp14–16;CM-type construction§5,pp19–27;imagesPDF2,15,23 viewed.",
+      "supported_claim": "Simple finite-field abelian examples with Tate classes not arising from Hodge classes on any CM lift; this is a class-lifting obstruction, not automatically an abstract variety-lifting obstruction. Full group-field and Hodge/valuation index repairs are recorded.",
+      "limits": "Submitted23February2024,accepted21August2025,published19January2026 according to publisher. Repaired local passages do not justify rejecting the construction.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "AZ",
+      "source_id": "AchingerZdanowicz2016",
+      "global_bibkey": "nonlift-AchingerZdanowicz2016",
+      "uses": [
+        {
+          "line": 132,
+          "locator": "Theorems~2.1 and~3.1"
+        }
+      ],
+      "status": "VERIFIED_ARXIV_LOCATORS_WITH_SCOPED_REPAIRS",
+      "locators_inspected": "Theorems2.1/3.1 and nearest proofs,§§1–4; all10 pages read. Exact images of§§2–3 inspected. Product-deformation and blow-up arguments pp6–9 read.",
+      "supported_claim": "Configuration/Frobenius blow-up predecessors; actual restricted homogeneous examples and nondegenerate incidence lifts are valid after the local corrections. General-ring frame proof and proper singular product-deformation repair are supplied.",
+      "limits": "Inspected proof version is arXivv1,13June2016. Published PAMS metadata is verified but journal PDF access failed403; do not extend v1 error findings to uninspected journal bytes.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "HZ",
+      "source_id": "HuZhang2026",
+      "global_bibkey": "nonlift-HuZhang2026",
+      "uses": [
+        {
+          "line": 134,
+          "locator": "Theorem~0.1 and Proposition~2.5"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "Theorem0.1,Proposition2.5 and all14 pages; first-page and p5 images personally viewed.",
+      "supported_claim": "Simply connected examples over the algebraic closure of F_p whose rational ℓ-adic cohomology rings have no Q-form; graph/quaternion configuration and recovery from the blow-up ring checked.",
+      "limits": "The rejected p≥17 objection confuses the algebraic closure with F_p. No defect found in the cited proof.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "Bott",
+      "source_id": "EdidinGraham1998",
+      "global_bibkey": "nonlift-EdidinGraham1998",
+      "uses": [
+        {
+          "line": 681,
+          "locator": "Theorem~3"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "Theorems1–3 and complete localization/residue proof,PDF7–10;split-torus and weight conventions.",
+      "supported_claim": "Fixed-point integral formula for the Grassmannian computation over arbitrary characteristic under the stated split-torus hypotheses.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "Gysin",
+      "source_id": "DarondeauPragacz2017",
+      "global_bibkey": "nonlift-DarondeauPragacz2017",
+      "uses": [
+        {
+          "line": 703,
+          "locator": "Theorem~1.1"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "Theorem1.1 and full proof,PDF1–6;ξ_i=−c1(U_i/U_(i−1)),Segre and flag-bundle conventions.",
+      "supported_claim": "Coefficient formula underlying the independently checked Grassmannian integration; dual-tautological sign convention matched.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "Deligne",
+      "source_id": "DeligneHodgeII1971",
+      "global_bibkey": "nonlift-DeligneHodgeII1971",
+      "uses": [
+        {
+          "line": 265,
+          "locator": "Corollary~3.2.15(i)"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "§3.2.5–15 and proofs,printed35–39;Corollary3.2.15(i).",
+      "supported_claim": "Purity for smooth complete varieties, without requiring projectivity; this supports the possibly nonprojective smooth proper characteristic-zero lifting argument.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "AV",
+      "source_id": "MilneAV2008",
+      "global_bibkey": "nonlift-MilneAV2008",
+      "uses": [
+        {
+          "line": 231,
+          "locator": "I, Theorem~3.2"
+        },
+        {
+          "line": 308,
+          "locator": "I, Theorem 11.1(c)"
+        },
+        {
+          "line": 314,
+          "locator": "I, Theorem 12.1"
+        },
+        {
+          "line": 322,
+          "locator": "I, Theorem 10.15"
+        }
+      ],
+      "status": "VERIFIED_WITH_LOCAL_SOURCE_CORRECTIONS",
+      "locators_inspected": "I3.1–3.3 proof,printed16–18/PDF22–24;Theorem10.15,Lemma10.16 proof pp49–50;11.1(c)statementp54;12.1/Lemma12.2 proofpp55–56;Remark12.3 imagep56/PDF62.",
+      "supported_claim": "Weil extension, Tate-module faithfulness, ample cohomology vanishing and exterior-algebra cohomology in the prime-to-characteristic setting. Local proof-target and adjacent fundamental-group errors are recorded and not imported.",
+      "limits": "Theorem11.1(c) explicitly refers to Mumford’s proof rather than supplying a full proof in these notes; that imported proof was not separately reopened. Remark12.3 corrections do not alter the valid ℓ≠p theorem.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "Etale",
+      "source_id": "MilneEtale2013",
+      "global_bibkey": "nonlift-MilneEtale2013",
+      "uses": [
+        {
+          "line": 255,
+          "locator": "\\S\\S20--21"
+        }
+      ],
+      "status": "VERIFIED_WITH_LOCAL_SOURCE_CORRECTIONS",
+      "locators_inspected": "Theorems20.1–20.5 and applications pp127–129;entire§21 pp130–134;Theorem21.3 graph paragraph imagep131.",
+      "supported_claim": "Prime-to-characteristic smooth proper specialization, comparison, and algebraically closed extension invariance. Missing prime-to-p condition and two graph-description slips are repaired.",
+      "limits": "Unrestricted p-primary specialization is false; paper09 already fixes ℓ≠p.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "Oort",
+      "source_id": "OortModuli2013",
+      "global_bibkey": "nonlift-OortModuli2013",
+      "uses": [
+        {
+          "line": 26,
+          "locator": "\\S\\S6.8--6.11"
+        },
+        {
+          "line": 322,
+          "locator": "\\S6.9"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "§§6.8–6.11,physical24–26,including6.9 endomorphism dimension and6.11 classification.",
+      "supported_claim": "Supersingular abelian varieties are isogenous over the algebraic closure to powers of supersingular elliptic curves; elliptic endomorphism algebra has dimension4.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "RS",
+      "source_id": "RosslerSchroer2022",
+      "global_bibkey": "nonlift-RosslerSchroer2022",
+      "uses": [
+        {
+          "line": 132,
+          "locator": "Theorem~A and Theorem~5.1"
+        }
+      ],
+      "status": "VERIFIED_PUBLISHED_PROOF_WITH_LOCAL_CORRECTIONS",
+      "locators_inspected": "TheoremA p94;Theorem5.1 and full proof pp104–106;Props5.2/5.3. Actual pp105–106 images viewed. Earlier5July2021author version pp13–15 also fully read.",
+      "supported_claim": "Albanese geometry excludes projective lifts for p≥3,d(p−1)≤g. Sign-equivariant formal lifting is a separate assertion. The two already detected proof slips persist in the published PDF and have complete repairs; adjacent Euler/binomial literals are also recorded.",
+      "limits": "Do not replace projective nonliftability by unrestricted smooth proper or formal nonliftability.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "Stacks",
+      "source_id": "StacksBertini09",
+      "global_bibkey": "nonlift-StacksBertini09",
+      "uses": [
+        {
+          "line": 301,
+          "locator": "Tag 0G4G"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "Tag0G4G Remark37.32.4;Tag0FD6 Lemma33.47.3 complete tangent-incidence proof;Tag0FD9 Lemma33.48.3 complete connectedness proof.",
+      "supported_claim": "All-characteristic general-hyperplane smoothness and geometric irreducibility/connectedness in the dimension range used by the surface construction.",
+      "limits": "Live primary HTML read; no local HTML/PDF hash. Version fixed by access date, not by a claim of frozen Stacks release.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "VDB",
+      "source_id": "VanDobbenDeBruyn2019",
+      "global_bibkey": "nonlift-VanDobbenDeBruyn2019",
+      "uses": [
+        {
+          "line": 24,
+          "locator": "Construction~6.1 and Theorem~6.3"
+        },
+        {
+          "line": 748,
+          "locator": ""
+        },
+        {
+          "line": 754,
+          "locator": "Theorem~6.3"
+        }
+      ],
+      "status": "VERIFIED_ARXIV_LOCATORS_WITH_SCOPED_REPAIRS",
+      "locators_inspected": "Introduction;Theorem2.1 and proof pp11–13;§3 pp13–17;Theorem4.1/§4 pp17–19;§§5–6 pp20–24,Construction6.1 and Theorem6.3 complete nearest proof. Images16–19,21,24 checked by this checker or independently root as recorded.",
+      "supported_claim": "Every-prime smooth projective surface with no liftable smooth proper dominant rational source, geometrically after field extension. Main predecessor for paper09. Polarization, matrix-sign, line-bundle domain, ample-power and cover-index corrections are recorded.",
+      "limits": "All defect claims are restricted to arXivv2,12March2019. Duke journal metadata verified; journal proof bytes not inspected. Earlier Siu–Beauville imported foundations are not recursively reproved.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "OpenAICM",
+      "source_id": "OpenAICM2026",
+      "global_bibkey": "nonlift-OpenAICM2026",
+      "uses": [
+        {
+          "line": 97,
+          "locator": "Theorem~1.1"
+        },
+        {
+          "line": 538,
+          "locator": "Theorem~1.1"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "Theorem1.1 and pp1–4; Corollary6.7 and concluding§7,pp45–47 personally read. File downloaded by the independent worker and personally rehashed.",
+      "supported_claim": "Original CM-Hodge theorem and author credit. The alternative complete van Hoften–Sempliner proof supplies the audited argument used in the chain.",
+      "limits": "The entire53-page OpenAI proof was not independently replayed by this checker. Reading is limited to the exact stated pages; no kernel/formal replay claimed.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "Milne1999",
+      "source_id": "MilneLefschetz1999",
+      "global_bibkey": "nonlift-MilneLefschetz1999",
+      "uses": [
+        {
+          "line": 97,
+          "locator": "Theorem~7.1"
+        },
+        {
+          "line": 538,
+          "locator": "Theorem~7.1"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "§6 printed66–72 and§7 printed72–76, including Theorem7.1 and complete deduction; primary author erratum also read.",
+      "supported_claim": "CM Hodge algebraicity implies Tate algebraicity for finite-field abelian varieties. The author correction requires a cofinal CM field containing an inert-at-p totally real extension of degree>2, giving d≥3 in Lemmas6.7/6.9.",
+      "limits": "Use the author’s existing corrections; they are not new findings here. A real inert cubic and compositum preserve the needed cofinality. Publisher pagination45–76 is used.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "Antonyan",
+      "source_id": "AntonyanOeding2022",
+      "global_bibkey": "nonlift-AntonyanOeding2022",
+      "uses": [
+        {
+          "line": 574,
+          "locator": "\\S\\S3.1--3.2"
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "§§1.2–3.2,physical1–7;Cartan-subspace and regular centralizer description;physical5image.",
+      "supported_claim": "Classical generic zero infinitesimal stabilizer for four-forms on an eight-space. The current paper’s contribution is the specified integral witness/certificate and geometric application.",
+      "limits": "Inspected Oeding29June2022English translation, not a personally read Russian original. Original1981metadata and translation arXiv2205.09741 identified.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "FIL",
+      "source_id": "FlorenceIzquierdoLucchiniArteche2023",
+      "global_bibkey": "nonlift-FlorenceIzquierdoLucchiniArteche2023",
+      "uses": [
+        {
+          "line": 136,
+          "locator": "Theorems~1.2 and~4.1"
+        }
+      ],
+      "status": "VERIFIED_SCOPE_WITH_BOUNDED_SOURCE_REPAIRS",
+      "locators_inspected": "Theorems1.2/4.1;§§1–4,PDF1–13;Props2.6/4.2 and nearest proofs.",
+      "supported_claim": "General composition of torsors requires additional hypotheses; paper09 uses a single smooth connected abelian-kernel torsor and base change. The finite-group filtration and connected-reductive outer-automorphism sentences have explicit bounded repairs.",
+      "limits": "No blanket repaired theorem for disconnected smooth H is claimed. The main construction does not import either defective sentence.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "ABETZ",
+      "source_id": "AnteiEtAl2019",
+      "global_bibkey": "nonlift-AnteiEtAl2019",
+      "uses": [
+        {
+          "line": 136,
+          "locator": ""
+        }
+      ],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "locators_inspected": "TheoremsI–III pp1–5;Lemma3.4p24;Theorem3.10 and complete TheoremIII proof pp27–28. Publisher metadata independently opened.",
+      "supported_claim": "Galois closure/domination for towers under finite group schemes under the actual proper/pseudoproper,inflexibility and finiteness hypotheses; this does not assert every composite is itself a torsor.",
+      "limits": "Proof inspection is arXivv2; journal PDF uninspected. Publisher confirms article18 and23February2019.",
+      "checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "GoldsteinGuralnick",
+      "source_id": "GoldsteinGuralnick2007",
+      "global_bibkey": "nonlift-GoldsteinGuralnick2007",
+      "uses": [
+        {
+          "line": 392,
+          "locator": "Corollary~2.13 and Lemma~5.1"
+        }
+      ],
+      "status": "VERIFIED_BY_ROOT_PRIMARY_WEB",
+      "locators_inspected": "Corollary2.13,printed335;Lemma5.1 and complete proof,printed341. Primary facsimile on Academia opened by root; independently found/read by albanese_cd_independent.",
+      "supported_claim": "Classical common-isotropic-subspace ingredients; paper09 gives the special arguments needed for the four-form and split-degeneration conditions.",
+      "limits": "Inherited source verification: compiler has not personally opened this primary. Root read https://www.academia.edu/164985281/Alternating_forms_and_self_adjoint_operators . No local PDF hash is claimed.",
+      "checker": "/root/albanese_cd_independent and /root; compiled by /root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    },
+    {
+      "key": "CardinaliGiuzziPasini",
+      "source_id": "CardinaliGiuzziPasini2017",
+      "global_bibkey": "nonlift-CardinaliGiuzziPasini2017",
+      "uses": [
+        {
+          "line": 727,
+          "locator": "\\S\\S1.2 and~2.3, equation~(3) and Note~7"
+        }
+      ],
+      "status": "VERIFIED_BY_ROOT_PRIMARY_WEB",
+      "locators_inspected": "arXiv1601.08115v1,§§1.2,2.3,equation(3),Note7;root primary HTML reading and independent worker discovery.",
+      "supported_claim": "The three-planes annihilated by t(Λ³P,V) are the established upper radical. Paper09 additionally imposes containment in every prescribed codimension-three subspace and the disjoint conjugate pair.",
+      "limits": "Inherited source verification: compiler has not personally opened this primary. Root read https://arxiv.org/html/1601.08115v1 . No local source hash claimed.",
+      "checker": "/root/albanese_cd_independent and /root; compiled by /root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "candidate_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+    }
+  ],
+  "sources": [
+    {
+      "id": "DeJongAlterations1996",
+      "bibkey": "alb-dejong",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "A. Johan de Jong",
+      "title": "Smoothness, semi-stability and alterations",
+      "year": "1996",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "",
+      "canonical_url": "https://www.numdam.org/item/PMIHES_1996__83__51_0/",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Theorem4.1,Remark4.2 and §§4.3–4.10,printed66–67/PDF17–18; actual statement/proof read, printed66 image viewed.",
+      "verified_claim": "Arbitrary integral varieties over a field admit the stated regular alteration; Chow lemma is incorporated in§4.6. For a proper target§4.7 makes the alteration projective. Over a perfect field regular is smooth.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/DeJong_alterations_1996.pdf",
+          "bytes": 5538966,
+          "sha256": "9e4e7dab2525e9a0fb0820752434c5a168914873b6118f5a967fcccae257ffb7",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_PROVENANCE.json",
+          "historical_record_sha256": "3f473248201511ed12622aca8393da9607b93799bef8fca1cdf4fc5d7c343433"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "A. Johan de Jong",
+        "title": "Smoothness, semi-stability and alterations",
+        "year": "1996",
+        "url": "https://www.numdam.org/item/PMIHES_1996__83__51_0/",
+        "journal": "Publications Mathématiques de l’IHÉS",
+        "volume": "83",
+        "pages": "51--93"
+      },
+      "manuscript_keys": [
+        "Alterations"
+      ],
+      "append_to_global": false
+    },
+    {
+      "id": "Kleiman1969",
+      "bibkey": "nonlift-Kleiman1969",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Steven L. Kleiman",
+      "title": "Geometry on Grassmannians and applications to splitting bundles and smoothing cycles",
+      "year": "1969",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "",
+      "canonical_url": "https://www.numdam.org/item/PMIHES_1969__36__281_0/",
+      "additional_urls": [],
+      "status": "VERIFIED_WITH_LOCAL_SOURCE_CORRECTION",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "§§3–5,printed289–297/PDF10–18; Theorem5.2,Lemmas5.3–5.5,Theorem5.8 and proofs; pp296–297 and sign image viewed.",
+      "verified_claim": "Integral signed-cycle preparation with positive factorial, lower Chern classes hyperplane multiples, rank/global generation and all-characteristic smoothing in the needed dimension range. Lemma5.4 sign repaired in P09-EXT-01.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Kleiman_smoothing_1969.pdf",
+          "bytes": 1895809,
+          "sha256": "4c4821e26183e640f9139184de7df69ef0cb744179091ee683d806d254386d6e",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Steven L. Kleiman",
+        "title": "Geometry on Grassmannians and applications to splitting bundles and smoothing cycles",
+        "year": "1969",
+        "url": "https://www.numdam.org/item/PMIHES_1969__36__281_0/",
+        "journal": "Publications Mathématiques de l’IHÉS",
+        "volume": "36",
+        "pages": "281--297"
+      },
+      "manuscript_keys": [
+        "KleimanSmooth"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "MilneHTS2026",
+      "bibkey": "nonlift-MilneHTS2026",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "James S. Milne",
+      "title": "On the Hodge, Tate, and standard conjectures for abelian varieties",
+      "year": "2026",
+      "publication_date": "2026-12-05",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Author PDF dated5December2026",
+      "canonical_url": "https://www.jmilne.org/math/xnotes/HTS.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Theorem3.1 and §§3.4–3.5,PDF7–9; surrounding pp1–9 read.",
+      "verified_claim": "Full Tate algebraicity over finite fields deduced from CM Hodge and the corrected older Milne reduction; current§3.3 is applications, not the proof.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Pinned served PDF is5December2026, superseding the supplied29November locator. The dependence on the new CM-Hodge theorem is explicit; no zeta-zero hypothesis is imported.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Milne_HTS_20261205.pdf",
+          "bytes": 767471,
+          "sha256": "48ec29354695e1188bb16efbe10065dd132228709f7d80851e9b8c1a96de07b7",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "author": "James S. Milne",
+        "title": "On the Hodge, Tate, and standard conjectures for abelian varieties",
+        "year": "2026",
+        "url": "https://www.jmilne.org/math/xnotes/HTS.pdf",
+        "note": "Author PDF dated5December2026"
+      },
+      "manuscript_keys": [
+        "SurfMilneTate"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "VanHoftenSempliner2026",
+      "bibkey": "nonlift-VanHoftenSempliner2026",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Pol van Hoften and Jack Sempliner",
+      "title": "The Hodge conjecture for CM abelian varieties",
+      "year": "2026",
+      "publication_date": "2026-10-18",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Hexagon2610.00259v2; history18October2026, banner15October",
+      "canonical_url": "https://hexagonmath.org/2610.00259v2",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "TheoremI; complete25-page proof read, including the trace-field lemma, unitary Shimura arguments and Hazama reduction; title/provenance and version history opened.",
+      "verified_claim": "Rational Hodge conjecture for CM abelian varieties. Authors explicitly follow the OpenAI theorem. Nearest BMM,Liu,Hazama source arguments checked with recorded local repairs.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Native Hexagon access succeeded. Landing banner15October and v2 history18October are distinct; the initial audit date conflation is corrected. Imported deep results are checked at the relevant locators, not all recursively reproved.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/VanHoften_Sempliner_CM_2610_00259_v2.pdf",
+          "bytes": 528565,
+          "sha256": "9be30b902500875b75a47fc828e15f58291a1ea18b55fbeae8da9cc15a3005f9",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "author": "Pol van Hoften and Jack Sempliner",
+        "title": "The Hodge conjecture for CM abelian varieties",
+        "year": "2026",
+        "url": "https://hexagonmath.org/2610.00259v2",
+        "note": "Hexagon2610.00259v2; history18October2026, banner15October"
+      },
+      "manuscript_keys": [
+        "SurfCM"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "OpenAICM2026",
+      "bibkey": "nonlift-OpenAICM2026",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "OpenAI",
+      "title": "The rational Hodge conjecture for CM abelian varieties",
+      "year": "2026",
+      "publication_date": "2026-10-06",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "6October2026 primary preprint",
+      "canonical_url": "https://github.com/openai/math/blob/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Theorem1.1 and pp1–4; Corollary6.7 and concluding§7,pp45–47 personally read. File downloaded by the independent worker and personally rehashed.",
+      "verified_claim": "Original CM-Hodge theorem and author credit. The alternative complete van Hoften–Sempliner proof supplies the audited argument used in the chain.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "The entire53-page OpenAI proof was not independently replayed by this checker. Reading is limited to the exact stated pages; no kernel/formal replay claimed.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/independent_newton/OpenAI_CM_Hodge_Oct6_2026.pdf",
+          "bytes": 427045,
+          "sha256": "6e3e66a407773ad5091d4cb48d9b4dc55a69c58fb0948a88daf19f3bb21bf27b",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_PROVENANCE.json",
+          "historical_record_sha256": "3f473248201511ed12622aca8393da9607b93799bef8fca1cdf4fc5d7c343433"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "author": "OpenAI",
+        "title": "The rational Hodge conjecture for CM abelian varieties",
+        "year": "2026",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf",
+        "note": "6October2026 primary preprint"
+      },
+      "manuscript_keys": [
+        "OpenAICM"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "MilneLefschetz1999",
+      "bibkey": "nonlift-MilneLefschetz1999",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "James S. Milne",
+      "title": "Lefschetz motives and the Tate conjecture",
+      "year": "1999",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "",
+      "canonical_url": "https://www.jmilne.org/math/articles/1999b.html",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "§6 printed66–72 and§7 printed72–76, including Theorem7.1 and complete deduction; primary author erratum also read.",
+      "verified_claim": "CM Hodge algebraicity implies Tate algebraicity for finite-field abelian varieties. The author correction requires a cofinal CM field containing an inert-at-p totally real extension of degree>2, giving d≥3 in Lemmas6.7/6.9.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Use the author’s existing corrections; they are not new findings here. A real inert cubic and compositum preserve the needed cofinality. Publisher pagination45–76 is used.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Milne_Lefschetz_motives_1999.pdf",
+          "bytes": 310552,
+          "sha256": "e2a6f3442051d7829d202c52e80f2d3f93bfb43eca38c06909df85e8eff24909",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "James S. Milne",
+        "title": "Lefschetz motives and the Tate conjecture",
+        "year": "1999",
+        "url": "https://www.jmilne.org/math/articles/1999b.html",
+        "journal": "Compositio Mathematica",
+        "volume": "117",
+        "pages": "45--76"
+      },
+      "manuscript_keys": [
+        "Milne1999"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "BroeFourfold2026",
+      "bibkey": "nonlift-BroeFourfold2026",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Matt Broe",
+      "title": "The Tate conjecture for abelian fourfolds over finite fields",
+      "year": "2026",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "arXiv2608.28651v1",
+      "canonical_url": "https://arxiv.org/abs/2608.28651v1",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Theorem1.1 and complete25-page proof read, especially§§5–7; exceptional rank-three motive and cancellation checked.",
+      "verified_claim": "Codimension-two rational ℓ-adic Tate algebraicity for all abelian fourfolds over finite fields,ℓ≠p. The rank-three exceptional case uses a six-dimensional Weil-type lift with discriminant−1 and Markman.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "No stronger fivefold Tate theorem is inferred; paper09 pulls its exceptional classes from fourfold factors.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Broe_Tate_fourfolds_2608_28651_v1.pdf",
+          "bytes": 434511,
+          "sha256": "43d4632d64ef53504665e944986894ab3cdb99dedcd7725ff8e49b2f2afd8dbd",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "author": "Matt Broe",
+        "title": "The Tate conjecture for abelian fourfolds over finite fields",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2608.28651v1",
+        "note": "arXiv2608.28651v1"
+      },
+      "manuscript_keys": [
+        "Broe"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "BroeJiang2026",
+      "bibkey": "nonlift-BroeJiang2026",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "current context only",
+      "authors": "Matt Broe and Ruofan Jiang",
+      "title": "The Tate conjecture for abelian fourfolds",
+      "year": "2026",
+      "publication_date": "2026-11-23",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "arXiv2611.30237v1",
+      "canonical_url": "https://arxiv.org/abs/2611.30237v1",
+      "additional_urls": [],
+      "status": "ABSTRACT_AND_METADATA_ONLY",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Primary abstract and metadata only.",
+      "verified_claim": "The announced extension covers abelian fourfolds over finitely generated fields; it is newer context than the finite-field theorem needed here.",
+      "use_decision": "Context only; no main theorem relies on this unreviewed full proof.",
+      "limits": "Full48-page proof not inspected; no main theorem relies on this source.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Broe_Jiang_Tate_2611_30237_v1.pdf",
+          "bytes": 734219,
+          "sha256": "2df366eb08319484d5c912f5f868715edc290f28cfff8b8ce12ab7d5bac33b8a",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "author": "Matt Broe and Ruofan Jiang",
+        "title": "The Tate conjecture for abelian fourfolds",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2611.30237v1",
+        "note": "arXiv2611.30237v1"
+      },
+      "manuscript_keys": [],
+      "append_to_global": true
+    },
+    {
+      "id": "MarkmanWeil2025",
+      "bibkey": "nonlift-MarkmanWeil2025",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "nearest-proof dependency",
+      "authors": "Eyal Markman",
+      "title": "Cycles on abelian 2n-folds of Weil type from secant sheaves on abelian n-folds",
+      "year": "2025",
+      "publication_date": "2025-06-08",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "arXiv2502.03415v2,8June2025",
+      "canonical_url": "https://arxiv.org/abs/2502.03415v2",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Theorem1.5.1,Corollary1.6.1;§9.3 final proof and Lemmas9.3.8–11;§7.4.2,pp47–49,all six steps.",
+      "verified_claim": "The sixfold/discriminant−1/all imaginary-quadratic-field case used by Broe is covered. The deformation input is proved for abelian families in§7.4.2, rather than merely imported as general Conjecture7.3.9.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Not a full audit of all96 pages or every subsidiary derived-category calculation.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Markman_Weil_2502_03415_v2.pdf",
+          "bytes": 1102305,
+          "sha256": "8155aa33870069b8381efe9a53adf091ce28a6a518311d768e0248abb2e675ba",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "author": "Eyal Markman",
+        "title": "Cycles on abelian 2n-folds of Weil type from secant sheaves on abelian n-folds",
+        "year": "2025",
+        "url": "https://arxiv.org/abs/2502.03415v2",
+        "note": "arXiv2502.03415v2,8June2025"
+      },
+      "manuscript_keys": [],
+      "append_to_global": true
+    },
+    {
+      "id": "Agugliaro2026",
+      "bibkey": "nonlift-Agugliaro2026",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Thomas Agugliaro",
+      "title": "Examples for the standard conjecture of Hodge type",
+      "year": "2026",
+      "publication_date": "2026-01-19",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Published version",
+      "canonical_url": "https://ems.press/journals/dm/articles/14299434",
+      "additional_urls": [],
+      "status": "VERIFIED_WITH_LOCAL_SOURCE_CORRECTIONS",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Theorems1.1/1.3,pp1–7;Proposition3.2 and proof,pp14–16;CM-type construction§5,pp19–27;imagesPDF2,15,23 viewed.",
+      "verified_claim": "Simple finite-field abelian examples with Tate classes not arising from Hodge classes on any CM lift; this is a class-lifting obstruction, not automatically an abstract variety-lifting obstruction. Full group-field and Hodge/valuation index repairs are recorded.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Submitted23February2024,accepted21August2025,published19January2026 according to publisher. Repaired local passages do not justify rejecting the construction.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Agugliaro_Hodge_type_2026.pdf",
+          "bytes": 632935,
+          "sha256": "2df0c9380e037c977b8efed2f764456c490d1e89e5f81a088741e086b93eaa81",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Thomas Agugliaro",
+        "title": "Examples for the standard conjecture of Hodge type",
+        "year": "2026",
+        "url": "https://ems.press/journals/dm/articles/14299434",
+        "journal": "Documenta Mathematica",
+        "volume": "31",
+        "number": "4",
+        "pages": "855--904",
+        "doi": "10.4171/DM/1057",
+        "note": "Published version"
+      },
+      "manuscript_keys": [
+        "Agugliaro"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "HuZhang2026",
+      "bibkey": "nonlift-HuZhang2026",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Runjie Hu and Siqing Zhang",
+      "title": "Non-liftable varieties via étale cohomology rings",
+      "year": "2026",
+      "publication_date": "2026-07-20",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "arXiv2607.18588v1,20July2026",
+      "canonical_url": "https://arxiv.org/abs/2607.18588v1",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Theorem0.1,Proposition2.5 and all14 pages; first-page and p5 images personally viewed.",
+      "verified_claim": "Simply connected examples over the algebraic closure of F_p whose rational ℓ-adic cohomology rings have no Q-form; graph/quaternion configuration and recovery from the blow-up ring checked.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "The rejected p≥17 objection confuses the algebraic closure with F_p. No defect found in the cited proof.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Hu_Zhang_nonliftable_2607_18588_v1.pdf",
+          "bytes": 357081,
+          "sha256": "070410c083054abf72c3fa1496825591ac6898205295d492b615dff8c15ed791",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "author": "Runjie Hu and Siqing Zhang",
+        "title": "Non-liftable varieties via étale cohomology rings",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2607.18588v1",
+        "note": "arXiv2607.18588v1,20July2026"
+      },
+      "manuscript_keys": [
+        "HZ"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "AchingerZdanowicz2016",
+      "bibkey": "nonlift-AchingerZdanowicz2016",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Piotr Achinger and Maciej Zdanowicz",
+      "title": "Some elementary examples of non-liftable varieties",
+      "year": "2017",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Inspected arXiv1606.04027v1; published2017 metadata",
+      "canonical_url": "https://arxiv.org/abs/1606.04027v1",
+      "additional_urls": [],
+      "status": "VERIFIED_ARXIV_LOCATORS_WITH_SCOPED_REPAIRS",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Theorems2.1/3.1 and nearest proofs,§§1–4; all10 pages read. Exact images of§§2–3 inspected. Product-deformation and blow-up arguments pp6–9 read.",
+      "verified_claim": "Configuration/Frobenius blow-up predecessors; actual restricted homogeneous examples and nondegenerate incidence lifts are valid after the local corrections. General-ring frame proof and proper singular product-deformation repair are supplied.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Inspected proof version is arXivv1,13June2016. Published PAMS metadata is verified but journal PDF access failed403; do not extend v1 error findings to uninspected journal bytes.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Achinger_Zdanowicz_nonliftable_1606_04027.pdf",
+          "bytes": 231617,
+          "sha256": "576886e5f1f02460157a93eee379acc227b1791a3a183a57446e8845378374ea",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Piotr Achinger and Maciej Zdanowicz",
+        "title": "Some elementary examples of non-liftable varieties",
+        "year": "2017",
+        "url": "https://arxiv.org/abs/1606.04027v1",
+        "journal": "Proceedings of the American Mathematical Society",
+        "volume": "145",
+        "number": "11",
+        "pages": "4717--4729",
+        "doi": "10.1090/proc/13622",
+        "note": "Inspected arXiv1606.04027v1; published2017 metadata"
+      },
+      "manuscript_keys": [
+        "AZ"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "BTLM1997",
+      "bibkey": "nonlift-BTLM1997",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "nearest-proof dependency",
+      "authors": "Anders S. Buch and Jesper F. Thomsen and Niels Lauritzen and Vikram B. Mehta",
+      "title": "The Frobenius morphism on a toric variety",
+      "year": "1997",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "",
+      "canonical_url": "https://sites.math.rutgers.edu/~asbuch/papers/frobtor.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Theorem6 and the listed§4.3 alternatives; actual PDF9–10 images inspected.",
+      "verified_claim": "Exact non-Frobenius-liftability scope behind Achinger–Zdanowicz: listed maximal-parabolic cases and the simple type-A alternatives; no assertion for arbitrary products of projective spaces.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Only invoked scope and nearest stated deductions inspected, not every toric computation in the paper.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/BTLM_frobenius_1997.pdf",
+          "bytes": 198270,
+          "sha256": "1cbd3dda40410181b4a263e33a550fd26c75cca0d8a7505ea28aea37bae75a74",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_PROVENANCE.json",
+          "historical_record_sha256": "3f473248201511ed12622aca8393da9607b93799bef8fca1cdf4fc5d7c343433"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Anders S. Buch and Jesper F. Thomsen and Niels Lauritzen and Vikram B. Mehta",
+        "title": "The Frobenius morphism on a toric variety",
+        "year": "1997",
+        "url": "https://sites.math.rutgers.edu/~asbuch/papers/frobtor.pdf",
+        "journal": "Tohoku Mathematical Journal",
+        "volume": "49",
+        "number": "3",
+        "pages": "355--366"
+      },
+      "manuscript_keys": [],
+      "append_to_global": true
+    },
+    {
+      "id": "Demazure1977",
+      "bibkey": "nonlift-Demazure1977",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "nearest-proof dependency",
+      "authors": "Michel Demazure",
+      "title": "Automorphismes et déformations des variétés de Borel",
+      "year": "1977",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "",
+      "canonical_url": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0039/LOG_0014.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "All eight original article pages179–186 personally viewed;Theorem2 printed182/PDF5,proof§§4–5.",
+      "verified_claim": "Rigidity of flag varieties in the relevant arbitrary-characteristic setting; exceptional-characteristic proof issues are addressed by Knop’s existing correction.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Archive PDF has a cover page. A different guessed GDZ article LOG0016 was rejected and is excluded from evidence. No first-discovery claim for the known correction.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Demazure_Borel_1977.pdf",
+          "bytes": 874635,
+          "sha256": "e3c7ca6580251ecb83671a58d1a1557226fd740355bbf8cbcf4e08df608b8ba1",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_PROVENANCE.json",
+          "historical_record_sha256": "3f473248201511ed12622aca8393da9607b93799bef8fca1cdf4fc5d7c343433"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Michel Demazure",
+        "title": "Automorphismes et déformations des variétés de Borel",
+        "year": "1977",
+        "url": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0039/LOG_0014.pdf",
+        "journal": "Inventiones Mathematicae",
+        "volume": "39",
+        "number": "2",
+        "pages": "179--186"
+      },
+      "manuscript_keys": [],
+      "append_to_global": true
+    },
+    {
+      "id": "KnopFlagCorrection",
+      "bibkey": "nonlift-KnopFlagCorrection",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "known correction to nearest-proof dependency",
+      "authors": "Friedrich Knop",
+      "title": "Über die Automorphismengruppe von Fahnenvarietäten",
+      "year": "1987",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Two-page author-uploaded note; January1987 metadata",
+      "canonical_url": "https://www.researchgate.net/profile/Friedrich-Knop/publication/238697565_Uber_die_Automorphismengruppe_von_Fahnenvarietaten/links/02e7e5262d8f48320d000000/Ueber-die-Automorphismengruppe-von-Fahnenvarietaeten.pdf",
+      "additional_urls": [],
+      "status": "PRIMARY_WEB_READ_NO_LOCAL_BYTES",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Both pages of primary author-uploaded correction read through web PDF.",
+      "verified_claim": "Corrects the G2 short-root entry and the exceptional-characteristic representation argument in Demazure, preserving his all-characteristic conclusion.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Local download blocked403; no local PDF hash. January1987 is upload metadata, not independently established publication venue/date. Existing correction, not a new audit discovery.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [],
+      "bibtype": "misc",
+      "bibfields": {
+        "author": "Friedrich Knop",
+        "title": "Über die Automorphismengruppe von Fahnenvarietäten",
+        "year": "1987",
+        "url": "https://www.researchgate.net/profile/Friedrich-Knop/publication/238697565_Uber_die_Automorphismengruppe_von_Fahnenvarietaten/links/02e7e5262d8f48320d000000/Ueber-die-Automorphismengruppe-von-Fahnenvarietaeten.pdf",
+        "note": "Two-page author-uploaded note; January1987 metadata"
+      },
+      "manuscript_keys": [],
+      "append_to_global": true
+    },
+    {
+      "id": "RosslerSchroer2022",
+      "bibkey": "nonlift-RosslerSchroer2022",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Damian Rössler and Stefan Schröer",
+      "title": "Moret-Bailly families and non-liftable schemes",
+      "year": "2022",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Published2022;author revision5July2021 separately inspected",
+      "canonical_url": "https://content.algebraicgeometry.nl/2022-1/2022-1-004.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_PUBLISHED_PROOF_WITH_LOCAL_CORRECTIONS",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "TheoremA p94;Theorem5.1 and full proof pp104–106;Props5.2/5.3. Actual pp105–106 images viewed. Earlier5July2021author version pp13–15 also fully read.",
+      "verified_claim": "Albanese geometry excludes projective lifts for p≥3,d(p−1)≤g. Sign-equivariant formal lifting is a separate assertion. The two already detected proof slips persist in the published PDF and have complete repairs; adjacent Euler/binomial literals are also recorded.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Do not replace projective nonliftability by unrestricted smooth proper or formal nonliftability.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Roessler_Schroeer_MoretBailly_published_2022.pdf",
+          "bytes": 521824,
+          "sha256": "be7bf462bd2721895b2f15ed48e9751346ef2316cbb4b3853394e26ddc5548b7",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_PROVENANCE.json",
+          "historical_record_sha256": "3f473248201511ed12622aca8393da9607b93799bef8fca1cdf4fc5d7c343433"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Damian Rössler and Stefan Schröer",
+        "title": "Moret-Bailly families and non-liftable schemes",
+        "year": "2022",
+        "url": "https://content.algebraicgeometry.nl/2022-1/2022-1-004.pdf",
+        "journal": "Algebraic Geometry",
+        "volume": "9",
+        "number": "1",
+        "pages": "93--121",
+        "doi": "10.14231/AG-2022-004",
+        "note": "Published2022;author revision5July2021 separately inspected"
+      },
+      "manuscript_keys": [
+        "RS"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "VanDobbenDeBruyn2019",
+      "bibkey": "nonlift-VanDobbenDeBruyn2019",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Remy van Dobben de Bruyn",
+      "title": "A variety that cannot be dominated by one that lifts",
+      "year": "2021",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Inspected arXiv1902.07885v2;published2021 metadata",
+      "canonical_url": "https://arxiv.org/abs/1902.07885v2",
+      "additional_urls": [],
+      "status": "VERIFIED_ARXIV_LOCATORS_WITH_SCOPED_REPAIRS",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Introduction;Theorem2.1 and proof pp11–13;§3 pp13–17;Theorem4.1/§4 pp17–19;§§5–6 pp20–24,Construction6.1 and Theorem6.3 complete nearest proof. Images16–19,21,24 checked by this checker or independently root as recorded.",
+      "verified_claim": "Every-prime smooth projective surface with no liftable smooth proper dominant rational source, geometrically after field extension. Main predecessor for paper09. Polarization, matrix-sign, line-bundle domain, ample-power and cover-index corrections are recorded.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "All defect claims are restricted to arXivv2,12March2019. Duke journal metadata verified; journal proof bytes not inspected. Earlier Siu–Beauville imported foundations are not recursively reproved.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/VanDobbenDeBruyn_nonliftable_1902_07885.pdf",
+          "bytes": 845657,
+          "sha256": "c94d84d7e15e2c573ca69f2f288e7c6d27c1417a99a8d20a095690fee19f988f",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Remy van Dobben de Bruyn",
+        "title": "A variety that cannot be dominated by one that lifts",
+        "year": "2021",
+        "url": "https://arxiv.org/abs/1902.07885v2",
+        "journal": "Duke Mathematical Journal",
+        "volume": "170",
+        "number": "7",
+        "pages": "1251--1289",
+        "doi": "10.1215/00127094-2020-0055",
+        "note": "Inspected arXiv1902.07885v2;published2021 metadata"
+      },
+      "manuscript_keys": [
+        "VDB"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "BMM2016",
+      "bibkey": "nonlift-BMM2016",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "nearest-proof dependency",
+      "authors": "Nicolas Bergeron and John J. Millson and Colette Mœglin",
+      "title": "The Hodge conjecture and arithmetic quotients of complex balls",
+      "year": "2016",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "",
+      "canonical_url": "https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6812-11511_2016_Article_136.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_PUBLISHED_LOCATORS_WITH_LOCAL_REPAIRS",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Published pp1–3,9,65–66,72–76,79–80,87–91,97–106,111–113;Theorem9.1,10.1,Lemma11.3,Props13.2–13.4 and nearest proofs;key display images inspected.",
+      "verified_claim": "Unconditional published unitary-Shimura-cycle input used in CM-Hodge proof; normalization of unshifted L pole, source dimension and parameter bounds repaired explicitly. Local lower bound is printed76.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Not a full audit of all125 pages or recursive proof of Arthur theory. Equation13.2 paired W_R notation is not certified as an error; reciprocal bar in Prop13.3 is present. Older2014author revision is not substituted for the unconditional published text.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/BMM_complex_balls_published_2016.pdf",
+          "bytes": 1169083,
+          "sha256": "b2e1c5aa12ec3b8e97112160e0f1c12a959c9eb1fe4e8cec5fe13956e996a5c6",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Nicolas Bergeron and John J. Millson and Colette Mœglin",
+        "title": "The Hodge conjecture and arithmetic quotients of complex balls",
+        "year": "2016",
+        "url": "https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6812-11511_2016_Article_136.pdf",
+        "journal": "Acta Mathematica",
+        "volume": "216",
+        "pages": "1--125",
+        "doi": "10.1007/s11511-016-0136-2"
+      },
+      "manuscript_keys": [],
+      "append_to_global": true
+    },
+    {
+      "id": "Hazama2003",
+      "bibkey": "nonlift-Hazama2003",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "nearest-proof dependency",
+      "authors": "Fumio Hazama",
+      "title": "On the general Hodge conjecture for abelian varieties of CM-type",
+      "year": "2003",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "",
+      "canonical_url": "https://www.jstage.jst.go.jp/article/kyotoms1969/39/4/39_4_625/_pdf/-char/en",
+      "additional_urls": [],
+      "status": "VERIFIED_WITH_CREDITED_KNOWN_DEFECT_AND_REPAIR",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "§7,especially7.3–7.14 andCor7.14.1;physical21–31/printed645–655 read;images25–26 inspected. Rational arrangement transfer used in the CM reduction checked.",
+      "verified_claim": "The rational reduction needed for CM Hodge is recovered by the explicit even/odd-character Fourier argument. Errors in7.11/7.12 are already noted by van Hoften–Sempliner footnote1 and are credited accordingly.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "No claim to have repaired or independently proved every general-Hodge assertion in§8. The direct repair is scoped to the rational kernel and reduction actually used.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Hazama_2003.pdf",
+          "bytes": 287891,
+          "sha256": "9d51bf73a5467b5ef6aea9d47e913fc3c26dd0d49795a3fa96ecf61c61708579",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Fumio Hazama",
+        "title": "On the general Hodge conjecture for abelian varieties of CM-type",
+        "year": "2003",
+        "url": "https://www.jstage.jst.go.jp/article/kyotoms1969/39/4/39_4_625/_pdf/-char/en",
+        "journal": "Publications of the Research Institute for Mathematical Sciences",
+        "volume": "39",
+        "number": "4",
+        "pages": "625--655"
+      },
+      "manuscript_keys": [],
+      "append_to_global": true
+    },
+    {
+      "id": "Liu2021",
+      "bibkey": "nonlift-Liu2021",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "nearest-proof dependency",
+      "authors": "Yifeng Liu",
+      "title": "Fourier–Jacobi cycles and arithmetic relative trace formula (with an appendix by Chao Li and Yihang Zhu)",
+      "year": "2021",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "",
+      "canonical_url": "https://yhzhumath.github.io/FJ.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_WITH_LOCAL_SOURCE_CORRECTIONS",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Proposition4.13 and proof pp47–49;Theorem4.15 and proof pp50–51;Theorem4.18 and proof pp52–54;images49,53.",
+      "verified_claim": "Compact unitary-Shimura Albanese/CM description needed by van Hoften–Sempliner; the F≠Q setting avoids the residual multiplicity issue. Two cohomological Hom targets are corrected by contravariance.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Only invoked passages and nearest proofs in the147-page work were inspected.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Liu_Fourier_Jacobi_2021.pdf",
+          "bytes": 1401450,
+          "sha256": "09e199fb4cfe0ea25fa274790a57c85557d90cabb92054e2e85985423effd4a8",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Yifeng Liu",
+        "title": "Fourier–Jacobi cycles and arithmetic relative trace formula (with an appendix by Chao Li and Yihang Zhu)",
+        "year": "2021",
+        "url": "https://yhzhumath.github.io/FJ.pdf",
+        "journal": "Cambridge Journal of Mathematics",
+        "volume": "9",
+        "number": "1",
+        "pages": "1--147"
+      },
+      "manuscript_keys": [],
+      "append_to_global": true
+    },
+    {
+      "id": "GanQiuTakeda2014",
+      "bibkey": "nonlift-GanQiuTakeda2014",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "nearest-proof dependency",
+      "authors": "Wee Teck Gan and Yannan Qiu and Shuichiro Takeda",
+      "title": "The regularized Siegel–Weil formula (the second term identity) and the Rallis inner product formula",
+      "year": "2014",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Inspected arXiv1207.4709v3,21January2014",
+      "canonical_url": "https://arxiv.org/abs/1207.4709v3",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "§7.1,Theorem7.1 and Proposition7.2,complete invoked constant-term proof read in primary text.",
+      "verified_claim": "The anisotropic constant-term/cuspidality input used in the nearest theta-correspondence argument.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Not a complete audit of the full long article or every Rallis identity; no additional unverified formula defect asserted.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Gan_Qiu_Takeda_1207_4709_v3.pdf",
+          "bytes": 667816,
+          "sha256": "cde6b7ad22b974d4159f8cedd1e14a00bf4b05ec977ab750b54fdceb067adac5",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Wee Teck Gan and Yannan Qiu and Shuichiro Takeda",
+        "title": "The regularized Siegel–Weil formula (the second term identity) and the Rallis inner product formula",
+        "year": "2014",
+        "url": "https://arxiv.org/abs/1207.4709v3",
+        "journal": "Inventiones Mathematicae",
+        "volume": "198",
+        "pages": "739--831",
+        "doi": "10.1007/s00222-014-0509-0",
+        "note": "Inspected arXiv1207.4709v3,21January2014"
+      },
+      "manuscript_keys": [],
+      "append_to_global": true
+    },
+    {
+      "id": "MilneAV2008",
+      "bibkey": "nonlift-MilneAV2008",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "James S. Milne",
+      "title": "Abelian Varieties",
+      "year": "2008",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "v2.00;title16March2008,colophon17March2008",
+      "canonical_url": "https://www.jmilne.org/math/CourseNotes/AV.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_WITH_LOCAL_SOURCE_CORRECTIONS",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "I3.1–3.3 proof,printed16–18/PDF22–24;Theorem10.15,Lemma10.16 proof pp49–50;11.1(c)statementp54;12.1/Lemma12.2 proofpp55–56;Remark12.3 imagep56/PDF62.",
+      "verified_claim": "Weil extension, Tate-module faithfulness, ample cohomology vanishing and exterior-algebra cohomology in the prime-to-characteristic setting. Local proof-target and adjacent fundamental-group errors are recorded and not imported.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Theorem11.1(c) explicitly refers to Mumford’s proof rather than supplying a full proof in these notes; that imported proof was not separately reopened. Remark12.3 corrections do not alter the valid ℓ≠p theorem.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Milne_AV_2008_v200.pdf",
+          "bytes": 1291594,
+          "sha256": "f5ca4e63e5092a4b102daad1470e4cbed5fe8f82115e3a28c8881e3f67f6aaef",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "author": "James S. Milne",
+        "title": "Abelian Varieties",
+        "year": "2008",
+        "url": "https://www.jmilne.org/math/CourseNotes/AV.pdf",
+        "note": "v2.00;title16March2008,colophon17March2008"
+      },
+      "manuscript_keys": [
+        "AV"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "MilneEtale2013",
+      "bibkey": "nonlift-MilneEtale2013",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "James S. Milne",
+      "title": "Lectures on Étale Cohomology",
+      "year": "2013",
+      "publication_date": "2013-03-22",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "v2.21,22March2013",
+      "canonical_url": "https://www.jmilne.org/math/CourseNotes/LEC.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_WITH_LOCAL_SOURCE_CORRECTIONS",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Theorems20.1–20.5 and applications pp127–129;entire§21 pp130–134;Theorem21.3 graph paragraph imagep131.",
+      "verified_claim": "Prime-to-characteristic smooth proper specialization, comparison, and algebraically closed extension invariance. Missing prime-to-p condition and two graph-description slips are repaired.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Unrestricted p-primary specialization is false; paper09 already fixes ℓ≠p.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Milne_LEC_221.pdf",
+          "bytes": 1514442,
+          "sha256": "ac4f122f371d38a44c58c296b7dbf88081d89d2de2334070bff3606771c01077",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "author": "James S. Milne",
+        "title": "Lectures on Étale Cohomology",
+        "year": "2013",
+        "url": "https://www.jmilne.org/math/CourseNotes/LEC.pdf",
+        "note": "v2.21,22March2013"
+      },
+      "manuscript_keys": [
+        "Etale"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "DeligneHodgeII1971",
+      "bibkey": "nonlift-DeligneHodgeII1971",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Pierre Deligne",
+      "title": "Théorie de Hodge II",
+      "year": "1971",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "",
+      "canonical_url": "https://www.numdam.org/item/PMIHES_1971__40__5_0/",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "§3.2.5–15 and proofs,printed35–39;Corollary3.2.15(i).",
+      "verified_claim": "Purity for smooth complete varieties, without requiring projectivity; this supports the possibly nonprojective smooth proper characteristic-zero lifting argument.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Deligne_Hodge_II_1971.pdf",
+          "bytes": 5404038,
+          "sha256": "748edefb44fded8af67869abfed87062d66977d25b5d12f7d014f1810a063c3f",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Pierre Deligne",
+        "title": "Théorie de Hodge II",
+        "year": "1971",
+        "url": "https://www.numdam.org/item/PMIHES_1971__40__5_0/",
+        "journal": "Publications Mathématiques de l’IHÉS",
+        "volume": "40",
+        "pages": "5--57",
+        "doi": "10.1007/BF02684692"
+      },
+      "manuscript_keys": [
+        "Deligne"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "SGA6Specialization1971",
+      "bibkey": "nonlift-SGA6Specialization1971",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Alexander Grothendieck",
+      "title": "Spécialisation en théorie des intersections",
+      "year": "1971",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Original1971scan;local archive copy",
+      "canonical_url": "https://library.slmath.org/books/sga/sga/pdf/sga6.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "ExposéX Appendix§7.13.0–10;physical583–587 are printed576–579,581. Original French images personally viewed. Exact(7.13.5),(7.13.10),printed578–579.",
+      "verified_claim": "For smooth proper families and ℓ invertible on the base, rational geometric cycle classes commute with specialization and form sections of the cohomology sheaf. Chern-class naturality and proper base change supply the proof.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "The original scan omits printed580, containing7.13.12; no original-image reading of that display is claimed. The two inspected formulas suffice for the manuscript’s rational classes. An online working translation was only a lead.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/SGA6_MSRI_scan.pdf",
+          "bytes": 54325694,
+          "sha256": "5194436e290b8fca54bacd5ff672588335408f1aad3ae07d62bba68df35e3d76",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_PROVENANCE.json",
+          "historical_record_sha256": "3f473248201511ed12622aca8393da9607b93799bef8fca1cdf4fc5d7c343433"
+        }
+      ],
+      "bibtype": "incollection",
+      "bibfields": {
+        "author": "Alexander Grothendieck",
+        "title": "Spécialisation en théorie des intersections",
+        "year": "1971",
+        "url": "https://library.slmath.org/books/sga/sga/pdf/sga6.pdf",
+        "booktitle": "Théorie des intersections et théorème de Riemann–Roch (SGA6)",
+        "series": "Lecture Notes in Mathematics",
+        "volume": "225",
+        "publisher": "Springer",
+        "note": "Original1971scan;local archive copy"
+      },
+      "manuscript_keys": [
+        "SGA6Spec"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "SGA4XIV1973",
+      "bibkey": "nonlift-SGA4XIV1973",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "unused original bibliography entry",
+      "authors": "Michael Artin and Alexander Grothendieck and Jean-Louis Verdier",
+      "title": "Théorie des topos et cohomologie étale des schémas, Tome3 (SGA4)",
+      "year": "1973",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "30July2024retypesetting of original1973work",
+      "canonical_url": "https://www.normalesup.org/~forgogozo/SGA4/tomes/tome3.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "ExposéXIV,Corollary3.3 and subsequent purity/Gysin discussion;originalp160,retypep99,PDF105.",
+      "verified_claim": "The original manuscript’s unused SGA bibliography locator is valid. Its removal is editorial, not correction of a nonexistent statement.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Inspected30July2024retypesetting, not a claim of direct1973scan inspection; no active final key relies on it.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/SGA4_tome3_retypeset_2024.pdf",
+          "bytes": 2102098,
+          "sha256": "b361694c81c2b4c203f18420cca41d99a3a6efe147a37342b2230965818b4a31",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "author": "Michael Artin and Alexander Grothendieck and Jean-Louis Verdier",
+        "title": "Théorie des topos et cohomologie étale des schémas, Tome3 (SGA4)",
+        "year": "1973",
+        "url": "https://www.normalesup.org/~forgogozo/SGA4/tomes/tome3.pdf",
+        "series": "Lecture Notes in Mathematics",
+        "volume": "305",
+        "publisher": "Springer",
+        "note": "30July2024retypesetting of original1973work"
+      },
+      "manuscript_keys": [],
+      "append_to_global": true
+    },
+    {
+      "id": "StacksBertini09",
+      "bibkey": "nonlift-StacksBertini09",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "The Stacks Project Authors",
+      "title": "The Stacks Project: Bertini and connected ample divisors",
+      "year": "2026",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Primary live tags accessed7December2026",
+      "canonical_url": "https://stacks.math.columbia.edu/tag/0G4G",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Tag0G4G Remark37.32.4;Tag0FD6 Lemma33.47.3 complete tangent-incidence proof;Tag0FD9 Lemma33.48.3 complete connectedness proof.",
+      "verified_claim": "All-characteristic general-hyperplane smoothness and geometric irreducibility/connectedness in the dimension range used by the surface construction.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Live primary HTML read; no local HTML/PDF hash. Version fixed by access date, not by a claim of frozen Stacks release.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [],
+      "bibtype": "misc",
+      "bibfields": {
+        "author": "The Stacks Project Authors",
+        "title": "The Stacks Project: Bertini and connected ample divisors",
+        "year": "2026",
+        "url": "https://stacks.math.columbia.edu/tag/0G4G",
+        "note": "Primary live tags accessed7December2026"
+      },
+      "manuscript_keys": [
+        "Stacks"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "Tate1966",
+      "bibkey": "nonlift-Tate1966",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "John Tate",
+      "title": "Endomorphisms of abelian varieties over finite fields",
+      "year": "1966",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "",
+      "canonical_url": "https://pazuki.perso.math.cnrs.fr/index_fichiers/Tate66.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Main theorem and§2 proof;Theorems3/4 and divisor deduction,printed134–144,especially143–144.",
+      "verified_claim": "Rational endomorphism/Tate-module comparison and divisor Tate algebraicity; pullback along addition minus pure-factor terms and diagonal factor2 give the needed divisor argument.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Tate_endomorphisms_1966.pdf",
+          "bytes": 1534799,
+          "sha256": "47f284526522fb48840e1a1383b9bfc0bfc3f6aded39db6119a34a6e02214b87",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "John Tate",
+        "title": "Endomorphisms of abelian varieties over finite fields",
+        "year": "1966",
+        "url": "https://pazuki.perso.math.cnrs.fr/index_fichiers/Tate66.pdf",
+        "journal": "Inventiones Mathematicae",
+        "volume": "2",
+        "pages": "134--144"
+      },
+      "manuscript_keys": [
+        "TateDiv"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "Waterhouse1969",
+      "bibkey": "nonlift-Waterhouse1969",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "William C. Waterhouse",
+      "title": "Abelian varieties over finite fields",
+      "year": "1969",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "",
+      "canonical_url": "https://www.numdam.org/item/ASENS_1969_4_2_4_521_0/",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "§2,printed526–528/PDF7–9,complete invoked Honda–Tate classification/index/dimension discussion.",
+      "verified_claim": "Existence and dimension of the simple finite-field isogeny class specified by a Weil number; local invariants justify the division index3 and dimension3 used in paper09.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Honda’s existence theorem is an explicit imported theorem; its original proof was not recursively reopened.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Waterhouse_1969.pdf",
+          "bytes": 4549114,
+          "sha256": "7be2bf9dde45454afa3dd9a0ea1ba05acbe952b6b573a0c37c2b1b8f0cccbb47",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "William C. Waterhouse",
+        "title": "Abelian varieties over finite fields",
+        "year": "1969",
+        "url": "https://www.numdam.org/item/ASENS_1969_4_2_4_521_0/",
+        "journal": "Annales scientifiques de l’École Normale Supérieure",
+        "series": "4",
+        "volume": "2",
+        "pages": "521--560"
+      },
+      "manuscript_keys": [
+        "Waterhouse"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "KatzSlope1979",
+      "bibkey": "nonlift-KatzSlope1979",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Nicholas M. Katz",
+      "title": "Slope filtration of F-crystals",
+      "year": "1979",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "",
+      "canonical_url": "https://www.numdam.org/item/AST_1979__63__113_0/",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "§1.3,printed119–123/PDF8–12;Theorem2.3.1 and Corollary2.3.2,printed143–144/PDF32–33,proofs.",
+      "verified_claim": "Simple-isocrystal denominator divisibility and Newton-polygon specialization/constant generic polygon on an open; Frobenius-power normalization checked.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Katz_slope_1979.pdf",
+          "bytes": 3395507,
+          "sha256": "dccaa89efa4a65410d9d8d54e45dbd7d72b2f68d7fb86f5f9b834b6f363ebcf5",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Nicholas M. Katz",
+        "title": "Slope filtration of F-crystals",
+        "year": "1979",
+        "url": "https://www.numdam.org/item/AST_1979__63__113_0/",
+        "journal": "Astérisque",
+        "volume": "63",
+        "pages": "113--163"
+      },
+      "manuscript_keys": [
+        "KatzSlope"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "OortModuli2013",
+      "bibkey": "nonlift-OortModuli2013",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Frans Oort",
+      "title": "Moduli of abelian varieties in mixed and in positive characteristic",
+      "year": "2013",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "",
+      "canonical_url": "https://webspace.science.uu.nl/~oort0109/OortFinalEdited.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "§§6.8–6.11,physical24–26,including6.9 endomorphism dimension and6.11 classification.",
+      "verified_claim": "Supersingular abelian varieties are isogenous over the algebraic closure to powers of supersingular elliptic curves; elliptic endomorphism algebra has dimension4.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Oort_moduli_2013.pdf",
+          "bytes": 698196,
+          "sha256": "af96b2322266d7cb706af56fb3580a410f1aaf2c232bfd357c01f8af05929bf2",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "incollection",
+      "bibfields": {
+        "author": "Frans Oort",
+        "title": "Moduli of abelian varieties in mixed and in positive characteristic",
+        "year": "2013",
+        "url": "https://webspace.science.uu.nl/~oort0109/OortFinalEdited.pdf",
+        "booktitle": "Handbook of Moduli",
+        "volume": "III",
+        "pages": "75--134"
+      },
+      "manuscript_keys": [
+        "Oort"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "OortFiniteFields2007",
+      "bibkey": "nonlift-OortFiniteFields2007",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "independent-proof background",
+      "authors": "Frans Oort",
+      "title": "Abelian varieties over finite fields",
+      "year": "2007",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Author course manuscript",
+      "canonical_url": "https://math.nyu.edu/~tschinke/books/finite-fields/final/05_oort.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_BY_OTHER_AGENT_WITH_SOURCE_CORRECTION",
+      "mathematical_source_checker": "/root/recover_archive; independently checked /root; register compiler /root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Theorem5.4,physical12–13;§15.9TypeIV(C),physical41;§17.4(4),physical48. Root/recover_archive personally read/viewed as recorded.",
+      "verified_claim": "Honda–Tate local invariants/dimension and least-common-multiple denominator rule. The false gcd wording in15.9 has an explicit Weil25-number counterexample.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Primary verification is inherited from recover_archive and root; compiler personally read the full proof record and rehashed bytes, not the primary image. This is a newton-proof background source, not a final manuscript key.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/independent_newton/Oort_Abelian_varieties_finite_fields_2007.pdf",
+          "bytes": 485033,
+          "sha256": "8fb982471d22760a771ef1f88801fe69737c6244369df810401956ad52f265de",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_PROVENANCE.json",
+          "historical_record_sha256": "3f473248201511ed12622aca8393da9607b93799bef8fca1cdf4fc5d7c343433"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "author": "Frans Oort",
+        "title": "Abelian varieties over finite fields",
+        "year": "2007",
+        "url": "https://math.nyu.edu/~tschinke/books/finite-fields/final/05_oort.pdf",
+        "note": "Author course manuscript"
+      },
+      "manuscript_keys": [],
+      "append_to_global": true
+    },
+    {
+      "id": "EdidinGraham1998",
+      "bibkey": "nonlift-EdidinGraham1998",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Dan Edidin and William Graham",
+      "title": "Localization in equivariant intersection theory and the Bott residue formula",
+      "year": "1998",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Inspected author arXiv text;published metadata",
+      "canonical_url": "https://arxiv.org/abs/alg-geom/9508001",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Theorems1–3 and complete localization/residue proof,PDF7–10;split-torus and weight conventions.",
+      "verified_claim": "Fixed-point integral formula for the Grassmannian computation over arbitrary characteristic under the stated split-torus hypotheses.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Edidin_Graham_Bott_alggeom9508001.pdf",
+          "bytes": 216246,
+          "sha256": "ca72ffd7a41b79ca07ec7cd819fbd4c1e55bb55a1fb4b43ae38f41b7a33d9155",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Dan Edidin and William Graham",
+        "title": "Localization in equivariant intersection theory and the Bott residue formula",
+        "year": "1998",
+        "url": "https://arxiv.org/abs/alg-geom/9508001",
+        "journal": "American Journal of Mathematics",
+        "volume": "120",
+        "pages": "619--636",
+        "note": "Inspected author arXiv text;published metadata"
+      },
+      "manuscript_keys": [
+        "Bott"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "DarondeauPragacz2017",
+      "bibkey": "nonlift-DarondeauPragacz2017",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Lionel Darondeau and Piotr Pragacz",
+      "title": "Universal Gysin formulas for flag bundles",
+      "year": "2017",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Inspected arXivv4,19July2016;published2017",
+      "canonical_url": "https://arxiv.org/abs/1510.07852v4",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Theorem1.1 and full proof,PDF1–6;ξ_i=−c1(U_i/U_(i−1)),Segre and flag-bundle conventions.",
+      "verified_claim": "Coefficient formula underlying the independently checked Grassmannian integration; dual-tautological sign convention matched.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Cited passages and nearest arguments were read; no recursive verification of every imported theorem is claimed.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Darondeau_Pragacz_Gysin_1510_07852.pdf",
+          "bytes": 217265,
+          "sha256": "a1903ee824f3bcd9f1359c2c5d58b647094ca3a3516b612c522afd5110feb257",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Lionel Darondeau and Piotr Pragacz",
+        "title": "Universal Gysin formulas for flag bundles",
+        "year": "2017",
+        "url": "https://arxiv.org/abs/1510.07852v4",
+        "journal": "International Journal of Mathematics",
+        "volume": "28",
+        "pages": "1750077",
+        "note": "Inspected arXivv4,19July2016;published2017"
+      },
+      "manuscript_keys": [
+        "Gysin"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "FlorenceIzquierdoLucchiniArteche2023",
+      "bibkey": "nonlift-FlorenceIzquierdoLucchiniArteche2023",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Mathieu Florence and Diego Izquierdo and Giancarlo Lucchini Arteche",
+      "title": "On composition of torsors",
+      "year": "2023",
+      "publication_date": "2023-03-06",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "arXiv2206.14119v3,6March2023",
+      "canonical_url": "https://arxiv.org/abs/2206.14119v3",
+      "additional_urls": [],
+      "status": "VERIFIED_SCOPE_WITH_BOUNDED_SOURCE_REPAIRS",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Theorems1.2/4.1;§§1–4,PDF1–13;Props2.6/4.2 and nearest proofs.",
+      "verified_claim": "General composition of torsors requires additional hypotheses; paper09 uses a single smooth connected abelian-kernel torsor and base change. The finite-group filtration and connected-reductive outer-automorphism sentences have explicit bounded repairs.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "No blanket repaired theorem for disconnected smooth H is claimed. The main construction does not import either defective sentence.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Florence_Izquierdo_LucchiniArteche_2206_14119.pdf",
+          "bytes": 295899,
+          "sha256": "d25212b0e10f59d31ef059a8920ebdb9ddfb04a1ab2028ef91be0dd4c38c0892",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "author": "Mathieu Florence and Diego Izquierdo and Giancarlo Lucchini Arteche",
+        "title": "On composition of torsors",
+        "year": "2023",
+        "url": "https://arxiv.org/abs/2206.14119v3",
+        "note": "arXiv2206.14119v3,6March2023"
+      },
+      "manuscript_keys": [
+        "FIL"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "AnteiBiswasEmsalemWithdrawn2016",
+      "bibkey": "nonlift-AnteiBiswasEmsalemWithdrawn2016",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "withdrawn requested comparison",
+      "authors": "Marco Antei and Indranil Biswas and Michel Emsalem",
+      "title": "Towers of torsors over a field",
+      "year": "2016",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Availablev1,28June2016;withdrawalv2,6June2017",
+      "canonical_url": "https://arxiv.org/abs/1606.08671",
+      "additional_urls": [],
+      "status": "WITHDRAWN_NOT_USED",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Primary arXiv withdrawal/version record;availablev1 title and history. Replacement identified directly.",
+      "verified_claim": "Version2 was withdrawn6June2017 because of a mistake and replaced by arXiv1706.00739. The old text is not an accepted theorem input.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "No theorem-level reliance or claim of corrected v1 proof. Withdrawal history is the verified fact.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Antei_Biswas_Emsalem_1606_08671_v1.pdf",
+          "bytes": 282294,
+          "sha256": "d1e1b5afa019de5d1ccb8056cc2e937a769855de6eb85d2047e14c926e0649ca",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "misc",
+      "bibfields": {
+        "author": "Marco Antei and Indranil Biswas and Michel Emsalem",
+        "title": "Towers of torsors over a field",
+        "year": "2016",
+        "url": "https://arxiv.org/abs/1606.08671",
+        "note": "Availablev1,28June2016;withdrawalv2,6June2017"
+      },
+      "manuscript_keys": [],
+      "append_to_global": true
+    },
+    {
+      "id": "AnteiEtAl2019",
+      "bibkey": "nonlift-AnteiEtAl2019",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Marco Antei and Indranil Biswas and Michel Emsalem and Fabio Tonini and Lei Zhang",
+      "title": "Nori fundamental gerbe of essentially finite covers and Galois closure of towers of torsors",
+      "year": "2019",
+      "publication_date": "2019-02-23",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Inspected arXivv2,19November2018 banner/20November colophon",
+      "canonical_url": "https://arxiv.org/abs/1706.00739v2",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "TheoremsI–III pp1–5;Lemma3.4p24;Theorem3.10 and complete TheoremIII proof pp27–28. Publisher metadata independently opened.",
+      "verified_claim": "Galois closure/domination for towers under finite group schemes under the actual proper/pseudoproper,inflexibility and finiteness hypotheses; this does not assert every composite is itself a torsor.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Proof inspection is arXivv2; journal PDF uninspected. Publisher confirms article18 and23February2019.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Antei_et_al_Nori_1706_00739.pdf",
+          "bytes": 473628,
+          "sha256": "e8a5ec4e1d02421a7d50f8a77b10eef62315fe0969953254f80aa9ec24146e29",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_REACQUISITION_20261207.json",
+          "historical_record_sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Marco Antei and Indranil Biswas and Michel Emsalem and Fabio Tonini and Lei Zhang",
+        "title": "Nori fundamental gerbe of essentially finite covers and Galois closure of towers of torsors",
+        "year": "2019",
+        "url": "https://arxiv.org/abs/1706.00739v2",
+        "journal": "Selecta Mathematica (New Series)",
+        "volume": "25",
+        "pages": "Article18",
+        "doi": "10.1007/s00029-019-0449-z",
+        "note": "Inspected arXivv2,19November2018 banner/20November colophon"
+      },
+      "manuscript_keys": [
+        "ABETZ"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "AntonyanOeding2022",
+      "bibkey": "nonlift-AntonyanOeding2022",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "L. V. Antonyan",
+      "title": "Classification of four-vectors of an eight-dimensional space",
+      "year": "1981",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "Original1981;English translation by Luke Oeding,29June2022",
+      "canonical_url": "https://webhome.auburn.edu/~lao0004/antonyan_translation.pdf",
+      "additional_urls": [],
+      "status": "VERIFIED_CITED_LOCATORS_AND_NEAREST_ARGUMENT",
+      "mathematical_source_checker": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "§§1.2–3.2,physical1–7;Cartan-subspace and regular centralizer description;physical5image.",
+      "verified_claim": "Classical generic zero infinitesimal stabilizer for four-forms on an eight-space. The current paper’s contribution is the specified integral witness/certificate and geometric application.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Inspected Oeding29June2022English translation, not a personally read Russian original. Original1981metadata and translation arXiv2205.09741 identified.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [
+        {
+          "path": "/tmp/paper09_operational_20261207_0417_sources/literature/Antonyan_Oeding_translation_2022.pdf",
+          "bytes": 535556,
+          "sha256": "6558227b5ea1b688f0892d4e6accbd75972f3de6e90e27f4209b7b668ec6cea4",
+          "evidence_status": "HISTORICAL_RECORDED_HASH_SOURCE_BYTES_ABSENT",
+          "source_bytes_present": false,
+          "rehashed_in_this_run": false,
+          "historical_record": "SOURCE_PROVENANCE.json",
+          "historical_record_sha256": "3f473248201511ed12622aca8393da9607b93799bef8fca1cdf4fc5d7c343433"
+        }
+      ],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "L. V. Antonyan",
+        "title": "Classification of four-vectors of an eight-dimensional space",
+        "year": "1981",
+        "url": "https://webhome.auburn.edu/~lao0004/antonyan_translation.pdf",
+        "journal": "Trudy Seminara po Vektornomu i Tenzornomu Analizu",
+        "volume": "20",
+        "pages": "144--161",
+        "note": "Original1981;English translation by Luke Oeding,29June2022"
+      },
+      "manuscript_keys": [
+        "Antonyan"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "GoldsteinGuralnick2007",
+      "bibkey": "nonlift-GoldsteinGuralnick2007",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Daniel Goldstein and Robert M. Guralnick",
+      "title": "Alternating forms and self-adjoint operators",
+      "year": "2007",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "",
+      "canonical_url": "https://doi.org/10.1016/j.jalgebra.2006.06.009",
+      "additional_urls": [],
+      "status": "VERIFIED_BY_ROOT_PRIMARY_WEB",
+      "mathematical_source_checker": "/root/albanese_cd_independent and /root; compiled by /root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "Corollary2.13,printed335;Lemma5.1 and complete proof,printed341. Primary facsimile on Academia opened by root; independently found/read by albanese_cd_independent.",
+      "verified_claim": "Classical common-isotropic-subspace ingredients; paper09 gives the special arguments needed for the four-form and split-degeneration conditions.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Inherited source verification: compiler has not personally opened this primary. Root read https://www.academia.edu/164985281/Alternating_forms_and_self_adjoint_operators . No local PDF hash is claimed.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Daniel Goldstein and Robert M. Guralnick",
+        "title": "Alternating forms and self-adjoint operators",
+        "year": "2007",
+        "url": "https://doi.org/10.1016/j.jalgebra.2006.06.009",
+        "journal": "Journal of Algebra",
+        "volume": "308",
+        "number": "1",
+        "pages": "330--349",
+        "doi": "10.1016/j.jalgebra.2006.06.009"
+      },
+      "manuscript_keys": [
+        "GoldsteinGuralnick"
+      ],
+      "append_to_global": true
+    },
+    {
+      "id": "CardinaliGiuzziPasini2017",
+      "bibkey": "nonlift-CardinaliGiuzziPasini2017",
+      "paper_scope": "09_nonliftable_surfaces",
+      "category": "cited primary input",
+      "authors": "Ilaria Cardinali and Luca Giuzzi and Antonio Pasini",
+      "title": "A geometric approach to alternating k-linear forms",
+      "year": "2017",
+      "publication_date": "",
+      "date_basis": "Exact primary version or publisher metadata where a day is supplied; year-only otherwise.",
+      "version": "",
+      "canonical_url": "https://arxiv.org/abs/1601.08115",
+      "additional_urls": [],
+      "status": "VERIFIED_BY_ROOT_PRIMARY_WEB",
+      "mathematical_source_checker": "/root/albanese_cd_independent and /root; compiled by /root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "register_compiler": "/root/cyclotomic_citations; GPT-6 Astra Pro; inherited effort setting, exact value not exposed",
+      "checked_on": "2026-12-07",
+      "inspected_locators": "arXiv1601.08115v1,§§1.2,2.3,equation(3),Note7;root primary HTML reading and independent worker discovery.",
+      "verified_claim": "The three-planes annihilated by t(Λ³P,V) are the established upper radical. Paper09 additionally imposes containment in every prescribed codimension-three subspace and the disjoint conjugate pair.",
+      "use_decision": "Accept only within the stated scope and recorded repairs.",
+      "limits": "Inherited source verification: compiler has not personally opened this primary. Root read https://arxiv.org/html/1601.08115v1 . No local source hash claimed.",
+      "evidence_record": [
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+        "/tmp/paper09_operational_20261207_0417_run/literature/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json"
+      ],
+      "artifacts": [],
+      "bibtype": "article",
+      "bibfields": {
+        "author": "Ilaria Cardinali and Luca Giuzzi and Antonio Pasini",
+        "title": "A geometric approach to alternating k-linear forms",
+        "year": "2017",
+        "url": "https://arxiv.org/abs/1601.08115",
+        "journal": "Journal of Algebraic Combinatorics",
+        "volume": "45",
+        "pages": "931--963",
+        "doi": "10.1007/s10801-016-0730-6"
+      },
+      "manuscript_keys": [
+        "CardinaliGiuzziPasini"
+      ],
+      "append_to_global": true
+    }
+  ],
+  "original_unused_key": {
+    "key": "SGA",
+    "status": "VALID_LOCATOR_BUT_UNUSED; removed editorially",
+    "source": "SGA4XIV1973"
+  },
+  "limits": [
+    "No proof/source hints were sent to protected statement-only workers before their freeze.",
+    "Original source text copies remain outside deliverables.",
+    "Local source reacquisition is documented separately;24 historical source hashes matched after the /tmp loss.",
+    "SGA6 scan lacks printed580; no original-image claim for7.13.12.",
+    "AZ/VDB journal proof bytes were unavailable; errors are limited to inspected arXiv versions.",
+    "Knop and Stacks were personally read on the web without local hashes.",
+    "Goldstein–Guralnick/Cardinali–Giuzzi–Pasini and Oort2007 verification is explicitly inherited.",
+    "No exhaustive priority/absence claim; current-literature conclusions are bounded by the opened works."
+  ]
+}

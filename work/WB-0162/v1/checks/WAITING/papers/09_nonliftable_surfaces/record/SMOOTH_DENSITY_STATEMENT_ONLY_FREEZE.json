@@ -1,0 +1,35 @@
+{
+  "frozen_at_utc": "2026-12-07T03:27:08.601842+00:00",
+  "checker": "/root/recover_archive",
+  "model": "GPT-6 Astra Pro",
+  "effort": "Inherited setting; exact value not exposed by the runtime.",
+  "report": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/SMOOTH_DENSITY_STATEMENT_ONLY_REPROOF.md",
+    "bytes": 23601,
+    "sha256": "e9a85816cfebb0933cfcf0d17020d3babbd980a8221c2ff1f529deaa80d6995d"
+  },
+  "statement": "Actual smooth connected embedded surface classes preserving the entire Picard group scheme are Zariski dense in the algebraic surface span of a fixed abelian g-fold, g>=3, in every positive characteristic; arbitrary nonconical opens and finite-field descent included.",
+  "statement_received": "Statement-only parent message; no candidate proof supplied.",
+  "verdict": "Proved in full.",
+  "exposure_boundary": "No paper09 original manuscript, draft proof, notes, supplied program, root proof report, or other worker proof read before freezing. Own earlier frozen Newton construction is explicitly reused. Only Stacks Project searches were performed for this added task; no rstation/workbench domain queried or read.",
+  "own_prior_reports": [
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/NEWTON_STATEMENT_ONLY_REPROOF.md",
+      "bytes": 51309,
+      "sha256": "b3a23b969a2e3f3e17479223ebc64ce1c983bf52be16fa4a4b4d00588ff8d854"
+    },
+    {
+      "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/PROP16_STATEMENT_ONLY_REPROOF.md",
+      "bytes": 11380,
+      "sha256": "a52ccf28e88337b45b2afbbbf382f56e354bce1d74adc4caa96d9d6906637aae"
+    }
+  ],
+  "decisive_argument": "For each integral algebraic gamma, all sufficiently large twists give surface class (-1)^(r-1)(r-1)! gamma + binom(N,r)m^r h^r. Any vanishing polynomial vanishes at m=0; the resulting integral lattice is Zariski dense.",
+  "primary_urls": [
+    "https://stacks.math.columbia.edu/tag/0FDE",
+    "https://stacks.math.columbia.edu/tag/0FEV",
+    "https://stacks.math.columbia.edu/tag/0B5S",
+    "https://stacks.math.columbia.edu/tag/0FD4"
+  ],
+  "computation": "No numerical claim or program required; complete symbolic proof retained."
+}

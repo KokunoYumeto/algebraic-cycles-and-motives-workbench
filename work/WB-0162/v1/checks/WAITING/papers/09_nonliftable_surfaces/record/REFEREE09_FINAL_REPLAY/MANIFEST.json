@@ -1,0 +1,77 @@
+{
+  "start_utc": "2026-12-07T03:54:44.410499+00:00",
+  "end_utc": "2026-12-07T03:54:47.829824+00:00",
+  "fresh_directory": "/tmp/paper09_referee_final_replay_x7za5k2g",
+  "only_delivered_input_files": true,
+  "initial_inventory": [
+    {
+      "name": "REFEREE09_INDEPENDENT_EXACT_CHECKS.py",
+      "bytes": 9260,
+      "sha256": "b5eb8c3d035c565085bf05259bb6ee1027bd88094b5c8707725b9bfab2ad6250"
+    },
+    {
+      "name": "REFEREE09_INDEPENDENT_EXACT_RESULTS.json",
+      "bytes": 328019,
+      "sha256": "2bd5952d2b01f18109b2df7cb8a0bdb6ed992c74ec66d5fa96388f654a5a8b43"
+    },
+    {
+      "name": "REFEREE09_REPLAY.py",
+      "bytes": 1366,
+      "sha256": "d0f16d1e856a7e39292649b83199d1250d962fa34e1180619abb2b949e00c3b6"
+    }
+  ],
+  "command_argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "REFEREE09_REPLAY.py",
+    "--output",
+    "REPLAY_RESULT.json",
+    "--expected",
+    "REFEREE09_INDEPENDENT_EXACT_RESULTS.json"
+  ],
+  "working_directory": "/tmp/paper09_referee_final_replay_x7za5k2g",
+  "exit_code": 0,
+  "stdout_file": "stdout.txt",
+  "stderr_file": "stderr.txt",
+  "runtime": {
+    "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "python_version": "3.12.16",
+    "sympy_version": "1.14.0"
+  },
+  "final_inventory": [
+    {
+      "name": "REFEREE09_INDEPENDENT_EXACT_CHECKS.py",
+      "bytes": 9260,
+      "sha256": "b5eb8c3d035c565085bf05259bb6ee1027bd88094b5c8707725b9bfab2ad6250"
+    },
+    {
+      "name": "REFEREE09_INDEPENDENT_EXACT_RESULTS.json",
+      "bytes": 328019,
+      "sha256": "2bd5952d2b01f18109b2df7cb8a0bdb6ed992c74ec66d5fa96388f654a5a8b43"
+    },
+    {
+      "name": "REFEREE09_REPLAY.py",
+      "bytes": 1366,
+      "sha256": "d0f16d1e856a7e39292649b83199d1250d962fa34e1180619abb2b949e00c3b6"
+    },
+    {
+      "name": "REPLAY_RESULT.json",
+      "bytes": 328020,
+      "sha256": "9be686b0a32d9469c6ca483153583f2c7e5ca2614f00ed65d3a252909b530d93"
+    },
+    {
+      "name": "stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "stdout.txt",
+      "bytes": 1919,
+      "sha256": "d5e03a4bdf335b5ea7e6c9822188b41eb741bd9ae5775700d795a54467de6a12"
+    }
+  ],
+  "comparison": "Exact JSON equality after removing only elapsed_seconds",
+  "reference_frozen_sha256": "2bd5952d2b01f18109b2df7cb8a0bdb6ed992c74ec66d5fa96388f654a5a8b43",
+  "source_checker_frozen_sha256": "b5eb8c3d035c565085bf05259bb6ee1027bd88094b5c8707725b9bfab2ad6250",
+  "runner_effect": "Sets only the original checker OUT variable before main; no mathematical code or inputs modified",
+  "frozen_reference_preserved": true
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "program": "compile_source_findings09.py",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/tmp/paper09_operational_20261207_0417_run/findings/code/nonliftable_surfaces/compile_source_findings09.py",
+      "--base",
+      "/tmp/paper09_operational_20261207_0417_run/findings",
+      "--sources",
+      "/tmp/paper09_operational_20261207_0417_sources/findings"
+    ],
+    "cwd": "/tmp/paper09_operational_20261207_0417_run/findings",
+    "started_utc": "2026-12-07T04:19:07.168876+00:00",
+    "finished_utc": "2026-12-07T04:19:07.204121+00:00",
+    "exit_code": 0,
+    "stdout": "findings_stdout.txt",
+    "stderr": "findings_stderr.txt",
+    "source_directory_started_empty": true,
+    "input_inventory": "findings_INPUTS.json"
+  },
+  {
+    "program": "compile_literature09.py",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/tmp/paper09_operational_20261207_0417_run/literature/code/nonliftable_surfaces/compile_literature09.py",
+      "--base",
+      "/tmp/paper09_operational_20261207_0417_run/literature",
+      "--sources",
+      "/tmp/paper09_operational_20261207_0417_sources/literature"
+    ],
+    "cwd": "/tmp/paper09_operational_20261207_0417_run/literature",
+    "started_utc": "2026-12-07T04:19:07.218952+00:00",
+    "finished_utc": "2026-12-07T04:19:07.269129+00:00",
+    "exit_code": 0,
+    "stdout": "literature_stdout.txt",
+    "stderr": "literature_stderr.txt",
+    "source_directory_started_empty": true,
+    "input_inventory": "literature_INPUTS.json"
+  },
+  {
+    "program": "source_fetch09.py",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/tmp/paper09_operational_20261207_0417_run/fetch/code/nonliftable_surfaces/source_fetch09.py",
+      "--base",
+      "/tmp/paper09_operational_20261207_0417_run/fetch",
+      "--sources",
+      "/tmp/paper09_operational_20261207_0417_sources/fetch",
+      "--timeout",
+      "20.0",
+      "--workers",
+      "8"
+    ],
+    "cwd": "/tmp/paper09_operational_20261207_0417_run/fetch",
+    "started_utc": "2026-12-07T04:19:07.282368+00:00",
+    "finished_utc": "2026-12-07T04:19:25.988964+00:00",
+    "exit_code": 0,
+    "stdout": "fetch_stdout.txt",
+    "stderr": "fetch_stderr.txt",
+    "source_directory_started_empty": true,
+    "input_inventory": "fetch_INPUTS.json"
+  }
+]

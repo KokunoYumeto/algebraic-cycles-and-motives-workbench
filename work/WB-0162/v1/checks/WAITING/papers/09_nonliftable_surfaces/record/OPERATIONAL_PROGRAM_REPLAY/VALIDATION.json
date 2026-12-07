@@ -1,0 +1,50 @@
+[
+  {
+    "program": "compile_source_findings09.py",
+    "status": "PASS",
+    "findings": 44,
+    "external_findings": 37,
+    "comparison": "Every pre-existing accepted row field agrees exactly; only explicit operational provenance fields are added.",
+    "source_bytes_available": false,
+    "fresh_source_rehash_claims": 0,
+    "historical_hash_rows": 44
+  },
+  {
+    "program": "compile_literature09.py",
+    "status": "PASS",
+    "keys_compared": 28,
+    "exact_coverage_match": true,
+    "input_rows": 97,
+    "output_rows": 136,
+    "events": 87,
+    "unchanged_seed_prefixes": true,
+    "normalized_entries_preserved": [
+      "nonlift-BroeJiang2026",
+      "nonlift-KnopFlagCorrection",
+      "nonlift-AnteiBiswasEmsalemWithdrawn2016",
+      "k17-catalogue",
+      "ktower-checkpoint-11"
+    ],
+    "historical_source_hash_records": 36,
+    "fresh_source_rehash_claims": 0
+  },
+  {
+    "program": "source_fetch09.py",
+    "status": "PASS_ACQUISITION_CONTROL",
+    "requests": 32,
+    "fresh_downloads": 30,
+    "honest_failures": 2,
+    "retries": 0,
+    "cached_external_inputs": 0,
+    "historical_hash_mismatches": [],
+    "scope": "Download success/failure and actual returned-byte hashes only; no mathematical source re-reading or theorem verification."
+  },
+  {
+    "program": "replay_operational09.py",
+    "status": "PASS",
+    "driver_sha256": "2db3a97fd5561473cfdcf00104afd738b5dbf37230bd48a67457b3967596f981",
+    "read_only_input_hashes_unchanged": true,
+    "separate_fresh_case_directories": true,
+    "scope": "Driver itself ran in a new process from the supplied fresh input snapshot; orchestrated all3helpers and the explicit comparisons above."
+  }
+]

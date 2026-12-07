@@ -1,0 +1,20 @@
+{
+  "persisted_at_utc": "2026-12-07T04:08:30.684931+00:00",
+  "actual_check_date": "2026-12-07",
+  "check_time_precision": "Date only; individual readback calls were not clock-stamped. Persistence time is not misrepresented as the time of each prior check.",
+  "events": 6,
+  "sole_finding": "Stale pending page_view_status in BUILD_CHECK; actual final visual gate already complete.",
+  "no_further_tests_or_source_edits": true,
+  "artifacts": [
+    {
+      "file": "FINAL_ADMINISTRATIVE_READBACK.md",
+      "bytes": 8842,
+      "sha256": "b388fbb62888614dadb6130c1c9b4e29a80b06bdb86989963bc28de3dc36e848"
+    },
+    {
+      "file": "CHECK_EVENTS_final_administrative_readback.tsv",
+      "bytes": 2380,
+      "sha256": "6dd161ddb4c09badfecc812b4c6e13f4b0f4b400c5192617bd9b19b6156edbcd"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "driver_command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/tmp/paper09_operational_20261207_0417_inputs/code/nonliftable_surfaces/replay_operational09.py",
+    "--base",
+    "/tmp/paper09_operational_20261207_0417_inputs",
+    "--work",
+    "/tmp/paper09_operational_20261207_0417_run",
+    "--sources",
+    "/tmp/paper09_operational_20261207_0417_sources",
+    "--timeout",
+    "20",
+    "--workers",
+    "8"
+  ],
+  "driver_exit_code": 0,
+  "started_utc": "2026-12-07T04:19:07.164672+00:00",
+  "finished_utc": "2026-12-07T04:19:26.031226+00:00",
+  "program_hashes": {
+    "source_fetch09.py": "ac27885da947ec8501848fb5ab838e73442e0eb8ef6f3a77e9ac66b37899dbc8",
+    "compile_source_findings09.py": "6886440668de31b49ac35765b49652a313eff455e9d69c7c3cae4c50f6ffb4f9",
+    "compile_literature09.py": "ff938320b2bcc00495c23782229abc60be27be47d46cc075f64916e5764eec72",
+    "replay_operational09.py": "2db3a97fd5561473cfdcf00104afd738b5dbf37230bd48a67457b3967596f981"
+  },
+  "real_globals_unchanged": {
+    "LITERATURE.tsv": "1cf48cb368d2d804b28576e4d58acca033834f3736ea988a840aa44ac054e1bb",
+    "LITERATURE.md": "dac1e59bff916c20f3e6cafffc10a6a16ef422edade1ef702cda733e47aae8a7",
+    "AUDIT_GEOMETRY_PAPERS_20261206_references.bib": "2a01c2126ae046aa353f85bbfdb17052ee764e262c8b45b9796a1d1db2524b25"
+  },
+  "article_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713",
+  "scope": "Only operational portability/provenance semantics; no renewed mathematical-source reading. Copied evidence contains own records/logs only, no external PDFs or source texts."
+}

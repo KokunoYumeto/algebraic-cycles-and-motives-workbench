@@ -1,0 +1,48 @@
+{
+  "candidate_sha256": "118a423345fa0d9531e31e538a13ca9b64df1f88d7eda1840ffe347846a0e7e2",
+  "source_sha256": "118a423345fa0d9531e31e538a13ca9b64df1f88d7eda1840ffe347846a0e7e2",
+  "pdf_sha256": "4de5a277181b660d5c969cb78cfc61094752a258f2a79a084d3154179faa6514",
+  "pdf_bytes": 532786,
+  "pages": 28,
+  "passes": [
+    {
+      "pass": 1,
+      "start_utc": "2026-12-07T03:53:05.655820+00:00",
+      "end_utc": "2026-12-07T03:53:09.459563+00:00",
+      "exit": 0,
+      "output_sha256": "98bb048810361203b5d6df7f374806e7c94c8e683d645950d30b38a0ca4866c1"
+    },
+    {
+      "pass": 2,
+      "start_utc": "2026-12-07T03:53:09.459606+00:00",
+      "end_utc": "2026-12-07T03:53:12.474698+00:00",
+      "exit": 0,
+      "output_sha256": "1142847ec3f7597b9e7c01d386d9ce2fc562432223f8e54291ca863a917d992f"
+    },
+    {
+      "pass": 3,
+      "start_utc": "2026-12-07T03:53:12.474786+00:00",
+      "end_utc": "2026-12-07T03:53:15.764058+00:00",
+      "exit": 0,
+      "output_sha256": "1142847ec3f7597b9e7c01d386d9ce2fc562432223f8e54291ca863a917d992f"
+    }
+  ],
+  "command": [
+    "pdflatex",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "AUDIT_GEOMETRY_PAPERS_20261206_09.tex"
+  ],
+  "working_directory": "/tmp/paper09_final_build_ks7hhw_c",
+  "environment_overrides": {
+    "TEXMF": "{/usr/share/texlive/texmf-dist,/usr/share/texmf,/etc/texmf}",
+    "TEXMFVAR": "/tmp/audit_geometry_tex",
+    "TEXFORMATS": "/tmp/audit_geometry_tex:",
+    "TEXFONTMAPS": "/tmp/audit_geometry_tex:"
+  },
+  "undefined_references_or_citations": [],
+  "rerun_warnings": [],
+  "overfull_boxes_pt": [],
+  "render_directory": "/tmp/paper09_final_pages_hj8jyaic",
+  "page_view_status": "pending actual individual inspection"
+}

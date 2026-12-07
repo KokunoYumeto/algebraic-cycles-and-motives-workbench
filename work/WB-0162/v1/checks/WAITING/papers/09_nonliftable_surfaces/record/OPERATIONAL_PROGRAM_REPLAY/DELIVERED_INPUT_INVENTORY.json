@@ -1,0 +1,132 @@
+[
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/AUDIT_GEOMETRY_PAPERS_20261206_references.bib",
+    "bytes": 91432,
+    "sha256": "2a01c2126ae046aa353f85bbfdb17052ee764e262c8b45b9796a1d1db2524b25"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/LITERATURE.md",
+    "bytes": 176595,
+    "sha256": "dac1e59bff916c20f3e6cafffc10a6a16ef422edade1ef702cda733e47aae8a7"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/LITERATURE.tsv",
+    "bytes": 359011,
+    "sha256": "1cf48cb368d2d804b28576e4d58acca033834f3736ea988a840aa44ac054e1bb"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/AZ_PRODUCT_DEFORMATION_SCOPE_ADDENDUM.md",
+    "bytes": 2494,
+    "sha256": "3add6fad2e3e24987bdbe91f75fe340dc94fbf57e7c53690680c98f63c91cd86"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/BIBLIOGRAPHY_STATUS_NORMALIZATION.json",
+    "bytes": 6261,
+    "sha256": "4db494f8dab16f8cb9e9a8119dcb87e0752ddcba65116067ac3a5df43b0f8e0a"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/CITATIONS_PROPOSED_ADDITIONS_CHECK.md",
+    "bytes": 5464,
+    "sha256": "1cc8b0eb776f066a433dbe60bb963450b5ba834d74179b28ba5f80ddeba5c93d"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/CITATION_KEY_COVERAGE.json",
+    "bytes": 29453,
+    "sha256": "1432f83425d12402b305befd028137ad483b31f222689495329a09dfb5e88fd8"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/LITERATURE_APPEND_09_PROVENANCE.json",
+    "bytes": 1641,
+    "sha256": "083fa583bb651257fdb56f12ecca089a74e786aa92980c4a42293ca181160c1c"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/OORT_SOURCE_INDEX_CORRECTION.md",
+    "bytes": 5208,
+    "sha256": "318751e1adbd11be5a3257bd9216cfb3b0e06121cbed5011fa7693442b8eee4a"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/OPERATIONAL_SOURCE_ACQUISITION_INPUTS.json",
+    "bytes": 24568,
+    "sha256": "5b56316b896ab7dd02d8c2f3e6ad210c1094d51011e0ebba5fcee1dec519ee2b"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_AUDIT_INITIAL_FROZEN.md",
+    "bytes": 6193,
+    "sha256": "6cc6bcd3abd0ef127f043ec948ef8c977e150e0baf1b4f1217e94b5339e41ebc"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CHECKS_AFTER_0253.md",
+    "bytes": 15672,
+    "sha256": "7d53d74680f5ac0d8c7642de4ab52682f07c5b45d417b54b6141e2b71f6f7605"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_CLOSING_LOCATORS_AND_REPAIRS.md",
+    "bytes": 12005,
+    "sha256": "724df6c759965fe2de16bb8170a6d362e0f9d6a5131131ff6e8438d8d720a67b"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINAL_LOCAL_CORRECTIONS.md",
+    "bytes": 19417,
+    "sha256": "4e38e34a19239b0eecac3757d88e8a1574fdb6555726168ee50607f724f1e021"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDINGS.json",
+    "bytes": 63708,
+    "sha256": "548848c828ae52b955292db98bbd9d06d776b8245b70983ed47bf505c13e8899"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_FINDING_SCOPE_CORRECTION.md",
+    "bytes": 1978,
+    "sha256": "e9d785634e962c97a4939bf034878456039c33f989631368fd4ca265dc408992"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_IMAGE_AND_SCOPE_ADDENDUM.md",
+    "bytes": 9419,
+    "sha256": "1d7234e4eeff61da2d153fb4c69ce854e701013acce2eddd3c213ab93967480d"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_LOCAL_PROOF_REPAIRS.md",
+    "bytes": 16899,
+    "sha256": "f44a80acf5a309e744ca5b00a51247e2ebf834df1764c8dc842bc2fd165cf695"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_PROVENANCE.json",
+    "bytes": 189351,
+    "sha256": "3f473248201511ed12622aca8393da9607b93799bef8fca1cdf4fc5d7c343433"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_REACQUISITION_20261207.json",
+    "bytes": 29030,
+    "sha256": "c9215002b1e5001f6b0ac0af5998696130222957a6a83a1e94c8cb94cfc45a4d"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/SOURCE_REACQUISITION_REQUESTS.json",
+    "bytes": 5219,
+    "sha256": "640abc7ff2ceb306d4019b872e9bcd5ed44e9796c1fc19845edf43e2d1cf85be"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/WAITING/papers/09_nonliftable_surfaces/record/manuscript_candidate_03.tex",
+    "bytes": 113767,
+    "sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/code/nonliftable_surfaces/compile_literature09.py",
+    "bytes": 54885,
+    "sha256": "ff938320b2bcc00495c23782229abc60be27be47d46cc075f64916e5764eec72"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/code/nonliftable_surfaces/compile_source_findings09.py",
+    "bytes": 30973,
+    "sha256": "6886440668de31b49ac35765b49652a313eff455e9d69c7c3cae4c50f6ffb4f9"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/code/nonliftable_surfaces/replay_operational09.py",
+    "bytes": 11861,
+    "sha256": "2db3a97fd5561473cfdcf00104afd738b5dbf37230bd48a67457b3967596f981"
+  },
+  {
+    "path": "/tmp/paper09_operational_20261207_0417_inputs/code/nonliftable_surfaces/source_fetch09.py",
+    "bytes": 4127,
+    "sha256": "ac27885da947ec8501848fb5ab838e73442e0eb8ef6f3a77e9ac66b37899dbc8"
+  }
+]

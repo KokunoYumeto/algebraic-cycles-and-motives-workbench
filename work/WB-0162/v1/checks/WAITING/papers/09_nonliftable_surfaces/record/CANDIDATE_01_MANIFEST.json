@@ -1,0 +1,43 @@
+{
+  "created_at_utc": "2026-12-07T03:28:42.780547+00:00",
+  "original_sha256": "4cfc1b22a153df0228826efc49a554b2823e823d043937802de7a124f16565e0",
+  "candidate": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/manuscript_candidate_01.tex",
+  "bytes": 111881,
+  "sha256": "b1e61b0b4f414f4be63f3f1aa8e4828214bf83d5ecaaefa2563c420337097f6c",
+  "original_proof_ids": [
+    "lem-four-plane",
+    "lem-surface-arbitrary-complement",
+    "lem-dominating-irregularity",
+    "lem-symmetric-realization",
+    "lem-incidence-surface",
+    "thm-prescribed-albanese",
+    "thm-surface-two-three-factor",
+    "prop-surface-ordinary-fourfold-boundary",
+    "thm-surface-newton-fourfold",
+    "thm-surface-algebraic-realization",
+    "thm-surface-newton-fivefold",
+    "thm-surface-computable-newton",
+    "lem-surface-stabilizer-witness",
+    "thm-surface-higher-dimensional",
+    "prop-domination-four-plane-sharp",
+    "prop-surface-linear-saturation",
+    "prop-surface-domination-extension"
+  ],
+  "main_statements_moved_in_full": [
+    "thm-prescribed-albanese",
+    "thm-surface-two-three-factor",
+    "thm-surface-newton-fourfold",
+    "thm-surface-algebraic-realization",
+    "thm-surface-newton-fivefold",
+    "thm-surface-computable-newton",
+    "thm-surface-higher-dimensional",
+    "prop-surface-linear-saturation",
+    "prop-surface-domination-extension"
+  ],
+  "new_proof": "prop-f27-isogeny-contrast",
+  "preintegration_checks": [
+    "GEOMETRY_STATEMENT_ONLY_REPROOF.md \u00a712, root targeted full read",
+    "CITATIONS_PROPOSED_ADDITIONS_CHECK.md, additions A/B"
+  ],
+  "status": "candidate: referee, literal, remaining citation checks and production gates pending"
+}

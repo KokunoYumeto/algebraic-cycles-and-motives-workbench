@@ -1,0 +1,26 @@
+{
+  "candidate01_sha256": "b1e61b0b4f414f4be63f3f1aa8e4828214bf83d5ecaaefa2563c420337097f6c",
+  "candidate02_sha256": "118a423345fa0d9531e31e538a13ca9b64df1f88d7eda1840ffe347846a0e7e2",
+  "candidate03_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713",
+  "candidate03_bytes": 113767,
+  "candidate03_lines": 799,
+  "formal_statement_count": 18,
+  "proof_count": 18,
+  "formal_statements_identical_after_only_adding_connected_to_extension_surface": true,
+  "proofs_identical_after_four_exact_normalizations": true,
+  "normalizations": [
+    "AV I Theorem3.1 to3.2",
+    "SGA6 (7.13.10)--(7.13.12) to (7.13.5) and (7.13.10)",
+    "Exact q(S)=g=a+b to b_1(S)/2=g=a+b",
+    "Choose N>c to Choose N sufficiently large, with N>c"
+  ],
+  "newcomer_assessment": "Complete candidate01 source reading plus every changed passage of02/03; final candidate preserves the successful explanations and improves precision.",
+  "result": "ACCEPT candidate03 mathematical statements/proofs/editorial scope, pending actual finalPDF visual check",
+  "report_erratum": {
+    "source": "REFEREE_09_nonliftable_surfaces.md section9",
+    "incorrect": "The dimensions are20 and28",
+    "correct": "dim Gr(4,10)=24 and dim Gr(4,12)=32; rank15+h^9 and rank28+h^4",
+    "affects_manuscript_or_computation": false
+  },
+  "replay_manifest_sha256": "bc32a2cfdf432d74d9160dbfe7a33be98b2b4ed869cf3b9839bccf68f93657b6"
+}

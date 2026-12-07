@@ -1,0 +1,43 @@
+{
+  "recorded_at_utc": "2026-12-07T03:29:52.776629+00:00",
+  "checker": "/root/recover_archive",
+  "model": "GPT-6 Astra Pro",
+  "effort": "Inherited; exact setting not exposed by runtime.",
+  "kind": "mathematics",
+  "origin": "external source",
+  "source_url": "https://math.nyu.edu/~tschinke/books/finite-fields/final/05_oort.pdf",
+  "wrong_locator": "Section15.9, Type IV case(C), physical PDF41",
+  "wrong_statement": "d is the greatest common divisor of local-invariant denominators.",
+  "correct_statement": "d is their least common multiple.",
+  "internal_correction_locator": "Section17.4(4), physical PDF48",
+  "literal_inspection": "Page41 rendered from downloaded PDF and actually viewed; Theorem5.4 and Section17.4(4) read from matching extraction.",
+  "counterexample": "p=5, q=25, beta=((1+sqrt(-19))/2)(1+2i), K=Q(sqrt(-19),i), invariant denominators1,2,2,1. LCM2 gives dimension4, gcd1 would incorrectly give dimension2.",
+  "scope": "Does not invalidate the protected Newton proof; its quadratic-center cases have equal denominators and use the correct rule.",
+  "sources": [
+    {
+      "path": "/tmp/audit_geometry_inputs/sources/independent_newton/Oort_Abelian_varieties_finite_fields_2007.pdf",
+      "bytes": 485033,
+      "sha256": "8fb982471d22760a771ef1f88801fe69737c6244369df810401956ad52f265de"
+    },
+    {
+      "path": "/tmp/audit_geometry_inputs/sources/independent_newton/Oort_Abelian_varieties_finite_fields_2007.txt",
+      "bytes": 173373,
+      "sha256": "008b8799ac67f7110d6c0d6deab50fac47c70dfabdfeb4ba1290e24193b88211"
+    },
+    {
+      "path": "/tmp/audit_geometry_inputs/sources/independent_newton/Oort_page41.png",
+      "bytes": 245491,
+      "sha256": "7ecc6f3d9dbfc896e737d37fdd41f1dfcf88638221ad0b0001916242861ed90c"
+    }
+  ],
+  "own_report": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/OORT_SOURCE_INDEX_CORRECTION.md",
+    "bytes": 5208,
+    "sha256": "318751e1adbd11be5a3257bd9216cfb3b0e06121cbed5011fa7693442b8eee4a"
+  },
+  "frozen_newton_report_unchanged": {
+    "path": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/deliverables/WAITING/papers/09_nonliftable_surfaces/record/NEWTON_STATEMENT_ONLY_REPROOF.md",
+    "bytes": 51309,
+    "sha256": "b3a23b969a2e3f3e17479223ebc64ce1c983bf52be16fa4a4b4d00588ff8d854"
+  }
+}

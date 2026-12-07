@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Milne_HTS_Dec5_2026.pdf",
+    "url": "https://www.jmilne.org/math/xnotes/HTS.pdf",
+    "checked_utc": "2026-12-07T02:56:55.951701+00:00",
+    "resolved_url": "https://www.jmilne.org/math/xnotes/HTS.pdf",
+    "status": "saved",
+    "bytes": 767471,
+    "sha256": "48ec29354695e1188bb16efbe10065dd132228709f7d80851e9b8c1a96de07b7",
+    "local_path": "/tmp/audit_geometry_inputs/sources/independent_newton/Milne_HTS_Dec5_2026.pdf",
+    "extracted_text_path": "/tmp/audit_geometry_inputs/sources/independent_newton/Milne_HTS_Dec5_2026.txt"
+  },
+  {
+    "name": "Milne_Lefschetz_Tate_1999.pdf",
+    "url": "https://jmilne.org/math/articles/1999bP.pdf",
+    "checked_utc": "2026-12-07T02:56:55.952470+00:00",
+    "resolved_url": "https://jmilne.org/math/articles/1999bP.pdf",
+    "status": "saved",
+    "bytes": 343582,
+    "sha256": "8a5a670a77cc814667f6268b35451a1c23b726bc43cda379c67bfaf32306c181",
+    "local_path": "/tmp/audit_geometry_inputs/sources/independent_newton/Milne_Lefschetz_Tate_1999.pdf",
+    "extracted_text_path": "/tmp/audit_geometry_inputs/sources/independent_newton/Milne_Lefschetz_Tate_1999.txt"
+  },
+  {
+    "name": "Milne_Lefschetz_Tate_errata.pdf",
+    "url": "https://www.jmilne.org/math/articles/add/1999b.pdf",
+    "checked_utc": "2026-12-07T02:56:55.952950+00:00",
+    "resolved_url": "https://www.jmilne.org/math/articles/add/1999b.pdf",
+    "status": "saved",
+    "bytes": 130311,
+    "sha256": "47f6958164232322cd9fa487dc0e22ceefdc0db19b0468d8f37809143a604dad",
+    "local_path": "/tmp/audit_geometry_inputs/sources/independent_newton/Milne_Lefschetz_Tate_errata.pdf",
+    "extracted_text_path": "/tmp/audit_geometry_inputs/sources/independent_newton/Milne_Lefschetz_Tate_errata.txt"
+  },
+  {
+    "name": "OpenAI_CM_Hodge_Oct6_2026.pdf",
+    "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf",
+    "checked_utc": "2026-12-07T02:56:55.953435+00:00",
+    "resolved_url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf",
+    "status": "saved",
+    "bytes": 427045,
+    "sha256": "6e3e66a407773ad5091d4cb48d9b4dc55a69c58fb0948a88daf19f3bb21bf27b",
+    "local_path": "/tmp/audit_geometry_inputs/sources/independent_newton/OpenAI_CM_Hodge_Oct6_2026.pdf",
+    "extracted_text_path": "/tmp/audit_geometry_inputs/sources/independent_newton/OpenAI_CM_Hodge_Oct6_2026.txt"
+  },
+  {
+    "name": "van_Hoften_Sempliner_2610_00259v2.pdf",
+    "url": "https://hexagonmath.org/pdf/2610.00259v2",
+    "checked_utc": "2026-12-07T02:56:55.954294+00:00",
+    "resolved_url": "https://hexagonmath.org/pdf/2610.00259v2",
+    "status": "saved",
+    "bytes": 528565,
+    "sha256": "9be30b902500875b75a47fc828e15f58291a1ea18b55fbeae8da9cc15a3005f9",
+    "local_path": "/tmp/audit_geometry_inputs/sources/independent_newton/van_Hoften_Sempliner_2610_00259v2.pdf",
+    "extracted_text_path": "/tmp/audit_geometry_inputs/sources/independent_newton/van_Hoften_Sempliner_2610_00259v2.txt"
+  }
+]

@@ -1,0 +1,478 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./AUDIT_GEOMETRY_PAPERS_20261206_09.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo))
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/share/texmf/tex/latex/lm/lmodern.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/xurl/xurl.sty)
+(/usr/share/texmf/tex/latex/lm/t1lmr.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+No file AUDIT_GEOMETRY_PAPERS_20261206_09.aux.
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texmf/tex/latex/lm/ot1lmr.fd)
+(/usr/share/texmf/tex/latex/lm/omllmm.fd)
+(/usr/share/texmf/tex/latex/lm/omslmsy.fd)
+(/usr/share/texmf/tex/latex/lm/omxlmex.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+(/usr/share/texmf/tex/latex/lm/ts1lmr.fd)
+
+LaTeX Warning: Citation `VDB' on page 1 undefined on input line 24.
+
+
+LaTeX Warning: Citation `Oort' on page 1 undefined on input line 26.
+
+
+[1{/tmp/audit_geometry_tex/pdftex.map}{/usr/share/texmf/fonts/enc/dvips/lm/lm-e
+c.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}{/usr/share/texmf/fonts/e
+nc/dvips/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}{/
+usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}]
+
+LaTeX Warning: Reference `thm-prescribed-albanese' on page 2 undefined on input
+ line 39.
+
+
+LaTeX Warning: Reference `thm-prescribed-albanese' on page 2 undefined on input
+ line 66.
+
+
+[2{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc}]
+
+LaTeX Warning: Citation `Broe' on page 3 undefined on input line 91.
+
+
+LaTeX Warning: Reference `prop-f27-isogeny-contrast' on page 3 undefined on inp
+ut line 91.
+
+
+LaTeX Warning: Citation `SurfMilneTate' on page 3 undefined on input line 97.
+
+
+LaTeX Warning: Citation `Milne1999' on page 3 undefined on input line 97.
+
+
+LaTeX Warning: Citation `OpenAICM' on page 3 undefined on input line 97.
+
+
+LaTeX Warning: Citation `SurfCM' on page 3 undefined on input line 97.
+
+
+[3]
+
+LaTeX Warning: Citation `AZ' on page 4 undefined on input line 132.
+
+
+LaTeX Warning: Citation `RS' on page 4 undefined on input line 132.
+
+
+[4]
+
+LaTeX Warning: Citation `HZ' on page 5 undefined on input line 134.
+
+
+LaTeX Warning: Citation `Agugliaro' on page 5 undefined on input line 134.
+
+
+LaTeX Warning: Citation `KleimanSmooth' on page 5 undefined on input line 134.
+
+
+LaTeX Warning: Reference `prop-surface-domination-extension' on page 5 undefine
+d on input line 136.
+
+
+LaTeX Warning: Citation `FIL' on page 5 undefined on input line 136.
+
+
+LaTeX Warning: Citation `ABETZ' on page 5 undefined on input line 136.
+
+
+[5]
+[6]
+
+LaTeX Warning: Citation `AV' on page 7 undefined on input line 231.
+
+
+LaTeX Warning: Citation `Alterations' on page 7 undefined on input line 238.
+
+
+LaTeX Warning: Citation `Etale' on page 7 undefined on input line 255.
+
+
+LaTeX Warning: Citation `Deligne' on page 7 undefined on input line 265.
+
+
+[7]
+
+LaTeX Warning: Citation `Stacks' on page 8 undefined on input line 301.
+
+
+[8]
+
+LaTeX Warning: Citation `AV' on page 9 undefined on input line 308.
+
+
+LaTeX Warning: Citation `AV' on page 9 undefined on input line 314.
+
+
+LaTeX Warning: Reference `thm-prescribed-albanese' on page 9 undefined on input
+ line 321.
+
+
+LaTeX Warning: Citation `Oort' on page 9 undefined on input line 322.
+
+
+LaTeX Warning: Citation `AV' on page 9 undefined on input line 322.
+
+
+LaTeX Warning: Reference `lem-four-plane' on page 9 undefined on input line 325
+.
+
+
+LaTeX Warning: Reference `lem-surface-arbitrary-complement' on page 9 undefined
+ on input line 327.
+
+
+[9]
+
+LaTeX Warning: Reference `lem-symmetric-realization' on page 10 undefined on in
+put line 347.
+
+
+LaTeX Warning: Reference `lem-incidence-surface' on page 10 undefined on input 
+line 347.
+
+
+LaTeX Warning: Reference `lem-dominating-irregularity' on page 10 undefined on 
+input line 351.
+
+
+LaTeX Warning: Reference `thm-surface-two-three-factor' on page 10 undefined on
+ input line 361.
+
+
+[10]
+
+LaTeX Warning: Reference `thm-prescribed-albanese' on page 11 undefined on inpu
+t line 387.
+
+
+LaTeX Warning: Reference `lem-symmetric-realization' on page 11 undefined on in
+put line 389.
+
+
+LaTeX Warning: Reference `lem-incidence-surface' on page 11 undefined on input 
+line 389.
+
+
+LaTeX Warning: Reference `lem-dominating-irregularity' on page 11 undefined on 
+input line 389.
+
+
+[11]
+
+LaTeX Warning: Citation `GoldsteinGuralnick' on page 12 undefined on input line
+ 392.
+
+
+[12]
+
+LaTeX Warning: Reference `thm-surface-newton-fourfold' on page 13 undefined on 
+input line 422.
+
+
+[13]
+
+LaTeX Warning: Citation `KatzSlope' on page 14 undefined on input line 427.
+
+
+LaTeX Warning: Reference `prop-surface-ordinary-fourfold-boundary' on page 14 u
+ndefined on input line 429.
+
+
+LaTeX Warning: Citation `KatzSlope' on page 14 undefined on input line 438.
+
+
+LaTeX Warning: Citation `SGA6Spec' on page 14 undefined on input line 438.
+
+
+[14]
+
+LaTeX Warning: Citation `Agugliaro' on page 15 undefined on input line 441.
+
+
+LaTeX Warning: Reference `thm-surface-algebraic-realization' on page 15 undefin
+ed on input line 445.
+
+
+LaTeX Warning: Citation `KleimanSmooth' on page 15 undefined on input line 448.
+
+
+
+[15]
+
+LaTeX Warning: Reference `thm-surface-newton-fivefold' on page 16 undefined on 
+input line 475.
+
+
+LaTeX Warning: Reference `thm-surface-newton-fourfold' on page 16 undefined on 
+input line 478.
+
+
+LaTeX Warning: Citation `KatzSlope' on page 16 undefined on input line 478.
+
+
+LaTeX Warning: Reference `thm-prescribed-albanese' on page 16 undefined on inpu
+t line 480.
+
+
+LaTeX Warning: Reference `thm-surface-two-three-factor' on page 16 undefined on
+ input line 480.
+
+
+[16]
+
+LaTeX Warning: Citation `Waterhouse' on page 17 undefined on input line 482.
+
+
+LaTeX Warning: Citation `TateDiv' on page 17 undefined on input line 487.
+
+
+LaTeX Warning: Citation `Broe' on page 17 undefined on input line 487.
+
+
+LaTeX Warning: Reference `thm-surface-two-three-factor' on page 17 undefined on
+ input line 489.
+
+
+[17]
+
+LaTeX Warning: Reference `thm-surface-algebraic-realization' on page 18 undefin
+ed on input line 506.
+
+
+LaTeX Warning: Reference `lem-dominating-irregularity' on page 18 undefined on 
+input line 506.
+
+
+LaTeX Warning: Reference `thm-surface-newton-fourfold' on page 18 undefined on 
+input line 506.
+
+
+LaTeX Warning: Reference `thm-surface-newton-fivefold' on page 18 undefined on 
+input line 517.
+
+
+LaTeX Warning: Reference `thm-surface-newton-fivefold' on page 18 undefined on 
+input line 529.
+
+
+[18]
+
+LaTeX Warning: Citation `SurfMilneTate' on page 19 undefined on input line 538.
+
+
+
+LaTeX Warning: Citation `OpenAICM' on page 19 undefined on input line 538.
+
+
+LaTeX Warning: Citation `SurfCM' on page 19 undefined on input line 538.
+
+
+LaTeX Warning: Citation `Milne1999' on page 19 undefined on input line 538.
+
+
+LaTeX Warning: Reference `thm-surface-computable-newton' on page 19 undefined o
+n input line 540.
+
+
+LaTeX Warning: Reference `thm-surface-newton-fourfold' on page 19 undefined on 
+input line 543.
+
+
+LaTeX Warning: Reference `thm-surface-newton-fivefold' on page 19 undefined on 
+input line 545.
+
+
+LaTeX Warning: Reference `thm-surface-algebraic-realization' on page 19 undefin
+ed on input line 550.
+
+
+[19]
+[20]
+
+LaTeX Warning: Reference `lem-symmetric-realization' on page 21 undefined on in
+put line 573.
+
+
+LaTeX Warning: Reference `lem-incidence-surface' on page 21 undefined on input 
+line 573.
+
+
+LaTeX Warning: Citation `Antonyan' on page 21 undefined on input line 574.
+
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/ueuf.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-euf.cfg)
+[21]
+
+LaTeX Warning: Reference `thm-surface-higher-dimensional' on page 22 undefined 
+on input line 611.
+
+
+[22]
+
+LaTeX Warning: Reference `thm-prescribed-albanese' on page 23 undefined on inpu
+t line 634.
+
+
+LaTeX Warning: Reference `lem-symmetric-realization' on page 23 undefined on in
+put line 636.
+
+
+LaTeX Warning: Reference `lem-incidence-surface' on page 23 undefined on input 
+line 645.
+
+
+LaTeX Warning: Reference `lem-dominating-irregularity' on page 23 undefined on 
+input line 653.
+
+
+LaTeX Warning: Citation `Bott' on page 23 undefined on input line 681.
+
+
+[23]
+
+LaTeX Warning: Citation `Gysin' on page 24 undefined on input line 703.
+
+
+LaTeX Warning: Reference `lem-symmetric-realization' on page 24 undefined on in
+put line 722.
+
+
+LaTeX Warning: Reference `prop-surface-linear-saturation' on page 24 undefined 
+on input line 724.
+
+
+LaTeX Warning: Reference `prop-surface-domination-extension' on page 24 undefin
+ed on input line 724.
+
+
+LaTeX Warning: Citation `CardinaliGiuzziPasini' on page 24 undefined on input l
+ine 727.
+
+
+LaTeX Warning: Reference `prop-surface-linear-saturation' on page 24 undefined 
+on input line 729.
+
+
+[24]
+
+LaTeX Warning: Reference `prop-surface-domination-extension' on page 25 undefin
+ed on input line 745.
+
+
+[25]
+
+LaTeX Warning: Citation `VDB' on page 26 undefined on input line 748.
+
+
+LaTeX Warning: Reference `lem-incidence-surface' on page 26 undefined on input 
+line 748.
+
+
+LaTeX Warning: Citation `VDB' on page 26 undefined on input line 754.
+
+
+[26]
+
+LaTeX Warning: Reference `prop-surface-domination-extension' on page 27 undefin
+ed on input line 764.
+
+(/usr/share/texmf/tex/latex/lm/t1lmtt.fd)
+[27]
+[28] (./AUDIT_GEOMETRY_PAPERS_20261206_09.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `AUDIT_GEOMETRY_PAPERS_20261206_09.out' ha
+s changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )</usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/euler/eufm10.pfb><
+/usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/type1
+/public/lm/lmbx12.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx8.pfb></usr/s
+hare/texmf/fonts/type1/public/lm/lmex10.pfb></usr/share/texmf/fonts/type1/publi
+c/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi6.pfb></usr/share/t
+exmf/fonts/type1/public/lm/lmmi8.pfb></usr/share/texmf/fonts/type1/public/lm/lm
+r10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/fon
+ts/type1/public/lm/lmr17.pfb></usr/share/texmf/fonts/type1/public/lm/lmr6.pfb><
+/usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type1/p
+ublic/lm/lmr9.pfb></usr/share/texmf/fonts/type1/public/lm/lmri10.pfb></usr/shar
+e/texmf/fonts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/public/l
+m/lmsy6.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy8.pfb></usr/share/texmf
+/fonts/type1/public/lm/lmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
+blic/amsfonts/symbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
+lic/amsfonts/symbols/msbm10.pfb>
+Output written on AUDIT_GEOMETRY_PAPERS_20261206_09.pdf (28 pages, 527180 bytes
+).
+Transcript written on AUDIT_GEOMETRY_PAPERS_20261206_09.log.

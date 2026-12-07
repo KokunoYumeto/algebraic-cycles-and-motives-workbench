@@ -1,0 +1,20 @@
+{
+  "frozen_at_utc": "2026-12-07T03:57:37.510749+00:00",
+  "final_source_sha256": "c95c540d2a82df99bd76de201bc2518f86899255cae7bb89b501ac2f122f4713",
+  "final_pdf_sha256": "2aec3eeefe0157bc07fe4819d7c5e1105f104d336788df11a6307574970514d2",
+  "result": "PASS final source mathematical/editorial/newcomer gate; visual gate starting separately",
+  "artifacts": [
+    {
+      "name": "REFEREE09_FINAL_SOURCE_ADDENDUM.md",
+      "bytes": 7826,
+      "sha256": "5ede8539fdaf5949d29a33a36e15249495fd2f697eeb265e10a575cfa95cc27e"
+    },
+    {
+      "name": "REFEREE09_FINAL_SOURCE_ROWS.json",
+      "bytes": 1410,
+      "sha256": "c1f0eab14bea0cb2228168f03737f3521cfbdd855d091d983e904915089ab48a"
+    }
+  ],
+  "report_erratum_explicit": true,
+  "fresh_directory_replay": "PASS"
+}
