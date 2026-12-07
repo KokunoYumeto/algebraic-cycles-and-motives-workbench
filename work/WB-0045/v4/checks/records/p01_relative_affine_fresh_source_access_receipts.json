@@ -1,0 +1,125 @@
+{
+  "record": "H–I fresh independent reconstruction",
+  "mathematical_status": "COMPLETE; root mathematical PASS",
+  "sources": [
+    {
+      "source": "CT–Ojanguren–Parimala",
+      "url": "https://www.math.uni-bielefeld.de/lag/man/044.pdf",
+      "locators": "Theorem 1.8(a), printed preprint pp. 6–7; Corollary 1.9",
+      "refs": [
+        "turn635246132view0",
+        "turn684296802view0",
+        "turn684296802view1",
+        "turn684296802view2",
+        "turn656365683view0"
+      ],
+      "scope": "Azumaya specialization over ordinary henselizations of finite-type algebras; strict henselizations handled by explicit finite-étale/henselized approximation."
+    },
+    {
+      "source": "de Jong",
+      "url": "https://www.math.columbia.edu/~dejong/papers/2-gabber.pdf",
+      "locators": "Theorem 1.1 p. 1",
+      "refs": [
+        "turn797432847view0"
+      ],
+      "scope": "Ample line bundle gives Azumaya = torsion H2, not full H2."
+    },
+    {
+      "source": "Knudsen–Mumford",
+      "url": "https://www.dam.brown.edu/people/mumford/alg_geom/papers/1976b--DetDiv%2BKnudsenSequel-GT.pdf",
+      "locators": "Section 1, Theorem 1, printed p.25",
+      "refs": [
+        "turn244909054search8",
+        "turn244909054search9",
+        "turn244909054search0"
+      ],
+      "scope": "Determinant functor; scalar-weight calculation independently supplied."
+    },
+    {
+      "source": "Bhatt appendix to Krashen–Lieblich",
+      "url": "https://arxiv.org/pdf/0706.1072",
+      "locators": "Appendix A.1, pp.15–16",
+      "refs": [
+        "turn663793420view0",
+        "turn656365683view1",
+        "turn656365683view2"
+      ],
+      "scope": "Normalized F1 Leray lift; no field-only A.2 result used on arbitrary base."
+    },
+    {
+      "source": "Milne, Jacobian Varieties",
+      "url": "https://jmilne.org/math/xnotes/JVs.pdf",
+      "locators": "Section 6 Theorem 6.6 and Lemma 6.9 pp.21–24",
+      "refs": [
+        "turn627733931view0",
+        "turn929301553view0"
+      ],
+      "scope": "Geometric Abel autoduality, sign fixed by inverse Abel pullback."
+    },
+    {
+      "source": "Milne, Abelian Varieties",
+      "url": "https://jmilne.org/math/xnotes/AVs.pdf",
+      "locators": "Theorem 11.1; Proposition 20.7; Corollary 2.2",
+      "refs": [
+        "turn627733931view1",
+        "turn929301553view1",
+        "turn929301553view2",
+        "turn929301553view3"
+      ],
+      "scope": "Dual kernels, finite-flat multiplication, translation-plus-homomorphism."
+    },
+    {
+      "source": "Lang",
+      "url": "https://wstein.org/papers/bib/Lang-Algebraic_Groups_Over_Finite_Fields.pdf",
+      "locators": "1956 AJM 78(3), 555–563",
+      "refs": [
+        "turn571939292search7",
+        "turn571939292search8",
+        "turn531145658view2"
+      ],
+      "scope": "Primary scan opened; OCR unavailable, introduction/search text checked."
+    },
+    {
+      "source": "Grothendieck FGA exposé232",
+      "url": "https://www.numdam.org/article/SB_1961-1962__7__143_0.pdf",
+      "locators": "Sections1–2, Proposition2.1 Corollaries2.3–2.4 Remark2.5; Theorem3.1 only after local projectivity",
+      "refs": [
+        "turn557356091view0"
+      ],
+      "scope": "Erratum located but did not open; no unexamined corrected clause used."
+    },
+    {
+      "source": "EGA III",
+      "path": "/workspace/scratch/26bba572f9b0/AUDIT_WAITING_PAPERS_20261206/latex_sources/EGA_EN/tex/ega3/ega3-4.tex",
+      "locators": "Theorem4.7.1 around line2492",
+      "scope": "Proper morphism over locally noetherian prescheme; fiberwise ampleness."
+    },
+    {
+      "source": "SGA4",
+      "path": "/workspace/scratch/26bba572f9b0/AUDIT_WAITING_PAPERS_20261206/latex_sources/SGA4_EN/04_SGA4_EN_COMPLETE_READER.tex",
+      "locators": "V5.1/5.3 around27410; XVI5.1/5.2 around60389",
+      "scope": "Actual smooth/prime-to-characteristic finiteness scope retained; characteristic-zero XVI5.1 not misused."
+    },
+    {
+      "source": "SGA3",
+      "path": "/workspace/scratch/26bba572f9b0/AUDIT_WAITING_PAPERS_20261206/latex_sources/SGA3_EN/03_SGA3_EN_COMPLETE_READER.tex",
+      "locators": "XVII4.2.1 around68350; Cartier duality around67380",
+      "scope": "Radicial unipotent alpha_p composition series over perfect finite field."
+    },
+    {
+      "source": "Stacks",
+      "urls": [
+        "https://stacks.math.columbia.edu/tag/0A1G",
+        "https://stacks.math.columbia.edu/tag/0DEV",
+        "https://stacks.math.columbia.edu/tag/0DMD"
+      ],
+      "locators": "Lemma36.30.4; Section59.101; Section108.9 Lemmas108.9.1–5",
+      "refs": [
+        "turn357877468view0",
+        "turn531145658view0",
+        "turn557356091view2"
+      ],
+      "scope": "Perfection/base-change, quasi-coherent cohomology, Picard gerbe."
+    }
+  ]
+}

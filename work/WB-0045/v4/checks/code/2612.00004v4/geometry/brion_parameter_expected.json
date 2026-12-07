@@ -1,0 +1,144 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "p": 2,
+      "original_roots_derivatives": [
+        [
+          1,
+          0
+        ]
+      ],
+      "corrected_roots_derivatives": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 3,
+      "original_roots_derivatives": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "corrected_roots_derivatives": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 5,
+      "original_roots_derivatives": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "corrected_roots_derivatives": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 7,
+      "original_roots_derivatives": [
+        [
+          1,
+          2
+        ],
+        [
+          6,
+          5
+        ]
+      ],
+      "corrected_roots_derivatives": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 11,
+      "original_roots_derivatives": [
+        [
+          1,
+          2
+        ],
+        [
+          10,
+          9
+        ]
+      ],
+      "corrected_roots_derivatives": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "p": 13,
+      "original_roots_derivatives": [
+        [
+          1,
+          2
+        ],
+        [
+          12,
+          11
+        ]
+      ],
+      "corrected_roots_derivatives": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "negative_controls": [
+    "original parameter has one double root at characteristic two",
+    "using punctured A1 after the repair removes a required contraction point"
+  ],
+  "scope": "Checks only the parameter roots and derivatives. \u00c9tale-local cone normality and the torsor gluing are proved in the written argument."
+}

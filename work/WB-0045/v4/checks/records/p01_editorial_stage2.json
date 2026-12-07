@@ -1,0 +1,14 @@
+{
+  "sha256": "287d1b9e148f39c6205dbae81b03805d4cece5bb141ae8236c37e26caf8479df",
+  "moved_main_labels": [
+    "cor-brauer-prescribed-zeta",
+    "thm-brauer-relative-period",
+    "thm-brauer-wild-all-affines",
+    "thm-brauer-elliptic-cylinder-classification",
+    "thm-brauer-universal-ordinary-cylinder",
+    "thm-brauer-arithmetic-corank",
+    "thm-brauer-two-boundary"
+  ],
+  "abstract_raw_words": 182,
+  "status": "Editor integration; new outlines, source inventory, independent reconstructions, full referee and build still pending."
+}

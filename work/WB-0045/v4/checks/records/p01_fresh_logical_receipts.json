@@ -1,0 +1,20 @@
+{
+  "elliptic": {
+    "freeze_utc": "2026-12-06 23:02:00 UTC",
+    "utf8_bytes": 48653,
+    "sha256": "9803e7b5f9bbb118ba68f82ad2848b8b887e4a3169d56e8f5bd1a4a1e51af72d",
+    "saved_file_verified": false
+  },
+  "relative_affine": {
+    "freeze_utc": "2026-12-06 22:39:58 UTC",
+    "utf8_bytes": 34935,
+    "sha256": "f2da28afd5218ea69794a9b8b034b82592f3a1229193a0f6d18add701b1406b5",
+    "saved_file_verified": false
+  },
+  "auxiliary_j": {
+    "status": "PARTIAL",
+    "utf8_bytes": 13599,
+    "sha256": "bc303f58d08a208c1f4f2465bd776a7db104cd9d6db6d54c63c1e8fe289ab0fd",
+    "saved_file_verified": false
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "receipt_type": "Actual saved-file SHA256 verification and read-only freeze",
+  "verified_at_utc": "2026-12-06 23:19:45 UTC",
+  "record": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_relative_affine_fresh_independent.md",
+    "utf8_byte_count": 34935,
+    "sha256": "f2da28afd5218ea69794a9b8b034b82592f3a1229193a0f6d18add701b1406b5",
+    "mode": "0o444"
+  },
+  "source_access_receipts": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_relative_affine_fresh_source_access_receipts.json",
+    "utf8_byte_count": 4793,
+    "sha256": "d311e389819b98071079477e4e2e2cde2ae6884ebab2395fd9495110dc265663",
+    "mode": "0o444"
+  },
+  "input_file_observation": {
+    "path": "/workspace/scratch/26bba572f9b0/tmp/p01_relative_affine_statements_only.tex",
+    "bytes": 3362,
+    "sha256_observed_at_save": "1685fb46ffc87f336fca17a2a39b21bd24c059413ec1933fd0afc01ce37a5e62",
+    "note": "This is an observation at actual-save time, not a retroactive claim of a pre-reconstruction input hash."
+  },
+  "logical_text_receipt": {
+    "receipt_type": "Logical UTF-8 text digest; not a saved-file freeze receipt",
+    "digest_algorithm": "SHA256",
+    "byte_encoding": "UTF-8 without BOM; exact retained string, no normalization or newline changes",
+    "computed_at_utc": "2026-12-06 23:13:09 UTC",
+    "implementation": "Pure JavaScript SHA256 and UTF-8 encoder in functions.exec; no filesystem access",
+    "validation": [
+      {
+        "name": "empty",
+        "utf8_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "passed": true
+      },
+      {
+        "name": "abc",
+        "utf8_bytes": 3,
+        "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+        "passed": true
+      },
+      {
+        "name": "56-byte NIST vector",
+        "utf8_bytes": 56,
+        "sha256": "248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1",
+        "passed": true
+      }
+    ],
+    "utf8_validation": {
+      "input_description": "U+00E9, U+1F600, lone high surrogate U+D800",
+      "expected_hex": "c3a9f09f9880efbfbd",
+      "passed": true
+    },
+    "actual_filesystem_save": "PENDING",
+    "actual_saved_file_hash_verification": "PENDING",
+    "actual_read_only_file_freeze": "PENDING",
+    "manuscript_proof_comparison": "NOT AUTHORIZED; not performed",
+    "record": "H–I fresh independent reconstruction",
+    "mathematical_status": "COMPLETE; root mathematical PASS",
+    "logical_freeze_time_utc": "2026-12-06 22:39:58 UTC",
+    "exact_text_tool_state_key": "p01_relative_affine_fresh_independent_text",
+    "statement_only_input_identifier": "/workspace/scratch/26bba572f9b0/tmp/p01_relative_affine_statements_only.tex",
+    "permitted_input": "Independently checked affine-line abelian-torsor theorem in the statement-only input",
+    "intended_file_path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_relative_affine_fresh_independent.md",
+    "utf16_code_units": 34798,
+    "utf8_byte_count": 34935,
+    "sha256": "f2da28afd5218ea69794a9b8b034b82592f3a1229193a0f6d18add701b1406b5",
+    "ending_newline": true
+  },
+  "actual_filesystem_save": "VERIFIED",
+  "actual_saved_file_hash_verification": "VERIFIED against exact logical UTF-8 bytes and SHA256",
+  "actual_read_only_file_freeze": "VERIFIED mode 0444",
+  "manuscript_proof_comparison": "NOT AUTHORIZED; not performed",
+  "note": "The exact frozen text is unchanged. Historical pending-save language inside that text is superseded only by this separate receipt."
+}

@@ -1,0 +1,315 @@
+{
+ "readers": "arithmetic geometers working on the Tate conjecture for divisors over finite fields and on Brauer groups and abelian torsors over general bases (the readers of Yuan, Kahn, Morrow, Ambrosi, Colliot-Thelene and Skorobogatov)",
+ "read_by": "main 7ac230b5, Claude Opus 5.5 at effort max: the 'Proof idea.' paragraph before each of the 44 long proofs of the checkpoint-04 text, and the citations in each proof, read on 6 December 2026 (~23:3x UTC); the audit run (GPT-6 Astra, ChatGPT Pro mode) targeted-checked all 113 statements and 105 proofs; a proof whose text changes is reread",
+ "date": "2026-12-06",
+ "proofs": [
+  {
+   "key": "prop-surface-rebuilt-model",
+   "sha": "61e3f2a42f29",
+   "outline": "Yuan's model has finite geometric fundamental group. A rational section selects its geometric universal cover over",
+   "method_from": "YuanSurface (his model theorem, applied a second time to the generic abelian variety of the cover); SGAOneSurface (Expose IX, Theorem 6.1 and Corollary 6.4; Expose X, Corollaries 3.3-3.4) for the fundamental-group steps",
+   "outside_field": "none"
+  },
+  {
+   "key": "prop-surface-cuts",
+   "sha": "6ead2e3dfaa1",
+   "outline": "We follow Yuan's two-density use of Poonen's Bertini theorem, which provides a cut smooth both on",
+   "method_from": "YuanSurface (Section 4.2, Step 4: the two-density use of Poonen's Bertini theorem); PoonenSurface (Theorem 1.1); SGATwoSurface (Expose XII, Corollary 3.5) for Lefschetz",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-slope-covers",
+   "sha": "a33d5087fab4",
+   "outline": "Take complete intersections in a product with projective space. Their relative degrees control the limiting Chern",
+   "method_from": "brauer-bucur-kedlaya (Lemma 2.1 and Corollary 2.7: Bertini with Taylor conditions and tail estimates); SGATwoSurface (Expose XII, Corollary 3.5) for Lefschetz; the complete-intersection slope construction is the paper's",
+   "outside_field": "none"
+  },
+  {
+   "key": "lem-surface-hilbert-universal",
+   "sha": "5dbe8f9db528",
+   "outline": "Fogarty supplies smoothness of the Hilbert square. To identify its universal family in every characteristic, we",
+   "method_from": "FogartySurface (Proposition 2.3, Theorem 2.4 and Corollary 2.6); the trace description of the universal family is written out here for characteristic two",
+   "outside_field": "none"
+  },
+  {
+   "key": "lem-surface-hilbert-coherent-cover",
+   "sha": "f13d1ffad15c",
+   "outline": "The maximal abelian cover of the surface produces a product cover of the blowup. Its quotient",
+   "method_from": "SGAOneSurface (Expose V, Section 1, Corollaries 1.5 and 1.8: Galois covers and their quotients); StacksSurface (Tag 07S7); the additive-torsor injectivity lemma is the paper's",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-kummer-all-bases",
+   "sha": "d919cc7b46e2",
+   "outline": "Restrict to finitely many smooth pieces and transfer their retractions through the injective section lattice; no",
+   "method_from": "DeligneSurface (Theorem 1.6 and Section 1.15: the Weil bound); brauer_MilneAV (Theorem 15.1); Kummer and Hochschild-Serre sequences",
+   "outside_field": "none"
+  },
+  {
+   "key": "prop-brauer-relative-curve",
+   "sha": "b9a437a72deb",
+   "outline": "A closed point of the generic fibre gives a Cartier divisor on the regular total space.",
+   "method_from": "brauer_c_deligne1968 (Proposition 2.4 and equation (2.5): relative hard Lefschetz and Leray degeneration); brauer_BGrothendieckBrauerII1966 (Proposition 1.4 and Corollary 1.8); brauer_BJaffe1994 (Theorem 10.11)",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-relative-period",
+   "sha": "ed396a6f553b",
+   "outline": "A finite Picard period produces a line bundle of positive degree. The determinant of cohomology uses",
+   "method_from": "brauer_MoretBailly1985 (Proposition 2.7.9 and Corollary 2.7.10: determinant of cohomology); brauer-melo-viviani (equation (6.1) and Lemma 6.2: Abel maps and autoduality); brauer-gabber-azumaya (Theorem 1.1)",
+   "outside_field": "none"
+  },
+  {
+   "key": "prop-brauer-conductor-period",
+   "sha": "9aa55a23cab5",
+   "outline": "On a regular curve the generic-point extension property makes abelian torsors torsion. Normalization of a reduced",
+   "method_from": "new: the reduction of abelian torsors on a reduced curve to sections on the finite conductor is carried out in the proof; its inputs (normalization finite by excellence, the conductor square R = B x_{B/I} R/I) are standard commutative algebra stated there",
+   "outside_field": "none"
+  },
+  {
+   "key": "lem-brauer-smooth-uniform",
+   "sha": "fed9b76c3085",
+   "outline": "The surface reduction, the smooth-open comparison of Ertl--Keller--Qin and Qin's theorem first control all geometric primes",
+   "method_from": "KahnDivisorsSurface (Theorems 6 and 8); MorrowSurface (Proposition 4.1, Lemma 4.2, Theorem 4.3); EKQSurface (Proposition 2.6, Theorem 2.7); brauer_BQin2021Uniform (Theorem 5.2); brauer_c_dejong1996 (Theorem 4.1); brauer_c_riou2014 (Proposition 2.5.13, Corollary 3.1.2)",
+   "outside_field": "none"
+  },
+  {
+   "key": "cor-brauer-fixed-prime-equivalences",
+   "sha": "7067512a6a8f",
+   "outline": "One fixed prime detects the same surface condition through the divisor Kummer sequence and the pencil",
+   "method_from": "new: a corollary assembling the paper's own simultaneous-prime theorems with the divisor Kummer sequence and the pencil construction proved earlier in the paper; no outside method",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-characteristic-two",
+   "sha": "fd13f0ed4fbe",
+   "outline": "The equation gives an explicit Frobenius kernel, but its group law must also be checked: the",
+   "method_from": "new: an explicit computation (the Frobenius kernel of the equation identified with alpha_2 through its group law, then the fppf Frobenius sequence on the affine line); standard fppf tools, the construction is the paper's",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-affine-bases",
+   "sha": "77fafbb22dc3",
+   "outline": "Choose a nonconstant regular function with nonzero differential after extracting the necessary $p$-th roots, and complete",
+   "method_from": "brauer_DCTSkorobogatov2019 (Theorem 3.5.4 and Proposition 3.8.3: purity and transfer for Brauer groups); the transport through a separating transcendence basis is the paper's",
+   "outside_field": "none"
+  },
+  {
+   "key": "cor-brauer-affine-prank-zero",
+   "sha": "4b40fb56aa7b",
+   "outline": "Zero $p$-rank removes the multiplicative and \\'etale factors from the constant $p$-torsion group scheme. Its $\\alpha_p$",
+   "method_from": "sga3 (Expose XVII, Lemma 3.9(i)); brauer_DCTSkorobogatov2019 (Theorem 3.5.4); brauer-gabber-azumaya (Theorem 1.1) for the Azumaya representative",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-wild-all-affines",
+   "sha": "62d6d6728608",
+   "outline": "A positive-dimensional component still carries a nonconstant regular function, even when the affine base is singular.",
+   "method_from": "new: extends thm-brauer-affine-bases to singular affine bases by separable transfer and Frobenius-Verschiebung, with the Azumaya deformation argument of cor-brauer-affine-prank-zero (brauer-gabber-azumaya)",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-bounded-wild-remainder",
+   "sha": "d23de027f16f",
+   "outline": "The argument first bounds the geometric Picard contribution, independently of the abelian variety. For a normal",
+   "method_from": "brauer_BJaffe1994 (Jaffe's Picard theorem, the untwisted antecedent named in the outline); the bounded-pole and shortest-relation argument and the conductor-square reduction are the paper's",
+   "outside_field": "none"
+  },
+  {
+   "key": "prop-brauer-cusp-exponents",
+   "sha": "41f1a6ba4eea",
+   "outline": "The conductor computes the geometric Picard group as truncated principal units of length $m-1$. Choosing $m=p^{e-1}+1$",
+   "method_from": "new: an explicit computation with truncated principal units on the cuspidal conductor and semilinear descent, carried out in the proof",
+   "outside_field": "none"
+  },
+  {
+   "key": "ex-brauer-singular-infinite-period",
+   "sha": "ccdb8d9892a5",
+   "outline": "Glue two projective planes along an elliptic cubic. The closed-cover sequence for the constant elliptic sheaf",
+   "method_from": "brauer_BStacksClosedPushout (Lemma 37.67.8, Tag 0B7M) and brauer_BStacksPushoutMorphisms (Lemma 37.67.9(4), Tag 0CYY) for gluing along a closed subscheme; brauer_StacksDegreeConstant (Tag 0B9T)",
+   "outside_field": "none"
+  },
+  {
+   "key": "prop-brauer-infinite-period-cyclic",
+   "sha": "ac4bdb7e5d90",
+   "outline": "The closed-cover sequence computes torsors and full multiplicative cohomology directly from the two planes and their",
+   "method_from": "brauer_BTate1966 (Tate's endomorphism theorem); brauer_MilneAV (Theorem 3.1); brauer_DCTSkorobogatov2019 (Theorem 4.5.1(v), Corollary 5.1.4)",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-wild-shears",
+   "sha": "4f8cdccc2f21",
+   "outline": "Affine extension leaves the Picard cokernels of the regular branches unchanged, but it introduces the large",
+   "method_from": "new: the closed-cover sequence and the module computation over the Gaussian integers are carried out in the proof, continuing ex-brauer-singular-infinite-period and prop-brauer-infinite-period-cyclic (brauer_BTate1966)",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-elliptic-bsd-test",
+   "sha": "bce2b9f7bbfc",
+   "outline": "Double a projective-space bundle along the elliptic scheme and glue the upper branches by identity translation.",
+   "method_from": "brauer-shin-projective (Theorem 1.1: Brauer groups of projective bundles); brauer-kato-trihan (the Theorem on p. 537: Birch-Swinnerton-Dyer from finiteness at one prime)",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-elliptic-global-converse",
+   "sha": "2ea0e904df9c",
+   "outline": "Over a curve, local duality reduces torsor finiteness to the global Tate--Shafarevich hypothesis. A nonisotrivial elliptic",
+   "method_from": "brauer-milne-finite-duality (Chapter I, Section 3 and Chapter III, Section 7: local duality); brauer_BKeller2016 (Theorem 4.4); brauer_c_dejong1996 (Theorem 4.1); brauer-zarhin-finite-characteristic (Theorem 1.2)",
+   "outside_field": "none"
+  },
+  {
+   "key": "cor-brauer-elliptic-uniform",
+   "sha": "40e597371378",
+   "outline": "Repeat the preceding reduction with finite coefficients on one fixed altered model. A single Frobenius determinant",
+   "method_from": "brauer-zarhin-finite-characteristic (Theorem 2.6 and Corollary 2.7: the finite-level homomorphism theorem); brauer-kato-trihan for the global curve group; the reduction of thm-brauer-elliptic-global-converse",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-modular-inflation",
+   "sha": "75b6ea4ca119",
+   "outline": "The same altered-fibre Leray calculation can be used without assuming that the global curve group is",
+   "method_from": "brauer-milne-finite-duality (local duality at the missing places), with the altered-fibre Leray calculation of thm-brauer-elliptic-global-converse; the inflation through one finite generic extension is the paper's",
+   "outside_field": "none"
+  },
+  {
+   "key": "cor-brauer-surface-relative-finiteness",
+   "sha": "8184a2d90d71",
+   "outline": "Esser's theorem makes full multiplicative degree-two cohomology torsion on the normal surface components. The conductor square",
+   "method_from": "brauer-esser-nontorsion (Theorem 2.4); brauer-kato-trihan for the converse",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-surface-full-lattice",
+   "sha": "16f1e8b9992f",
+   "outline": "Conductor degrees give a finite lattice with the correct rational span, but finite generation still requires",
+   "method_from": "brauer-esser-nontorsion (Theorem 2.4: local class groups); brauer-schreieder-duality (Lemma A.3); stacks (Theorem 38.33.8, Tags 02O2 and 0BGJ, Chapter 54, Sections 15-17: resolution and compactification of surfaces)",
+   "outside_field": "none"
+  },
+  {
+   "key": "prop-brauer-nodal-saturation",
+   "sha": "404b7d6a8701",
+   "outline": "Choose an elliptic curve over $\\F_3$ with no nonzero rational point and with endomorphism order of",
+   "method_from": "brauer_GeisserSurfaces (the Artin-Tate formula); the pinched example is computed in the proof",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-abelian-shear-tate",
+   "sha": "8c9b58ab68c7",
+   "outline": "Identity translation imposes the graph of the polarization homomorphism on the rigidified Picard group of the",
+   "method_from": "brauer-milne-jacobian-theta (Section 6, especially (6.6): autoduality and the theta line of pointed Jacobians)",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-finite-torus-transform",
+   "sha": "ffe80bdb0898",
+   "outline": "Restriction of scalars along $w^m=t$ turns finite coefficients into the invariants and coinvariants of an augmentation",
+   "method_from": "brauer_DeligneFinitude (Theoreme 1.9: base change for finite coefficients); restriction of scalars and Frobenius-Verschiebung are standard",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-seminormal-norm",
+   "sha": "94989275d095",
+   "outline": "The norm on Laurent units is an isomorphism modulo every $p$-power, so the reduced norm kernel",
+   "method_from": "brauer-weibel-laurent (Theorems 5.2 and 5.5: Laurent decomposition); brauer-traverso-1970 (Theorem 3.6); brauer-greco-traverso (Corollary 5.7)",
+   "outside_field": "seminormality and Picard groups of Laurent polynomial rings (commutative algebra and K-theory: Traverso, Swan, Weibel), named and cited in the outline"
+  },
+  {
+   "key": "thm-brauer-exact-seminormal-height",
+   "sha": "7ec9740a0a23",
+   "outline": "To recover every exact cyclic order, the exponent bound alone is insufficient. Decompose a finite subintegral",
+   "method_from": "brauer-greco-traverso (Proposition 1.4(a)); brauer-weibel-laurent (Theorems 5.2 and 5.5)",
+   "outside_field": "as for thm-brauer-seminormal-norm: seminormal extensions and Laurent Picard groups, cited in the outline"
+  },
+  {
+   "key": "cor-brauer-affine-homotopy-defect",
+   "sha": "fca36483e454",
+   "outline": "Evaluation at zero splits off the original torsor group. Proper descent first shows that the complementary",
+   "method_from": "brauer-greco-traverso (Proposition 5.1)",
+   "outside_field": "the polynomial Picard defect (commutative algebra), cited in the outline"
+  },
+  {
+   "key": "ex-brauer-h2-constant",
+   "sha": "4f91eb9fe951",
+   "outline": "The same constant elliptic scheme has two different cohomological behaviours. In degree one, Tate's homomorphism theorem",
+   "method_from": "brauer_BTate1966 (Main Theorem and Lemma 1, Section 1); DeligneSurface (Section 1.5)",
+   "outside_field": "none"
+  },
+  {
+   "key": "ex-brauer-kahn-normalization",
+   "sha": "d13c49526860",
+   "outline": "Kahn's suggested affine-elliptic obstruction is made quantitative by a concrete point of order five. Its division",
+   "method_from": "brauer_BTate1966 (Section 1) and DeligneSurface (Section 1.5) for the Frobenius orbits of the division points; the order-five construction is the paper's",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-variable-wild-curves",
+   "sha": "11c124275499",
+   "outline": "The boundary of an affine curve supplies infinitely many characteristic-primary local torsors. The corrected Cassels--Tate sequence",
+   "method_from": "brauer-gt-correction (Theorem 1.1 and Remark 1.2: the corrected Cassels-Tate sequence); brauer-gt-support (Main Theorem); brauer-ces-selmer-finiteness (Theorem 3.2)",
+   "outside_field": "none"
+  },
+  {
+   "key": "prop-brauer-zero-prank-lie",
+   "sha": "e27d468844cb",
+   "outline": "Generic $p$-rank zero makes the restricted Lie operators nilpotent. Their flags, and the corresponding flags for",
+   "method_from": "sga3 (the height-one correspondence for restricted Lie algebras); brauer_BConrad2006 (Section 7: Lang-Neron)",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-poincare-edge",
+   "sha": "7dcfbab6cc55",
+   "outline": "There are two separate lifting questions: whether a Picard-edge class survives the Leray transgression, and whether",
+   "method_from": "brauer-auel-antieau-pair (Section 2.1: the Tate-pairing interpretation it extends); brauer-ga-cassels-cup (Appendix, equations (10)-(11))",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-elliptic-cylinder-periods",
+   "sha": "208232738449",
+   "outline": "First construct normalized finite-flat torsors over one generic affine line and extend each to the affine",
+   "method_from": "new: Artin-Schreier-Witt symbols and additive Frobenius kernels are standard; the normalized finite-flat torsors over a dilated affine line and the transfer chosen by independence of field embeddings are the paper's",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-universal-ordinary-cylinder",
+   "sha": "e18559ef4821",
+   "outline": "Independent symmetric logarithmic Kummer differentials make the closedness equations force every coefficient to be a $p$th",
+   "method_from": "brauer-katz-serre-tate (Theorem 2.1: Serre-Tate coordinates of the universal ordinary family); Cartier descent",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-ordinary-surface-cylinder",
+   "sha": "aa77a44ff5cc",
+   "outline": "Impose a self-adjoint real-quadratic endomorphism on the ordinary product of two elliptic curves. Katz's lifting criterion",
+   "method_from": "brauer-katz-serre-tate (Theorem 2.1(4): the lifting criterion)",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-elliptic-cylinder-classification",
+   "sha": "6090a968fc48",
+   "outline": "Determine the cyclic multiplicities through the successive socle quotients. The inseparable height of $j$ controls how",
+   "method_from": "brauer-fuchs-abelian (Chapter 3, Theorem 5.3: countable groups as direct sums of cyclic groups); brauer-katz-modular (Section 1.4)",
+   "outside_field": "the countable-group criterion of abelian group theory (Fuchs), cited in the outline"
+  },
+  {
+   "key": "thm-brauer-seminormal-elliptic-cylinder",
+   "sha": "f27116bb7739",
+   "outline": "Seminormality makes both conductor schemes reduced with perfect residue fields. Normalized sections on their affine lines",
+   "method_from": "new: the conductor-square argument of prop-brauer-conductor-period for seminormal curves, with descent of unique Frobenius roots; carried out in the proof",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-snc-regulator",
+   "sha": "7d299643c6ae",
+   "outline": "Filter the support complex by the number of boundary components. Weights leave only the pairwise middle",
+   "method_from": "new: a weight-filtration computation on the support complex of a simple normal crossings boundary, with the motivic degree bounds stated in the paper; carried out in the proof",
+   "outside_field": "none"
+  },
+  {
+   "key": "thm-brauer-surface-supported-chow",
+   "sha": "46bda5873d89",
+   "outline": "Spread the generic zero-cycle relation into a decomposition of a multiple of the diagonal. After transposition,",
+   "method_from": "brauer-fu-vial (Lemma 5.1: decomposition of the diagonal); brauer-ctss (Proposition 4, p. 788, and the torsion theorem, p. 780); brauer_c_dejong1996 (Theorem 4.1)",
+   "outside_field": "none"
+  }
+ ]
+}

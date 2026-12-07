@@ -1,0 +1,65 @@
+{
+  "build_utc": "2026-12-06T23:29:11+00:00",
+  "tex_sha256": "12e31bd7a4db2ddf76c715f2e61efe79235b9d20bd7bd1a59d7267619e388ee4",
+  "pdf_sha256": "3b70e58e36336812e05dbab1a649a6118d79a58504e50abbbe8e53fa7e56cde0",
+  "compared_to_pdf_sha256": "7c30a144696620ab73faabaa0701317d7b2831477a3653aced05d065a7e51e45",
+  "pages": 147,
+  "passes": [
+    {
+      "pass": 1,
+      "returncode": 0
+    },
+    {
+      "pass": 2,
+      "returncode": 0
+    },
+    {
+      "pass": 3,
+      "returncode": 0
+    }
+  ],
+  "command": [
+    "pdflatex",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "-output-directory=/workspace/scratch/26bba572f9b0/tmp/p01_release_build",
+    "/workspace/scratch/26bba572f9b0/audit_work/drafts/01_2612.00004v4/AUDIT_WAITING_PAPERS_20261206_2612.00004v4.tex"
+  ],
+  "environment_overrides": {
+    "TEXMF": "{/usr/share/texlive/texmf-dist,/usr/share/texmf,/etc/texmf}",
+    "TEXMFVAR": "/workspace/scratch/26bba572f9b0/tmp/tex_local",
+    "TEXFORMATS": "/workspace/scratch/26bba572f9b0/tmp/tex_local:",
+    "TEXFONTMAPS": "/workspace/scratch/26bba572f9b0/tmp/tex_local:"
+  },
+  "undefined_or_rerun_warnings": [],
+  "overfull_box_widths_pt": [],
+  "changed_layout_text_pages": [
+    1,
+    2,
+    3,
+    4,
+    12,
+    13,
+    14,
+    15,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147
+  ],
+  "visual_status": "PASS: all147 pages covered by actual inspections and verified unchanged-page inheritance",
+  "visual_records": [
+    "p01_release_visual_root.md",
+    "p01_release_visual_referee_139_147.md",
+    "p01_final_visual_inheritance.json",
+    "p01_spacing_visual.md",
+    "p01_visual_dec3_root.md",
+    "p01_visual_referee_pages_051_100.md",
+    "p01_visual_101_146.md"
+  ]
+}

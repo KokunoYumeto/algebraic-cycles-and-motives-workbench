@@ -1,0 +1,69 @@
+[
+  {
+    "work": "Colliot-Thélène, Ojanguren, and Parimala (2002), Quadratic forms over fraction fields of two-dimensional Henselian rings and Brauer groups of related schemes",
+    "url": "https://www.math.uni-bielefeld.de/lag/man/044.pdf",
+    "locator": "Theorem 1.8(a), printed preprint pp. 6–7; Corollary 1.9",
+    "status": "Primary statement and proof opened; ordinary henselization scope verified; full download/hash pending execution access.",
+    "use": "Fresh H all-prime local Azumaya vanishing"
+  },
+  {
+    "work": "Spriano (2000), On ramification theory of monogenic extensions",
+    "url": "https://msp.org/gtm/2000/03/gtm-2000-03p.pdf",
+    "alternate_url": "https://www.maths.tcd.ie/EMIS/journals/UW/gt/ftp/main/m3/m3-I-18.pdf",
+    "doi": "10.2140/gtm.2000.3.151",
+    "locator": "§18.0, p.152; §18.1.1, case II and Theorem1(ii), p.153",
+    "status": "Primary full text opened in publisher volume and archival individual chapter; DOI confirmed by publisher author-index target, resolver failed; full download/hash pending.",
+    "use": "Fresh J finite-height bound and exact finite Ulm separation"
+  },
+  {
+    "work": "Beli, C.-N. (2018), A representation theorem for the p^n torsion of the Brauer group in characteristic p, arXiv:1711.00980v3",
+    "url": "https://arxiv.org/html/1711.00980v3",
+    "metadata_url": "https://arxiv.org/abs/1711.00980v3",
+    "version_date": "2018-10-12",
+    "locator": "Proposition1.1 and proof; Lemma2.2(i) and full inductive proof; symbol conventions immediately before Proposition1.1",
+    "status": "Primary statements and proofs opened; first submitted2017, actual read version2018; full download/hash pending.",
+    "use": "Fresh J Witt symbol norm criterion and Teichmüller identity"
+  },
+  {
+    "work": "Liedtke, C., and Schröer, S. (2010), The Néron model over the Igusa curves, Journal of Number Theory130(10),2157–2197",
+    "url": "https://www.math.uni-duesseldorf.de/~schroeer/publications_pdf/p-torsion-resubmit.pdf",
+    "doi": "10.1016/j.jnt.2010.03.016",
+    "version_date": "2010-03-14",
+    "locator": "Proposition3.3 and proof, printed p.13; Theorem3.4 and proof, p.14; Lemma9.3, p.25",
+    "status": "Primary full statements/proofs opened; bibliographic data from publisher result; full download/hash pending.",
+    "use": "Fresh J j-height, Frobenius antecedent, and nonzero extension parameter"
+  },
+  {
+    "work": "The Stacks Project Authors (2026), Remark110.74.2, Tag0H8E",
+    "url": "https://stacks.math.columbia.edu/tag/0H8E",
+    "locator": "Full Remark110.74.2; preceding Tag0AF9 comment9904 records Moret-Bailly attribution",
+    "status": "Entire primary remark opened; all-dimensional regular/noetherian/integral scope checked; dual Picard proof expanded by root.",
+    "use": "Fresh J generic injectivity over arbitrary-dimensional regular base"
+  },
+  {
+    "work": "Kulikoff, L. (1941), Zur Theorie der Abelschen Gruppen von beliebiger Mächtigkeit, Rec. Math. [Mat. Sbornik] N.S.9(51)(1),165–181",
+    "url": "https://www.mathnet.ru/eng/sm6054",
+    "pdf_url": "https://www.mathnet.ru/php/getFT.phtml?jrnid=sm&option_lang=rus&paperid=6054&what=fullt",
+    "locator": "Theorems2+3 and proofs, printed pp.168–169; explicit Prüfer corollary p.169",
+    "status": "Primary Russian scan text and official bibliographic metadata opened; countability and no-infinite-height hypotheses verified; full download/hash pending.",
+    "use": "Fresh J countable p-group is direct sum of finite cyclic groups"
+  },
+  {
+    "work": "Spriano, L. (2000), Well ramified extensions of complete discrete valuation fields with applications to the Kato conductor, Canadian Journal of Mathematics52(6),1269–1309",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FC893254D50312D63EA5B11A59EFC5EA/S0008414X00019246a.pdf/well_ramified_extensions_of_complete_discrete_valuation_fields_with_applications_to_the_kato_conductor.pdf",
+    "doi": "10.4153/CJM-2000-053-1",
+    "locator": "Theorem2.2, p.1274; Proposition4.1(B)(ii), pp.1279–1280; Theorem5.1 and Lemma5.2, pp.1281–1284",
+    "status": "Primary publisher PDF opened after fresh-reader logical freeze; confirms Herbrand formula directly for monogenic extensions. Full equivalence proof read; the needed monogenic-to-Herbrand direction refers explicitly to the classical polynomial proof, with its monogeneity hypothesis identified. No manuscript changes or independent-proof exposure occurred.",
+    "use": "Root corroboration of fresh J's ramification input; distinct from the GT Monographs survey"
+  },
+  {
+    "source": "Grothendieck, A. (1966). Le groupe de Brauer: II. Théories cohomologiques. Séminaire Bourbaki, Exposé 297, 287–307.",
+    "url": "https://www.numdam.org/item/SB_1964-1966__9__287_0.pdf",
+    "locators": "Proposition 1.4, Proposition 1.7, Corollary 1.8 and Lemma 1.9; printed pp. 291–293",
+    "access": "Root read retrieved primary text, including the regularity hypothesis and corollary proof; screenshot requests made but no separate visual inspection claimed in this receipt.",
+    "supports": "Injectivity of H^2(L[t], G_m) into H^2(L(t), G_m), with L[t] regular.",
+    "web_ref": "turn578720678view0",
+    "downloaded_locally": false,
+    "local_hash": null
+  }
+]

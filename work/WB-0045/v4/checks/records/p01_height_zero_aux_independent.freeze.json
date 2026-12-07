@@ -1,0 +1,71 @@
+{
+  "receipt_type": "Actual saved-file SHA256 verification and read-only freeze",
+  "verified_at_utc": "2026-12-06 23:19:45 UTC",
+  "record": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_height_zero_aux_independent.md",
+    "utf8_byte_count": 13599,
+    "sha256": "bc303f58d08a208c1f4f2465bd776a7db104cd9d6db6d54c63c1e8fe289ab0fd",
+    "mode": "0o444"
+  },
+  "source_access_receipts": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_height_zero_aux_source_access_receipts.json",
+    "utf8_byte_count": 1665,
+    "sha256": "4a2bb6eaa15abffda69cde5aba96e4fed2f31a35bfbb19fc26d5d3a5426c8883",
+    "mode": "0o444"
+  },
+  "input_file_observation": null,
+  "logical_text_receipt": {
+    "receipt_type": "Logical UTF-8 text digest; not a saved-file freeze receipt",
+    "digest_algorithm": "SHA256",
+    "byte_encoding": "UTF-8 without BOM; exact retained string, no normalization or newline changes",
+    "computed_at_utc": "2026-12-06 23:13:09 UTC",
+    "implementation": "Pure JavaScript SHA256 and UTF-8 encoder in functions.exec; no filesystem access",
+    "validation": [
+      {
+        "name": "empty",
+        "utf8_bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "passed": true
+      },
+      {
+        "name": "abc",
+        "utf8_bytes": 3,
+        "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+        "passed": true
+      },
+      {
+        "name": "56-byte NIST vector",
+        "utf8_bytes": 56,
+        "sha256": "248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1",
+        "passed": true
+      }
+    ],
+    "utf8_validation": {
+      "input_description": "U+00E9, U+1F600, lone high surrogate U+D800",
+      "expected_hex": "c3a9f09f9880efbfbd",
+      "passed": true
+    },
+    "actual_filesystem_save": "PENDING",
+    "actual_saved_file_hash_verification": "PENDING",
+    "actual_read_only_file_freeze": "PENDING",
+    "manuscript_proof_comparison": "NOT AUTHORIZED; not performed",
+    "record": "Separate auxiliary height-zero elliptic-cylinder check",
+    "mathematical_status": "PARTIAL; no proof or disproof of the full residual lemma; not counted as completed J reconstruction",
+    "freeze_composition_started_at_utc": "2026-12-06 22:53:58 UTC",
+    "exact_text_preservation_confirmed_at_utc": "2026-12-06 22:56:25 UTC",
+    "exact_text_tool_state_key": "p01_height_zero_aux_independent_text",
+    "statement_only_input_identifier": "Collaboration message from /root/p01_elliptic_fresh: elliptic cylinder over smooth integral affine U, j(E) not in k(U)^p; p^omega M=0 and all finite Ulm invariants aleph_0",
+    "intended_file_path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_height_zero_aux_independent.md",
+    "utf16_code_units": 13599,
+    "utf8_byte_count": 13599,
+    "sha256": "bc303f58d08a208c1f4f2465bd776a7db104cd9d6db6d54c63c1e8fe289ab0fd",
+    "ending_newline": true,
+    "incomplete_boundary": "Higher-height separation, verified j/extension-parameter linkage, arbitrary-dimensional generic restriction, and extension/descent across all U including supersingular fibers remain unproved in this auxiliary attempt.",
+    "exposure_disclosure": "Unused abstract search snippet of unrelated 2026 Picard/birational paper; not opened or used, disclosed to root and retained in record."
+  },
+  "actual_filesystem_save": "VERIFIED",
+  "actual_saved_file_hash_verification": "VERIFIED against exact logical UTF-8 bytes and SHA256",
+  "actual_read_only_file_freeze": "VERIFIED mode 0444",
+  "manuscript_proof_comparison": "NOT AUTHORIZED; not performed",
+  "note": "The exact frozen text is unchanged. Historical pending-save language inside that text is superseded only by this separate receipt."
+}

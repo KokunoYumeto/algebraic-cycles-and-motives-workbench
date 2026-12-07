@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "q": 2,
+      "length": 1,
+      "equations": 1,
+      "restriction_count": 2,
+      "first_coordinate_zero_count": 1,
+      "wrong_full_probability": "1"
+    },
+    {
+      "q": 2,
+      "length": 1,
+      "equations": 2,
+      "restriction_count": 4,
+      "first_coordinate_zero_count": 2,
+      "wrong_full_probability": "2"
+    },
+    {
+      "q": 2,
+      "length": 1,
+      "equations": 3,
+      "restriction_count": 8,
+      "first_coordinate_zero_count": 4,
+      "wrong_full_probability": "4"
+    },
+    {
+      "q": 2,
+      "length": 2,
+      "equations": 1,
+      "restriction_count": 4,
+      "first_coordinate_zero_count": 2,
+      "wrong_full_probability": "1"
+    },
+    {
+      "q": 2,
+      "length": 2,
+      "equations": 2,
+      "restriction_count": 16,
+      "first_coordinate_zero_count": 8,
+      "wrong_full_probability": "4"
+    },
+    {
+      "q": 2,
+      "length": 2,
+      "equations": 3,
+      "restriction_count": 64,
+      "first_coordinate_zero_count": 32,
+      "wrong_full_probability": "16"
+    },
+    {
+      "q": 3,
+      "length": 1,
+      "equations": 1,
+      "restriction_count": 3,
+      "first_coordinate_zero_count": 1,
+      "wrong_full_probability": "1"
+    },
+    {
+      "q": 3,
+      "length": 1,
+      "equations": 2,
+      "restriction_count": 9,
+      "first_coordinate_zero_count": 3,
+      "wrong_full_probability": "3"
+    },
+    {
+      "q": 3,
+      "length": 1,
+      "equations": 3,
+      "restriction_count": 27,
+      "first_coordinate_zero_count": 9,
+      "wrong_full_probability": "9"
+    },
+    {
+      "q": 3,
+      "length": 2,
+      "equations": 1,
+      "restriction_count": 9,
+      "first_coordinate_zero_count": 3,
+      "wrong_full_probability": "1"
+    },
+    {
+      "q": 3,
+      "length": 2,
+      "equations": 2,
+      "restriction_count": 81,
+      "first_coordinate_zero_count": 27,
+      "wrong_full_probability": "9"
+    },
+    {
+      "q": 3,
+      "length": 2,
+      "equations": 3,
+      "restriction_count": 729,
+      "first_coordinate_zero_count": 243,
+      "wrong_full_probability": "81"
+    },
+    {
+      "q": 5,
+      "length": 1,
+      "equations": 1,
+      "restriction_count": 5,
+      "first_coordinate_zero_count": 1,
+      "wrong_full_probability": "1"
+    },
+    {
+      "q": 5,
+      "length": 1,
+      "equations": 2,
+      "restriction_count": 25,
+      "first_coordinate_zero_count": 5,
+      "wrong_full_probability": "5"
+    },
+    {
+      "q": 5,
+      "length": 1,
+      "equations": 3,
+      "restriction_count": 125,
+      "first_coordinate_zero_count": 25,
+      "wrong_full_probability": "25"
+    },
+    {
+      "q": 5,
+      "length": 2,
+      "equations": 1,
+      "restriction_count": 25,
+      "first_coordinate_zero_count": 5,
+      "wrong_full_probability": "1"
+    },
+    {
+      "q": 5,
+      "length": 2,
+      "equations": 2,
+      "restriction_count": 625,
+      "first_coordinate_zero_count": 125,
+      "wrong_full_probability": "25"
+    },
+    {
+      "q": 5,
+      "length": 2,
+      "equations": 3,
+      "restriction_count": 15625,
+      "first_coordinate_zero_count": 3125,
+      "wrong_full_probability": "625"
+    }
+  ],
+  "negative_control": "printed q^z denominator rejects probability-one normalization whenever s>1",
+  "scope": "Finite restriction-space counts only; no probabilistic Bertini limit is inferred by enumeration."
+}

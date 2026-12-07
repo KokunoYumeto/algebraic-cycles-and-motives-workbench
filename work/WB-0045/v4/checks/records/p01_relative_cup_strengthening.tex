@@ -1,0 +1,79 @@
+% Proposed insertion only. The merged manuscript has not been edited.
+\begin{corollary}[The relative criterion in terms of global units]
+\label{cor-brauer-relative-unit-criterion}
+Assume $\mathsf T_p$, and let $f:X\to S$ be any morphism of finite-type
+$\F_p$-schemes. The following conditions are equivalent:
+\begin{enumerate}
+\item The cokernel of $\Br(S)[p']\to\Br(X)[p']$ is finite.
+\item The $R$-module $\mathcal B_X/f^*\mathcal B_S$ is finitely generated.
+\item $f^*C_S=C_X$.
+\item The cokernel of
+$\Gamma(S,\mathcal O_S^\times)\to\Gamma(X,\mathcal O_X^\times)$ is torsion.
+\end{enumerate}
+The last condition is equivalent to surjectivity after tensoring the unit
+groups with $\Q$. Equivalently, every global unit on $X$ has a positive
+integral power pulled back from a global unit on $S$.
+The equivalence of (iii) and (iv) does not require $\mathsf T_p$.
+\end{corollary}
+
+\paragraph{Idea of proof.}
+The universal theorem makes the quotient by arithmetic unit cups finite
+or finitely generated. A divisible subgroup cannot survive inside either
+kind of quotient. Applying this observation twice proves the necessity of
+surjectivity on cup subgroups, even when nontorsion source classes map to
+torsion. The finite kernel of the unit-cup map then translates that
+condition exactly into surjectivity on rational unit lattices.
+
+\begin{proof}
+Write $U_Y=\Gamma(Y,\mathcal O_Y^\times)$ and
+$T_Y=\Br(Y)[p']$ for $Y=S,X$.
+Naturality gives $f^*C_S\subseteq C_X$.
+Both groups are divisible. Images and quotients of divisible groups are
+divisible, and a finitely generated $R$-module contains no nonzero
+divisible subgroup. Indeed, its torsion subgroup is finite, and in its
+free part $R^r$ an element divisible by every power of a fixed prime
+$\ell\ne p$ is zero.
+
+Theorem~\ref{thm-brauer-prime-uniform-equivalence} gives that
+$T_Y/C_Y$ is finite and $\mathcal B_Y/C_Y$ is finitely generated.
+If (iii) holds, these two quotients for $Y=X$ surject onto the groups
+in (i) and (ii), respectively. Thus (iii) implies both assertions.
+
+If (i) holds, the image of $C_X$ in $T_X/f^*T_S$ is divisible and finite,
+hence zero. Thus $C_X\subseteq f^*T_S$.
+The divisible group $C_X/f^*C_S$ is then a subgroup of
+$f^*T_S/f^*C_S$, which is a quotient of the finite group $T_S/C_S$.
+It is therefore zero, proving (iii).
+
+If (ii) holds, the same argument first places $C_X$ in $f^*\mathcal B_S$.
+Now $C_X/f^*C_S$ is a divisible subgroup of
+$f^*\mathcal B_S/f^*C_S$, a quotient of the finitely generated module
+$\mathcal B_S/C_S$. It vanishes. This uses the full image of
+$\mathcal B_S$ and does not assume that torsion images have torsion lifts.
+
+It remains to relate the cup and unit conditions, without using
+$\mathsf T_p$. If (iv) holds, right exactness of tensor product and the
+vanishing of the tensor product of a torsion group with $D$ make
+$U_S\otimes D\to U_X\otimes D$ surjective. Naturality gives (iii).
+Conversely, put $V=U_X\otimes D$ and let $J$ be the image of
+$U_S\otimes D$ in $V$. By
+Lemma~\ref{lem-brauer-unit-cup-kernel}, $K=\ker(c_X)$ is finite.
+Condition (iii) says $c_X(J)=c_X(V)$, so $V=J+K$.
+The quotient $V/J$ is both finite and divisible, and hence is zero.
+
+Finally, the unit lattices
+$\Lambda_Y=U_Y/(U_Y)_{\mathrm{tors}}$ are finite free, and
+$U_Y\otimes D=\Lambda_Y\otimes D$.
+If $r$ is the rank of
+$\operatorname{coker}(\Lambda_S\to\Lambda_X)$, right exactness gives
+$V/J\simeq D^r$. Its vanishing forces $r=0$, which is precisely
+surjectivity of $U_S\otimes\Q\to U_X\otimes\Q$, or (iv).
+\end{proof}
+
+For example, the power map $\Gm\to\Gm$, $t\mapsto t^n$ with $n>1$,
+has a nonisomorphic map of unit lattices, of cokernel $\Z/n\Z$, but
+induces multiplication by $n$ on the divisible arithmetic cup group.
+Thus it satisfies the criterion. In contrast,
+$\Gm\to\operatorname{Spec}\F_p$ has a rank-one unit cokernel;
+the arithmetic cups of the coordinate have nonzero residues at zero
+and give an infinite relative prime-to-$p$ Brauer subgroup.

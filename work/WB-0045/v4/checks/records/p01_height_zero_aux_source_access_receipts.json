@@ -1,0 +1,46 @@
+{
+  "record": "Separate auxiliary height-zero elliptic-cylinder check",
+  "mathematical_status": "PARTIAL; no proof or disproof of the full residual lemma; not counted as completed J reconstruction",
+  "sources": [
+    {
+      "source": "Beli",
+      "url": "https://arxiv.org/pdf/1711.00980",
+      "locators": "v3 (12 Oct2018), Proposition1.1 printedp5, Lemma2.2(i) pp6–7, Witt definitions pp2–3",
+      "refs": [
+        "turn993479401view1",
+        "turn383561923view0",
+        "turn383561923view1",
+        "turn383561923view2"
+      ],
+      "scope": "Explicit Artin–Schreier–Witt symbol calculation only; no unproved higher-height estimate."
+    },
+    {
+      "source": "Gille–Semenov",
+      "url": "https://www.math.lmu.de/~geldhauser/publ/ComputationsBrGr.pdf",
+      "locators": "Author version July4,2013; Introduction, Theorem4.5",
+      "refs": [
+        "turn618901165search4",
+        "turn993479401view0"
+      ],
+      "scope": "Background inspected; not a premise of partial height result."
+    },
+    {
+      "source": "DeMeyer",
+      "url": "https://msp.org/pjm/1975/59-2/pjm-v59-n2-p08-s.pdf",
+      "locators": "PJM59(2),391–400(1975), Introduction",
+      "refs": [
+        "turn618901165search5",
+        "turn993479401view2"
+      ],
+      "scope": "Background inspected; no higher-height claim."
+    },
+    {
+      "source": "Incidental unused search snippet",
+      "url": "https://hexagonmath.org/2612.00016v1",
+      "refs": [
+        "turn341479053search1"
+      ],
+      "scope": "Unrelated Picard/birational abstract returned automatically. Not opened or used; parent notified. No target proof exposed."
+    }
+  ]
+}

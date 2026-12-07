@@ -1,0 +1,16 @@
+{
+  "tex_sha256": "f52bdc41d3333061841add20cc99dd8f7c83a58bf04504fd79c240bad052217c",
+  "pdf_sha256": "7c30a144696620ab73faabaa0701317d7b2831477a3653aced05d065a7e51e45",
+  "compared_to_pdf_sha256": "4a91c7fb0135101ad5ab20c21cd3fa94b3de8f2d8e1c76a9d91e20ef48130a9c",
+  "pages": 146,
+  "passes": 3,
+  "changed_layout_text_pages": [
+    11,
+    12,
+    99,
+    101,
+    130,
+    136
+  ],
+  "warnings": []
+}

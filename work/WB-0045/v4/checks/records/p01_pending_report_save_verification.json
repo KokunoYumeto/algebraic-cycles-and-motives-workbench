@@ -1,0 +1,30 @@
+{
+  "status": "Actual filesystem saves completed after execution access returned; both report byte counts and on-disk hashes match the frozen logical manifest.",
+  "logical_manifest_is_historical": true,
+  "historical_note": "The saved logical manifest and pending checklist preserve their freeze-time wording. This receipt records the later successful persistence and does not alter either frozen report.",
+  "verification_method": "Python pathlib read_bytes plus hashlib.sha256, independent of the pure JavaScript implementation used during the outage.",
+  "records": [
+    {
+      "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_referee_five_statement_recheck.md",
+      "utf8_bytes": 4803,
+      "on_disk_sha256": "7e8480e84d7a2bebb920df6fa7763222518ef1b3ba524304182b27ab4d51cd21",
+      "matches_logical_manifest": true
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_height_zero_J_verification.md",
+      "utf8_bytes": 5932,
+      "on_disk_sha256": "016f6c2ee1ae013d2c59ac6b5e4ff30dac586506a979b98bf2dcd01ff29e2818",
+      "matches_logical_manifest": true
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_pending_report_hash_manifest_v1.json",
+      "utf8_bytes": 2160,
+      "on_disk_sha256": "af1d05de12b3bbd40f055fbd8d5d001831334f1f25fea59c2266fd4985cc849f"
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_final_release_checklist_pending_v1.json",
+      "utf8_bytes": 1633,
+      "on_disk_sha256": "7855e1f541ea1d6a1234e8fb4711f91537e4acdd6a12a22ca43f2013c647c3e0"
+    }
+  ]
+}

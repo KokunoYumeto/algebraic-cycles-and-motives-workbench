@@ -1,0 +1,82 @@
+# Changes — 2612.00004v4
+
+Version 4 adds a prescribed-zeta refinement of the fixed-field simply connected surface criterion and combines it with the arithmetic Brauer and abelian-torsor comparisons. It gives the exact units condition for relative finiteness, finite-period curve comparisons on arbitrary bases, characteristic-primary torsor calculations on affine schemes and elliptic cylinders, number-ring corank formulas and normal-crossing regulator obstructions. The public Hilbert-square proof and its characteristic-two analysis remain included. The revision distinguishes Kahn’s established universal Weil–étale equivalence from the new applications, corrects the exact source locators and a characteristic-two parameter in a contextual construction, and sharpens the first finite-period comparison kernel to order exactly equal to the period. All main statements and a proof overview precede the complete proofs in a marked second part. The length reflects these additional results and full arguments, rather than proofs placed outside the paper.
+
+## Complete change record
+
+Every substantive and editorial operation is listed below. The exact textual changes against each starting text are also in the original-component patches and full December3-to-revision patch under records; these supply the complete old/new text where a structural move affects many paragraphs.
+
+| Location | Kind | Old | New | Reason and checking |
+|---|---|---|---|---|
+| Title | presentation | The divisor Tate conjecture on simply connected surfaces, after Yuan / Tate’s divisor conjecture, arithmetic Brauer groups and abelian torsors | The divisor Tate conjecture reduces to simply connected surfaces, after Yuan | State main finding and combine the two texts; reader/referee checked scope. |
+| Abstract | presentation | Two separate abstracts; joined abstract ends by saying surface Tate remains open | One 197-word visible abstract in DEPOSIT.md and paper | Report inputs, results, prime restriction, new units criterion and final AI disclosure. |
+| Introduction | presentation | Series-identification sentences and separate introductions | One introduction with TheoremA, CorollaryB, TheoremsC–M and one notation | No internal series labels; all main statements are complete. |
+| CorollaryB proof | presentation | Proof immediately follows statement in introduction | Full proof moved into PartII after first proof of TheoremA | No mathematical change; exact norm descent retained. |
+| Proof overview | presentation | Separate overviews in the two manuscripts | One section with surface and Brauer/torsor subsections | Retain both mechanisms, credit sources and explain scope. |
+| Shape | presentation | Independent20-page and33-page articles, superseded by the expanded120-page December3 source | PartI Results and context; PartII Complete proofs | Long-paper decision recorded; every distinct proof retained. |
+| TheoremD extension | mathematics | Finite-type morphism induces an isomorphism on global units | Four equivalent conditions: finite Brauer cokernel; full quotient finitely generated; equality of unit-cup images; torsion unit cokernel | Unused injectivity removed and exact necessity proved; independent targeted and referee checks. |
+| TheoremD proof | mathematics | Equal-units sufficiency only | Complete necessity and sufficiency, plus unconditional cup-image/units equivalence | Divisibility and finite cup kernel control both directions; no non-torsion assumption hidden. |
+| Following TheoremD | presentation | No strict weakening example | Power map t↦t^n on G_m has torsion unit cokernel and surjective cup map | Definition-level lattice/divisibility computation. |
+| Fixed-prime corollary | mathematics | Morphisms identifying global units | Morphisms with torsion cokernel on global units | Rechecked consequence of strengthenedTheoremD. |
+| Fixed-prime proof | presentation | Re-establish universal prime independence by applying Brauer theorem at either prime | Use earlier surface prime-independence lemma directly | One argument for the shared fact; full open-scheme scope distinction retained. |
+| Surface long proofs | presentation | Proofs generally open directly with technical construction | Motivated proof-idea paragraphs before12 substantive arguments and incidence transfer; final TheoremA transfer outline added | Separate targeted review checked outlines against proofs. |
+| Brauer long proofs | presentation | Substantive proofs without local outline | 18 motivated credited proof-idea paragraphs | Whole-paper reader/referee confirmed coverage. |
+| Hilbert finite-abelianization lemma | presentation | Repeats Kummer/Artin–Schreier character argument | Cites the complete earlier finite-fundamental-group argument after Biswas–Hogadi | No abelianness assumption silently transferred to the original surface. |
+| Hilbert two-cut calculation | presentation | Repeats two cubic Chern expansions | References earlier fixed-threefold calculation; geometric-genus argument retained | Independent reviewer checked earlier computation does not need fibration. |
+| Chern example | presentation | No worked elementary calibration | P3 degree-d formulas and quintic K²=5,c2=55,pg=4 | Symbolic recomputation, direct adjunction and independent check. |
+| Regular-curve comparison | presentation | Rational proof plus longer integral Abel-map proof | One complete stronger Abel-map proof; distinct rational Leray filtration retained with proof | All original proposition claims and all distinct mathematical claims preserved. |
+| Factoriality/degree citations | credit and citation | Citations present only in removed duplicate proof | Restored at actual use in retained Abel-map proof | Exact Stacks tags matched. |
+| SGA1 reference | credit and citation | IXTheorem6.1 alone; corrected-edition page89–90 not independently matched | Add IXCorollary6.4; retain exact statement locators and omit unverified edition pages | Supplied reader checked at all cited theorem numbers. |
+| SGA7 correction | mathematics | Already-correct paper repair of printed reverse inclusion | Repair retained; original primary scans now verified | No change of theorem or corrected formula; independent good-reduction control. |
+| Duality-source correction | mathematics | Uses correct Cor7.23/7.25 conclusions without noting proof typo | Footnote gives phi_(f*L)=f^vee phi_L f and correct inversion sign | Root, targeted reviewer and referee separately verified. |
+| Residue convention | presentation | With the fixed cup-order sign, v_j(u) times character | Explicit negative sign in the cited book convention, p37 | Graded Leibniz calculation; row signs do not alter kernel. |
+| Gupta–Krishna | credit and citation | Generic reference to Brauer applications | Theorems1.3 and1.4 with exact normal/quasiprojective/reduced/projective scope | Publisher exact theorem statements opened. |
+| Gillibert–Gillibert | credit and citation | Absent | Finite-level abstract Kummer splitting and equivariance obstruction cited | Cor1.2 and§1.4/Prop1.4 opened. |
+| Yuan comparison | credit and citation | Abstract-level reference | Theorem1.3, geometric integrality, and source’s CT–Skorobogatov attribution | Exact source scope read. |
+| Grothendieck archive | credit and citation | Transcription-of-record scan references without primary URL | Montpellier12.pdf, PDF-page and archival-folio convention | Original071,073–082 viewed. |
+| Keller history | credit and citation | Author notified on22November2026 | Unsupported personal-notification sentence removed | No correspondence evidence; counterexample fully preserved. |
+| Notation | presentation | barA undeclared; J^t new notation; abelian group in characteristicp | Define base changebarA; use J^vee; say abstract group with fixed primep | Reader pass and final text check. |
+| Brauer transition | presentation | No reminder after long surface proof | Recall R,D,B_S,C_S at beginning of cohomological controls | Reader navigation. |
+| Perfection/v-cover | presentation | Perfection defined after first statement; v-cover assumed | Definitions before first use, with Bhatt–Scholze2.1/3.1–3.2 and injective local valuation extension | Primary definition checked; no generic-point false cover admitted. |
+| Method and provenance | presentation | Two long historical notes with process language | One note distinguishing independent, partial and targeted checks, unavailable effort, no human verification and CC0 | Earlier attribution preserved, not re-certified as observation. |
+| Programs | presentation | Repeated unnamed program mentions | Programs named together once through workbench; exact code/output delivered | Fresh-directory reruns pass; finite-vs-geometric scope explicit. |
+| Bibliography | presentation | Duplicate shared entries and mixed versions | Consolidated bibliography with published-version locators and direct new credits; aggregate verifiedBibTeX | No missing or uncited citation keys in integrated build. |
+| Typesetting | presentation | TOC split across title-page remainder and next page | TOC starts on its own page; all proof-idea headings standardized | Three-pass provisional builds are clean; final page inspection is a separate release gate. |
+
+
+## Additional changes against the December 3 source
+
+| Location | Kind | Old | New | Reason and checking |
+|---|---|---|---|---|
+| Public surface proof | presentation | Expanded source contains the regular-model proof | Also retain the complete public Hilbert-square alternative and Fermat strictness example | Distinct results and proof mechanisms; byte comparison and separate referee recheck. |
+| Main statements | presentation | Prescribed-zeta, finite-period, wild-affine, elliptic-cylinder, ordinary-invariance, arithmetic-corank and two-boundary results appear in later sections | Complete statements G–M in Section 1; full proofs remain in their logical body positions | Every hypothesis preserved; separate referee checked each promotion. |
+| New long proofs | presentation | Technical openings without consistent local outlines | Forty-seven additional motivated outlines, plus root outlines for the new surface/arithmetic/regulator arguments | Targeted reviewers supplied outlines; referee compared every addition with its proof. |
+| Finite-period main theorem | mathematics | First kernel cyclic of order dividing n | First kernel cyclic of order exactly n | Connected-base degree boundary is generated by [P¹] of exact order n; independent reconstruction and separate referee check. Full-H² kernel remains bounded by the degree of an actual line bundle. |
+| Kahn equivalence | credit and citation | Universal chain presented with a repeated proof and incomplete direct credit | Cite Kahn 2003, Theorems 5.1–5.2, as the established universal equivalence; retain separate CM application | Primary pp. 998–1000 and exact quantifiers checked. |
+| Fuchs | credit and citation | Chapter 3, Theorem 5.2 | Chapter 3, Theorem 5.3, p. 96 | Exact indexed page and independent proof of required countable criterion; exact indexed primary page and relevant proof read; full-book download/audit not claimed. |
+| SGA 3 | credit and citation | VII_A theorem 7.4.1 and ambiguous appendix numbering | VII_A §7.4 theorem; explicit Gille–Polo 2008 edition for Appendix II B.2.1/B.2.2 | Original and re-edition numbering distinguished from their source pages. |
+| Cassels–Tate duality | credit and citation | arXiv-only link for a remark appearing in the published edition | Published 2009 article, Theorem 1.1 and Remark 1.2, pp. 828–829 | Completed-local correction read by multiple reviewers. |
+| Compactification | credit and citation | General Stacks tags insufficiently locate every operation | Nagata theorem, Chow lemma and surface-resolution locators separated; shared bibliography consolidated | Exact Stacks statements opened. |
+| Seminormality | credit and citation | Traverso–Swan mentioned without direct criterion citation | Traverso, Theorem 3.6, pp. 593–595 | Original primary proof read; new exact-height content distinguished. |
+| Brion Example 5.4 | mathematics | Two points ±1 and polynomial z²−1 implicitly treated without a characteristic-two qualification | At characteristic two use A¹ and polynomial z(z−1); simple roots preserve the local normal cone and shear construction | Root and independent referee checked the repair; exact finite controls reject both the double root and a punctured parameter. |
+| Katz and Milne | credit and citation | Page range/locator omits the most direct construction | Katz through p. 152; Milne II 2.1/2.2 plus 2.3/2.6 | Primary statements and their use checked. |
+| CH² context | credit and citation | Nearby surface-support results not compared | Explicit CT–Kahn and Scavia–Suzuki distinction from finite generation of the full Chow group | Primary exact locators and proofs opened. |
+| Finite-field point | credit and citation | Quillen named without exact accessible proof support | Preserve Quillen attribution and cite Weibel, The K-book, IV Theorem1.12 and Corollary1.13, author chapter p10 | Root and referee opened the exact primary chapter text. Original Quillen publication metadata was verified, but its unavailable full page is not relied on. |
+| Elliptic-cylinder example | presentation | “None of orders…” | “No cyclic direct summands of orders…” | Preserves the existence of lower-order elements inside higher-order summands. |
+| Ordinary marking field | presentation | Kummer coordinates still use K after extension | Name K′/K and use K′×/K′×p | Referee notation correction; no hypothesis changed. |
+| Colimit examples | presentation | One compressed paragraph | Complete valuations/restricted-product and continuous-function arguments | Separate referee checked all new details. |
+| Internal references | credit and citation | Unavailable internal SA05 and companion pointers | Remove unavailable proof support; retain complete arguments and verified external predecessors | No result deleted; source limitation and decision recorded. |
+| Method and deposit | presentation | Earlier scope and completion text | Current expanded scope, exact effort/exposure limits and matched abstract | Checked against the actual review/computation records; production status updated separately. |
+| Bertini local factor | mathematics | Bucur–Kedlaya Theorem1.2 prints q^z for the restriction space of s equations | Explain q^(s z) and the probability #T/q^(s z) in a footnote | Two readers checked the primary page; enumeration and full-space probability-one negative control agree. |
+| Finite-period map | mathematics | A family of choice-dependent maps Phi_x | The canonical map Phi=e^(-1)n u, with every Abel realization equal | Independent reconstruction and separate referee check; no added hypothesis and unchanged n²/n bounds. |
+| Citation spacing | presentation | Seven adjacent citation pairs and one preceding word lacked separation | Add a semicolon and space between citation pairs and restore the missing word space | Referee identified the page99 instance; the same typography rule is applied consistently and changed pages will be re-inspected. |
+
+The final focus review names PartII “Complete proofs and further results” and explicitly locates its additional constructions, classifications and examples in the opening. The Hartlieb–Pi2026 comparison is added at its exact complex-base scope. Five inaccurate audit summaries were corrected after fresh root/referee proof readings; they required no change to the mathematical text.
+
+- Completed fresh statement-only reconstructions of the arbitrary-base comparison, relative-curve and affine-torsor results, and complete elliptic-cylinder classification; recorded exact dependencies, assistance and exposure boundaries without rewriting earlier partial attempts.
+- Updated the closing method note to state these completed checks and the scope of finite controls; added the Elliptic Group Controls to the delivered program index.
+- Reconciled current bibliography/citation counts and corrected stale audit-table statuses. Five audit-summary errata concern the checking records, not changes to their already-correct manuscript statements.
+
+- Added the PartI/PartII presentation sentence to the abstract and matching deposit abstract, as required for the chosen long-paper shape.
+
+- Corrected the audit-only decisive-step summary for E11: its finite Z/2 comes from the place11, not the connected real place; the manuscript proof was already correct.

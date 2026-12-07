@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/workspace/scratch/6215ed17d0f0/tool_builds/pari-2.19.1/gp",
+    "-q",
+    "-f",
+    "arithmetic_checks.gp"
+  ],
+  "fresh_directory_files": [
+    "arithmetic_checks.gp",
+    "expected_output.txt"
+  ],
+  "output_matches": true,
+  "stdout_sha256": "7395b6314f6aed1819ff7f712c31fa89a119b53b9f3daf17a9575a973be0416b",
+  "script_sha256": "0ec4122c23fae17fe76a38be7aafd9071c74a2524bed06b34b9092c135bd7591",
+  "stderr": "",
+  "scope": "Exact finite checks; does not certify external cohomology theorems."
+}

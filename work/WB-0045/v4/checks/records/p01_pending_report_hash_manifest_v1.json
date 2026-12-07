@@ -1,0 +1,54 @@
+{
+  "status": "Exact logical pending texts frozen in tool state; no successful filesystem save claimed.",
+  "encoding": "UTF-8 without BOM; LF line endings; one final newline.",
+  "content_basis": "Verbatim retained note strings rendered into reports; not a byte-for-byte reconstruction of the earlier failed write.",
+  "implementation": "Pure JavaScript UTF-8 encoder and SHA-256; no filesystem, external crypto, or network.",
+  "validation": {
+    "sha256": [
+      {
+        "name": "empty",
+        "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "pass": true
+      },
+      {
+        "name": "abc",
+        "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+        "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+        "pass": true
+      },
+      {
+        "name": "multiblock",
+        "expected": "248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1",
+        "actual": "248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1",
+        "pass": true
+      }
+    ],
+    "utf8": {
+      "input": "é😀",
+      "expected_hex": "c3a9f09f9880",
+      "actual_hex": "c3a9f09f9880",
+      "pass": true
+    }
+  },
+  "records": [
+    {
+      "name": "five_statement",
+      "text_key": "p01_referee_five_statement_recheck_text_frozen_v1",
+      "intended_path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_referee_five_statement_recheck.md",
+      "utf8_bytes": 4803,
+      "logical_sha256": "7e8480e84d7a2bebb920df6fa7763222518ef1b3ba524304182b27ab4d51cd21",
+      "filesystem_save": "pending",
+      "on_disk_hash": null
+    },
+    {
+      "name": "height_zero_J",
+      "text_key": "p01_height_zero_J_verification_text_frozen_v1",
+      "intended_path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_height_zero_J_verification.md",
+      "utf8_bytes": 5932,
+      "logical_sha256": "016f6c2ee1ae013d2c59ac6b5e4ff30dac586506a979b98bf2dcd01ff29e2818",
+      "filesystem_save": "pending",
+      "on_disk_hash": null
+    }
+  ]
+}

@@ -1,0 +1,1617 @@
+{
+  "task": "Paper01 final fresh-reconstruction literature-ledger consolidation",
+  "writer": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed by runtime)",
+  "completed_utc": "2026-12-06T23:40:53.098447+00:00",
+  "scope": "Metadata consolidation only; no further mathematical proof audit; only the three named ledgers and this new manifest were written.",
+  "runtime_note": "Prepared tool-state was lost in the 23:37 runtime replacement before any edit. Original on-disk hashes were verified unchanged; the completed write was rebuilt from retained decisions and saved source receipts.",
+  "manuscript": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/drafts/01_2612.00004v4/AUDIT_WAITING_PAPERS_20261206_2612.00004v4.tex",
+    "sha256_before_and_after": "12e31bd7a4db2ddf76c715f2e61efe79235b9d20bd7bd1a59d7267619e388ee4",
+    "unchanged": true,
+    "used_bib_keys": 103,
+    "citation_occurrences": 222,
+    "used_keys": [
+      "AmbrosiSurface",
+      "BiswasHogadiSurface",
+      "DeligneSurface",
+      "EKQSurface",
+      "FogartySurface",
+      "GuoYangSurface",
+      "HYZSurface",
+      "KahnDivisorsSurface",
+      "KahnSurface",
+      "KleimanSurface",
+      "MorrowSurface",
+      "PoonenSurface",
+      "SGAOneSurface",
+      "SGASevenSurface",
+      "SGATwoSurface",
+      "StacksSurface",
+      "YuanSurface",
+      "brauer-auel-antieau-pair",
+      "brauer-balkan-schreieder",
+      "brauer-brion-normal",
+      "brauer-bucur-kedlaya",
+      "brauer-ces-selmer-finiteness",
+      "brauer-ct-kahn",
+      "brauer-ctss",
+      "brauer-esser-nontorsion",
+      "brauer-fu-vial",
+      "brauer-fuchs-abelian",
+      "brauer-ga-cassels-cup",
+      "brauer-gabber-azumaya",
+      "brauer-geisser-weil",
+      "brauer-greco-traverso",
+      "brauer-gt-correction",
+      "brauer-gt-support",
+      "brauer-hartlieb-pi",
+      "brauer-illusie-cartier",
+      "brauer-kahn-chow",
+      "brauer-kato-trihan",
+      "brauer-katz-mazur-level",
+      "brauer-katz-modular",
+      "brauer-katz-serre-tate",
+      "brauer-keller-higher-bsd",
+      "brauer-lichtenbaum-curves",
+      "brauer-mazur-rubin-comparing",
+      "brauer-melo-viviani",
+      "brauer-milne-cm",
+      "brauer-milne-finite-duality",
+      "brauer-milne-jacobian-theta",
+      "brauer-milne-wc-addendum",
+      "brauer-mvw",
+      "brauer-openai-cm",
+      "brauer-pari-support",
+      "brauer-poonen-containing",
+      "brauer-scavia-suzuki",
+      "brauer-schreieder-duality",
+      "brauer-sga4-affine-p",
+      "brauer-shin-projective",
+      "brauer-traverso-1970",
+      "brauer-vhs-cm",
+      "brauer-weibel-kbook",
+      "brauer-weibel-laurent",
+      "brauer-weil-ii",
+      "brauer-zarhin-finite-characteristic",
+      "brauerIII",
+      "brauer_BBhattScholze2017",
+      "brauer_BConrad2006",
+      "brauer_BGrothendieckBrauerII1966",
+      "brauer_BJaffe1994",
+      "brauer_BKeller2016",
+      "brauer_BMoonenDuality2011",
+      "brauer_BQin2021Uniform",
+      "brauer_BRobert2023AbelianSchemes",
+      "brauer_BStacksClosedPushout",
+      "brauer_BStacksCohomColimits",
+      "brauer_BStacksConnectedUnits",
+      "brauer_BStacksPerfectEtale",
+      "brauer_BStacksPushoutMorphisms",
+      "brauer_BStacksSmoothLift",
+      "brauer_BTate1966",
+      "brauer_DCTSkorobogatov2019",
+      "brauer_DeligneFinitude",
+      "brauer_GeisserSurfaces",
+      "brauer_GeisserTS",
+      "brauer_GillibertGillibert2019",
+      "brauer_Groth12",
+      "brauer_GuptaKrishna",
+      "brauer_HuybrechtsMattei2025",
+      "brauer_Lan2021",
+      "brauer_MilneAV",
+      "brauer_MoretBailly1985",
+      "brauer_StacksDegreeConstant",
+      "brauer_StacksDegreeCurve",
+      "brauer_StacksRegularUFD",
+      "brauer_Welters1995",
+      "brauer_Yuan2020",
+      "brauer_c_dejong1996",
+      "brauer_c_deligne1968",
+      "brauer_c_riou2014",
+      "milne",
+      "preceding",
+      "qin",
+      "sga3",
+      "snowden",
+      "stacks"
+    ]
+  },
+  "counts": {
+    "tsv_rows_before": 103,
+    "tsv_rows_after": 122,
+    "bib_entries_before": 104,
+    "bib_entries_after": 123,
+    "manuscript_used_bib_keys": 103,
+    "manuscript_citation_occurrences": 222,
+    "audit_only_bib_entries_before": 1,
+    "audit_only_bib_entries_after": 20,
+    "new_bib_entries": 19,
+    "new_distinct_works": 18,
+    "normalized_distinct_works_after": 113,
+    "normalized_manuscript_cited_works": 93,
+    "normalized_audit_only_works": 20
+  },
+  "counting_rule": "All Stacks Project general/tag entries are one work. Existing tag rows and manuscript-used aliases are retained. The two Spriano publications are different works; preprint/publication versions are combined. Milne 1986 chapter and 2008 course notes are different works. The existing Milne 2026 context TSV row gains a matching audit-only BibTeX entry; existing audit-only Quillen gains its missing TSV row.",
+  "audit_only_keys": [
+    "Quillen1972OriginalUnopened",
+    "audit-Beli2018v3",
+    "audit-CTOP2002",
+    "audit-CreutzVoloch2017Background",
+    "audit-DeMeyer1975",
+    "audit-GilleSemenov2013Preprint",
+    "audit-GrothendieckEGAIII1",
+    "audit-GrothendieckFGA232",
+    "audit-KnudsenMumford1976",
+    "audit-KrashenLieblichBhatt2008",
+    "audit-Kulikov1941",
+    "audit-Lang1956",
+    "audit-LiedtkeSchroer2010",
+    "audit-Milne2026Context",
+    "audit-Prufer1923Metadata",
+    "audit-Spriano2000CJM",
+    "audit-Spriano2000Chapter",
+    "audit-Srimathy2025v2Background",
+    "audit-TateOort1970",
+    "audit-Zou2026Background"
+  ],
+  "new_sources": [
+    {
+      "key": "audit-CTOP2002",
+      "type": "incollection",
+      "fields": {
+        "author": "Colliot-Thélène, Jean-Louis and Ojanguren, Manuel and Parimala, R.",
+        "title": "Quadratic forms over fraction fields of two-dimensional {Henselian} rings and {Brauer} groups of related schemes",
+        "booktitle": "Algebra, arithmetic and geometry, Parts I and II",
+        "series": "Tata Institute of Fundamental Research Studies in Mathematics",
+        "volume": "16",
+        "pages": "185--217",
+        "publisher": "Tata Institute of Fundamental Research",
+        "year": "2002",
+        "url": "https://www.math.uni-bielefeld.de/lag/man/044.pdf"
+      },
+      "role": "fresh H theorem input",
+      "locator": "Theorem 1.8(a), author-preprint printed pp. 6–7; Corollary 1.9",
+      "scope": "Published 2002; inspected author preprint 2000. Azumaya specialization over ordinary henselizations of finite-type algebras over a field or excellent DVR. Strict henselizations are handled by the reconstruction’s explicit finite-étale/henselized approximation, not by enlarging the cited theorem’s scope.",
+      "evidence": "records/p01_relative_affine_fresh_independent.md; records/p01_relative_affine_fresh_source_access_receipts.json; records/p01_elliptic_fresh_independent.md; records/p01_offline_root_source_receipts.json; records/p01_fresh_source_downloads.json",
+      "download": "ctop2002.pdf",
+      "existing_row": null,
+      "verification": null,
+      "extra_url": null
+    },
+    {
+      "key": "audit-Spriano2000Chapter",
+      "type": "incollection",
+      "fields": {
+        "author": "Spriano, L.",
+        "title": "On ramification theory of monogenic extensions",
+        "editor": "Fesenko, I. and Kurihara, M.",
+        "booktitle": "Invitation to higher local fields",
+        "series": "Geometry and Topology Monographs",
+        "volume": "3",
+        "pages": "151--164",
+        "year": "2000",
+        "doi": "10.2140/gtm.2000.3.151",
+        "url": "https://www.maths.tcd.ie/EMIS/journals/UW/gt/ftp/main/m3/m3-I-18.pdf"
+      },
+      "role": "fresh J theorem input before freeze",
+      "locator": "Section 18.0, p. 152; Section 18.1.1, case II and Theorem 1(ii), p. 153",
+      "scope": "Actual source used by the fresh J reader: monogenic fierce ramification and quotient formula with denominator e(L/L^H). Publisher volume https://msp.org/gtm/2000/03/gtm-2000-03p.pdf was also read. Distinct from the 2000 CJM article; the cited 1999 thesis was not read.",
+      "evidence": "records/p01_elliptic_fresh_independent.md; records/p01_offline_root_source_receipts.json; records/p01_fresh_source_downloads.json",
+      "download": "spriano2000_chapter.pdf",
+      "existing_row": null,
+      "verification": null,
+      "extra_url": null
+    },
+    {
+      "key": "audit-Beli2018v3",
+      "type": "misc",
+      "fields": {
+        "author": "Beli, C.-N.",
+        "title": "A representation theorem for the {$p^n$} torsion of the {Brauer} group in characteristic {$p$}",
+        "year": "2018",
+        "eprint": "1711.00980",
+        "archivePrefix": "arXiv",
+        "version": "3",
+        "url": "https://arxiv.org/pdf/1711.00980v3"
+      },
+      "role": "fresh J theorem input; also used in separate PARTIAL auxiliary J calculation",
+      "locator": "Proposition 1.1 and proof, printed p. 5; Lemma 2.2(i) and inductive proof, pp. 6–7; symbol conventions pp. 2–3",
+      "scope": "Inspected version 3 dated 12 October 2018; first submission was 2017. Cup/norm descriptions and Witt self-symbol identity. No journal publication is asserted; the auxiliary calculation does not establish its unresolved height claim.",
+      "evidence": "records/p01_elliptic_fresh_independent.md; records/p01_offline_root_source_receipts.json; records/p01_height_zero_aux_independent.md; records/p01_height_zero_aux_source_access_receipts.json; records/p01_fresh_source_downloads.json",
+      "download": "beli1711.00980v3.pdf",
+      "existing_row": null,
+      "verification": null,
+      "extra_url": null
+    },
+    {
+      "key": "audit-LiedtkeSchroer2010",
+      "type": "article",
+      "fields": {
+        "author": "Liedtke, Christian and Schröer, Stefan",
+        "title": "The {Néron} model over the {Igusa} curves",
+        "journal": "Journal of Number Theory",
+        "volume": "130",
+        "number": "10",
+        "pages": "2157--2197",
+        "year": "2010",
+        "doi": "10.1016/j.jnt.2010.03.016",
+        "url": "https://www.math.uni-duesseldorf.de/~schroeer/publications_pdf/p-torsion-resubmit.pdf"
+      },
+      "role": "fresh J theorem input",
+      "locator": "Proposition 3.3 and proof, author-PDF p. 13; Theorem 3.4 and proof, p. 14; Lemma 9.3, p. 25",
+      "scope": "Publication 2010; inspected author revision dated 14 March 2010. Ordinary-field Frobenius antecedent, split p-torsion/j-invariant criterion, extension coordinate and separable preservation of non-pth-powers.",
+      "evidence": "records/p01_elliptic_fresh_independent.md; records/p01_offline_root_source_receipts.json; records/p01_fresh_source_downloads.json",
+      "download": "liedtke_schroer_igusa.pdf",
+      "existing_row": null,
+      "verification": null,
+      "extra_url": null
+    },
+    {
+      "key": "audit-Kulikov1941",
+      "type": "article",
+      "fields": {
+        "author": "Kulikoff, L.",
+        "title": "Zur Theorie der Abelschen Gruppen von beliebiger Mächtigkeit",
+        "journal": "Recueil Mathématique [Matematicheskii Sbornik], Nouvelle série",
+        "volume": "9(51)",
+        "number": "1",
+        "pages": "165--181",
+        "year": "1941",
+        "url": "https://www.mathnet.ru/eng/sm6054"
+      },
+      "role": "fresh J theorem input before freeze",
+      "locator": "Theorems 2–3 and proofs, printed pp. 168–169; explicit Prüfer corollary p. 169; Section 1 assertion III, p. 166",
+      "scope": "Official metadata uses Kulikoff and the German title; also cited as L. Ya. Kulikov, On the theory of Abelian groups of arbitrary cardinality. Russian text with German summary. Countable primary groups without nonzero elements of infinite height and divisible-primary classification; the whole-group criterion was checked directly here.",
+      "evidence": "records/p01_elliptic_fresh_independent.md; records/p01_offline_root_source_receipts.json; records/p01_fresh_source_downloads.json",
+      "download": "kulikov1941.pdf",
+      "existing_row": null,
+      "verification": null,
+      "extra_url": "https://www.mathnet.ru/php/getFT.phtml?jrnid=sm&option_lang=rus&paperid=6054&what=fullt"
+    },
+    {
+      "key": "audit-Spriano2000CJM",
+      "type": "article",
+      "fields": {
+        "author": "Spriano, L.",
+        "title": "Well ramified extensions of complete discrete valuation fields with applications to the {Kato} conductor",
+        "journal": "Canadian Journal of Mathematics",
+        "volume": "52",
+        "number": "6",
+        "pages": "1269--1309",
+        "year": "2000",
+        "doi": "10.4153/CJM-2000-053-1",
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FC893254D50312D63EA5B11A59EFC5EA/S0008414X00019246a.pdf/well_ramified_extensions_of_complete_discrete_valuation_fields_with_applications_to_the_kato_conductor.pdf"
+      },
+      "role": "root corroboration after fresh J freeze",
+      "locator": "Theorem 2.2, p. 1274; Proposition 4.1(B)(ii), pp. 1279–1280; Theorem 5.1 and Lemma 5.2, pp. 1281–1284",
+      "scope": "Root read these primary passages and the equivalence proof; the monogenic-to-Herbrand direction explicitly refers to the classical polynomial proof with its monogeneity hypothesis identified. The J reader checked only this article’s metadata later and did not use it in the frozen reconstruction. Publication year 2000; Cambridge’s 2018 posting date is not its publication year.",
+      "evidence": "records/p01_offline_root_source_receipts.json; records/p01_fresh_source_downloads.json",
+      "download": "spriano2000_cjm.pdf",
+      "existing_row": null,
+      "verification": null,
+      "extra_url": null
+    },
+    {
+      "key": "audit-TateOort1970",
+      "type": "article",
+      "fields": {
+        "author": "Tate, John and Oort, Frans",
+        "title": "Group schemes of prime order",
+        "journal": "Annales scientifiques de l'École Normale Supérieure",
+        "series": "4",
+        "volume": "3",
+        "number": "1",
+        "pages": "1--21",
+        "year": "1970",
+        "doi": "10.24033/asens.1186",
+        "url": "https://www.numdam.org/item/ASENS_1970_4_3_1_1_0.pdf"
+      },
+      "role": "fresh J theorem input",
+      "locator": "Theorem 2, printed p. 12; characteristic-p additive-kernel and Frobenius–Verschiebung remarks pp. 14–15; characteristic-two remark p. 15",
+      "scope": "Rank-p additive-polynomial presentation and duality, including p=2.",
+      "evidence": "records/p01_elliptic_fresh_independent.md; records/p01_offline_root_source_receipts.json; records/p01_fresh_source_downloads.json",
+      "download": "tate_oort1970.pdf",
+      "existing_row": null,
+      "verification": null,
+      "extra_url": null
+    },
+    {
+      "key": "audit-GrothendieckFGA232",
+      "type": "incollection",
+      "fields": {
+        "author": "Grothendieck, Alexander",
+        "title": "Technique de descente et théorèmes d'existence en géométrie algébrique. {V}. Les schémas de {Picard}: théorèmes d'existence",
+        "booktitle": "Séminaire Bourbaki: année 1961/62, exposés 223–240",
+        "number": "7",
+        "pages": "143--161",
+        "publisher": "Société mathématique de France",
+        "year": "1962",
+        "url": "https://www.numdam.org/article/SB_1961-1962__7__143_0.pdf"
+      },
+      "role": "fresh H structural theorem input",
+      "locator": "Exposé 232, Sections 1–2, Proposition 2.1, Corollaries 2.3–2.4, Remark 2.5; Theorem 3.1 only after local projectivity",
+      "scope": "Picard sheaf/gerbe and representability framework. The erratum was located but was not opened by this reader; no unexamined corrected clause was used.",
+      "evidence": "records/p01_relative_affine_fresh_independent.md; records/p01_relative_affine_fresh_source_access_receipts.json",
+      "download": null,
+      "existing_row": null,
+      "verification": null,
+      "extra_url": null
+    },
+    {
+      "key": "audit-GrothendieckEGAIII1",
+      "type": "article",
+      "fields": {
+        "author": "Grothendieck, Alexander",
+        "title": "Éléments de géométrie algébrique. {III}. Étude cohomologique des faisceaux cohérents, Première partie",
+        "journal": "Publications Mathématiques de l'IHÉS",
+        "volume": "11",
+        "pages": "5--167",
+        "year": "1961",
+        "doi": "10.1007/BF02684273",
+        "url": "https://www.numdam.org/item/PMIHES_1961__11__5_0/"
+      },
+      "role": "fresh H theorem input",
+      "locator": "Theorem 4.7.1; supplied EGA_EN/tex/ega3/ega3-4.tex around line 2492",
+      "scope": "Rédigés avec la collaboration de Jean Dieudonné. Fiberwise ampleness for a proper morphism over a locally noetherian prescheme; inspected supplied source text. Publication metadata confirmed at Numdam.",
+      "evidence": "records/p01_relative_affine_fresh_independent.md; records/p01_relative_affine_fresh_source_access_receipts.json",
+      "download": null,
+      "existing_row": null,
+      "verification": null,
+      "extra_url": null
+    },
+    {
+      "key": "audit-KnudsenMumford1976",
+      "type": "article",
+      "fields": {
+        "author": "Knudsen, Finn F. and Mumford, David",
+        "title": "The projectivity of the moduli space of stable curves. {I}: Preliminaries on \"det\" and \"Div\"",
+        "journal": "Mathematica Scandinavica",
+        "volume": "39",
+        "pages": "19--55",
+        "year": "1976",
+        "doi": "10.7146/math.scand.a-11642",
+        "url": "https://www.dam.brown.edu/people/mumford/alg_geom/papers/1976b--DetDiv%2BKnudsenSequel-GT.pdf"
+      },
+      "role": "fresh H theorem input",
+      "locator": "Section 1, Theorem 1, printed p. 25",
+      "scope": "Determinant functor. Scalar-weight and difference-of-Euler-characteristics calculations are supplied independently in the fresh reconstruction.",
+      "evidence": "records/p01_relative_affine_fresh_independent.md; records/p01_relative_affine_fresh_source_access_receipts.json",
+      "download": null,
+      "existing_row": null,
+      "verification": null,
+      "extra_url": null
+    },
+    {
+      "key": "audit-KrashenLieblichBhatt2008",
+      "type": "article",
+      "fields": {
+        "author": "Krashen, Daniel and Lieblich, Max",
+        "title": "Index reduction for {Brauer} classes via stable sheaves",
+        "journal": "International Mathematics Research Notices",
+        "volume": "2008",
+        "number": "8",
+        "pages": "rnn010",
+        "year": "2008",
+        "doi": "10.1093/imrn/rnn010",
+        "eprint": "0706.1072",
+        "archivePrefix": "arXiv",
+        "url": "https://arxiv.org/pdf/0706.1072v3"
+      },
+      "role": "fresh H theorem input",
+      "locator": "Appendix A.1 by Bhargav Bhatt, preprint pp. 15–16",
+      "scope": "Published 2008; inspected arXiv version 3, 26 December 2007. Normalized F1 Leray lift for an abelian scheme with zero section. No field-only Appendix A.2 result is used on an arbitrary base.",
+      "evidence": "records/p01_relative_affine_fresh_independent.md; records/p01_relative_affine_fresh_source_access_receipts.json",
+      "download": null,
+      "existing_row": null,
+      "verification": null,
+      "extra_url": null
+    },
+    {
+      "key": "audit-Lang1956",
+      "type": "article",
+      "fields": {
+        "author": "Lang, Serge",
+        "title": "Algebraic groups over finite fields",
+        "journal": "American Journal of Mathematics",
+        "volume": "78",
+        "number": "3",
+        "pages": "555--563",
+        "year": "1956",
+        "url": "https://wstein.org/papers/bib/Lang-Algebraic_Groups_Over_Finite_Fields.pdf"
+      },
+      "role": "fresh I theorem input; source-access qualification retained",
+      "locator": "Homogeneous-space rational-point theorem, article pp. 555–563",
+      "scope": "Gives H1(k,J)=0 for a connected smooth algebraic group over a finite field. Primary scan opened; OCR was unavailable and introduction/indexed text was checked. This receipt does not claim a line-by-line independent reading of the complete proof.",
+      "evidence": "records/p01_relative_affine_fresh_independent.md; records/p01_relative_affine_fresh_source_access_receipts.json",
+      "download": null,
+      "existing_row": null,
+      "verification": "primary scan opened; OCR/access qualification retained",
+      "extra_url": null
+    },
+    {
+      "key": "audit-GilleSemenov2013Preprint",
+      "type": "misc",
+      "fields": {
+        "author": "Gille, Stefan and Semenov, Nikita",
+        "title": "On the {Brauer} group of the product of a torus and a semisimple algebraic group",
+        "year": "2013",
+        "url": "https://www.math.lmu.de/~geldhauser/publ/ComputationsBrGr.pdf"
+      },
+      "role": "inspected background in separate PARTIAL auxiliary J check",
+      "locator": "Author version dated 4 July 2013; Introduction and Theorem 4.5",
+      "scope": "Inspected background only; not a premise of the auxiliary partial height calculation or a proof input to the completed J reconstruction. This entry identifies the actual author version read without asserting journal publication metadata.",
+      "evidence": "records/p01_height_zero_aux_independent.md; records/p01_height_zero_aux_source_access_receipts.json",
+      "download": null,
+      "existing_row": null,
+      "verification": null,
+      "extra_url": null
+    },
+    {
+      "key": "audit-DeMeyer1975",
+      "type": "article",
+      "fields": {
+        "author": "DeMeyer, Frank R.",
+        "title": "The {Brauer} group of polynomial rings",
+        "journal": "Pacific Journal of Mathematics",
+        "volume": "59",
+        "number": "2",
+        "pages": "391--400",
+        "year": "1975",
+        "url": "https://msp.org/pjm/1975/59-2/pjm-v59-n2-p08-s.pdf"
+      },
+      "role": "inspected background in separate PARTIAL auxiliary J check",
+      "locator": "Introduction, printed pp. 391–392",
+      "scope": "Background on polynomial-ring Brauer groups; not a premise of the auxiliary height calculation or of the completed J reconstruction.",
+      "evidence": "records/p01_height_zero_aux_independent.md; records/p01_height_zero_aux_source_access_receipts.json",
+      "download": null,
+      "existing_row": null,
+      "verification": null,
+      "extra_url": null
+    },
+    {
+      "key": "audit-Prufer1923Metadata",
+      "type": "article",
+      "fields": {
+        "author": "Prüfer, H.",
+        "title": "Untersuchungen über die Zerlegbarkeit der abzählbaren primären Abelschen Gruppen",
+        "journal": "Mathematische Zeitschrift",
+        "volume": "17",
+        "pages": "35--61",
+        "year": "1923",
+        "doi": "10.1007/BF01504333",
+        "url": "https://doi.org/10.1007/BF01504333"
+      },
+      "role": "historical background; metadata only",
+      "locator": "Publisher bibliographic record; original proof not retrieved",
+      "scope": "The classification implication used by fresh J was verified in Kulikov 1941, not inferred from Prüfer metadata.",
+      "evidence": "records/p01_elliptic_fresh_independent.md; records/p01_offline_root_source_receipts.json",
+      "download": null,
+      "existing_row": null,
+      "verification": "publisher metadata checked; original proof not retrieved",
+      "extra_url": null
+    },
+    {
+      "key": "audit-Srimathy2025v2Background",
+      "type": "misc",
+      "fields": {
+        "author": "Srimathy, Srinivasan",
+        "title": "{Artin--Schreier--Witt} lifts of purely inseparable extensions",
+        "year": "2025",
+        "eprint": "2410.21612",
+        "archivePrefix": "arXiv",
+        "version": "2",
+        "url": "https://arxiv.org/html/2410.21612v2"
+      },
+      "role": "inspected background/ramification lead for fresh J",
+      "locator": "Theorem 6.7; inspected version 2 dated 14 January 2025",
+      "scope": "Not used as a theorem in the final proof. The length-dependent initial-pole construction prompted a search for a quotient formula; it was not substituted for compatible lifts of a fixed first character. No journal publication is asserted.",
+      "evidence": "records/p01_elliptic_fresh_independent.md; records/p01_offline_root_source_receipts.json",
+      "download": null,
+      "existing_row": null,
+      "verification": null,
+      "extra_url": null
+    },
+    {
+      "key": "audit-CreutzVoloch2017Background",
+      "type": "article",
+      "fields": {
+        "author": "Creutz, Brendan and Voloch, José Felipe",
+        "title": "Local-global principles for {Weil--Châtelet} divisibility in positive characteristic",
+        "journal": "Mathematical Proceedings of the Cambridge Philosophical Society",
+        "volume": "163",
+        "number": "2",
+        "pages": "357--367",
+        "year": "2017",
+        "doi": "10.1017/S0305004117000032",
+        "url": "https://www.math.canterbury.ac.nz/~b.creutz/Papers/WCDivp.pdf"
+      },
+      "role": "inspected background for fresh J",
+      "locator": "Remark 6, author-PDF printed p. 3",
+      "scope": "Local divisibility statement inspected; not used as a theorem and not substituted for the required assertion about the whole cylinder group.",
+      "evidence": "records/p01_elliptic_fresh_independent.md; records/p01_offline_root_source_receipts.json",
+      "download": null,
+      "existing_row": null,
+      "verification": null,
+      "extra_url": null
+    },
+    {
+      "key": "audit-Zou2026Background",
+      "type": "misc",
+      "fields": {
+        "author": "Zou, Haitao",
+        "title": "Rational multisections and unirationality of supersingular {K3} surfaces",
+        "year": "2026",
+        "url": "https://www.math.uni-bielefeld.de/~hzou/papers/unirationality/"
+      },
+      "role": "inspected background/public lead for fresh J",
+      "locator": "Author preprint dated 1 December 2026; Lemma 3.1",
+      "scope": "Finite separable base-change kernel over an algebraically closed constant field inspected but not used in the completed reconstruction.",
+      "evidence": "records/p01_elliptic_fresh_independent.md; records/p01_offline_root_source_receipts.json",
+      "download": null,
+      "existing_row": null,
+      "verification": null,
+      "extra_url": null
+    },
+    {
+      "key": "audit-Milne2026Context",
+      "type": "misc",
+      "fields": {
+        "author": "Milne, James S.",
+        "title": "On the {Hodge}, {Tate}, and standard conjectures for abelian varieties",
+        "year": "2026",
+        "url": "https://hexagonmath.org/pdf/2611.00244v2"
+      },
+      "role": "context-only source already present in literature TSV",
+      "locator": "Version 2 dated 27 November 2026; Theorem 3.1, printed p. 7, and immediate context",
+      "scope": "Reported full Tate conclusion for abelian varieties and distinction from arbitrary surfaces. No proof dependence. Distinct from OpenAI’s Theorem 1.1, which is an external theorem input in manuscript Section 21.3.",
+      "evidence": "Existing LITERATURE.tsv row for Milne 2026; recorded CM-Hodge source checks",
+      "download": null,
+      "existing_row": 46,
+      "verification": null,
+      "extra_url": null
+    }
+  ],
+  "matched_existing_work_updates": [
+    {
+      "row_index": 8,
+      "existing_bib_key": "stacks",
+      "note": "H–I: Tag 0A1G, Lemma 36.30.4 (perfection/base change); Tag 0DEV, Section 59.101 (quasi-coherent fppf cohomology); Tag 0DMD, Section 108.9, Lemmas 108.9.1–5 (Picard gerbe). J: Tag 0H8E, Remark 110.74.2, regular/noetherian/integral generic injectivity in all dimensions; do not substitute dimension-two Lemma 110.74.1/Tag 0AF9. Tag 0AF9 comment 9904 records Moret-Bailly attribution. Also Section 110.74/Tag 0AF8, Lemma 110.74.3 (field torsion), Tag 072T/Lemma 105.6.1 (smooth Weierstrass atlas), Tag 0EBS/Lemma 41.14.3 (relative Frobenius of an étale morphism), and Tags 04DY/03SI (universal-homeomorphism étale invariance). Actual consulted date: 6 December 2026. Evidence: fresh H–I/J records; records/p01_offline_root_source_receipts.json; records/p01_fresh_source_downloads.json."
+    },
+    {
+      "row_index": 23,
+      "existing_bib_key": "brauer_BGrothendieckBrauerII1966",
+      "note": "J and root checked Proposition 1.4 (printed p. 291), Proposition 1.7, Corollary 1.8/formula (4) and Lemma 1.9 (pp. 291–293); generic H2 injectivity is used for the regular affine line L[t]. Regularity is retained. The fresh J reader checked text and image; root’s separate receipt claims text access only. Download SHA256 90c128c2101bba5cf9699c92ae4da2e72fb4b1a873b1e0b992dc242eba3e4848."
+    },
+    {
+      "row_index": 28,
+      "existing_bib_key": "brauer_BKeller2016",
+      "note": "Authorized J comparison read Theorem 4.4 and its proof, author-PDF pp. 10–11: regular, noetherian, integral and separated base, without a dimension cap. Author-PDF date 18 December 2016 remains distinct from arXiv v2 date 25 May 2016. Evidence: records/p01_elliptic_fresh_comparison.md."
+    },
+    {
+      "row_index": 38,
+      "existing_bib_key": "brauer_BStacksPerfectEtale",
+      "note": "Fresh J also consulted Tag 04DY together with Tag 03SI; retain the existing tag entry and use the general Stacks work row for the additional locators."
+    },
+    {
+      "row_index": 42,
+      "existing_bib_key": "brauer_DeligneFinitude",
+      "note": "Fresh H–I comparison: Theorem 1.1, printed p. 233, was opened in the primary Springer chapter preview after the IAS URL returned 403; Corollary 1.10, p. 236, was visible in indexed retypeset text and used as a specialization. No full-book download is claimed for that reader. Existing earlier root locator verification remains intact. Evidence: records/p01_relative_affine_fresh_comparison.md."
+    },
+    {
+      "row_index": 43,
+      "existing_bib_key": "brauer_MilneAV",
+      "note": "Fresh H–I additionally read Theorem 11.1 (dual isogeny kernels), Proposition 20.7 (finite-flat multiplication), and Corollary 2.2 (translation plus homomorphism), in the corrected author version dated 2 January 2022. Evidence: records/p01_relative_affine_fresh_source_access_receipts.json."
+    },
+    {
+      "row_index": 44,
+      "existing_bib_key": "brauer_MoretBailly1985",
+      "note": "The H–I comparison rechecked Proposition 2.7.9 and Corollary 2.7.10, printed p. 43, including the inverse-Abel sign convention; Section 1 determinant construction was inspected. Evidence: records/p01_relative_affine_fresh_comparison.md."
+    },
+    {
+      "row_index": 45,
+      "existing_bib_key": "brauer-openai-cm",
+      "note": "Corrected stale no-proof-dependence claim: Theorem 1.1 is an external theorem input in manuscript Section 21.3; exact statement checked, complete proof and Lean certificates not independently rerun."
+    },
+    {
+      "row_index": 46,
+      "existing_bib_key": "audit-Milne2026Context",
+      "note": "Context-only and not manuscript-cited; no proof dependence. This pre-existing work row is matched to the new audit-only bibliography key audit-Milne2026Context; it is not a second row and is distinct from the OpenAI theorem input."
+    },
+    {
+      "row_index": 60,
+      "existing_bib_key": "brauer-gabber-azumaya",
+      "note": "Fresh H uses Theorem 1.1, p. 1, only for an ample invertible sheaf implying Azumaya representatives of torsion H2(Gm); it does not identify Azumaya classes with full H2 on a singular base. Evidence: records/p01_relative_affine_fresh_source_access_receipts.json."
+    },
+    {
+      "row_index": 76,
+      "existing_bib_key": "sga3",
+      "note": "Fresh H–I independently consulted Exposé XVII, Proposition 4.2.1 (radicial-unipotence criterion) and Cartier duality in the supplied SGA3 text. The subsequent comparison also checked Lemma 3.9(i), corrected pp. 333–334/original pp. 549–550, giving an alpha_p-power filtration that refines to alpha_p factors. Perfect-field and local-local scope retained. Evidence: fresh H–I reconstruction, source receipts and comparison."
+    },
+    {
+      "row_index": 84,
+      "existing_bib_key": "brauer-milne-jacobian-theta",
+      "note": "Fresh H–I used the corrected author text JVs.pdf, Section 6, Theorem 6.6 and Lemma 6.9, revised pp. 21–24, for geometric Abel autoduality. These are additional version locators for the same 1986 chapter, not a second work. Evidence: records/p01_relative_affine_fresh_source_access_receipts.json."
+    },
+    {
+      "row_index": 95,
+      "existing_bib_key": "brauer-illusie-cartier",
+      "note": "Authorized J comparison read Section 0.2.1, equations (2.1.22)–(2.1.24), printed p. 518, including the rendered page, and Section 0.2.2, pp. 519–521. These check the manuscript’s Cartier/B_n argument; they were not inputs to the fresh reader’s different pre-freeze ramification proof. Evidence: records/p01_elliptic_fresh_comparison.md."
+    },
+    {
+      "row_index": 97,
+      "existing_bib_key": "brauer-fuchs-abelian",
+      "note": "Worker-specific access: root and the constant reviewer had already opened exact indexed primary Chapter 3, Theorem 5.3, p. 96, and its proof (records/p01_late_source_access.tsv and REVIEW.md). The later fresh J reader’s Springer preview exposed only Chapter 3 metadata/title and pp. 75–129, not p. 96; that personal access limit does not downgrade the earlier global verification. The J reconstruction instead independently read Kulikov 1941, Theorems 2–3 and Prüfer corollary pp. 168–169, before freeze. Evidence: records/p01_elliptic_fresh_comparison.md and records/p01_root_comparison_acceptance.md."
+    },
+    {
+      "row_index": 98,
+      "existing_bib_key": "brauer-katz-modular",
+      "note": "Authorized J comparison read Section 1.4, printed p. 81, for the fine level-N (N>=3) smooth moduli scheme and the j-map away from j(j−1728)=0. Publication year is 1973; lectures were Antwerp 1972. This was a comparison input, not a source of the pre-freeze ramification proof. Evidence: records/p01_elliptic_fresh_comparison.md."
+    },
+    {
+      "row_index": 99,
+      "existing_bib_key": "brauer-sga4-affine-p",
+      "note": "The existing manuscript key identifies Tome III, Exposé X, Theorem 5.1 (1973). Fresh H–I additionally read Exposé V, Propositions 5.1/5.3 (Tome II, LNM 270, 1972), and Exposé XVI, Theorem 5.2 (Tome III, LNM 305, 1973), in supplied SGA4_EN/04_SGA4_EN_COMPLETE_READER.tex around lines 27410 and 60389. The smooth/prime-to-characteristic scope is retained; characteristic-zero XVI.5.1 is not misapplied, and no regular-base Artin vanishing is imposed on singular bases. J’s XV Corollary 2.2 was only an exploratory lead, not a fully source-checked final dependency."
+    }
+  ],
+  "existing_bib_entries_annotated": [
+    "Quillen1972OriginalUnopened",
+    "StacksSurface",
+    "brauer-fuchs-abelian",
+    "brauer-gabber-azumaya",
+    "brauer-illusie-cartier",
+    "brauer-katz-modular",
+    "brauer-milne-jacobian-theta",
+    "brauer-openai-cm",
+    "brauer-sga4-affine-p",
+    "brauer_BGrothendieckBrauerII1966",
+    "brauer_BKeller2016",
+    "brauer_BStacksPerfectEtale",
+    "brauer_DeligneFinitude",
+    "brauer_MilneAV",
+    "brauer_MoretBailly1985",
+    "sga3",
+    "stacks"
+  ],
+  "existing_stacks_bib_aliases": [
+    "StacksSurface",
+    "stacks",
+    "brauer_BStacksSmoothLift",
+    "brauer_BStacksClosedPushout",
+    "brauer_BStacksPushoutMorphisms",
+    "brauer_BStacksConnectedUnits",
+    "brauer_BStacksCohomColimits",
+    "brauer_BStacksPerfectEtale",
+    "brauer_StacksRegularUFD",
+    "brauer_StacksDegreeConstant",
+    "brauer_StacksDegreeCurve"
+  ],
+  "existing_stacks_tsv_row_indexes": [
+    8,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+  ],
+  "files": {
+    "LITERATURE.tsv": {
+      "before_bytes": 41214,
+      "before_sha256": "e3c787da7760da8b8819527251e422d4fc54ba87434aa65dfc8ed66c22275737",
+      "after_bytes": 63407,
+      "after_sha256": "6297c9fd36a9dd9b9b713c290f86668e2bc3f20f09fbd8746b26ea55b6152379"
+    },
+    "LITERATURE.md": {
+      "before_bytes": 4393,
+      "before_sha256": "af308b759823d24613014171e981a8fa6c91a5ecb0fc20d1bc57b93803569e30",
+      "after_bytes": 10231,
+      "after_sha256": "b7e0015b393f1740b6dc9fd9d1cd3be2e2ee86af4213acd92942b446754080af"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_references.bib": {
+      "before_bytes": 74987,
+      "before_sha256": "9bea77d742d5ede11a3718cdc14a85cb916d64c15e27e0ec753aa5c35a02fdb7",
+      "after_bytes": 98153,
+      "after_sha256": "945a170299e9f0bd16383bb21713bbd3621ed7f8e41394b3448891011c5e0177"
+    }
+  },
+  "download_receipts_reverified": [
+    {
+      "name": "ctop2002.pdf",
+      "bytes": 285475,
+      "sha256": "36507e2284c7d33bb5069ef9e692cc0ac9e18b12f2f32a71a3e8706502e0ef2f",
+      "matches_saved_receipt": true
+    },
+    {
+      "name": "spriano2000_chapter.pdf",
+      "bytes": 126361,
+      "sha256": "a8fa6ff89cfccb017f274ed5453d180ce24639d9906a6548ff0c30166d7b7744",
+      "matches_saved_receipt": true
+    },
+    {
+      "name": "beli1711.00980v3.pdf",
+      "bytes": 268990,
+      "sha256": "c809c718bf5fc93cf87867a69c9af8e69534d17499a8eb0e6ad17557320663ff",
+      "matches_saved_receipt": true
+    },
+    {
+      "name": "liedtke_schroer_igusa.pdf",
+      "bytes": 428063,
+      "sha256": "1fb35ee1cc72b2920e1068bc1f563136da714394aca7e7fc881dda9b9e9b5489",
+      "matches_saved_receipt": true
+    },
+    {
+      "name": "stacks_0H8E.html",
+      "bytes": 14408,
+      "sha256": "263f045faf7dfd1f6dd0ef296fe93e035739c471546d55465b8b77d6591ab3cc",
+      "matches_saved_receipt": true
+    },
+    {
+      "name": "kulikov1941.pdf",
+      "bytes": 1644731,
+      "sha256": "9ba04656aeba9993fd0da36d90628d7914164f85cd64900312611cb7c5aabc04",
+      "matches_saved_receipt": true
+    },
+    {
+      "name": "spriano2000_cjm.pdf",
+      "bytes": 478965,
+      "sha256": "7c431b8aa4092c08a70c2c6f23e30f01c0372dda6b43353bd7a4238f02f92732",
+      "matches_saved_receipt": true
+    },
+    {
+      "name": "groth_brauer_ii.pdf",
+      "bytes": 1579307,
+      "sha256": "90c128c2101bba5cf9699c92ae4da2e72fb4b1a873b1e0b992dc242eba3e4848",
+      "matches_saved_receipt": true
+    },
+    {
+      "name": "tate_oort1970.pdf",
+      "bytes": 2108333,
+      "sha256": "064cec666ea2082bc23ec5748b7b6db2fe01feb7f83f8afd04736e78bc44fa5a",
+      "matches_saved_receipt": true
+    }
+  ],
+  "protected_record_hashes_unchanged": {
+    "p01_relative_affine_fresh_independent.md": "f2da28afd5218ea69794a9b8b034b82592f3a1229193a0f6d18add701b1406b5",
+    "p01_relative_affine_fresh_independent.freeze.json": "1c779f3190248984ec1d34d9f93484a667e09c4dd90a781057b8cb6f784e2c31",
+    "p01_relative_affine_fresh_independent.sha256": "3077fd732fa66e74f92e49a1dc2ab6a122886dbfe5abb530cd5d46b40f0de42a",
+    "p01_relative_affine_fresh_source_access_receipts.json": "d311e389819b98071079477e4e2e2cde2ae6884ebab2395fd9495110dc265663",
+    "p01_height_zero_aux_independent.md": "bc303f58d08a208c1f4f2465bd776a7db104cd9d6db6d54c63c1e8fe289ab0fd",
+    "p01_height_zero_aux_source_access_receipts.json": "4a2bb6eaa15abffda69cde5aba96e4fed2f31a35bfbb19fc26d5d3a5426c8883",
+    "p01_relative_affine_fresh_comparison.md": "e07f1d019752ac6f13581d2d0b3b5870209253299fa5b982dbf5bed30a7669d7",
+    "p01_relative_affine_fresh_comparison.receipt.json": "394231228523d6c88e823a70065cd5f74f6e386d92c2256f8d3bc3fb0bc41976",
+    "p01_relative_affine_fresh_comparison.sha256": "f13705a543fb1d2bf07776a2fb9c12c08b525700a416a5cf00e38a3fbb85a624",
+    "p01_elliptic_fresh_independent.md": "9803e7b5f9bbb118ba68f82ad2848b8b887e4a3169d56e8f5bd1a4a1e51af72d",
+    "p01_elliptic_fresh_comparison.md": "c0ea48bce8366efe9edef877759b30094badfbbc0394834ab78e2c97ccffcc20",
+    "p01_cde_fresh_independent.md": "94a212ed2e39601721f5253cc5dc18fb44fd1fd084ae8d4d6e359d9a518c87fd",
+    "p01_cde_fresh_comparison.md": "a0c1f635f46ade849cf9285e58047e9d12ac9ee4a20907beb71cd8e234481f44",
+    "p01_offline_root_source_receipts.json": "8fccf8b539bbb49ea73c6a5cb23247ae5f26a1b551846b077f06f73387cefbd2",
+    "p01_fresh_source_downloads.json": "cff7d927224562b01c8650edb7fd83747b7fe0ce96f93daae7856ed5fa065686",
+    "p01_late_source_access.tsv": "1cfaf863652c04085a29088528d9bf618bf60490429ffddf283b92ac1a2afb9a",
+    "p01_citation_audit.tsv": "74f423a1147261693f2d670c1e84a16cd3701692605d363dfbedd220bf70d461"
+  },
+  "critical_scope_notes": [
+    "OpenAI 2026 Theorem 1.1 is an external theorem input in manuscript Section 21.3; exact statement checked; complete proof and Lean certificates not independently rerun.",
+    "Milne 2026 remains context-only with no proof dependence.",
+    "C–E/H–I/J fresh reconstructions and comparisons are complete within recorded scopes; separate auxiliary J record remains PARTIAL.",
+    "Fuchs root/constant-reader exact indexed-primary-page verification is preserved, alongside the later J reader’s individual preview limitation.",
+    "Spriano 2000 GTM chapter is J’s actual pre-freeze input; separate 2000 CJM article is root post-freeze corroboration. The J reader later checked only CJM metadata.",
+    "CTOP published 2002/author preprint 2000; Theorem 1.8(a) ordinary-henselization scope and explicit strict-henselization approximation retained.",
+    "Beli inspected arXiv v3 is 2018, first submitted 2017; no journal publication asserted.",
+    "Inspected background and metadata-only/original-proof-unopened sources are not represented as theorem inputs.",
+    "No frozen record or historical source receipt was overwritten; successful source downloads are recorded as later events."
+  ],
+  "metadata_confirmation_only": [
+    {
+      "url": "https://www.numdam.org/item/SB_1961-1962__7__143_0/",
+      "scope": "FGA title, year, exposé and pages"
+    },
+    {
+      "url": "https://www.numdam.org/item/PMIHES_1961__11__5_0/",
+      "scope": "EGA III.1 title, year, pages and DOI"
+    },
+    {
+      "url": "https://arxiv.org/abs/0706.1072",
+      "scope": "Krashen–Lieblich publication metadata and preprint v3 date"
+    },
+    {
+      "url": "https://www.mscand.dk/article/view/11642",
+      "scope": "Knudsen–Mumford publication metadata and DOI"
+    },
+    {
+      "url": "https://www.mathnet.ru/eng/sm6054",
+      "scope": "Kulikoff spelling/German title, journal, year and pages"
+    },
+    {
+      "url": "https://www.numdam.org/item/ASENS_1970_4_3_1_1_0/",
+      "scope": "Tate–Oort DOI 10.24033/asens.1186"
+    },
+    {
+      "url": "https://arxiv.org/html/2410.21612v2",
+      "scope": "Srimathy version date 14 January 2025"
+    },
+    {
+      "url": "https://www.math.uni-bielefeld.de/~hzou/papers/unirationality/",
+      "scope": "Zou author/date/title"
+    },
+    {
+      "url": "https://www.math.lmu.de/~geldhauser/publ/ComputationsBrGr.pdf",
+      "scope": "Actual inspected author version dated 4 July 2013"
+    },
+    {
+      "url": "https://msp.org/pjm/1975/59-2/pjm-v59-n2-p08-s.pdf",
+      "scope": "DeMeyer title/author/publication metadata"
+    }
+  ],
+  "duplicate_metadata_repair": {
+    "authorization": "Root requested cleanup of repeated verification, verificationdate and verificationrecord fields immediately after initial ledger write.",
+    "intermediate_bib_sha256": "db98572ff2859a6d81c6ab2fe5c7583d7a7c401e652ff6854873ecf7c120f1e3",
+    "entries_repaired": 33,
+    "redundant_field_occurrences_removed": 99,
+    "retention_rule": "Keep the latest occurrence; all repeated values were independently verified identical.",
+    "author_title_and_citation_fields_unchanged": true,
+    "repairs": [
+      {
+        "key": "brauer-bucur-kedlaya",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-bucur-kedlaya"
+          }
+        }
+      },
+      {
+        "key": "brauer-poonen-containing",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-poonen-containing"
+          }
+        }
+      },
+      {
+        "key": "brauer-gabber-azumaya",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-gabber-azumaya"
+          }
+        }
+      },
+      {
+        "key": "preceding",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key preceding"
+          }
+        }
+      },
+      {
+        "key": "brauer-gt-support",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-gt-support"
+          }
+        }
+      },
+      {
+        "key": "brauer-pari-support",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-pari-support"
+          }
+        }
+      },
+      {
+        "key": "brauer-mazur-rubin-comparing",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-mazur-rubin-comparing"
+          }
+        }
+      },
+      {
+        "key": "brauer-weil-ii",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-weil-ii"
+          }
+        }
+      },
+      {
+        "key": "brauer-mvw",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-mvw"
+          }
+        }
+      },
+      {
+        "key": "brauer-ctss",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-ctss"
+          }
+        }
+      },
+      {
+        "key": "brauer-fu-vial",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-fu-vial"
+          }
+        }
+      },
+      {
+        "key": "brauer-geisser-weil",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-geisser-weil"
+          }
+        }
+      },
+      {
+        "key": "brauer-lichtenbaum-curves",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-lichtenbaum-curves"
+          }
+        }
+      },
+      {
+        "key": "brauer-kahn-chow",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-kahn-chow"
+          }
+        }
+      },
+      {
+        "key": "brauer-milne-cm",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-milne-cm"
+          }
+        }
+      },
+      {
+        "key": "brauer-vhs-cm",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-vhs-cm"
+          }
+        }
+      },
+      {
+        "key": "brauer-openai-cm",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-openai-cm"
+          }
+        }
+      },
+      {
+        "key": "brauer-balkan-schreieder",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-balkan-schreieder"
+          }
+        }
+      },
+      {
+        "key": "brauer-melo-viviani",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-melo-viviani"
+          }
+        }
+      },
+      {
+        "key": "brauer-brion-normal",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-brion-normal"
+          }
+        }
+      },
+      {
+        "key": "brauer-gt-correction",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-gt-correction"
+          }
+        }
+      },
+      {
+        "key": "brauer-ces-selmer-finiteness",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-ces-selmer-finiteness"
+          }
+        }
+      },
+      {
+        "key": "brauer-milne-wc-addendum",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-milne-wc-addendum"
+          }
+        }
+      },
+      {
+        "key": "brauer-auel-antieau-pair",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-auel-antieau-pair"
+          }
+        }
+      },
+      {
+        "key": "brauer-ga-cassels-cup",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-ga-cassels-cup"
+          }
+        }
+      },
+      {
+        "key": "brauer-illusie-cartier",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-illusie-cartier"
+          }
+        }
+      },
+      {
+        "key": "brauer-katz-serre-tate",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-katz-serre-tate"
+          }
+        }
+      },
+      {
+        "key": "brauer-fuchs-abelian",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-fuchs-abelian"
+          }
+        }
+      },
+      {
+        "key": "brauer-katz-modular",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-katz-modular"
+          }
+        }
+      },
+      {
+        "key": "brauer-sga4-affine-p",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-sga4-affine-p"
+          }
+        }
+      },
+      {
+        "key": "brauer-ct-kahn",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-ct-kahn"
+          }
+        }
+      },
+      {
+        "key": "brauer-scavia-suzuki",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-scavia-suzuki"
+          }
+        }
+      },
+      {
+        "key": "brauer-weibel-kbook",
+        "fields": {
+          "verification": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "verified"
+          },
+          "verificationdate": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "2026-12-06"
+          },
+          "verificationrecord": {
+            "occurrences_before": 2,
+            "occurrences_after": 1,
+            "all_values_identical": true,
+            "retained_value": "records/p01_citation_audit.tsv; key brauer-weibel-kbook"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "source_tex_sha256": "84cf95496181f2eba42e0dd4953fb9a5b1a2f9848ffa899d62c0a62ce3e7370a",
+  "access_date": "2026-12-06",
+  "sources": [
+    {
+      "key": "brauer-gt-correction",
+      "url": "https://intlpress.com/api/bgcloud-front/resource/pdf/volume/1806604805575438338-1806604805575438338-fe67207966aeb8faabb890ab8fd04116.pdf",
+      "path": "tmp/sources/p01_new_variable/gt_correction_published.pdf",
+      "sha256": "dafc5aaff6703210ab03d10ee4d23b7ec6cddc8b6c84eb3c29fd5b9afe55e7cd",
+      "locator": "Theorem1.1 p828; Remark1.2 p829",
+      "status": "exact primary text opened",
+      "note": "Published 2009 version; arXiv v3 lacks Remark1.2"
+    },
+    {
+      "key": "brauer-katz-serre-tate",
+      "url": "https://web.math.princeton.edu/~nmk/old/serretatelocmod.pdf",
+      "path": "tmp/sources/p01_new_variable/katz_serre_tate.pdf",
+      "sha256": "9c1209a71dbcd8f14da7cc42cf768fcfabaf43d2dc317483a992d5ceaf377938",
+      "locator": "Theorem2.1(1)-(4) pp148-149; construction pp149-152",
+      "status": "exact primary text opened",
+      "note": "Extend incoming locator through p152"
+    },
+    {
+      "key": "brauer-katz-modular",
+      "url": "https://web.math.princeton.edu/~nmk/old/padicpropMFMS.pdf",
+      "path": "tmp/sources/p01_new_variable/katz_modular.pdf",
+      "sha256": "f9c14dc0c8da65bbe355926d149141b548a03e4016b883c4b800b14150cc2b1a",
+      "locator": "Section1.4 pp81-82",
+      "status": "exact primary text opened",
+      "note": "Finite flat j-map; etale away from0,1728; pairing components"
+    },
+    {
+      "key": "brauer-illusie-cartier",
+      "url": "https://www.numdam.org/item/ASENS_1979_4_12_4_501_0.pdf",
+      "path": "tmp/sources/p01_new_variable/illusie_cartier.pdf",
+      "sha256": "bf9b783b4f5f255133c68ccb544aec029f25828aa943a744ccb6958d51f218d8",
+      "locator": "0, Theorem2.1.17/Corollary2.1.18 p517; equations2.1.22-24 p518; Section2.2 pp519-520",
+      "status": "exact primary text opened",
+      "note": "Logarithmic Cartier exact sequence and iterated exact forms"
+    },
+    {
+      "key": "brauer-ga-cassels-cup",
+      "url": "https://www.ms.u-tokyo.ac.jp/journal/pdf/jms100207.pdf",
+      "path": "tmp/sources/p01_new_variable/ga_cassels_cup.pdf",
+      "sha256": "f839d6ffb84120141cf1e4fd8ee40b7e7b9e349341e93a664d3fc029f10f9ff6",
+      "locator": "Appendix equations10-11 pp411-412",
+      "status": "exact primary text opened",
+      "note": "Derived Poincare cup and Cassels-Tate"
+    },
+    {
+      "key": "brauer-ces-selmer-finiteness",
+      "url": "https://arxiv.org/pdf/1408.1151",
+      "path": "tmp/sources/p01_new_variable/ces_selmer.pdf",
+      "sha256": "40c49772e5163ebbbecddfdbba81b67d40ac193dfeb04efacfbe7c1f76680791",
+      "locator": "Theorem3.2 and Example3.4, PDFp8",
+      "status": "exact primary text opened",
+      "note": "Finiteness for all global-field isogeny Selmer groups"
+    },
+    {
+      "key": "brauer-milne-wc-addendum",
+      "url": "https://www.numdam.org/item/ASENS_1972_4_5_2_261_0.pdf",
+      "path": "tmp/sources/p01_new_variable/milne_addendum.pdf",
+      "sha256": "2cb68323a500c48a72851fdd60642589433f10073c174975512c5fdc617a4a41",
+      "locator": "Theorem p261",
+      "status": "exact primary text opened",
+      "note": "Equal-characteristic local duality"
+    },
+    {
+      "key": "brauer-auel-antieau-pair",
+      "url": "https://math.dartmouth.edu/~auel/papers/docs/AA_g1c.pdf",
+      "path": "tmp/sources/p01_new_variable/auel_antieau.pdf",
+      "sha256": "af0c98f606b998ba54f5fa110e1ebed80f8ce8c15612ebe67641772041dc77d1",
+      "locator": "Section2.1 pp5-6, Proposition2.1 and Definition2.2",
+      "status": "exact primary text opened",
+      "note": "Barsotti-Weil and degree-zero Tate/Leray interpretation"
+    },
+    {
+      "key": "brauer-gt-support",
+      "url": "https://arxiv.org/abs/math/0608587",
+      "path": "tmp/sources/p01_new_root/gt_support.pdf",
+      "sha256": "5c207c77d58896b0d870f9f530ce29aa5143265f5ab0a785bce524a8d62acbac",
+      "locator": "Main Theorem and equation6",
+      "status": "exact primary text opened; use published2009 correction"
+    },
+    {
+      "key": "brauer-milne-finite-duality",
+      "url": "https://www.jmilne.org/math/Books/ADTnot.pdf",
+      "path": "tmp/sources/p01_new_root/milne_adt.pdf",
+      "sha256": "2c6195ec76a974f3f336c77cb71cc3845b018aad2d43136716b3477a3bc5fb31",
+      "locator": "II Proposition2.1/Remark2.2 pp163-165; Proposition2.3; Proposition2.6 p169",
+      "status": "exact primary text opened"
+    },
+    {
+      "key": "brauer-conrad-lang-neron",
+      "url": "https://virtualmath1.stanford.edu/~conrad/papers/Kktrace.pdf",
+      "path": "reference_cache/p01_brauer/brauer_BConrad2006.pdf",
+      "sha256": "f73508a447bd0110aa5c2646f2cde9a70f96055b6a5f6846112b88c8d15611ec",
+      "locator": "Theorem7.1 and Corollary7.2",
+      "status": "exact primary text opened; pre-existing cache reused"
+    },
+    {
+      "key": "sga3",
+      "url": null,
+      "path": "AUDIT_WAITING_PAPERS_20261206/latex_sources/SGA3_EN/03_SGA3_EN_COMPLETE_READER.tex",
+      "sha256": "5d3933f9599a1151ff13f90588666ec03942fbc8601998e4fec9229e70eb8a9f",
+      "locator": "VII_A Section7.4 theorem, proof7.4.1-7.4.2; XVII AppendixII2.1-2.2",
+      "status": "supplied translation exact locators opened"
+    },
+    {
+      "key": "brauer-sga4-affine-p",
+      "url": "https://fabrice.orgogozo.perso.math.cnrs.fr/SGA4/originaux/SGA4-Xo.pdf",
+      "path": "AUDIT_WAITING_PAPERS_20261206/latex_sources/SGA4_FR/current/10/10.tex",
+      "sha256": "cdf9665f4cea90dccdf349c2ca5ced282983e7cf8b0ca34deb1116fa537bc418",
+      "locator": "ExposéX Theorem5.1",
+      "status": "supplied French text opened; original scan retrieval HTTP503"
+    },
+    {
+      "key": "brauer-fuchs-abelian",
+      "url": "https://doi.org/10.1007/978-3-319-19422-6_3",
+      "path": null,
+      "sha256": null,
+      "locator": "Chapter3 Theorem5.3 p96 (countable finite-height); Theorem5.2 is bounded-group theorem",
+      "status": "publisher chapter metadata opened; actual-book indexed excerpt only for theorem numbering; full page inaccessible",
+      "note": "Needed group criterion independently proved in audit report; do not mark full-page verification"
+    },
+    {
+      "key": "sga3",
+      "url": "https://webusers.imj-prg.fr/~patrick.polo/SGA3/Expo17.pdf",
+      "path": "tmp/sources/p01_new_constant/SGA3_17.pdf",
+      "sha256": "687f333c4f86221e7898f44c1706845d8e0b79af50ab31f3ed9a3b0f696ae25b",
+      "locator": "AppendixII PropositionB.2.1 and TheoremB.2.2, printed369-370/originalmarginal624-625",
+      "status": "exact French text opened",
+      "note": "Gille-Polo edition footer version xy du18/11/08; colleague download reused"
+    }
+  ]
+}

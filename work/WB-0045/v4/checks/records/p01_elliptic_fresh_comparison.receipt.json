@@ -1,0 +1,23 @@
+{
+  "agent": "/root/p01_elliptic_fresh",
+  "status": "COMPLETE_COMPARISON_PASS",
+  "scope": "Theorem J and the dependencies required for its stated elliptic classification",
+  "exposure_start_utc": "2026-12-06T23:20:13+00:00",
+  "completed_at_utc": "2026-12-06T23:28:45+00:00",
+  "comparison_path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_elliptic_fresh_comparison.md",
+  "comparison_bytes": 33274,
+  "comparison_sha256": "c0ea48bce8366efe9edef877759b30094badfbbc0394834ab78e2c97ccffcc20",
+  "comparison_mode": "0o444",
+  "manuscript_comparison_sha256": "6302fe72339904fb235f3676a5de54a2b52f3932f560cc93b7a863d6ed6977b4",
+  "preserved_comparison_source": "/workspace/scratch/26bba572f9b0/tmp/p01_pre_release_metadata.tex",
+  "current_release_sha256": "55d8731baa805193e1e26128148dd120efba30b3549b1193693a7a8d68e29962",
+  "release_delta_verified": "Method and availability prose only; mathematical prefix and bibliography suffix byte-identical",
+  "frozen_proof_sha256": "9803e7b5f9bbb118ba68f82ad2848b8b887e4a3169d56e8f5bd1a4a1e51af72d",
+  "frozen_proof_bytes": 48653,
+  "frozen_proof_mode": "0o444",
+  "frozen_proof_unchanged": true,
+  "manuscript_edited_by_checker": false,
+  "other_agent_reconstruction_read": false,
+  "substantive_mathematical_gaps_found": 0,
+  "source_access_qualification": "Exact Fuchs Chapter 3 Theorem 5.3 page 96 text not exposed by publisher preview; the required countable-group criterion was verified in Kulikov primary source before independent freeze."
+}

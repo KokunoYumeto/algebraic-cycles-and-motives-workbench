@@ -1,0 +1,13 @@
+{
+  "files_before": [
+    "bertini_jet_count.py"
+  ],
+  "command": [
+    "python",
+    "-I",
+    "bertini_jet_count.py"
+  ],
+  "exit_code": 0,
+  "stdout_sha256": "721af63b3d9e11a10b6e4c5d403780cecfdcd6a8411ad779b774f2e779ac5d8c",
+  "source_sha256": "c5483540bbd35f79d2b9bfdb284fa4fe8fd439ce48245dd65985d920a925cbbf"
+}

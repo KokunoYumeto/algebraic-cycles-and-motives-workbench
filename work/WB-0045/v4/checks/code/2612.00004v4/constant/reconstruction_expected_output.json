@@ -1,0 +1,406 @@
+{
+  "abstract_period_diagrams": [
+    {
+      "allowed_phi_kernel_exponent": 1,
+      "exact_canonical_kernel_order": 1,
+      "period": 1
+    },
+    {
+      "allowed_phi_kernel_exponent": 4,
+      "exact_canonical_kernel_order": 2,
+      "period": 2
+    },
+    {
+      "allowed_phi_kernel_exponent": 9,
+      "exact_canonical_kernel_order": 3,
+      "period": 3
+    },
+    {
+      "allowed_phi_kernel_exponent": 16,
+      "exact_canonical_kernel_order": 4,
+      "period": 4
+    },
+    {
+      "allowed_phi_kernel_exponent": 25,
+      "exact_canonical_kernel_order": 5,
+      "period": 5
+    },
+    {
+      "allowed_phi_kernel_exponent": 36,
+      "exact_canonical_kernel_order": 6,
+      "period": 6
+    },
+    {
+      "allowed_phi_kernel_exponent": 49,
+      "exact_canonical_kernel_order": 7,
+      "period": 7
+    },
+    {
+      "allowed_phi_kernel_exponent": 64,
+      "exact_canonical_kernel_order": 8,
+      "period": 8
+    },
+    {
+      "allowed_phi_kernel_exponent": 81,
+      "exact_canonical_kernel_order": 9,
+      "period": 9
+    },
+    {
+      "allowed_phi_kernel_exponent": 100,
+      "exact_canonical_kernel_order": 10,
+      "period": 10
+    },
+    {
+      "allowed_phi_kernel_exponent": 121,
+      "exact_canonical_kernel_order": 11,
+      "period": 11
+    },
+    {
+      "allowed_phi_kernel_exponent": 144,
+      "exact_canonical_kernel_order": 12,
+      "period": 12
+    },
+    {
+      "allowed_phi_kernel_exponent": 169,
+      "exact_canonical_kernel_order": 13,
+      "period": 13
+    },
+    {
+      "allowed_phi_kernel_exponent": 196,
+      "exact_canonical_kernel_order": 14,
+      "period": 14
+    },
+    {
+      "allowed_phi_kernel_exponent": 225,
+      "exact_canonical_kernel_order": 15,
+      "period": 15
+    },
+    {
+      "allowed_phi_kernel_exponent": 256,
+      "exact_canonical_kernel_order": 16,
+      "period": 16
+    },
+    {
+      "allowed_phi_kernel_exponent": 289,
+      "exact_canonical_kernel_order": 17,
+      "period": 17
+    },
+    {
+      "allowed_phi_kernel_exponent": 324,
+      "exact_canonical_kernel_order": 18,
+      "period": 18
+    },
+    {
+      "allowed_phi_kernel_exponent": 361,
+      "exact_canonical_kernel_order": 19,
+      "period": 19
+    },
+    {
+      "allowed_phi_kernel_exponent": 400,
+      "exact_canonical_kernel_order": 20,
+      "period": 20
+    }
+  ],
+  "dependent_matrix_negative_control_kernel_dimension": 2,
+  "limits": "Finite linear algebra and counting only; geometric and infinite-group claims are proved or marked incomplete in the frozen record.",
+  "product_incidence_coefficients": [
+    {
+      "cross_coefficient": 2,
+      "factors": 2,
+      "primitive_cross_term": 0,
+      "self_coefficient": 1
+    },
+    {
+      "cross_coefficient": 12,
+      "factors": 3,
+      "primitive_cross_term": 0,
+      "self_coefficient": 6
+    },
+    {
+      "cross_coefficient": 180,
+      "factors": 4,
+      "primitive_cross_term": 0,
+      "self_coefficient": 90
+    },
+    {
+      "cross_coefficient": 5040,
+      "factors": 5,
+      "primitive_cross_term": 0,
+      "self_coefficient": 2520
+    },
+    {
+      "cross_coefficient": 226800,
+      "factors": 6,
+      "primitive_cross_term": 0,
+      "self_coefficient": 113400
+    }
+  ],
+  "source_probability_controls": [
+    {
+      "corrected_full_fibre_probability": 1,
+      "false_printed_factor": 2,
+      "fibre_cardinality": 4,
+      "length": 1,
+      "q": 2,
+      "rank": 2
+    },
+    {
+      "corrected_full_fibre_probability": 1,
+      "false_printed_factor": 4,
+      "fibre_cardinality": 16,
+      "length": 2,
+      "q": 2,
+      "rank": 2
+    },
+    {
+      "corrected_full_fibre_probability": 1,
+      "false_printed_factor": 4,
+      "fibre_cardinality": 8,
+      "length": 1,
+      "q": 2,
+      "rank": 3
+    },
+    {
+      "corrected_full_fibre_probability": 1,
+      "false_printed_factor": 16,
+      "fibre_cardinality": 64,
+      "length": 2,
+      "q": 2,
+      "rank": 3
+    },
+    {
+      "corrected_full_fibre_probability": 1,
+      "false_printed_factor": 3,
+      "fibre_cardinality": 9,
+      "length": 1,
+      "q": 3,
+      "rank": 2
+    },
+    {
+      "corrected_full_fibre_probability": 1,
+      "false_printed_factor": 9,
+      "fibre_cardinality": 81,
+      "length": 2,
+      "q": 3,
+      "rank": 2
+    },
+    {
+      "corrected_full_fibre_probability": 1,
+      "false_printed_factor": 9,
+      "fibre_cardinality": 27,
+      "length": 1,
+      "q": 3,
+      "rank": 3
+    },
+    {
+      "corrected_full_fibre_probability": 1,
+      "false_printed_factor": 81,
+      "fibre_cardinality": 729,
+      "length": 2,
+      "q": 3,
+      "rank": 3
+    },
+    {
+      "corrected_full_fibre_probability": 1,
+      "false_printed_factor": 5,
+      "fibre_cardinality": 25,
+      "length": 1,
+      "q": 5,
+      "rank": 2
+    },
+    {
+      "corrected_full_fibre_probability": 1,
+      "false_printed_factor": 25,
+      "fibre_cardinality": 625,
+      "length": 2,
+      "q": 5,
+      "rank": 2
+    },
+    {
+      "corrected_full_fibre_probability": 1,
+      "false_printed_factor": 25,
+      "fibre_cardinality": 125,
+      "length": 1,
+      "q": 5,
+      "rank": 3
+    },
+    {
+      "corrected_full_fibre_probability": 1,
+      "false_printed_factor": 625,
+      "fibre_cardinality": 15625,
+      "length": 2,
+      "q": 5,
+      "rank": 3
+    }
+  ],
+  "symmetric_wedge_systems": [
+    {
+      "columns": 1,
+      "g": 1,
+      "kernel_dimension": 1,
+      "p": 2,
+      "rank": 0
+    },
+    {
+      "columns": 1,
+      "g": 1,
+      "kernel_dimension": 1,
+      "p": 3,
+      "rank": 0
+    },
+    {
+      "columns": 1,
+      "g": 1,
+      "kernel_dimension": 1,
+      "p": 5,
+      "rank": 0
+    },
+    {
+      "columns": 1,
+      "g": 1,
+      "kernel_dimension": 1,
+      "p": 7,
+      "rank": 0
+    },
+    {
+      "columns": 6,
+      "g": 2,
+      "kernel_dimension": 0,
+      "p": 2,
+      "rank": 6
+    },
+    {
+      "columns": 6,
+      "g": 2,
+      "kernel_dimension": 0,
+      "p": 3,
+      "rank": 6
+    },
+    {
+      "columns": 6,
+      "g": 2,
+      "kernel_dimension": 0,
+      "p": 5,
+      "rank": 6
+    },
+    {
+      "columns": 6,
+      "g": 2,
+      "kernel_dimension": 0,
+      "p": 7,
+      "rank": 6
+    },
+    {
+      "columns": 18,
+      "g": 3,
+      "kernel_dimension": 0,
+      "p": 2,
+      "rank": 18
+    },
+    {
+      "columns": 18,
+      "g": 3,
+      "kernel_dimension": 0,
+      "p": 3,
+      "rank": 18
+    },
+    {
+      "columns": 18,
+      "g": 3,
+      "kernel_dimension": 0,
+      "p": 5,
+      "rank": 18
+    },
+    {
+      "columns": 18,
+      "g": 3,
+      "kernel_dimension": 0,
+      "p": 7,
+      "rank": 18
+    },
+    {
+      "columns": 40,
+      "g": 4,
+      "kernel_dimension": 0,
+      "p": 2,
+      "rank": 40
+    },
+    {
+      "columns": 40,
+      "g": 4,
+      "kernel_dimension": 0,
+      "p": 3,
+      "rank": 40
+    },
+    {
+      "columns": 40,
+      "g": 4,
+      "kernel_dimension": 0,
+      "p": 5,
+      "rank": 40
+    },
+    {
+      "columns": 40,
+      "g": 4,
+      "kernel_dimension": 0,
+      "p": 7,
+      "rank": 40
+    },
+    {
+      "columns": 75,
+      "g": 5,
+      "kernel_dimension": 0,
+      "p": 2,
+      "rank": 75
+    },
+    {
+      "columns": 75,
+      "g": 5,
+      "kernel_dimension": 0,
+      "p": 3,
+      "rank": 75
+    },
+    {
+      "columns": 75,
+      "g": 5,
+      "kernel_dimension": 0,
+      "p": 5,
+      "rank": 75
+    },
+    {
+      "columns": 75,
+      "g": 5,
+      "kernel_dimension": 0,
+      "p": 7,
+      "rank": 75
+    },
+    {
+      "columns": 126,
+      "g": 6,
+      "kernel_dimension": 0,
+      "p": 2,
+      "rank": 126
+    },
+    {
+      "columns": 126,
+      "g": 6,
+      "kernel_dimension": 0,
+      "p": 3,
+      "rank": 126
+    },
+    {
+      "columns": 126,
+      "g": 6,
+      "kernel_dimension": 0,
+      "p": 5,
+      "rank": 126
+    },
+    {
+      "columns": 126,
+      "g": 6,
+      "kernel_dimension": 0,
+      "p": 7,
+      "rank": 126
+    }
+  ]
+}

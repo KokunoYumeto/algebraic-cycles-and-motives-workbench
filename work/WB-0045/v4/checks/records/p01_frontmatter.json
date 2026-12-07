@@ -1,0 +1,12 @@
+{
+  "title": "The divisor Tate conjecture reduces to simply connected surfaces, after Yuan",
+  "abstract_latex": "Yuan reduced the divisor Tate conjecture over a finite field to surfaces with vanishing coherent irregularity. We refine his reduction to geometrically simply connected surfaces, preserving the field and imposing very ample canonical bundle, arbitrarily large canonical self-intersection and geometric genus, and Chern-number ratio arbitrarily close to one. Two proofs use abelian-variety models and Hilbert squares, respectively, including in characteristic two. Following Grothendieck's questions on arithmetic and geometric torsors, we also prove an unconditional equivariant rational Kummer splitting and comparison up to finite groups at every prime different from the characteristic, over arbitrary finite-type bases. The universal surface Tate conjecture is equivalent to simultaneous-prime Brauer finiteness away from the characteristic after removing arithmetic unit cups. Under this condition, rational surjectivity on units exactly characterizes relative finiteness, and full abelian-torsor groups localized away from the characteristic are finitely generated, including over singular and nonreduced bases; pointed curve families give the converse. Explicit examples explain the characteristic exclusion and the possible free torsor lattice. Produced and checked by GPT-6 Astra (ChatGPT Pro mode; effort setting unavailable), with earlier checks by Claude Opus~5.5 at effort max; no human has checked it.",
+  "abstract_words": 188,
+  "citation_remap": {
+    "brauer_BErtlKellerQin2025": "EKQSurface",
+    "brauer_BKahn2023Divisors": "KahnDivisorsSurface",
+    "brauer_BMorrow2019Variational": "MorrowSurface",
+    "brauer_DeligneWeilI1974": "DeligneSurface",
+    "brauer_BKahn2025": "KahnSurface"
+  }
+}

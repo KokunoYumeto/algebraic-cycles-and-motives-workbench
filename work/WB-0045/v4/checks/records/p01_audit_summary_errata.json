@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-06",
+  "reason": "Final nonediting referee detected five overbroad or incorrect check summaries; root re-read all five current statements and proofs and confirmed the manuscript mathematics. Historical checkpoint03 is unchanged.",
+  "corrections": {
+    "thm-brauer-relative-saturation": {
+      "current_number": "17.9",
+      "correct_check": "Let H=H²(S,G_m), M=H/H_tors, and K=ker(H→H²(Y,G_m)); K is not assumed cyclic. The torsion gained in H/K is exactly Kbar^sat/Kbar after quotienting by the image of H_tors. Relative torsion-local Brauer vanishing puts torsion in the first Leray filtration. The Picard degree sequence and torsion-freeness of H¹(S,Z) identify the other edge with (H¹(S,J)/Z[Y])_tors. Exactness is claimed only at the first two terms. Localized finite generation makes the last prime-to-p group finite; the saturation term remains explicit."
+    },
+    "cor-brauer-surface-relative-finiteness": {
+      "current_number": "17.10",
+      "correct_check": "Conductor descent and Esser’s normal-surface theorem identify H²(S,G_m)⊗Q with the stated rational multidegree cokernel on proper conductor components. The affine case has no proper conductor curves, hence full H² is torsion. Under elliptic BSD, the torsion-base finiteness and the general corank bound follow from the preceding saturation sequence. If the multidegree cokernel has dimension b, K⊗Z[1/p] is a rank-r lattice with r≤b; its prime-to-p saturation quotient embeds in Q^r/Z[1/p]^r, giving corank≤b, not finiteness in general. Pullback to U×A¹ and evaluation give the converse via Kato–Trihan. The isotrivial bounds are unconditional."
+    },
+    "ex-brauer-seminormal-norm-cusp": {
+      "current_number": "17.18",
+      "correct_check": "For every e≥1, M=p^(e−1)+1 and U=Spec(k+s^M k[s]), the conductor principal units have exponent exactly p^e. At each 1≤j≤e, coefficients v w^b at s-degree p^(e−j), with p not dividing b and m not dividing b, survive the norm projector. Their p^(j−1)-multiples lie at the top conductor degree and have Laurent exponents not divisible by p^j, so they are independent modulo p^j powers. Thus each cyclic order p^j occurs countably infinitely often; the preceding constant-torsor theorem supplies the Prüfer part. The universal-homeomorphism normalization and Lang compute the finite prime-to-p part B(k)/mB(k). This checks all e, not only the first square-zero cusp."
+    },
+    "ex-brauer-h2-constant": {
+      "current_number": "17.21",
+      "correct_check": "For E₅/F₂, point count5 gives trace−2 and Frobenius T²+2T+2. Its semisimple centralizer has Q₃-dimension2 and equals End_F₂(E₅)⊗Q₃ by Tate. Degree-one Kummer and Smith normal form show H¹(C,A)[3∞] is finite; generic restriction shows whole H¹ is torsion, so its3-adic completion is finite. Degree-two inverse-limit Kummer has no extra lim¹ by finite coefficients and Mittag–Leffler. Hochschild–Serre then gives V₃H²(C,A)=(V^∨⊗V)_Γ≅End_F₂(E₅)⊗Q₃, where V=V₃E₅ and V^∨ is its linear dual. No full integral group, all-prime identification or characteristic-two cohomology computation is asserted. The nonzero V₃H² contradicts the historical degree≥2 vanishing claim; the dual tensor factor is essential."
+    },
+    "ex-brauer-kahn-normalization": {
+      "current_number": "17.22",
+      "correct_check": "For E₁/F₂, point count1 gives trace2 and π⁴=−4. The explicit F₁₆ point has order5; its order5^r lifts have orbit length4·5^(r−1) by v₅((−4)^k−1)=1+v₅(k). The constant extension is the full normalization, and deleting the other conjugates produces the specified Nisnevich neighbourhood. Projection splits restriction on H¹(−,Q₅/Z₅), including its arithmetic part. The selected divisor retains Picard order5^r on the normalization, and v₅(2^(4·5^(r−1))−1)=r computes the geometric invariant H¹ group. This example concerns5-adic valuations, Picard order and H¹ restriction; it makes no additional H² assertion."
+    }
+  },
+  "historical_sources": [
+    "p01_new_constant_statement_audit.tsv",
+    "p01_new_constant_statement_audit.json",
+    "p01_new_constant_display_audit.tsv",
+    "p01_new_constant_audit.md"
+  ],
+  "scope": "Corrects audit summaries, not mathematical statements or proofs."
+}

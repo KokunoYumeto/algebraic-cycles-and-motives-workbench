@@ -1,0 +1,338 @@
+[
+  {
+    "label": "eq-surface-tate",
+    "original_number": "1",
+    "delivered_number": "1",
+    "kind": "equation",
+    "check": "Definition: Pic over k, full Galois invariants and Tate twist fixed.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "thm-surface-criterion",
+    "original_number": "A",
+    "delivered_number": "A",
+    "kind": "statement",
+    "check": "Both complete reductions checked: Yuan fixed-field model and rank-form Artin–Tate transfer; prime-to-p universal cover and Hodge restoration; alternatively Hilbert square, coherent vanishing and incidence projector; simultaneous high-cut bounds. Statement-led same-model reproof of the first route completed with declared snippet exposure.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "cor-surface-all-divisors",
+    "original_number": "B",
+    "delivered_number": "B",
+    "kind": "statement",
+    "check": "All finite fields of characteristic p are quantified, as Ambrosi Corollary1.2.3 requires. Geometrically disconnected surfaces are handled over their constant field. Reverse implication uses norms over a common finite constant extension and division by its degree. No change of the originally fixed field in TheoremA.",
+    "verdict": "moved; statement and proof unchanged"
+  },
+  {
+    "label": "lem-surface-prime",
+    "original_number": "2.1",
+    "delivered_number": "3.1",
+    "kind": "statement",
+    "check": "Surface Hodge index splits off NS invariants; finite Galois averaging preserves nondegeneracy; norm descent identifies Pic(X); orthogonal complement has no fixed/generalized 1-eigenvector; Deligne I1.6 makes the polynomial independent of ell. No general Frobenius semisimplicity assumed.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-first-transfer",
+    "original_number": "2",
+    "delivered_number": "7",
+    "kind": "equation",
+    "check": "Yuan1.1 and §4.2 Steps1–2; rank BSD invariant under isogeny/product; constant factor over k(t) has rank and analytic rank zero.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-model",
+    "original_number": "3",
+    "delivered_number": "8",
+    "kind": "equation",
+    "check": "Yuan4.5 uses same generic variety and no extension; R1O identified with Lie of dual Neron model.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-irregularity",
+    "original_number": "4",
+    "delivered_number": "9",
+    "kind": "equation",
+    "check": "Leray over P1 plus no global sections of dual ample bundle; geometric connectedness/normal-base Stein factor verified.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-artin-tate",
+    "original_number": "5",
+    "delivered_number": "10",
+    "kind": "equation",
+    "check": "Yuan4.3 rank-form Artin–Tate applies to the smooth projective curve fibration.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "lem-surface-finite-pi",
+    "original_number": "3.1",
+    "delivered_number": "4.1",
+    "kind": "statement",
+    "check": "Homotopy sequence is applied only over the abelian-scheme open U. The extended section kills pi1(Ubar) in the total space, leaving an abelian quotient. Pic0 tangent zero gives Pic0 trivial; Kummer gives bounded prime-to-p characters from NS torsion; Artin–Schreier eliminates pro-p. SGA1 IX–XI locators matched.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "prop-surface-rebuilt-model",
+    "original_number": "3.2",
+    "delivered_number": "4.2",
+    "kind": "statement",
+    "check": "Rational point selects an open splitting subgroup of index |G|; entire P1 section lifts. Pointed generic finite etale cover has constants K and is geometrically connected. Abelian group law descends fpqc, even for imperfect K. Isogenies f,g multiply by prime-to-p n, so invariant differentials and Hodge bundles agree. Yuan4.5 reconstructs q=0; purity gives birational pi1 invariance. SGA7 printed error checked against original scans and corrected linear algebra.",
+    "verdict": "correct as printed; locator precision added"
+  },
+  {
+    "label": "prop-surface-cuts",
+    "original_number": "4.1",
+    "delivered_number": "5.1",
+    "kind": "statement",
+    "check": "Poonen positive-density argument simultaneously smooths ambient and a high-residue-degree fiber. Serre duality/vanishing preserves H1(O), generic H1 injection and geometric connectedness. SGA2 XII3.5 applies down to ambient dimension3. Conormal sequence gives exact cubic K²/c2 formulas; eventual very ampleness and Hilbert polynomial give pg growth. All thresholds imposed in one last degree.",
+    "verdict": "correct as printed; explanatory calibration added"
+  },
+  {
+    "label": "eq-surface-k-square",
+    "original_number": "6",
+    "delivered_number": "11",
+    "kind": "equation",
+    "check": "Adjunction and [Y]=dH give d³H³+2d²K_WH²+dK_W²H; symbolic product and quintic checked.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-c-two",
+    "original_number": "7",
+    "delivered_number": "12",
+    "kind": "equation",
+    "check": "Conormal multiplicativity gives d³H³+d²K_WH²+d c2(W)H; wrong-sign negative control rejected.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "prop-surface-hilbert-reduction",
+    "original_number": "6.1",
+    "delivered_number": "7.1",
+    "kind": "statement",
+    "check": "Every promised property checked in the following lemmas and assembled with the explicit u/v correspondence. Nonzero scalar e m d c and divisor-valued correction descend divisor Tate; no choice of polarization or field extension hidden.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "lem-surface-hilbert-universal",
+    "original_number": "6.2",
+    "delivered_number": "7.2",
+    "kind": "statement",
+    "check": "Fogarty2.3/2.4 gives connected smooth dimension4 Hilbert square and2.6 birational Hilbert–Chow. The two monic quadratic charts give integral blowup/universal-family identification; quotient involution formulas use no division by2. Polynomial substitutions independently recomputed.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-hilbert-chart-ideal",
+    "original_number": "8",
+    "delivered_number": "13",
+    "kind": "equation",
+    "check": "Monic quadratic algebra length2 is free with basis1,x; eliminated y yields stated ideal in all characteristics.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-hilbert-chart-map",
+    "original_number": "9",
+    "delivered_number": "14",
+    "kind": "equation",
+    "check": "Blowup coordinate substitutions invert the universal-family construction, checked as polynomial identities over Z.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-hilbert-chart-involution",
+    "original_number": "10",
+    "delivered_number": "15",
+    "kind": "equation",
+    "check": "Exchange of the two roots gives displayed involution and fixed quotient coordinates; direct substitution checked.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "lem-surface-hilbert-trace",
+    "original_number": "6.3",
+    "delivered_number": "7.3",
+    "kind": "statement",
+    "check": "Finite-flat degree2 push/pull and graph correspondences give both trace identities even in characteristic2. Pullback of incidence sums factor classes; exceptional sign and beta multiplicity follow from q*E and q^*beta=2E. Blowup E² pushes to -diagonal.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-hilbert-trace-identities",
+    "original_number": "11",
+    "delivered_number": "16",
+    "kind": "equation",
+    "check": "q_*q^*=2 and q^*q_*=1+sigma derive from finite flat degree2 correspondence.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-hilbert-pullback-identities",
+    "original_number": "12",
+    "delivered_number": "17",
+    "kind": "equation",
+    "check": "Incidence pulls to alpha1+alpha2, beta pulls to2E; valid before characteristic specialization.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-hilbert-blowup-identities",
+    "original_number": "13",
+    "delivered_number": "18",
+    "kind": "equation",
+    "check": "Blowup codimension2: r_*E=0 and r_*E²=-Delta; exceptional line restriction O(-1).",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "rem-surface-hilbert-boundary-two",
+    "original_number": "6.4",
+    "delivered_number": "7.4",
+    "kind": "statement",
+    "check": "In characteristic2, discriminant reduces to t² while reduced boundary t=0 pulls to exceptional multiplicity1. Its residual map is x↦x² of inseparable degree2; beta=2D, unlike odd characteristic beta=D. Exact reduction mod2 verifies both multiplicities.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "lem-surface-hilbert-finite-abelian",
+    "original_number": "6.5",
+    "delivered_number": "7.5",
+    "kind": "statement",
+    "check": "Biswas–Hogadi Cor1.3 holds in all characteristics and identifies geometric pi1 of Hilb² with abelianization. The earlier q=0 Kummer/Artin–Schreier argument applies without assuming pi1(S) abelian.",
+    "verdict": "moved; duplicate argument replaced by exact earlier lemma reference"
+  },
+  {
+    "label": "lem-surface-hilbert-arithmetic-cover",
+    "original_number": "6.6",
+    "delivered_number": "7.6",
+    "kind": "statement",
+    "check": "A lift of arithmetic Frobenius generates a procyclic subgroup mapping isomorphically to Zhat: its powers extend continuously from Zhat and the projection is identity. Finite kernel makes this subgroup open; resulting degree|G| cover is geometrically connected and simply connected. No k-point required.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "lem-surface-hilbert-ga-injection",
+    "original_number": "6.7",
+    "delivered_number": "7.7",
+    "kind": "statement",
+    "check": "A trivialized pulled-back additive torsor yields constants c_h on proper connected cover. At any fixed point c_h=0; generators with fixed points force all c_h=0; invariant section descends through the quotient. No averaging by2 and no invalid wild-group invariants exactness.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "lem-surface-hilbert-coherent-cover",
+    "original_number": "6.8",
+    "delivered_number": "7.8",
+    "kind": "statement",
+    "check": "Use maximal finite abelian cover T→S, disjoint graph blowups of T², wreath-product action and multiplication kernel H. Stabilizers belong to H, so residual G action is free. Quotient Q is the geometric universal cover. Blowup preserves H1; anti-diagonal G invariants vanish using trace by |G| prime to p. Fixed-point involutions generate H and additive-torsor lemma injects H1(OQ), including p=2.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-hilbert-relative-quotient",
+    "original_number": "14",
+    "delivered_number": "19",
+    "kind": "equation",
+    "check": "Relative quotient by (G×G)⋊S2 recovers M and intermediate quotient Q; finite quotient and free residual action checked.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-hilbert-h1-blowup",
+    "original_number": "15",
+    "delivered_number": "20",
+    "kind": "equation",
+    "check": "Blowup along disjoint smooth graphs leaves coherent H1 of product unchanged; Kunneth gives two summands.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-hilbert-h1-invariants",
+    "original_number": "16",
+    "delivered_number": "21",
+    "kind": "equation",
+    "check": "Anti-diagonal action has invariants H1(T)^G in each factor, zero by trace and H1(S)=0.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "lem-surface-hilbert-ample-pairing",
+    "original_number": "6.9",
+    "delivered_number": "7.9",
+    "kind": "statement",
+    "check": "Relative exceptional ampleness plus base ample produces A with q*A=a(h1+h2)-nu E. Increase a until c=a²h²-2nu²>0. Enumerated product intersection distributions and exceptional pushforward yield c(alpha.gamma)+2a²(alpha.h)(gamma.h); the degree2 quotient normalization is essential.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-hilbert-A-pullback",
+    "original_number": "17",
+    "delivered_number": "22",
+    "kind": "equation",
+    "check": "Relative exceptional polarization and large base polarization give the stated a,nu form.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-hilbert-positive-c",
+    "original_number": "18",
+    "delivered_number": "23",
+    "kind": "equation",
+    "check": "With fixed nu>0, h²>0 and sufficiently large a give strict positivity.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-hilbert-pairing",
+    "original_number": "19",
+    "delivered_number": "24",
+    "kind": "equation",
+    "check": "Exact product/blowup enumeration gives the two coefficients; known P2 test and omitted-degree2 false control.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "lem-surface-hilbert-two-cuts",
+    "original_number": "6.10",
+    "delivered_number": "7.10",
+    "kind": "statement",
+    "check": "Two Poonen cuts with large degrees preserve q=0 and pi1, have class mdL², and give numerical conditions by the earlier fixed-threefold calculation. Earlier proof did not use the fibration for its Chern/asymptotic step, so reuse is valid.",
+    "verdict": "moved; duplicate Chern calculation consolidated"
+  },
+  {
+    "label": "eq-surface-hilbert-Y-class",
+    "original_number": "20",
+    "delivered_number": "25",
+    "kind": "equation",
+    "check": "Two divisors of degrees m,d in L have product md c1(L)².",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-hilbert-K-square",
+    "original_number": "21",
+    "delivered_number": "11",
+    "kind": "equation",
+    "check": "Identical adjunction formula moved to the earlier fixed-threefold calculation; no stronger hypothesis needed.",
+    "verdict": "moved; duplicate calculation consolidated"
+  },
+  {
+    "label": "eq-surface-hilbert-c-two",
+    "original_number": "22",
+    "delivered_number": "12",
+    "kind": "equation",
+    "check": "Identical conormal formula moved to the earlier fixed-threefold calculation; no stronger hypothesis needed.",
+    "verdict": "moved; duplicate calculation consolidated"
+  },
+  {
+    "label": "eq-surface-hilbert-pg",
+    "original_number": "23",
+    "delivered_number": "display in Lemma 7.10",
+    "kind": "equation",
+    "check": "Serre duality and exact divisor sequence give pg(Y)=chi(omega_V(dH))-chi(omega_V)+h0(omega_V); leading coefficient H³/6 positive. Display retained without a separate repeated equation number.",
+    "verdict": "moved; duplicate calculation consolidated"
+  },
+  {
+    "label": "eq-surface-hilbert-u-v",
+    "original_number": "24",
+    "delivered_number": "26",
+    "kind": "equation",
+    "check": "Push/pull along incidence, cover and surface embedding has correct twists/codimensions and is adjoint by projection formula.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "eq-surface-hilbert-vu",
+    "original_number": "25",
+    "delivered_number": "27",
+    "kind": "equation",
+    "check": "Projection formula with [Y], cover degree e and nondegenerate surface pairing gives e m d[c alpha+2a²(alpha.h)h]. Nonzero c makes Tate transfer invertible modulo divisor classes.",
+    "verdict": "correct as printed"
+  },
+  {
+    "label": "prop-surface-strictness",
+    "original_number": "7.1",
+    "delivered_number": "8.1",
+    "kind": "statement",
+    "check": "For r=5 unless p=5, then r=7, every nonidentity diagonal element has four distinct eigenvalues; fixed coordinate points miss Fermat surface. Free quotient has pi1=C_r and q=0 by prime-to-p trace. Cuts of quotient×P1 preserve group and impose same bounds. Roots-of-unity field extension belongs only to strictness example. Finite exponent controls computed.",
+    "verdict": "correct as printed"
+  }
+]

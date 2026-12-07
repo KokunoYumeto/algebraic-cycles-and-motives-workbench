@@ -1,0 +1,62 @@
+{
+  "point_counts_F2": {
+    "E0": 3,
+    "E5": 5,
+    "E1": 1
+  },
+  "point_counts_F16": {
+    "E0": 9,
+    "E5": 25,
+    "E1": 25
+  },
+  "gradient_common_zeros_over_F16": {
+    "E0": 0,
+    "E5": 0,
+    "E1": 0
+  },
+  "F16_seed": [
+    6,
+    2
+  ],
+  "seed_frobenius_orbit": [
+    [
+      6,
+      2
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      7,
+      5
+    ]
+  ],
+  "seed_order": 5,
+  "all_E1_F16_points_killed_by_5": true,
+  "valuation_k_range": [
+    1,
+    500
+  ],
+  "valuation_r_range": [
+    1,
+    6
+  ],
+  "frobenius_centralizer_dimension": 2,
+  "unit_matrix_kernel_max_sample": 6,
+  "negative_controls_rejected": [
+    "singular cubic gradient",
+    "modified seed off curve",
+    "false constant valuation",
+    "false scalar centralizer",
+    "ordinary kernel called additive",
+    "false pushout relation t^2=0",
+    "rank-deficient unit detector",
+    "right exactness of unipotent invariants"
+  ],
+  "status": "PASS; finite checks only, with algebraic proofs required for infinite assertions"
+}

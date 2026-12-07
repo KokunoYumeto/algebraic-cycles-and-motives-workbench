@@ -1,0 +1,170 @@
+[
+  {
+    "key": "bucur_kedlaya",
+    "url": "https://www.numdam.org/item/10.5802/jtnb.810.pdf",
+    "path": "tmp/sources/p01_new_root/bucur_kedlaya.pdf",
+    "bytes": 778769,
+    "sha256": "243b8695ff95f602b16bb872954220e9d0120b84d0402940165d1ccbb350b4e4"
+  },
+  {
+    "key": "poonen_containing",
+    "url": "https://arxiv.org/pdf/1012.0628",
+    "path": "tmp/sources/p01_new_root/poonen_containing.pdf",
+    "bytes": 148604,
+    "sha256": "bac5b39b376df12329f17cc67f81b9d22af5044b7174c501b7ba0ac0eb7b3d9b"
+  },
+  {
+    "key": "gt_support",
+    "url": "https://arxiv.org/pdf/math/0608587",
+    "path": "tmp/sources/p01_new_root/gt_support.pdf",
+    "bytes": 142870,
+    "sha256": "5c207c77d58896b0d870f9f530ce29aa5143265f5ab0a785bce524a8d62acbac"
+  },
+  {
+    "key": "gt_correction",
+    "url": "https://arxiv.org/pdf/0806.0658",
+    "path": "tmp/sources/p01_new_root/gt_correction.pdf",
+    "bytes": 192366,
+    "sha256": "4066bb2b575be826530d3ef04c2e319caacec91c1e8ddb1ffd933d8685e29807"
+  },
+  {
+    "key": "milne_adt",
+    "url": "https://www.jmilne.org/math/Books/ADTnot.pdf",
+    "path": "tmp/sources/p01_new_root/milne_adt.pdf",
+    "bytes": 2136045,
+    "sha256": "2c6195ec76a974f3f336c77cb71cc3845b018aad2d43136716b3477a3bc5fb31"
+  },
+  {
+    "key": "kahn_chow",
+    "url": "https://www.numdam.org/item/ASENS_2003_4_36_6_977_0.pdf",
+    "path": "tmp/sources/p01_new_root/kahn_chow.pdf",
+    "bytes": 280157,
+    "sha256": "76c10d7458106729eae7804f9554adc00e872f1d85ddd66f7f2f9269c201f536"
+  },
+  {
+    "key": "milne_cm",
+    "url": "https://www.jmilne.org/math/articles/1999bP.pdf",
+    "path": "tmp/sources/p01_new_root/milne_cm.pdf",
+    "bytes": 343582,
+    "sha256": "8a5a670a77cc814667f6268b35451a1c23b726bc43cda379c67bfaf32306c181"
+  },
+  {
+    "key": "gabber_azumaya",
+    "url": "https://www.math.columbia.edu/~dejong/papers/2-gabber.pdf",
+    "path": "tmp/sources/p01_new_root/gabber_azumaya.pdf",
+    "bytes": 156063,
+    "sha256": "c10a572d306d167b850f93ac6ae3024b058eac4043eba1b7c6ea4ab136d83023"
+  },
+  {
+    "key": "fu_vial",
+    "url": "https://ems.press/content/serial-article-files/45760",
+    "path": "tmp/sources/p01_new_root/fu_vial.pdf",
+    "bytes": 129865,
+    "sha256": "1436bdffc6a536ed62c80629c93653f6be5ce16162863e6bcc989f8b0fc1cb8a",
+    "disposition": "REJECTED: publisher resource was unrelated journal exercise; never used as Fu–Vial source. Correct author PDF obtained separately."
+  },
+  {
+    "key": "geisser_weil",
+    "url": "https://arxiv.org/pdf/math/0404425",
+    "path": "tmp/sources/p01_new_root/geisser_weil.pdf",
+    "bytes": 263509,
+    "sha256": "1e740fd58ea2220c10ab63f45d4a52c208bebdc5e7b86d8d54f1d5ea79aa0276"
+  },
+  {
+    "key": "ctss",
+    "url": "https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/CTSS.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "key": "mvw",
+    "url": "https://www.claymath.org/library/monographs/cmim02.pdf",
+    "path": "tmp/sources/p01_new_root/mvw.pdf",
+    "bytes": 1404431,
+    "sha256": "1197e239873e2a7f7f4dcbd1d115af67281a6d0867eff8816cc630b86b67f020"
+  },
+  {
+    "key": "ctss",
+    "url": "https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/CTSansucSoule.pdf",
+    "path": "tmp/sources/p01_new_root/ctss.pdf",
+    "bytes": 3415514,
+    "sha256": "a492c4a8b87e90644100ddf86be329a437b9617cde2f18ee0911f7eb96c9f647"
+  },
+  {
+    "key": "fu_vial",
+    "url": "https://www.math.uni-bielefeld.de/~vial/CubicFourfolds.pdf",
+    "path": "tmp/sources/p01_new_root/fu_vial.pdf",
+    "bytes": 429388,
+    "sha256": "7745643fa70365aedda2f3d1b96d52f4e17bf0022653a74724cfba85cb8e6eed"
+  },
+  {
+    "key": "balkan_schreieder",
+    "url": "https://www.iag.uni-hannover.de/fileadmin/iag/homepages/schreieder/publications/birational_invariants_and_cycle_conjectures.pdf",
+    "path": "tmp/sources/p01_new_root/balkan_schreieder.pdf",
+    "bytes": 448244,
+    "sha256": "2e1eb3ef01e946e2ab4e3b9ad6a9d288518cc2f532b819037d04da0e603548b3"
+  },
+  {
+    "key": "lichtenbaum_curves",
+    "url": "https://www.numdam.org/item/10.1112/S0010437X04001150.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "key": "poitou_mazur_rubin",
+    "url": "https://www.math.uci.edu/~krubin/rt.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "key": "lichtenbaum_curves",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E70A59FA79C01CDBCD940699A72A6F59/S0010437X04001150a.pdf/the-weil-etale-topology-on-schemes-over-finite-fields.pdf",
+    "path": "tmp/sources/p01_new_root/lichtenbaum_curves.pdf",
+    "bytes": 269878,
+    "sha256": "5a307a09d637cf653251307b6bc56fe88d204286c7c161e826929c06cb28e644"
+  },
+  {
+    "key": "poitou_mazur_rubin",
+    "url": "https://escholarship.org/content/qt3nx8s5vn/qt3nx8s5vn.pdf",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "key": "melo_viviani",
+    "url": "https://arxiv.org/pdf/1007.4519",
+    "path": "tmp/sources/p01_new_root/melo_viviani.pdf",
+    "bytes": 629626,
+    "sha256": "16855562278a880ece3094e3b2da9265699983ef789cbf06b40342164b169947"
+  },
+  {
+    "key": "vhs_cm",
+    "url": "https://hexagonmath.org/pdf/2610.00259v2",
+    "path": "tmp/sources/p01_new_root/vhs_cm.pdf",
+    "bytes": 528565,
+    "sha256": "9be30b902500875b75a47fc828e15f58291a1ea18b55fbeae8da9cc15a3005f9"
+  },
+  {
+    "key": "openai_cm",
+    "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf",
+    "path": "tmp/sources/p01_new_root/openai_cm.pdf",
+    "bytes": 427045,
+    "sha256": "6e3e66a407773ad5091d4cb48d9b4dc55a69c58fb0948a88daf19f3bb21bf27b"
+  },
+  {
+    "key": "poitou_mazur_rubin",
+    "url": "https://arxiv.org/pdf/0904.3709",
+    "path": "tmp/sources/p01_new_root/poitou_mazur_rubin.pdf",
+    "bytes": 375933,
+    "sha256": "3254bed3e6ebfa9f9bd8268ba66526e7b44374ea514d03795fb34e883d9c905a"
+  },
+  {
+    "key": "scavia_suzuki",
+    "url": "https://api.algebraicgeometry.nl/Article/21173/2025-5-019.pdf",
+    "path": "tmp/sources/p01_new_root/scavia_suzuki.pdf",
+    "bytes": 562479,
+    "sha256": "4e88a300cfa97c61eb7484752e42c1964e9e1f4614392860f60bbdeef403a864"
+  },
+  {
+    "key": "ct_kahn",
+    "url": "https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/CTKahnKtheory11oct2012.pdf",
+    "path": "tmp/sources/p01_new_root/ct_kahn.pdf",
+    "bytes": 466641,
+    "sha256": "97b57ec099a306209cf82e588746c9ca673bc8bb5741d8e65d17ee9f5e825a39"
+  }
+]

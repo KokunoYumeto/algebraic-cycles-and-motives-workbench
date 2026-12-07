@@ -1,0 +1,57 @@
+{
+  "input_rows": 113,
+  "unique_work_rows": 103,
+  "merges": [
+    {
+      "title": "The rational Hodge conjecture for CM abelian varieties",
+      "primary": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/build/sections/01-introduction.tex",
+      "additional": "https://raw.githubusercontent.com/openai/math/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf"
+    },
+    {
+      "title": "Positivity of Hodge bundles of abelian varieties over some function fields",
+      "primary": "https://arxiv.org/abs/1808.03960",
+      "additional": "https://doi.org/10.1112/S0010437X21007430"
+    },
+    {
+      "title": "The probability that a complete intersection is smooth",
+      "primary": "https://www.numdam.org/item/10.5802/jtnb.810.pdf",
+      "additional": "https://jtnb.centre-mersenne.org/item/10.5802/jtnb.810.pdf"
+    },
+    {
+      "title": "Bertini theorems over finite fields",
+      "primary": "https://math.mit.edu/~poonen/papers/bertini.pdf",
+      "additional": "https://doi.org/10.4007/annals.2004.160.1099"
+    },
+    {
+      "title": "A variational Tate conjecture in crystalline cohomology",
+      "primary": "https://arxiv.org/abs/1408.6783",
+      "additional": "https://doi.org/10.4171/JEMS/907"
+    },
+    {
+      "title": "The Stacks Project",
+      "primary": "https://stacks.math.columbia.edu/",
+      "additional": "https://stacks.math.columbia.edu/tag/0B91"
+    },
+    {
+      "title": "An approach to the Tate conjecture for surfaces over a finite field",
+      "primary": "https://arxiv.org/abs/2505.07337v1",
+      "additional": "https://webusers.imj-prg.fr/~bruno.kahn/preprints/Tentative3.pdf"
+    },
+    {
+      "title": "On the Tate conjecture for divisors on varieties with $h^{2,0}=1$ in positive characteristics",
+      "primary": "https://arxiv.org/abs/2207.11904v4",
+      "additional": "https://doi.org/10.1515/crelle-2025-0042"
+    },
+    {
+      "title": "On the fundamental group of a variety with quotient singularities",
+      "primary": "https://arxiv.org/abs/1311.6086v1",
+      "additional": "https://doi.org/10.1093/imrn/rnt261"
+    },
+    {
+      "title": "Algebraic families on an algebraic surface",
+      "primary": "https://pi.math.cornell.edu/~mike/7670-fa20/references/fogarty-1968.pdf",
+      "additional": "https://doi.org/10.2307/2373541"
+    }
+  ],
+  "exception": "Milne survey chapter and course notes are separate works."
+}

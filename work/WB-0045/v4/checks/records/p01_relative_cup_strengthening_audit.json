@@ -1,0 +1,20 @@
+{
+  "id": "p01_relative_unit_criterion_strengthening",
+  "date": "2026-12-06",
+  "original_parent_label": "thm-brauer-prime-uniform-equivalence",
+  "original_parent_number": "B",
+  "merged_number": "D",
+  "classification": "mathematics: valid strengthening of an already valid assertion",
+  "claim": "Under T_p: finite relative prime-to-p Brauer cokernel iff full localized relative quotient finitely generated iff f*C_S=C_X iff global-unit cokernel torsion; last equivalence unconditional.",
+  "verdict": "PASS on independent targeted argument and exact integrated text",
+  "source_tex_sha256": "bd633fa0f2d98a94af5e6f2437d6f3cd9fc172614c0a67bb1e25fb2de875356f",
+  "proof_controls": [
+    "power map on G_m, including degree divisible by p",
+    "rank-deficient unit map G_m to finite field",
+    "infinite bounded-p torsion units on dual-number affine line",
+    "nontorsion finite-rank source can map to finite torsion",
+    "failure without finite generation of the source quotient"
+  ],
+  "record": "p01_relative_cup_strengthening.md",
+  "independence_limit": "Checker had read original manuscript proofs; this new criterion was checked independently from root proposal, not as a statement-only reconstruction."
+}

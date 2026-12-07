@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "geometry_checks.py"
+  ],
+  "fresh_directory_files": [
+    "geometry_checks.py",
+    "expected_output.json"
+  ],
+  "output_matches": true,
+  "stdout_sha256": "b81f8b5ed90c81f6ac1ed222679d3533dfbb693ec47368759985bce696d46ef7",
+  "script_sha256": "555c3ea9eda90d11167b525340977bf12f4318541752f31c0b5b792119a2b338",
+  "stderr": "",
+  "scope": "Exact finite checks; does not certify external cohomology theorems."
+}

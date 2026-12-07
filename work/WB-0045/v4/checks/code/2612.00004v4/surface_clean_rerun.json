@@ -1,0 +1,11 @@
+{
+  "date_utc": "2026-12-06",
+  "exit_code": 0,
+  "only_delivered_inputs": [
+    "surface_checks.py",
+    "surface_checks_output.txt"
+  ],
+  "stdout_matches_expected": true,
+  "script_sha256": "809afcfb2050e2bf00f2c7fcd41b8dd0dc4bdfb88257a0d5b827926f8680c570",
+  "stdout_sha256": "3f9444d2a50057118c85ca6dc7291ce0bb0947d86a49027736be7f1879483677"
+}

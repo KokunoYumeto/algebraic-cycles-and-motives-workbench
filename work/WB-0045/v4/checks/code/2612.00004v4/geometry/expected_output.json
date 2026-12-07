@@ -1,0 +1,133 @@
+{
+  "chern_whitney_checks": 6,
+  "finite_jet_probabilities": [
+    {
+      "bad": 1,
+      "bound": "1/16",
+      "dimension": 3,
+      "prefix": 1,
+      "probability": "1/16",
+      "total": 16
+    },
+    {
+      "bad": 1,
+      "bound": "1/32",
+      "dimension": 4,
+      "prefix": 1,
+      "probability": "1/32",
+      "total": 32
+    },
+    {
+      "bad": 46,
+      "bound": "1/16",
+      "dimension": 4,
+      "prefix": 2,
+      "probability": "23/512",
+      "total": 1024
+    }
+  ],
+  "negative_controls": {
+    "omitted_orientation_rejected": true,
+    "perturbed_quadric_relation_rejected": true,
+    "unsigned_triangle_rejected": true,
+    "wrong_chern_sign_rejected": true,
+    "zero_gradient_not_smooth": true
+  },
+  "product_surface_intersections": [
+    {
+      "K2": 5082968,
+      "c2": 5198644,
+      "degrees": [
+        121
+      ],
+      "leading_slope": "1",
+      "slope": "10502/10741"
+    },
+    {
+      "K2": 5017851366,
+      "c2": 3795035046,
+      "degrees": [
+        121,
+        121
+      ],
+      "leading_slope": "4/3",
+      "slope": "57121/43201"
+    },
+    {
+      "K2": 1415817180726,
+      "c2": 1173280988886,
+      "degrees": [
+        241,
+        841
+      ],
+      "leading_slope": "1170724/968043",
+      "slope": "1164241/964801"
+    },
+    {
+      "K2": 195993399630448794,
+      "c2": 117932749049469618,
+      "degrees": [
+        121,
+        121,
+        121,
+        121,
+        121
+      ],
+      "leading_slope": "5/3",
+      "slope": "1259399/757803"
+    }
+  ],
+  "quadric_pencil": {
+    "base_points": 78,
+    "conjugate_complement": 2723,
+    "polar_determinant_mod7": "-3*t**4 + t**2 + 2*t",
+    "primitive_minus_rank": 1,
+    "primitive_plus_rank": 4,
+    "projective_points": 2801,
+    "split_complement": 2079
+  },
+  "snc_chain_checks": [
+    {
+      "edge_kernel": 0,
+      "edges": 1,
+      "triangle_rank": 0,
+      "vertices": 2
+    },
+    {
+      "edge_kernel": 1,
+      "edges": 3,
+      "triangle_rank": 1,
+      "vertices": 3
+    },
+    {
+      "edge_kernel": 3,
+      "edges": 6,
+      "triangle_rank": 3,
+      "vertices": 4
+    },
+    {
+      "edge_kernel": 6,
+      "edges": 10,
+      "triangle_rank": 6,
+      "vertices": 5
+    },
+    {
+      "edge_kernel": 10,
+      "edges": 15,
+      "triangle_rank": 10,
+      "vertices": 6
+    },
+    {
+      "edge_kernel": 15,
+      "edges": 21,
+      "triangle_rank": 15,
+      "vertices": 7
+    },
+    {
+      "edge_kernel": 21,
+      "edges": 28,
+      "triangle_rank": 21,
+      "vertices": 8
+    }
+  ]
+}

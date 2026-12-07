@@ -1,0 +1,14 @@
+key	url	bytes	sha256	status
+yuan_1808.03960	https://arxiv.org/pdf/1808.03960	415364	1115cd76d697893ca62b84b6a814f4cf25de9506600b7322c2cbba138fb211bc	opened and matched Theorems 1.1, 1.6, 4.3, 4.5; Lemmas 4.2, 4.4; section 4.2
+poonen_bertini	https://math.mit.edu/~poonen/papers/bertini.pdf	424896	52bbee7fc56a181b5c745d729a9125e4bfd702a5a860058043874bfba0d17e9d	downloaded; matching in progress
+morrow_1408.6783	https://arxiv.org/pdf/1408.6783	369048	69b10b10d7793a61c7a87fa483f001418a8144cb0926a6031680ce8fad7fcde3	downloaded; matching in progress
+ambrosi_1810.06480	https://arxiv.org/pdf/1810.06480	295400	4e09e1f28185b88047b44d5ac76ece8ab70971114283d0346cd810a6a89686b4	downloaded; matching in progress
+kahn_2205.05287	https://arxiv.org/pdf/2205.05287	236971	ec9d379203c9ce36b19a269c8df008d813252d17ba86437b6a852ca424cd0dc0	downloaded; matching in progress
+hamacher_yang_zhao_2207.11904v4	https://arxiv.org/pdf/2207.11904v4	752220	7dc1b419eeef7dd2b272e71c13ba47d4754fa5cb8b96c542b27faa2f04cdc85a	downloaded; matching in progress
+guo_yang_2501.18541v2	https://arxiv.org/pdf/2501.18541v2	767349	3b444a358a59a14a7cf85d1b2e21b82bc61581da6741e3e4114c3575b1b361fe	downloaded; matching in progress
+kahn_2505.07337v1	https://arxiv.org/pdf/2505.07337v1	300329	452b812628c5e0c73d0fbd5a2505d290c5224dc19322853c41f103d8f747da14	downloaded; matching in progress
+biswas_hogadi_1311.6086v1	https://arxiv.org/pdf/1311.6086v1	243394	ae74bdce4fef9cdb78cab4506e9f90228847a3e14d1fc34be01d84c5c88db9aa	downloaded; matching in progress
+ertl_keller_qin_2012.01337v4	https://arxiv.org/pdf/2012.01337v4	1032316	d5d6de17e68929718fb79587402bbba2d215aec6cb3bd427fc92eb5fe54f2065	downloaded; matching in progress
+deligne_weil_1974	https://www.numdam.org/item/PMIHES_1974__43__273_0.pdf	3582172	8392b345d4854e6dc55fb42cfc0b616d941935983723627237239a87348f42e5	downloaded; matching in progress
+fogarty_1968	https://pi.math.cornell.edu/~mike/7670-fa20/references/fogarty-1968.pdf	893741	f1a69853b7e20e1d94e62370e6502c72953dc7174e742f3e63346fe0c76b08bf	downloaded; matching in progress
+kleiman_standard_1994	https://download.uni-mainz.de/mathematik/Algebraische%20Geometrie/Lehre/WS23.Padische1994.Kleiman.Standard.Conjectures.pdf	850276	0fca42935d8908ded002bb36675a3fe0863fce18279af36ab0fd33b879591ecf	downloaded; matching in progress

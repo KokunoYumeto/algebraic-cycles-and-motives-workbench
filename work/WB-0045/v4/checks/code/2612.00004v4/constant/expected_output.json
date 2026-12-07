@@ -1,0 +1,366 @@
+{
+  "augmentation_modules": [
+    {
+      "coinvariant_order": 2,
+      "fixed_order": 2,
+      "m": 2,
+      "n": 2
+    },
+    {
+      "coinvariant_order": 2,
+      "fixed_order": 2,
+      "m": 2,
+      "n": 4
+    },
+    {
+      "coinvariant_order": 3,
+      "fixed_order": 3,
+      "m": 3,
+      "n": 3
+    },
+    {
+      "coinvariant_order": 3,
+      "fixed_order": 3,
+      "m": 3,
+      "n": 6
+    },
+    {
+      "coinvariant_order": 4,
+      "fixed_order": 4,
+      "m": 4,
+      "n": 4
+    },
+    {
+      "coinvariant_order": 4,
+      "fixed_order": 4,
+      "m": 4,
+      "n": 8
+    },
+    {
+      "coinvariant_order": 5,
+      "fixed_order": 5,
+      "m": 5,
+      "n": 5
+    },
+    {
+      "coinvariant_order": 5,
+      "fixed_order": 5,
+      "m": 5,
+      "n": 10
+    },
+    {
+      "coinvariant_order": 1,
+      "fixed_order": 1,
+      "m": 3,
+      "n": 4
+    }
+  ],
+  "elliptic_curves": {
+    "E1_F3": {
+      "coefficients": [
+        0,
+        0,
+        0,
+        -1,
+        -1
+      ],
+      "discriminant_mod_p": 1,
+      "orders": [
+        1
+      ],
+      "p": 3,
+      "points": [
+        null
+      ],
+      "trace": 3
+    },
+    "E5_F2": {
+      "coefficients": [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "discriminant_mod_p": 1,
+      "orders": [
+        1,
+        5,
+        5,
+        5,
+        5
+      ],
+      "p": 2,
+      "points": [
+        null,
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "trace": -2
+    },
+    "alpha2_example_F2": {
+      "coefficients": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "discriminant_mod_p": 1,
+      "orders": [
+        1,
+        3,
+        3
+      ],
+      "p": 2,
+      "points": [
+        null,
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "trace": 0
+    },
+    "ordinary_F2": {
+      "coefficients": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "discriminant_mod_p": 1,
+      "orders": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "p": 2,
+      "points": [
+        null,
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "trace": -1
+    }
+  },
+  "exact_polynomial_witnesses": {
+    "all_passed": true,
+    "checked": 1260,
+    "heights": [
+      1,
+      5
+    ],
+    "primes": [
+      2,
+      3,
+      5,
+      7
+    ]
+  },
+  "gaussian_shears": {
+    "all_passed": true,
+    "box": [
+      -7,
+      7
+    ],
+    "tested": 224
+  },
+  "negative_controls_rejected": {
+    "Frobenius_monomials_all_independent": true,
+    "all_principal_unit_orders_equal_maximum": true,
+    "augmentation_cokernel_always_order_m": true,
+    "cusp_m_equals_previous_power": true,
+    "mixed_Gram_off_diagonal_zero": true,
+    "omit_trace_one_endomorphism": true,
+    "ordinary_curve_has_Z2_squared": true,
+    "wrong_dual_action_on_E5_points": true
+  },
+  "nodal_graph_ranks": {
+    "max_valence": 3,
+    "tested_ranks": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ]
+  },
+  "nodal_surface": {
+    "Artin_Tate_special": "1",
+    "intersection_determinant": -3,
+    "predicted_Br_order": "1",
+    "shear_orders_checked": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ]
+  },
+  "scope": "Exact finite controls only; no claim to compute infinite cohomology.",
+  "truncated_principal_units": [
+    {
+      "cyclic_multiplicities": [
+        1
+      ],
+      "m": 2,
+      "order": 2,
+      "p": 2
+    },
+    {
+      "cyclic_multiplicities": [
+        0,
+        1
+      ],
+      "m": 3,
+      "order": 4,
+      "p": 2
+    },
+    {
+      "cyclic_multiplicities": [
+        1,
+        0,
+        1
+      ],
+      "m": 5,
+      "order": 16,
+      "p": 2
+    },
+    {
+      "cyclic_multiplicities": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "m": 9,
+      "order": 256,
+      "p": 2
+    },
+    {
+      "cyclic_multiplicities": [
+        1
+      ],
+      "m": 2,
+      "order": 3,
+      "p": 3
+    },
+    {
+      "cyclic_multiplicities": [
+        1,
+        1
+      ],
+      "m": 4,
+      "order": 27,
+      "p": 3
+    },
+    {
+      "cyclic_multiplicities": [
+        4,
+        1,
+        1
+      ],
+      "m": 10,
+      "order": 19683,
+      "p": 3
+    },
+    {
+      "cyclic_multiplicities": [
+        1
+      ],
+      "m": 2,
+      "order": 5,
+      "p": 5
+    },
+    {
+      "cyclic_multiplicities": [
+        3,
+        1
+      ],
+      "m": 6,
+      "order": 3125,
+      "p": 5
+    }
+  ]
+}

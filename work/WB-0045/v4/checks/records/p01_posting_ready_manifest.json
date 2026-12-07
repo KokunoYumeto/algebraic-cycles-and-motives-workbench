@@ -1,0 +1,44 @@
+{
+  "paper": "2612.00004v4",
+  "status": "posting-ready",
+  "assembled_utc": "2026-12-06T23:45:24.038559+00:00",
+  "approval": "records/p01_final_release_referee_receipt.json",
+  "files": {
+    "AUDIT_WAITING_PAPERS_20261206_2612.00004v4.pdf": {
+      "bytes": 1340697,
+      "sha256": "3b70e58e36336812e05dbab1a649a6118d79a58504e50abbbe8e53fa7e56cde0"
+    },
+    "AUDIT_WAITING_PAPERS_20261206_2612.00004v4.tex": {
+      "bytes": 582192,
+      "sha256": "12e31bd7a4db2ddf76c715f2e61efe79235b9d20bd7bd1a59d7267619e388ee4"
+    },
+    "BUILD.md": {
+      "bytes": 3914,
+      "sha256": "ee3042c8f7216d99819e4797c5c34fccd734a64d43ce2a6d958ce53bdc9e90b4"
+    }
+  },
+  "counts": {
+    "pages": 147,
+    "abstract_visible_words": 197,
+    "formal_statements": 113,
+    "proof_environments": 105,
+    "manuscript_used_bib_keys": 103,
+    "citation_occurrences": 222
+  },
+  "source_counts": {
+    "tsv_rows_before": 103,
+    "tsv_rows_after": 122,
+    "bib_entries_before": 104,
+    "bib_entries_after": 123,
+    "manuscript_used_bib_keys": 103,
+    "manuscript_citation_occurrences": 222,
+    "audit_only_bib_entries_before": 1,
+    "audit_only_bib_entries_after": 20,
+    "new_bib_entries": 19,
+    "new_distinct_works": 18,
+    "normalized_distinct_works_after": 113,
+    "normalized_manuscript_cited_works": 93,
+    "normalized_audit_only_works": 20
+  },
+  "events_count": 328
+}

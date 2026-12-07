@@ -1,0 +1,255 @@
+{
+  "source_sha256": "84cf95496181f2eba42e0dd4953fb9a5b1a2f9848ffa899d62c0a62ce3e7370a",
+  "assigned_range": [
+    1249,
+    2649
+  ],
+  "labels": [
+    {
+      "source_line": 1251,
+      "label": "lem-affine-line-finite-flat",
+      "original_number": "14.1",
+      "original_page": "36"
+    },
+    {
+      "source_line": 1326,
+      "label": "eq-brauer-alpha-two",
+      "original_number": "27",
+      "original_page": "39"
+    },
+    {
+      "source_line": 1357,
+      "label": "thm-brauer-affine-bases",
+      "original_number": "14.2",
+      "original_page": "40"
+    },
+    {
+      "source_line": 1450,
+      "label": "cor-brauer-affine-prank-zero",
+      "original_number": "14.3",
+      "original_page": "41"
+    },
+    {
+      "source_line": 1483,
+      "label": "thm-brauer-wild-all-affines",
+      "original_number": "14.4",
+      "original_page": "42"
+    },
+    {
+      "source_line": 1520,
+      "label": "thm-brauer-affine-multiplicative",
+      "original_number": "14.5",
+      "original_page": "44"
+    },
+    {
+      "source_line": 1547,
+      "label": "cor-brauer-affine-torus",
+      "original_number": "14.6",
+      "original_page": "45"
+    },
+    {
+      "source_line": 1567,
+      "label": "ex-brauer-cusp-finite-defect",
+      "original_number": "14.7",
+      "original_page": "45"
+    },
+    {
+      "source_line": 1585,
+      "label": "thm-brauer-bounded-wild-remainder",
+      "original_number": "14.8",
+      "original_page": "46"
+    },
+    {
+      "source_line": 1611,
+      "label": "prop-brauer-cusp-exponents",
+      "original_number": "14.9",
+      "original_page": "47"
+    },
+    {
+      "source_line": 1645,
+      "label": "cor-brauer-weak-normal-height",
+      "original_number": "14.10",
+      "original_page": "48"
+    },
+    {
+      "source_line": 1661,
+      "label": "ex-brauer-singular-infinite-period",
+      "original_number": "15.1",
+      "original_page": "49"
+    },
+    {
+      "source_line": 1689,
+      "label": "eq-brauer-singular-pushout-algebra",
+      "original_number": "28",
+      "original_page": "49"
+    },
+    {
+      "source_line": 1708,
+      "label": "eq-brauer-singular-closed-cover",
+      "original_number": "29",
+      "original_page": "50"
+    },
+    {
+      "source_line": 1797,
+      "label": "prop-brauer-infinite-period-cyclic",
+      "original_number": "15.2",
+      "original_page": "51"
+    },
+    {
+      "source_line": 1833,
+      "label": "thm-brauer-wild-shears",
+      "original_number": "15.3",
+      "original_page": "52"
+    },
+    {
+      "source_line": 1852,
+      "label": "eq-brauer-wild-shear-restriction",
+      "original_number": "30",
+      "original_page": "53"
+    },
+    {
+      "source_line": 1864,
+      "label": "thm-brauer-elliptic-bsd-test",
+      "original_number": "15.4",
+      "original_page": "53"
+    },
+    {
+      "source_line": 1898,
+      "label": "thm-brauer-elliptic-global-converse",
+      "original_number": "15.5",
+      "original_page": "55"
+    },
+    {
+      "source_line": 1936,
+      "label": "cor-brauer-elliptic-uniform",
+      "original_number": "15.6",
+      "original_page": "57"
+    },
+    {
+      "source_line": 1955,
+      "label": "thm-brauer-modular-inflation",
+      "original_number": "15.7",
+      "original_page": "58"
+    },
+    {
+      "source_line": 1985,
+      "label": "cor-brauer-finite-modular-tests",
+      "original_number": "15.8",
+      "original_page": "60"
+    },
+    {
+      "source_line": 2000,
+      "label": "thm-brauer-relative-saturation",
+      "original_number": "15.9",
+      "original_page": "61"
+    },
+    {
+      "source_line": 2020,
+      "label": "cor-brauer-surface-relative-finiteness",
+      "original_number": "15.10",
+      "original_page": "61"
+    },
+    {
+      "source_line": 2047,
+      "label": "thm-brauer-surface-full-lattice",
+      "original_number": "15.11",
+      "original_page": "62"
+    },
+    {
+      "source_line": 2098,
+      "label": "prop-brauer-nodal-saturation",
+      "original_number": "15.12",
+      "original_page": "65"
+    },
+    {
+      "source_line": 2125,
+      "label": "ex-brauer-surface-lattice-rank",
+      "original_number": "15.13",
+      "original_page": "66"
+    },
+    {
+      "source_line": 2130,
+      "label": "thm-brauer-abelian-shear-tate",
+      "original_number": "15.14",
+      "original_page": "66"
+    },
+    {
+      "source_line": 2155,
+      "label": "thm-brauer-finite-torus-transform",
+      "original_number": "15.15",
+      "original_page": "68"
+    },
+    {
+      "source_line": 2193,
+      "label": "cor-brauer-twisted-torus-all-primes",
+      "original_number": "15.16",
+      "original_page": "69"
+    },
+    {
+      "source_line": 2211,
+      "label": "thm-brauer-seminormal-norm",
+      "original_number": "15.17",
+      "original_page": "70"
+    },
+    {
+      "source_line": 2240,
+      "label": "ex-brauer-seminormal-norm-cusp",
+      "original_number": "15.18",
+      "original_page": "71"
+    },
+    {
+      "source_line": 2251,
+      "label": "thm-brauer-exact-seminormal-height",
+      "original_number": "15.19",
+      "original_page": "72"
+    },
+    {
+      "source_line": 2296,
+      "label": "cor-brauer-affine-homotopy-defect",
+      "original_number": "15.20",
+      "original_page": "74"
+    },
+    {
+      "source_line": 2325,
+      "label": "ex-brauer-h2-constant",
+      "original_number": "15.21",
+      "original_page": "75"
+    },
+    {
+      "source_line": 2333,
+      "label": "eq-brauer-h2-constant-result",
+      "original_number": "31",
+      "original_page": "75"
+    },
+    {
+      "source_line": 2365,
+      "label": "eq-brauer-h2-constant-kummer-one",
+      "original_number": "32",
+      "original_page": "76"
+    },
+    {
+      "source_line": 2407,
+      "label": "eq-brauer-h2-constant-kummer-two",
+      "original_number": "33",
+      "original_page": "76"
+    },
+    {
+      "source_line": 2454,
+      "label": "ex-brauer-kahn-normalization",
+      "original_number": "15.22",
+      "original_page": "77"
+    },
+    {
+      "source_line": 2523,
+      "label": "eq-brauer-kahn-frobenius",
+      "original_number": "34",
+      "original_page": "78"
+    },
+    {
+      "source_line": 2545,
+      "label": "eq-brauer-kahn-valuation",
+      "original_number": "35",
+      "original_page": "78"
+    }
+  ]
+}

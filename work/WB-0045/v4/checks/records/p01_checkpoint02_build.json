@@ -1,0 +1,8 @@
+{
+  "status": "provisional three-pass build; every-page visual inspection not performed",
+  "pages": 146,
+  "passes": 3,
+  "tex_sha256": "79919e5a238b0ce4618d97071b24464dd6fdb97dd62224b6282f47aacf793338",
+  "pdf_sha256": "17dff0d4b670a519773d2cd3d5631354ff492731d63b77190ad8d4985787bd5f",
+  "warnings": []
+}

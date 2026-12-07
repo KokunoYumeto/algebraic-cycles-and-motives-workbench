@@ -1,0 +1,101 @@
+[
+  {
+    "name": "ctop2002.pdf",
+    "url": "https://www.math.uni-bielefeld.de/lag/man/044.pdf",
+    "used_locator": "Theorem1.8(a), printed preprint pp6–7",
+    "download_utc": "2026-12-06T23:23:18+00:00",
+    "resolved_url": "https://www.math.uni-bielefeld.de/lag/man/044.pdf",
+    "status": "downloaded",
+    "bytes": 285475,
+    "sha256": "36507e2284c7d33bb5069ef9e692cc0ac9e18b12f2f32a71a3e8706502e0ef2f",
+    "local_path": "/workspace/scratch/26bba572f9b0/tmp/p01_fresh_sources/ctop2002.pdf"
+  },
+  {
+    "name": "spriano2000_chapter.pdf",
+    "url": "https://www.maths.tcd.ie/EMIS/journals/UW/gt/ftp/main/m3/m3-I-18.pdf",
+    "used_locator": "Section18.1.1 Theorem1(ii), p153",
+    "download_utc": "2026-12-06T23:23:18+00:00",
+    "resolved_url": "https://www.maths.tcd.ie/EMIS/journals/UW/gt/ftp/main/m3/m3-I-18.pdf",
+    "status": "downloaded",
+    "bytes": 126361,
+    "sha256": "a8fa6ff89cfccb017f274ed5453d180ce24639d9906a6548ff0c30166d7b7744",
+    "local_path": "/workspace/scratch/26bba572f9b0/tmp/p01_fresh_sources/spriano2000_chapter.pdf"
+  },
+  {
+    "name": "beli1711.00980v3.pdf",
+    "url": "https://arxiv.org/pdf/1711.00980v3",
+    "used_locator": "Proposition1.1; Lemma2.2(i)",
+    "download_utc": "2026-12-06T23:23:18+00:00",
+    "resolved_url": "https://arxiv.org/pdf/1711.00980v3",
+    "status": "downloaded",
+    "bytes": 268990,
+    "sha256": "c809c718bf5fc93cf87867a69c9af8e69534d17499a8eb0e6ad17557320663ff",
+    "local_path": "/workspace/scratch/26bba572f9b0/tmp/p01_fresh_sources/beli1711.00980v3.pdf"
+  },
+  {
+    "name": "liedtke_schroer_igusa.pdf",
+    "url": "https://www.math.uni-duesseldorf.de/~schroeer/publications_pdf/p-torsion-resubmit.pdf",
+    "used_locator": "Proposition3.3 and Theorem3.4, pp13–14",
+    "download_utc": "2026-12-06T23:23:18+00:00",
+    "resolved_url": "https://www.math.uni-duesseldorf.de/~schroeer/publications_pdf/p-torsion-resubmit.pdf",
+    "status": "downloaded",
+    "bytes": 428063,
+    "sha256": "1fb35ee1cc72b2920e1068bc1f563136da714394aca7e7fc881dda9b9e9b5489",
+    "local_path": "/workspace/scratch/26bba572f9b0/tmp/p01_fresh_sources/liedtke_schroer_igusa.pdf"
+  },
+  {
+    "name": "stacks_0H8E.html",
+    "url": "https://stacks.math.columbia.edu/tag/0H8E",
+    "used_locator": "Remark110.74.2",
+    "download_utc": "2026-12-06T23:23:18+00:00",
+    "resolved_url": "https://stacks.math.columbia.edu/tag/0H8E",
+    "status": "downloaded",
+    "bytes": 14408,
+    "sha256": "263f045faf7dfd1f6dd0ef296fe93e035739c471546d55465b8b77d6591ab3cc",
+    "local_path": "/workspace/scratch/26bba572f9b0/tmp/p01_fresh_sources/stacks_0H8E.html"
+  },
+  {
+    "name": "kulikov1941.pdf",
+    "url": "https://www.mathnet.ru/php/getFT.phtml?jrnid=sm&option_lang=rus&paperid=6054&what=fullt",
+    "used_locator": "Printed pp166–169",
+    "download_utc": "2026-12-06T23:23:18+00:00",
+    "resolved_url": "https://www.mathnet.ru/links/bb3d48e49b2d38e8aa181f4b6927eca1/sm6054.pdf",
+    "status": "downloaded",
+    "bytes": 1644731,
+    "sha256": "9ba04656aeba9993fd0da36d90628d7914164f85cd64900312611cb7c5aabc04",
+    "local_path": "/workspace/scratch/26bba572f9b0/tmp/p01_fresh_sources/kulikov1941.pdf"
+  },
+  {
+    "name": "spriano2000_cjm.pdf",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FC893254D50312D63EA5B11A59EFC5EA/S0008414X00019246a.pdf/well_ramified_extensions_of_complete_discrete_valuation_fields_with_applications_to_the_kato_conductor.pdf",
+    "used_locator": "Theorem2.2 p1274; Proposition4.1B pp1279–80; Theorem5.1 and Lemma5.2 pp1281–84",
+    "download_utc": "2026-12-06T23:23:18+00:00",
+    "resolved_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FC893254D50312D63EA5B11A59EFC5EA/S0008414X00019246a.pdf/well_ramified_extensions_of_complete_discrete_valuation_fields_with_applications_to_the_kato_conductor.pdf",
+    "status": "downloaded",
+    "bytes": 478965,
+    "sha256": "7c431b8aa4092c08a70c2c6f23e30f01c0372dda6b43353bd7a4238f02f92732",
+    "local_path": "/workspace/scratch/26bba572f9b0/tmp/p01_fresh_sources/spriano2000_cjm.pdf"
+  },
+  {
+    "name": "groth_brauer_ii.pdf",
+    "url": "https://www.numdam.org/item/SB_1964-1966__9__287_0.pdf",
+    "used_locator": "Corollary1.8, p293; Propositions1.4 and1.7; Lemma1.9",
+    "download_utc": "2026-12-06T23:23:18+00:00",
+    "resolved_url": "https://www.numdam.org/item/SB_1964-1966__9__287_0.pdf",
+    "status": "downloaded",
+    "bytes": 1579307,
+    "sha256": "90c128c2101bba5cf9699c92ae4da2e72fb4b1a873b1e0b992dc242eba3e4848",
+    "local_path": "/workspace/scratch/26bba572f9b0/tmp/p01_fresh_sources/groth_brauer_ii.pdf"
+  },
+  {
+    "name": "tate_oort1970.pdf",
+    "url": "https://www.numdam.org/item/ASENS_1970_4_3_1_1_0.pdf",
+    "used_locator": "Theorem2 and remarks, pp12–15",
+    "download_utc": "2026-12-06T23:23:18+00:00",
+    "resolved_url": "https://www.numdam.org/item/ASENS_1970_4_3_1_1_0.pdf",
+    "status": "downloaded",
+    "bytes": 2108333,
+    "sha256": "064cec666ea2082bc23ec5748b7b6db2fe01feb7f83f8afd04736e78bc44fa5a",
+    "local_path": "/workspace/scratch/26bba572f9b0/tmp/p01_fresh_sources/tate_oort1970.pdf"
+  }
+]

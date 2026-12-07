@@ -1,0 +1,95 @@
+{
+  "final_pdf_sha256": "3b70e58e36336812e05dbab1a649a6118d79a58504e50abbbe8e53fa7e56cde0",
+  "final_tex_sha256": "12e31bd7a4db2ddf76c715f2e61efe79235b9d20bd7bd1a59d7267619e388ee4",
+  "previous_pdf_sha256": "ca52d2189917fc14edb7c1173fd1cc82915ff0303c6526139c1d66f5475373b0",
+  "render_dpi": 110,
+  "utc": "2026-12-06T23:30:08+00:00",
+  "pages": [
+    {
+      "page": 1,
+      "png_sha256": "cf52a5714a000ea60dca26d3c3efd3991d0dfc04189352f2e6d392a551c33c37",
+      "matches_pre_abstract_render": null
+    },
+    {
+      "page": 2,
+      "png_sha256": "48d445582ed0b1cdfc953b083fbd52b0554a51c0b77b0630b26d6e12d9f79da7",
+      "matches_pre_abstract_render": true
+    },
+    {
+      "page": 3,
+      "png_sha256": "bde09605eb23098064501d8d39bae78ccf24d5d0d431c1da683ee06912e9ee05",
+      "matches_pre_abstract_render": true
+    },
+    {
+      "page": 4,
+      "png_sha256": "24357c96dc139409fe60716359305fbd7a44c82130e8ecb7a51929efb5b2cfed",
+      "matches_pre_abstract_render": true
+    },
+    {
+      "page": 12,
+      "png_sha256": "e66db2b16999599e40caa9447f5ec49e190fb026a47e438139f1b807069037e1",
+      "matches_pre_abstract_render": true
+    },
+    {
+      "page": 13,
+      "png_sha256": "65a0669d6d59b4623c06d97153819ab979a92853917be72f553e669b79f074f9",
+      "matches_pre_abstract_render": true
+    },
+    {
+      "page": 14,
+      "png_sha256": "39ec0da9cb6f4a449a20a112daf50fcc42ac608215d8e3af2fc9bd1856225a40",
+      "matches_pre_abstract_render": true
+    },
+    {
+      "page": 15,
+      "png_sha256": "f5bd303a82c3d36d7b1f2e06e82ea74571d72de2792b84d44e341ae8f627f7d4",
+      "matches_pre_abstract_render": true
+    },
+    {
+      "page": 139,
+      "png_sha256": "6e25aa457f849ce4199a08f525677fefecdd6d79a0eb3344a58f0b53f6b91654",
+      "matches_pre_abstract_render": true
+    },
+    {
+      "page": 140,
+      "png_sha256": "9dfa0d315b334eefe4f2e0a7492b8d67086571635fd284dd8103e7f546b4f2fd",
+      "matches_pre_abstract_render": true
+    },
+    {
+      "page": 141,
+      "png_sha256": "628ee19ede73d0a9d6949b4c968d1bbea0f0f6f42b648cf60aeb7dc5b4858a06",
+      "matches_pre_abstract_render": true
+    },
+    {
+      "page": 142,
+      "png_sha256": "f5ebb570c64d5dd1500fd117159a30df736ec2047f015251d12b02b8adadf5f9",
+      "matches_pre_abstract_render": true
+    },
+    {
+      "page": 143,
+      "png_sha256": "88de20e54e8a4aa8f4b341b4e3c2ac4d16d7720a84f81fa1aba86877d319b6d2",
+      "matches_pre_abstract_render": true
+    },
+    {
+      "page": 144,
+      "png_sha256": "bc4f18922cf691f6d94f624847a8a75d4c80f57376528152ff0b9f1331863719",
+      "matches_pre_abstract_render": true
+    },
+    {
+      "page": 145,
+      "png_sha256": "27a8da236701f05400b901f5e2c1fb984aa44e6ae647100b45e5e8be816223d3",
+      "matches_pre_abstract_render": true
+    },
+    {
+      "page": 146,
+      "png_sha256": "5ced0c759f557592bf81d127b536e636f6f29e79b40a20e2ff79095a9b2bcc38",
+      "matches_pre_abstract_render": true
+    },
+    {
+      "page": 147,
+      "png_sha256": "df93c4a1634b1aff0f5d47958910a67fb9908f386db519407b73da01c1449b1a",
+      "matches_pre_abstract_render": true
+    }
+  ],
+  "conclusion": "Every previously inspected changed page is PNG-byte-identical after the abstract-only edit; page1 requires new visual inspection."
+}

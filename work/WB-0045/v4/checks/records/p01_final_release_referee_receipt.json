@@ -1,0 +1,36 @@
+{
+  "status": "APPROVED_FOR_POSTING_READY_ASSEMBLY",
+  "approved_at_utc": "2026-12-06 23:43:47 UTC",
+  "reviewer": "GPT-6 Astra (ChatGPT Pro mode; reasoning-effort setting not exposed)",
+  "paper": "2612.00004v4",
+  "report": {
+    "path": "audit_work/records/REFEREE_2612.00004v4_FINAL_RELEASE.md",
+    "bytes": 15097,
+    "sha256": "cbb22cd585e2c29cac051369b162ff3725392eace03702ce521ac3f4385c90be"
+  },
+  "approved_tex_sha256": "12e31bd7a4db2ddf76c715f2e61efe79235b9d20bd7bd1a59d7267619e388ee4",
+  "approved_pdf_sha256": "3b70e58e36336812e05dbab1a649a6118d79a58504e50abbbe8e53fa7e56cde0",
+  "counts": {
+    "pages": 147,
+    "abstract_visible_words": 197,
+    "formal_statements": 113,
+    "proof_environments": 105,
+    "manuscript_used_bib_keys": 103,
+    "citation_occurrences": 222
+  },
+  "gates": {
+    "complete_fresh_CDE_comparison": "PASS; previously read and accepted",
+    "complete_fresh_HI_comparison": "PASS; full saved comparison read and hashes verified",
+    "complete_fresh_J_comparison": "PASS; full saved comparison read and hashes verified",
+    "provenance_and_exposure": "PASS with qualifications preserved",
+    "metadata_and_literature": "PASS; final consolidation read and file hashes verified",
+    "exact_final_build": "PASS; three successful passes, no undefined/rerun warnings or overfull boxes",
+    "visual_coverage": "PASS collectively; reviewer personally viewed139–147, verified byte-identical transfer; root and prior reports supply other pages",
+    "final_nonediting_release_review": "PASS"
+  },
+  "required_changes": [],
+  "manuscript_edited_by_reviewer": false,
+  "global_ledgers_edited_by_reviewer": false,
+  "external_publication_performed": false,
+  "further_math_or_build_requested": false
+}

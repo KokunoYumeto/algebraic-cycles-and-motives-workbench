@@ -1,0 +1,11 @@
+{
+  "status": "all exact finite controls passed",
+  "arithmetic_rank_cases": 1155,
+  "unique_invariant_lifts_with_nonunit_eigenvalue": 748,
+  "false_unipotent_invariants_shortcut": "rejected as required",
+  "degree_pairs_including_nonunit_integral_degrees": 576,
+  "limitations": [
+    "Finite controls do not establish the cited geometric or duality inputs.",
+    "No Tate conjecture, Sha finiteness, or Frobenius semisimplicity is assumed."
+  ]
+}

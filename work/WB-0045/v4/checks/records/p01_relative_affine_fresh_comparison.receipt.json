@@ -1,0 +1,37 @@
+{
+  "record": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_relative_affine_fresh_comparison.md",
+    "bytes": 26923,
+    "sha256": "e07f1d019752ac6f13581d2d0b3b5870209253299fa5b982dbf5bed30a7669d7",
+    "mode": "0444"
+  },
+  "verdict": "PASS H/I; no required mathematical changes",
+  "saved_at_utc": "2026-12-06 23:28:28 UTC",
+  "exposure_start_utc": "2026-12-06 23:20:31 UTC",
+  "root_saved_file_verification_and_authorization_utc": "2026-12-06 23:20:02 UTC",
+  "compared_tex_sha256": "6302fe72339904fb235f3676a5de54a2b52f3932f560cc93b7a863d6ed6977b4",
+  "compared_tex_bytes": 581730,
+  "current_tex_sha256": "55d8731baa805193e1e26128148dd120efba30b3549b1193693a7a8d68e29962",
+  "current_tex_bytes": 582107,
+  "closing_provenance_delta_only": true,
+  "first_5038_lines_identical": true,
+  "bibliography_and_following_bytes_identical": true,
+  "frozen_records": [
+    {
+      "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_relative_affine_fresh_independent.md",
+      "bytes": 34935,
+      "sha256": "f2da28afd5218ea69794a9b8b034b82592f3a1229193a0f6d18add701b1406b5",
+      "unchanged": true,
+      "mode": "0444"
+    },
+    {
+      "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_height_zero_aux_independent.md",
+      "bytes": 13599,
+      "sha256": "bc303f58d08a208c1f4f2465bd776a7db104cd9d6db6d54c63c1e8fe289ab0fd",
+      "unchanged": true,
+      "mode": "0444"
+    }
+  ],
+  "auxiliary_J_status": "PARTIAL, unchanged, not counted as completed reconstruction",
+  "manuscript_edited_by_checker": false
+}

@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "brion_parameter_check.py"
+  ],
+  "files_before": [
+    "brion_parameter_check.py"
+  ],
+  "exit_code": 0,
+  "stderr": "",
+  "output_sha256": "6567ab99627232be48ac0c8851a3014b2e956f7e9e018d009ec8468ea77b0ab1",
+  "program_sha256": "52839ae3eb4bc8ed102992f991b41aa16359a4d5472482c332b1e690040f384e"
+}

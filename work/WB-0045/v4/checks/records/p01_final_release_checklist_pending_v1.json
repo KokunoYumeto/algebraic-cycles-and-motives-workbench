@@ -1,0 +1,22 @@
+{
+  "status": "Release remains pending; no additional mathematical rechecking requested.",
+  "latest_parent_update": "Root has read all five payloads of the complete fresh J proof and reports mathematical PASS; its 3,088-word review is retained in tool state pending filesystem access.",
+  "gates": [
+    {
+      "gate": "H–I/J post-freeze comparisons",
+      "requirement": "Complete and record the remaining frozen-reconstruction/manuscript comparisons and resolve any resulting delta. Preserve the independence/exposure boundaries. The root's mathematical PASS on the complete fresh J proof is recorded; persistence and the post-freeze comparison remain distinct gates."
+    },
+    {
+      "gate": "Final metadata and provenance",
+      "requirement": "Finalize the method note, REVIEW, CHANGES, DEPOSIT and active ledgers with current dispositions, counts, source credits and explicit errata; preserve historical frozen records. When filesystem access returns, save the two frozen pending texts and verify their actual UTF-8 bytes and on-disk hashes against the logical manifest."
+    },
+    {
+      "gate": "Final build and visual delta",
+      "requirement": "Build the exact final TeX, check references and citations, record TeX/PDF hashes, and visually inspect every page changed by the final mathematical, focus or provenance edits."
+    },
+    {
+      "gate": "Final nonediting release review",
+      "requirement": "Review the final deltas, metadata and production evidence, then issue an explicit disposition tied to the final manuscript/PDF hashes. Mark posting-ready only after all preceding gates pass."
+    }
+  ]
+}

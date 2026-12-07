@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-06",
+  "record": "p01_geometry_period_cylinder_reconstruction_frozen.md",
+  "record_sha256": "0512fbc7c37185e10a0a1ae818166f6a7099458510058a6d07282e9de0ab8a7d",
+  "statement_input_sha256": "d9ef9b72df12e43337b7e2acd086813f877675ed6847bca8d8fb78cd79fb968f",
+  "proof_comparison_before_freeze": false,
+  "prior_exposure": [
+    "older regular-base relative-period Abel-map proof",
+    "assigned constant-torsor range1249\u20132649",
+    "basic simply-connected reduction statement",
+    "incidental public older abstract in search results; no new prescribed-zeta proof"
+  ],
+  "statuses": {
+    "cor-brauer-prescribed-zeta": "new refinement reconstructed conditional on earlier baseline reduction",
+    "thm-brauer-relative-period": "complete; prior older-proof exposure disclosed; exact kernel and canonical comparison sharpenings",
+    "thm-brauer-elliptic-cylinder-classification": "partial; exact nonconstant-j cyclic multiplicities and infinite-height exclusion unresolved in independent attempt",
+    "thm-brauer-universal-ordinary-cylinder": "complete reconstruction using primary Cartier and Serre\u2013Tate inputs"
+  }
+}

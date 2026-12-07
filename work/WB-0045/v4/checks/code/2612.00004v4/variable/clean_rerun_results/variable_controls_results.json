@@ -1,0 +1,369 @@
+{
+  "description": "Independent exact finite controls for paper 01, incoming lines 2650--3654.\n\nThese computations check finite algebra used by the proofs. They do not prove\ninfinite-rank, global-duality, or representability assertions. Only Python's\nstandard library is used. Run from any directory; JSON is written beside this\nfile. No source publication is downloaded or embedded.\n",
+  "checks": {
+    "matrices_and_wedges": {
+      "irreducible_matrices": [
+        {
+          "p": 2,
+          "irreducible_b": 1,
+          "quadratic_character_sum": null
+        },
+        {
+          "p": 3,
+          "irreducible_b": 1,
+          "quadratic_character_sum": -1
+        },
+        {
+          "p": 5,
+          "irreducible_b": 2,
+          "quadratic_character_sum": -1
+        },
+        {
+          "p": 7,
+          "irreducible_b": 1,
+          "quadratic_character_sum": -1
+        },
+        {
+          "p": 11,
+          "irreducible_b": 2,
+          "quadratic_character_sum": -1
+        },
+        {
+          "p": 13,
+          "irreducible_b": 1,
+          "quadratic_character_sum": -1
+        },
+        {
+          "p": 17,
+          "irreducible_b": 1,
+          "quadratic_character_sum": -1
+        },
+        {
+          "p": 19,
+          "irreducible_b": 2,
+          "quadratic_character_sum": -1
+        },
+        {
+          "p": 23,
+          "irreducible_b": 1,
+          "quadratic_character_sum": -1
+        },
+        {
+          "p": 29,
+          "irreducible_b": 2,
+          "quadratic_character_sum": -1
+        },
+        {
+          "p": 31,
+          "irreducible_b": 3,
+          "quadratic_character_sum": -1
+        }
+      ],
+      "symmetric_wedge_tests": [
+        {
+          "p": 2,
+          "g": 2,
+          "rank": 6,
+          "domain_dimension": 6
+        },
+        {
+          "p": 2,
+          "g": 3,
+          "rank": 18,
+          "domain_dimension": 18
+        },
+        {
+          "p": 2,
+          "g": 4,
+          "rank": 40,
+          "domain_dimension": 40
+        },
+        {
+          "p": 3,
+          "g": 2,
+          "rank": 6,
+          "domain_dimension": 6
+        },
+        {
+          "p": 3,
+          "g": 3,
+          "rank": 18,
+          "domain_dimension": 18
+        },
+        {
+          "p": 3,
+          "g": 4,
+          "rank": 40,
+          "domain_dimension": 40
+        },
+        {
+          "p": 5,
+          "g": 2,
+          "rank": 6,
+          "domain_dimension": 6
+        },
+        {
+          "p": 5,
+          "g": 3,
+          "rank": 18,
+          "domain_dimension": 18
+        },
+        {
+          "p": 5,
+          "g": 4,
+          "rank": 40,
+          "domain_dimension": 40
+        },
+        {
+          "p": 7,
+          "g": 2,
+          "rank": 6,
+          "domain_dimension": 6
+        },
+        {
+          "p": 7,
+          "g": 3,
+          "rank": 18,
+          "domain_dimension": 18
+        },
+        {
+          "p": 7,
+          "g": 4,
+          "rank": 40,
+          "domain_dimension": 40
+        }
+      ],
+      "false_controls": "g=1 and rational eigenvalues retain nonzero solutions"
+    },
+    "Cartier_monomials": {
+      "monomial_cases": 2020,
+      "curve_dimensions": [
+        {
+          "p": 2,
+          "s": 1,
+          "dimension": 1
+        },
+        {
+          "p": 2,
+          "s": 2,
+          "dimension": 3
+        },
+        {
+          "p": 2,
+          "s": 3,
+          "dimension": 7
+        },
+        {
+          "p": 2,
+          "s": 4,
+          "dimension": 15
+        },
+        {
+          "p": 3,
+          "s": 1,
+          "dimension": 2
+        },
+        {
+          "p": 3,
+          "s": 2,
+          "dimension": 8
+        },
+        {
+          "p": 3,
+          "s": 3,
+          "dimension": 26
+        },
+        {
+          "p": 3,
+          "s": 4,
+          "dimension": 80
+        },
+        {
+          "p": 5,
+          "s": 1,
+          "dimension": 4
+        },
+        {
+          "p": 5,
+          "s": 2,
+          "dimension": 24
+        },
+        {
+          "p": 5,
+          "s": 3,
+          "dimension": 124
+        },
+        {
+          "p": 5,
+          "s": 4,
+          "dimension": 624
+        }
+      ],
+      "false_control": "dlog(u) has nonzero C^s for every s; weight prime to p cannot lift"
+    },
+    "nilpotent_groups": {
+      "actual_finite_group_tests": [
+        {
+          "p": 2,
+          "N": 1,
+          "Laurent_cutoff": 3,
+          "cyclic_multiplicities_by_positive_order_exponent": [
+            0
+          ]
+        },
+        {
+          "p": 2,
+          "N": 2,
+          "Laurent_cutoff": 3,
+          "cyclic_multiplicities_by_positive_order_exponent": [
+            3,
+            0
+          ]
+        },
+        {
+          "p": 2,
+          "N": 3,
+          "Laurent_cutoff": 3,
+          "cyclic_multiplicities_by_positive_order_exponent": [
+            4,
+            1,
+            0
+          ]
+        },
+        {
+          "p": 2,
+          "N": 5,
+          "Laurent_cutoff": 3,
+          "cyclic_multiplicities_by_positive_order_exponent": [
+            8,
+            2,
+            0
+          ]
+        },
+        {
+          "p": 3,
+          "N": 3,
+          "Laurent_cutoff": 2,
+          "cyclic_multiplicities_by_positive_order_exponent": [
+            4,
+            0
+          ]
+        },
+        {
+          "p": 3,
+          "N": 4,
+          "Laurent_cutoff": 2,
+          "cyclic_multiplicities_by_positive_order_exponent": [
+            6,
+            0
+          ]
+        }
+      ],
+      "ordinary_and_height_two_socle_exponent_cases": 1919,
+      "limits": "The finite group enumeration uses only height one; height two checks exponent witnesses, not a formal group law."
+    },
+    "elliptic_and_edge": {
+      "E_F3_points": 1,
+      "Frobenius_trace": 3,
+      "Frobenius_discriminant": -3,
+      "finite_saturation_levels": [
+        {
+          "p": 2,
+          "depth": 1,
+          "order_of_p_depth_saturation": 2
+        },
+        {
+          "p": 2,
+          "depth": 2,
+          "order_of_p_depth_saturation": 4
+        },
+        {
+          "p": 2,
+          "depth": 3,
+          "order_of_p_depth_saturation": 8
+        },
+        {
+          "p": 2,
+          "depth": 4,
+          "order_of_p_depth_saturation": 16
+        },
+        {
+          "p": 2,
+          "depth": 5,
+          "order_of_p_depth_saturation": 32
+        },
+        {
+          "p": 2,
+          "depth": 6,
+          "order_of_p_depth_saturation": 64
+        },
+        {
+          "p": 3,
+          "depth": 1,
+          "order_of_p_depth_saturation": 3
+        },
+        {
+          "p": 3,
+          "depth": 2,
+          "order_of_p_depth_saturation": 9
+        },
+        {
+          "p": 3,
+          "depth": 3,
+          "order_of_p_depth_saturation": 27
+        },
+        {
+          "p": 3,
+          "depth": 4,
+          "order_of_p_depth_saturation": 81
+        },
+        {
+          "p": 3,
+          "depth": 5,
+          "order_of_p_depth_saturation": 243
+        },
+        {
+          "p": 3,
+          "depth": 6,
+          "order_of_p_depth_saturation": 729
+        },
+        {
+          "p": 5,
+          "depth": 1,
+          "order_of_p_depth_saturation": 5
+        },
+        {
+          "p": 5,
+          "depth": 2,
+          "order_of_p_depth_saturation": 25
+        },
+        {
+          "p": 5,
+          "depth": 3,
+          "order_of_p_depth_saturation": 125
+        },
+        {
+          "p": 5,
+          "depth": 4,
+          "order_of_p_depth_saturation": 625
+        },
+        {
+          "p": 5,
+          "depth": 5,
+          "order_of_p_depth_saturation": 3125
+        },
+        {
+          "p": 5,
+          "depth": 6,
+          "order_of_p_depth_saturation": 15625
+        }
+      ],
+      "false_controls": [
+        "0 -> Z --p--> Z -> Z/p -> 0 has no nonzero torsion lift",
+        "Z[1/p]/Z contributes D_p although Z[1/p][p^infinity]=0"
+      ]
+    }
+  },
+  "result": "ALL EXACT ASSERTIONS PASSED",
+  "limitations": "Finite controls supplement the written proofs; they establish no infinite or geometric theorem by sampling."
+}

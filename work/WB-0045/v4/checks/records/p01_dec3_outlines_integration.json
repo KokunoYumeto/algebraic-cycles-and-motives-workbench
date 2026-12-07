@@ -1,0 +1,201 @@
+{
+  "changes": [
+    {
+      "label": "lem-affine-line-finite-flat",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-affine-line-torsors",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-affine-line-brauer",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-affine-bases",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-brauer-affine-prank-zero",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-wild-all-affines",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-affine-multiplicative",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-brauer-affine-torus",
+      "action": "outline inserted"
+    },
+    {
+      "label": "ex-brauer-cusp-finite-defect",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-bounded-wild-remainder",
+      "action": "outline inserted"
+    },
+    {
+      "label": "prop-brauer-cusp-exponents",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-brauer-weak-normal-height",
+      "action": "outline inserted"
+    },
+    {
+      "label": "prop-brauer-infinite-period-cyclic",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-wild-shears",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-elliptic-bsd-test",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-elliptic-global-converse",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-brauer-elliptic-uniform",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-modular-inflation",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-brauer-finite-modular-tests",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-relative-saturation",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-brauer-surface-relative-finiteness",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-surface-full-lattice",
+      "action": "outline inserted"
+    },
+    {
+      "label": "prop-brauer-nodal-saturation",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-abelian-shear-tate",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-finite-torus-transform",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-brauer-twisted-torus-all-primes",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-seminormal-norm",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-exact-seminormal-height",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-brauer-affine-homotopy-defect",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-variable-wild-curves",
+      "action": "outline inserted"
+    },
+    {
+      "label": "prop-brauer-zero-prank-lie",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-brauer-nonsplit-affine-curves",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-poincare-edge",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-brauer-poincare-multiples",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-brauer-curve-pairing",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-brauer-nonseparated-curve-edge",
+      "action": "outline inserted"
+    },
+    {
+      "label": "ex-brauer-doubled-nil-line",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-elliptic-cylinder-periods",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-brauer-elliptic-cylinder-finite-period",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-ordinary-cartier",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-universal-ordinary-cylinder",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-brauer-ordinary-test-affine",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-ordinary-surface-cylinder",
+      "action": "outline inserted"
+    },
+    {
+      "label": "thm-brauer-elliptic-cylinder-classification",
+      "action": "outline inserted"
+    },
+    {
+      "label": "cor-brauer-smooth-affine-primary-edge",
+      "action": "outline inserted"
+    },
+    {
+      "label": "ex-brauer-modular-affine-cylinder",
+      "action": "short inline example; no separate outline inserted"
+    },
+    {
+      "label": "thm-brauer-all-affine-primary-edge",
+      "action": "outline inserted"
+    },
+    {
+      "label": "ex-brauer-affine-threefold-primary-edge",
+      "action": "short inline example; no separate outline inserted"
+    },
+    {
+      "label": "thm-brauer-seminormal-elliptic-cylinder",
+      "action": "outline inserted"
+    }
+  ],
+  "sha256": "986021e26aaaf99731c96a8fa127108c94e1a2de4de8af3ca27079b4604bdff7"
+}

@@ -1,0 +1,18 @@
+{
+  "saved_at_utc": "2026-12-06T23:21:43+00:00",
+  "root_verified_at_utc": "2026-12-06 23:20:02 UTC",
+  "files": [
+    "p01_relative_affine_root_check.md",
+    "p01_elliptic_root_check.md"
+  ],
+  "hashes": {
+    "p01_relative_affine_root_check.md": {
+      "bytes": 11910,
+      "sha256": "0af15e2d0e08a0b16f36d502fea97bed283a2f0cb9d7ab2277c28603debb4af1"
+    },
+    "p01_elliptic_root_check.md": {
+      "bytes": 20907,
+      "sha256": "3c49c2a967f7e1c5a991be743d570cee90a47134178c49f2a4a61182c8598347"
+    }
+  }
+}

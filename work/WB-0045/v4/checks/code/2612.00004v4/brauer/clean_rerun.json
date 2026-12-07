@@ -1,0 +1,11 @@
+{
+  "final_deliverable_directory": "code/2612.00004v4/brauer",
+  "clean_input_files": [
+    "check_examples.py",
+    "expected_output.json"
+  ],
+  "command": "python check_examples.py",
+  "stdout_matches_expected": true,
+  "script_sha256": "3d4e8f4b68b0c444383387612758f0df2e741eeddbc02e2a1cadd80437d4705a",
+  "expected_sha256": "e44e9a11684d3028a64f06f5dd5577dfc5173c9c15631f5cbfe79d463ebf9f83"
+}

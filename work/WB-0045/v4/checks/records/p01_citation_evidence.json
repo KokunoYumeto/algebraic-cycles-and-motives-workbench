@@ -1,0 +1,2705 @@
+{
+  "date": "2026-12-06",
+  "used_keys": 103,
+  "citation_occurrences": 222,
+  "evidence": {
+    "brauer_BQin2021Uniform": [
+      {
+        "key": "brauer_BQin2021Uniform",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Theorem 5.2, author/arXiv PDF pp.14--15, including its proof",
+        "use": "whole prime-to-characteristic geometric Brauer invariant finiteness from one-prime finiteness",
+        "primary_url": "https://arxiv.org/abs/2012.01681v2",
+        "access_date": "2026-12-06",
+        "sha256": "a9cb93477abb7504e5056423c4e13a0c477120160832bb00c5e0e83c79417bb0",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_BErtlKellerQin2025": [
+      {
+        "key": "brauer_BErtlKellerQin2025",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Propositions 2.5 and 2.6, Theorem 2.7 and the following corollary; Prop.2.6 proof at PDF pp.14--15",
+        "use": "smooth divisor splitting, open comparison and geometric Brauer/Tate criterion",
+        "primary_url": "https://arxiv.org/abs/2012.01337v4",
+        "access_date": "2026-12-06",
+        "sha256": "d5d6de17e68929718fb79587402bbba2d215aec6cb3bd427fc92eb5fe54f2065",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_BBhattScholze2017": [
+      {
+        "key": "brauer_BBhattScholze2017",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Definition 2.1, printed p.4; Definitions 3.1–3.2, printed p.10; Theorem 4.1(ii) and Proposition 4.5, especially Witt length one",
+        "use": "valuative v-cover definition, perfection and perfect qcqs site; effective v-descent for line bundles; only degree-two etale-to-v injection is deduced",
+        "primary_url": "https://people.mpim-bonn.mpg.de/scholze/Witt.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "774032c0daee98e339b7be165174185c77714b0e729a39a985ee876ccc7e7b64",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_BJaffe1994": [
+      {
+        "key": "brauer_BJaffe1994",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Proposition 10.8 and Theorem 10.11, PDF pp.42--43",
+        "use": "units on reduced finite-type schemes and Picard groups modulo characteristic-primary bounded torsion",
+        "primary_url": "https://arxiv.org/abs/alg-geom/9410009v1",
+        "access_date": "2026-12-06",
+        "sha256": "1abe1eab37adb322bc0d28276279ee6cea62d15c8338cd9b774247573cfc17c3",
+        "record": "p01_brauer_sources.tsv"
+      },
+      {
+        "key": "brauer_BJaffe1994",
+        "role": "proof input",
+        "status": "reused opened exact primary source from the earlier same-paper audit",
+        "locator": "Proposition 10.8 and Theorem 10.11, PDF pp.42--43",
+        "use": "units on reduced finite-type schemes and Picard groups modulo characteristic-primary bounded torsion",
+        "primary_url": "https://arxiv.org/abs/alg-geom/9410009v1",
+        "access_date": "2026-12-06",
+        "sha256": "1abe1eab37adb322bc0d28276279ee6cea62d15c8338cd9b774247573cfc17c3",
+        "source_version": "Version and hash retained from p01_brauer_sources.tsv",
+        "temporary_local_file": "",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer_BKahn2023Divisors": [
+      {
+        "key": "brauer_BKahn2023Divisors",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "published Theorems 6 and 8, pp.88--89, and the proof discussion correcting reduced-divisor Picard weak Lefschetz",
+        "use": "surface reduction; use the de Jong--Morrow crystalline argument, not the unsafe shortcut",
+        "primary_url": "https://webusers.imj-prg.fr/~bruno.kahn/preprints/Tate-pour-les-diviseurs-ENT.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "d1bf59175e470774f832346ec455cfc31c4642dc206e1aa64db9d00e4d6fb8df",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_c_riou2014": [
+      {
+        "key": "brauer_c_riou2014",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Proposition 2.5.13, Remark 2.5.14, Corollary 3.1.2",
+        "use": "integral proper Gysin trace, compatibility with finite-flat trace and absolute purity; degree primes are retained",
+        "primary_url": "https://www.numdam.org/item/AST_2014__363-364__301_0.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "3a113b668efe40ce62e4cea0a23d1e477bdf096e11abdb0ff5711c70104fb94c",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_c_dejong1996": [
+      {
+        "key": "brauer_c_dejong1996",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Theorem 4.1 and Remark 4.2 (p.66), Lemma 4.11 and section 4.12 (pp.67--68)",
+        "use": "alterations with smooth projective compactification and pencil construction after finite extension",
+        "primary_url": "https://www.numdam.org/item/PMIHES_1996__83__51_0.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "9e4e7dab2525e9a0fb0820752434c5a168914873b6118f5a967fcccae257ffb7",
+        "record": "p01_brauer_sources.tsv"
+      },
+      {
+        "key": "brauer_c_dejong1996",
+        "role": "proof input",
+        "status": "reused opened exact primary source from the earlier same-paper audit",
+        "locator": "Theorem 4.1 and Remark 4.2 (p.66), Lemma 4.11 and section 4.12 (pp.67--68)",
+        "use": "alterations with smooth projective compactification and pencil construction after finite extension",
+        "primary_url": "https://www.numdam.org/item/PMIHES_1996__83__51_0.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "9e4e7dab2525e9a0fb0820752434c5a168914873b6118f5a967fcccae257ffb7",
+        "source_version": "Version and hash retained from p01_brauer_sources.tsv",
+        "temporary_local_file": "",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer_DCTSkorobogatov2019": [
+      {
+        "key": "brauer_DCTSkorobogatov2019",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "section 1.4.1, Proposition 1.4.5 and following cup-residue formulas, pp.36--37",
+        "use": "valuation detection of arithmetic unit cups; explicit negative sign for character cup unit in the cited convention",
+        "primary_url": "https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/BGgroup_book.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "44dea6f46bddad8505cd99686d59f8b09eb5b0274e562239b7dd106cd9ef6ff2",
+        "record": "p01_brauer_sources.tsv"
+      },
+      {
+        "key": "brauer_DCTSkorobogatov2019",
+        "role": "proof input",
+        "status": "reused opened exact primary source from the earlier same-paper audit",
+        "locator": "Theorem 3.5.4, p.88; Proposition 3.8.3, p.100; Theorem 4.5.1(v), p.118; Corollary 5.1.4, p.129; author draft 31 October 2019",
+        "use": "regular generic Brauer injection, generically finite restriction kernel, finite-field proper-curve vanishing and regular projective-bundle invariance; these additional loci were reread",
+        "primary_url": "https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/BGgroup_book.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "44dea6f46bddad8505cd99686d59f8b09eb5b0274e562239b7dd106cd9ef6ff2",
+        "source_version": "Version and hash retained from p01_brauer_sources.tsv",
+        "temporary_local_file": "",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer_BGrothendieckBrauerII1966": [
+      {
+        "key": "brauer_BGrothendieckBrauerII1966",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Proposition 1.4 and Corollary 1.8 (PDF pp.6 and 8)",
+        "use": "torsion full H2(Gm) and generic-point Brauer injectivity on regular noetherian schemes",
+        "primary_url": "https://www.numdam.org/item/SB_1964-1966__9__287_0.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "90c128c2101bba5cf9699c92ae4da2e72fb4b1a873b1e0b992dc242eba3e4848",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_BRobert2023AbelianSchemes": [
+      {
+        "key": "brauer_BRobert2023AbelianSchemes",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Proposition 2.4.1 and Theorem 2.4.3, printed pp.20--21",
+        "use": "etale local projectivity of smooth proper curves and arbitrary-base Jacobian/Picard degree sequence",
+        "primary_url": "https://www.math.u-bordeaux.fr/~damienrobert/pro/publications/books/avtheory.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "b93bb7372e13ac32dd3c724e29466a1b7f6070d77a71f3708419515d89c8732b",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_BMoonenDuality2011": [
+      {
+        "key": "brauer_BMoonenDuality2011",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Corollaries 7.23 and 7.25, pp.106--107, with visual inspection of the inversion formula",
+        "use": "inversion on Pic0 and Neron--Severi; corrected identity phi_{[-1]*L}=phi_L separately verified",
+        "primary_url": "https://www.math.ru.nl/personal/bmoonen/BookAV/DualAV2.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "a26d1676594cce053f2573ea7c4dc6195664e2f7bc99d3f0fcdf3f1c846e7163",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_Lan2021": [
+      {
+        "key": "brauer_Lan2021",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Theorem 1.3.2.3 and Lemma 1.3.2.8, printed pp.26--27",
+        "use": "duality and Pic0 identification for abelian schemes on arbitrary bases, including nonreduced test schemes",
+        "primary_url": "https://www.kwlan.org/articles/cpt-PEL-type-thesis-revision-dense.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "b1a83e5d1ce1b37bebf2b43736996cece099f1d686353635c860f41b850fade5",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_BConrad2006": [
+      {
+        "key": "brauer_BConrad2006",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Theorems 2.1 and 7.1",
+        "use": "finite generation of rational abelian points modulo trace over regular finitely generated field extensions",
+        "primary_url": "https://virtualmath1.stanford.edu/~conrad/papers/Kktrace.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "f73508a447bd0110aa5c2646f2cde9a70f96055b6a5f6846112b88c8d15611ec",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_BKeller2016": [
+      {
+        "key": "brauer_BKeller2016",
+        "role": "external-source error",
+        "status": "opened exact primary source",
+        "locator": "Lemma 2.17, printed p.7, including its proof",
+        "use": "the false finite-closure assertion is identified by the explicit blowup counterexample; only constant Cartier-divisor degree is retained",
+        "primary_url": "https://www.timo-keller.de/articles/TateShafarevich.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "6dfb6fa4e2792823efa0a72dd27e211c5bf7851f2114288140165d6536b60808",
+        "record": "p01_brauer_sources.tsv"
+      },
+      {
+        "key": "brauer_BKeller2016",
+        "role": "external-source error",
+        "status": "reused opened exact primary source from the earlier same-paper audit",
+        "locator": "Lemma 2.17, printed p.7, including its proof; Theorem 4.4, author pp.10–11, reread",
+        "use": "the false finite-closure assertion is identified by the explicit blowup counterexample; only constant Cartier-divisor degree is retained; generic injection used only for regular noetherian integral separated bases",
+        "primary_url": "https://www.timo-keller.de/articles/TateShafarevich.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "6dfb6fa4e2792823efa0a72dd27e211c5bf7851f2114288140165d6536b60808",
+        "source_version": "Version and hash retained from p01_brauer_sources.tsv",
+        "temporary_local_file": "",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer_c_deligne1968": [
+      {
+        "key": "brauer_c_deligne1968",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Proposition 2.4 and equation (2.5), printed p.111",
+        "use": "relative rational Lefschetz criterion for the curve Leray filtration",
+        "primary_url": "https://www.numdam.org/item/PMIHES_1968__35__107_0.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "b154116942342392ef70b6d0ceb5e0abe896545189afb6a9c9ef51338aab1bbf",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_BTate1966": [
+      {
+        "key": "brauer_BTate1966",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Main Theorem, section 1, and Lemma 1, pp.134--135",
+        "use": "integral/rational homomorphism theorem and elliptic Frobenius centralizer interpretation",
+        "primary_url": "https://pazuki.perso.math.cnrs.fr/index_fichiers/Tate66.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "47f284526522fb48840e1a1383b9bfc0bfc3f6aded39db6119a34a6e02214b87",
+        "record": "p01_brauer_sources.tsv"
+      },
+      {
+        "key": "brauer_BTate1966",
+        "role": "proof input",
+        "status": "reused opened exact primary source from the earlier same-paper audit",
+        "locator": "Main Theorem, section 1, and Lemma 1, pp.134--135",
+        "use": "integral/rational homomorphism theorem and elliptic Frobenius centralizer interpretation",
+        "primary_url": "https://pazuki.perso.math.cnrs.fr/index_fichiers/Tate66.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "47f284526522fb48840e1a1383b9bfc0bfc3f6aded39db6119a34a6e02214b87",
+        "source_version": "Version and hash retained from p01_brauer_sources.tsv",
+        "temporary_local_file": "",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer_BKahn2025": [
+      {
+        "key": "brauer_BKahn2025",
+        "role": "context and example comparison",
+        "status": "opened exact primary source",
+        "locator": "Corollary 3.3 and sections 3.2.2--3.2.4, printed pp.6--7",
+        "use": "normalization-neighborhood problem and its explicitly anticipated affine-elliptic Picard obstruction",
+        "primary_url": "https://webusers.imj-prg.fr/~bruno.kahn/preprints/Tentative3.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "8465b48fd7017596461812dffa65037fdfc9be4e3e683a0083a0931d81d97ec6",
+        "record": "p01_brauer_sources.tsv"
+      },
+      {
+        "key": "brauer_BKahn2025",
+        "role": "context and example comparison",
+        "status": "reused opened exact primary source from the earlier same-paper audit",
+        "locator": "Corollary 3.3 and sections 3.2.2--3.2.4, printed pp.6--7",
+        "use": "normalization-neighborhood problem and its explicitly anticipated affine-elliptic Picard obstruction",
+        "primary_url": "https://webusers.imj-prg.fr/~bruno.kahn/preprints/Tentative3.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "8465b48fd7017596461812dffa65037fdfc9be4e3e683a0083a0931d81d97ec6",
+        "source_version": "Version and hash retained from p01_brauer_sources.tsv",
+        "temporary_local_file": "",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer_Welters1995": [
+      {
+        "key": "brauer_Welters1995",
+        "role": "context only",
+        "status": "opened exact primary source",
+        "locator": "Propositions 4.6 and 4.10, pp.323--324, and introduction",
+        "use": "scope comparison: smooth curve, prime/polarization restrictions and geometric divisibility premise",
+        "primary_url": "https://www.jstage.jst.go.jp/article/tmj1949/47/3/47_3_297/_pdf",
+        "access_date": "2026-12-06",
+        "sha256": "5c91fa61c212c6be9e4cb5acd8649f66a217504a4446eca9309b001c40b6d709",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_HuybrechtsMattei2025": [
+      {
+        "key": "brauer_HuybrechtsMattei2025",
+        "role": "context only",
+        "status": "opened exact primary source",
+        "locator": "Theorems 1.1 and 1.2 in the publisher full text",
+        "use": "scope comparison with fixed-abelian-variety splitting of unramified function-field classes over algebraically closed constants; no proof dependence",
+        "primary_url": "https://doi.org/10.1007/s00208-025-03161-2",
+        "access_date": "2026-12-06",
+        "sha256": "8b31dfacf038efd178ad7607dfb2c0996a83257310b8930929a75a2f6c239daa",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_BStacksSmoothLift": [
+      {
+        "key": "brauer_BStacksSmoothLift",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Lemma 15.13.3",
+        "use": "smooth morphism lifting over a henselian pair in the singular gluing example",
+        "primary_url": "https://stacks.math.columbia.edu/tag/0H74",
+        "access_date": "2026-12-06",
+        "sha256": "c1a7efdfe06bb5be77b5cdaa7f9017dd6362bed9023a2720e2d076f3e16dfbeb",
+        "record": "p01_brauer_sources.tsv"
+      },
+      {
+        "key": "brauer_BStacksSmoothLift",
+        "role": "proof input",
+        "status": "reused opened exact primary source from the earlier same-paper audit",
+        "locator": "Lemma 15.13.3",
+        "use": "smooth morphism lifting over a henselian pair in the singular gluing example",
+        "primary_url": "https://stacks.math.columbia.edu/tag/0H74",
+        "access_date": "2026-12-06",
+        "sha256": "c1a7efdfe06bb5be77b5cdaa7f9017dd6362bed9023a2720e2d076f3e16dfbeb",
+        "source_version": "Version and hash retained from p01_brauer_sources.tsv",
+        "temporary_local_file": "",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer_BStacksClosedPushout": [
+      {
+        "key": "brauer_BStacksClosedPushout",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Lemma 37.67.8",
+        "use": "existence and structure sheaf of the closed-immersion pushout",
+        "primary_url": "https://stacks.math.columbia.edu/tag/0B7M",
+        "access_date": "2026-12-06",
+        "sha256": "b2958ca3c14383f06f039ac67af88238acad0bf6feeb19e5d2a9b70629d8b041",
+        "record": "p01_brauer_sources.tsv"
+      },
+      {
+        "key": "brauer_BStacksClosedPushout",
+        "role": "proof input",
+        "status": "reused opened exact primary source from the earlier same-paper audit",
+        "locator": "Lemma 37.67.8",
+        "use": "existence and structure sheaf of the closed-immersion pushout",
+        "primary_url": "https://stacks.math.columbia.edu/tag/0B7M",
+        "access_date": "2026-12-06",
+        "sha256": "b2958ca3c14383f06f039ac67af88238acad0bf6feeb19e5d2a9b70629d8b041",
+        "source_version": "Version and hash retained from p01_brauer_sources.tsv",
+        "temporary_local_file": "",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer_BStacksPushoutMorphisms": [
+      {
+        "key": "brauer_BStacksPushoutMorphisms",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Lemma 37.67.9(4)",
+        "use": "smoothness of the glued torsor morphism",
+        "primary_url": "https://stacks.math.columbia.edu/tag/0CYY",
+        "access_date": "2026-12-06",
+        "sha256": "a24612a71524c0aa844fabb201a34adf0c8ac3d4a67111d560a0e81d975a2580",
+        "record": "p01_brauer_sources.tsv"
+      },
+      {
+        "key": "brauer_BStacksPushoutMorphisms",
+        "role": "proof input",
+        "status": "reused opened exact primary source from the earlier same-paper audit",
+        "locator": "Lemma 37.67.9(4)",
+        "use": "smoothness of the glued torsor morphism",
+        "primary_url": "https://stacks.math.columbia.edu/tag/0CYY",
+        "access_date": "2026-12-06",
+        "sha256": "a24612a71524c0aa844fabb201a34adf0c8ac3d4a67111d560a0e81d975a2580",
+        "source_version": "Version and hash retained from p01_brauer_sources.tsv",
+        "temporary_local_file": "",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer_BStacksConnectedUnits": [
+      {
+        "key": "brauer_BStacksConnectedUnits",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Lemma 36.32.6",
+        "use": "universal equality of functions and units for proper flat geometrically reduced connected fibres",
+        "primary_url": "https://stacks.math.columbia.edu/tag/0E0L",
+        "access_date": "2026-12-06",
+        "sha256": "7ad5b8c63755b1bfe89fcd53cc84675097f98a0bf475e853ca6835a5e9c47b46",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_BStacksCohomColimits": [
+      {
+        "key": "brauer_BStacksCohomColimits",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "section 69.5, especially Lemma 69.5.1",
+        "use": "cohomology of qcqs schemes commuting with filtered coefficient colimits",
+        "primary_url": "https://stacks.math.columbia.edu/tag/073D",
+        "access_date": "2026-12-06",
+        "sha256": "7f7a41c78193582a67bd5ca88f455a301e239e577f094e3b1376e2673b7b9228",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_BStacksPerfectEtale": [
+      {
+        "key": "brauer_BStacksPerfectEtale",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "section 59.45, Theorems 59.45.1--2, Remark 3 and Proposition 4",
+        "use": "small etale-site invariance under universal homeomorphisms/perfection",
+        "primary_url": "https://stacks.math.columbia.edu/tag/04DY",
+        "access_date": "2026-12-06",
+        "sha256": "798cab152ab030bf2744a988d73fffb5ea09164e0dfdac8e88150e2a7fd6bd65",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_StacksRegularUFD": [
+      {
+        "key": "brauer_StacksRegularUFD",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Lemma 15.123.2",
+        "use": "regular local rings are factorial",
+        "primary_url": "https://stacks.math.columbia.edu/tag/0AG0",
+        "access_date": "2026-12-06",
+        "sha256": "785af7cb4e040abda98bcbe4414785a4c2367059925a01b6d5524c44455008b7",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_StacksDegreeConstant": [
+      {
+        "key": "brauer_StacksDegreeConstant",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Lemma 36.32.2",
+        "use": "locally constant Euler characteristic in the flat proper family",
+        "primary_url": "https://stacks.math.columbia.edu/tag/0B9T",
+        "access_date": "2026-12-06",
+        "sha256": "0512d3482fd5c91dc3e31ffd10f27e1ba1c8f5583875149bee94669a2684a516",
+        "record": "p01_brauer_sources.tsv"
+      },
+      {
+        "key": "brauer_StacksDegreeConstant",
+        "role": "proof input",
+        "status": "reused opened exact primary source from the earlier same-paper audit",
+        "locator": "Lemma 36.32.2",
+        "use": "locally constant Euler characteristic in the flat proper family",
+        "primary_url": "https://stacks.math.columbia.edu/tag/0B9T",
+        "access_date": "2026-12-06",
+        "sha256": "0512d3482fd5c91dc3e31ffd10f27e1ba1c8f5583875149bee94669a2684a516",
+        "source_version": "Version and hash retained from p01_brauer_sources.tsv",
+        "temporary_local_file": "",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer_StacksDegreeCurve": [
+      {
+        "key": "brauer_StacksDegreeCurve",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Definition 33.44.1",
+        "use": "degree defined by Euler characteristic, yielding constant relative degree",
+        "primary_url": "https://stacks.math.columbia.edu/tag/0AYR",
+        "access_date": "2026-12-06",
+        "sha256": "f2745d027a1946731bdf1f0ff0a8b387c3f7370889b6cc8e9528b68d8557e763",
+        "record": "p01_brauer_sources.tsv"
+      },
+      {
+        "key": "brauer_StacksDegreeCurve",
+        "role": "proof input",
+        "status": "reused opened exact primary source from the earlier same-paper audit",
+        "locator": "Definition 33.44.1",
+        "use": "degree defined by Euler characteristic, yielding constant relative degree",
+        "primary_url": "https://stacks.math.columbia.edu/tag/0AYR",
+        "access_date": "2026-12-06",
+        "sha256": "f2745d027a1946731bdf1f0ff0a8b387c3f7370889b6cc8e9528b68d8557e763",
+        "source_version": "Version and hash retained from p01_brauer_sources.tsv",
+        "temporary_local_file": "",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer_DeligneFinitude": [
+      {
+        "key": "brauer_DeligneFinitude",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Theorem 1.1 and Corollary 1.10, printed pp.233 and 236",
+        "use": "finite constructible prime-to-characteristic coefficient cohomology on finite-type schemes; finite affine cover handles nonseparated bases",
+        "primary_url": "https://publications.ias.edu/sites/default/files/Number32.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "fb2939521f4c0ea0cdd55a90bec2e618e32fb433c78b194e705c6d989f4e42a6",
+        "record": "p01_brauer_sources.tsv"
+      },
+      {
+        "key": "brauer_DeligneFinitude",
+        "role": "proof input",
+        "status": "reused opened exact primary source from the earlier same-paper audit",
+        "locator": "Finitude Theorem 1.1, printed p.233; Theorem 1.9, printed p.236",
+        "use": "finite coefficient cohomology and universal base change after generic shrinking; over Spec(k) the nonempty shrinking is all of the base",
+        "primary_url": "https://publications.ias.edu/sites/default/files/Number32.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "fb2939521f4c0ea0cdd55a90bec2e618e32fb433c78b194e705c6d989f4e42a6",
+        "source_version": "Version and hash retained from p01_brauer_sources.tsv",
+        "temporary_local_file": "",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer_MilneAV": [
+      {
+        "key": "brauer_MilneAV",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Theorem 15.1, revised pp.27--28",
+        "use": "H1 duality with the Tate module and exterior powers, including multiplication-by-a weights",
+        "primary_url": "https://www.jmilne.org/math/xnotes/AVs.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "bffdf81c57c77420b5454b31270007989d12f332abea62424be15c424079fc7c",
+        "record": "p01_brauer_sources.tsv"
+      },
+      {
+        "key": "brauer_MilneAV",
+        "role": "proof input",
+        "status": "reused opened exact primary source from the earlier same-paper audit",
+        "locator": "Theorem 15.1, revised pp.27--28",
+        "use": "H1 duality with the Tate module and exterior powers, including multiplication-by-a weights",
+        "primary_url": "https://www.jmilne.org/math/xnotes/AVs.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "bffdf81c57c77420b5454b31270007989d12f332abea62424be15c424079fc7c",
+        "source_version": "Version and hash retained from p01_brauer_sources.tsv",
+        "temporary_local_file": "",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer_MoretBailly1985": [
+      {
+        "key": "brauer_MoretBailly1985",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Proposition 2.7.9 and Corollary 2.7.10, printed p.43",
+        "use": "Jacobian autoduality and exact sign j_s*lambda=−id used in the Abel-map degree identity",
+        "primary_url": "https://www.numdam.org/item/AST_1985__127__29_0.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "bd6b4038246276faec43b3226f95e12043d097c2a023ec2df8a00bf13ec7f704",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_DeligneWeilI1974": [
+      {
+        "key": "brauer_DeligneWeilI1974",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Theorem (1.6), p.276, and section 1.15, p.279",
+        "use": "Weil absolute values and arithmetic/geometric Frobenius convention; degree-zero coinvariant exclusion and elliptic cohomology weights",
+        "primary_url": "https://doi.org/10.1007/BF02684373",
+        "access_date": "2026-12-06",
+        "sha256": "8392b345d4854e6dc55fb42cfc0b616d941935983723627237239a87348f42e5",
+        "record": "p01_brauer_sources.tsv"
+      },
+      {
+        "key": "brauer_DeligneWeilI1974",
+        "role": "proof input",
+        "status": "reused opened exact primary source from the earlier same-paper audit",
+        "locator": "Theorem (1.6), p.276, and section 1.15, p.279",
+        "use": "Weil absolute values and arithmetic/geometric Frobenius convention; degree-zero coinvariant exclusion and elliptic cohomology weights",
+        "primary_url": "https://doi.org/10.1007/BF02684373",
+        "access_date": "2026-12-06",
+        "sha256": "8392b345d4854e6dc55fb42cfc0b616d941935983723627237239a87348f42e5",
+        "source_version": "Version and hash retained from p01_brauer_sources.tsv",
+        "temporary_local_file": "",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer_OpenAICMHodge2026": [
+      {
+        "key": "brauer_OpenAICMHodge2026",
+        "role": "context only",
+        "status": "opened exact primary source",
+        "locator": "introduction, displayed main theorem and ensuing consequence paragraphs at the fixed repository commit",
+        "use": "reported scope only (CM Hodge and abelian finite-field Tate); no proof dependence and no certification of that announced proof",
+        "primary_url": "https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/build/sections/01-introduction.tex",
+        "access_date": "2026-12-06",
+        "sha256": "3d12a46a2aff128f42671cf5a37262acc0be1450b535158e5f5b3055fd83e38d",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_Milne2026HodgeTate": [
+      {
+        "key": "brauer_Milne2026HodgeTate",
+        "role": "context only",
+        "status": "opened exact primary source",
+        "locator": "Theorem 3.1, printed p.7, and its immediate context",
+        "use": "reported full Tate conclusion for abelian varieties and distinction from arbitrary surfaces; no proof dependence",
+        "primary_url": "https://hexagonmath.org/pdf/2611.00244v2",
+        "access_date": "2026-12-06",
+        "sha256": "cfe1747c1f922089688db6d6409987d4e3fd443f9bad92e74e2948a010b31b81",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_Groth12": [
+      {
+        "key": "brauer_Groth12",
+        "role": "historical primary source",
+        "status": "opened exact primary source",
+        "locator": "PDF pages 071 and 073--082, visually, especially 075/079 (archival folios74/78)",
+        "use": "historical boxed finiteness question, arithmetic/geometric diagram, Brauer characteristic caveat and higher-cohomology examples",
+        "primary_url": "https://grothendieck.umontpellier.fr/12.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "0c0c508557a9e571457b16b2706382871e7066f9b21fe720f392f0459fd808b9",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_BMorrow2019Variational": [
+      {
+        "key": "brauer_BMorrow2019Variational",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Proposition 4.1, Lemma 4.2 and Theorem 4.3, author PDF pp.24--27",
+        "use": "comparison of divisor Tate forms and the de Jong--Morrow crystalline eigenspace reduction to surfaces, with Kahn correction",
+        "primary_url": "https://www.imo.universite-paris-saclay.fr/~matthew.morrow/Morrow,%20M.,%20Variational%20Tate.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "0c20722e0fabbceb26b27af98aeebae5abd4df69f48060728876ad8dbcdfe6c1",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_Yuan2020": [
+      {
+        "key": "brauer_Yuan2020",
+        "role": "context only",
+        "status": "opened exact primary source",
+        "locator": "Theorem 1.3, pp.3--4, and introduction attribution paragraph",
+        "use": "scope of all-characteristic comparison for smooth projective geometrically integral varieties; credit to Colliot-Thelene--Skorobogatov",
+        "primary_url": "https://arxiv.org/abs/2011.12897",
+        "access_date": "2026-12-06",
+        "sha256": "21ea03e3e9fc77f98210a3ee0468a71774a7c98ee9823ce8fa5a23a36101394d",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_GeisserTS": [
+      {
+        "key": "brauer_GeisserTS",
+        "role": "context only",
+        "status": "opened exact primary source",
+        "locator": "abstract and Theorem 1.1",
+        "use": "scope of Brauer/Tate/Albanese Tate--Shafarevich comparison over a proper regular curve; no proof dependence",
+        "primary_url": "https://arxiv.org/abs/1801.02406",
+        "access_date": "2026-12-06",
+        "sha256": "597a38c338ca8b2f4361f9fc1dd3b4f077e75c7675d970ffb895582af24369b7",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_GeisserSurfaces": [
+      {
+        "key": "brauer_GeisserSurfaces",
+        "role": "context only",
+        "status": "opened exact primary source",
+        "locator": "primary arXiv abstract and Theorem 1.1, with publisher abstract/metadata",
+        "use": "Artin--Tate-type formula without assuming finiteness/Tate; no proof dependence",
+        "primary_url": "https://arxiv.org/abs/2401.03709",
+        "access_date": "2026-12-06",
+        "sha256": "546958ee8c799d82a73a75929b137372123f5b1df259c3e76db5156da1b05072",
+        "record": "p01_brauer_sources.tsv"
+      },
+      {
+        "key": "brauer_GeisserSurfaces",
+        "role": "context only",
+        "status": "reused opened exact primary source from the earlier same-paper audit",
+        "locator": "primary arXiv abstract and Theorem 1.1, with publisher abstract/metadata; Introduction p.1 reread",
+        "use": "Artin--Tate-type formula without assuming finiteness/Tate; no proof dependence; Artin–Tate full Brauer order, including p, for E/F3 squared",
+        "primary_url": "https://arxiv.org/abs/2401.03709",
+        "access_date": "2026-12-06",
+        "sha256": "546958ee8c799d82a73a75929b137372123f5b1df259c3e76db5156da1b05072",
+        "source_version": "Version and hash retained from p01_brauer_sources.tsv",
+        "temporary_local_file": "",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer_GuptaKrishna": [
+      {
+        "key": "brauer_GuptaKrishna",
+        "role": "context only",
+        "status": "publisher exact theorem preview opened; PDF access unavailable",
+        "locator": "publisher full introduction, Theorems 1.3 and 1.4 (also 1.5 for scope)",
+        "use": "normal quasi-projective full-H2 torsion and conditional reduced-projective-surface Brauer finiteness; context only, full proof not audited",
+        "primary_url": "https://www.sciencedirect.com/science/article/abs/pii/S0021869326000153",
+        "access_date": "2026-12-06",
+        "sha256": "",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "brauer_GillibertGillibert2019": [
+      {
+        "key": "brauer_GillibertGillibert2019",
+        "role": "context only",
+        "status": "opened exact primary source",
+        "locator": "Corollary 1.2, section 1.4 and Proposition 1.4, pp.20--22",
+        "use": "abstract finite-level semiabelian Kummer splitting and failure of equivariant splitting; precise predecessor comparison",
+        "primary_url": "https://pmb.centre-mersenne.org/article/PMB_2019___2_19_0.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "6c77439eee57b271f46df9442b4a3b80b9b7491b8fb35d768e36050578f7146d",
+        "record": "p01_brauer_sources.tsv"
+      }
+    ],
+    "sga3": [
+      {
+        "key": "sga3",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Exposé XVII, Lemma 3.9(i), corrected pp.333–334 (original marginal pp.549–550); §7.4 and Appendix II B.2.1–B.2.2, corrected pp.369–370 (marginal pp.624–625)",
+        "use": "radicial-unipotent filtration by alpha_p powers and finite commutative-group decomposition",
+        "primary_url": "https://webusers.imj-prg.fr/~patrick.polo/SGA3/Expo17.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "687f333c4f86221e7898f44c1706845d8e0b79af50ab31f3ed9a3b0f696ae25b",
+        "source_version": "Primary retypeset exposition, footer version xy, 18 November 2008; original SGA3 volume II (1970)",
+        "temporary_local_file": "tmp/sources/p01_new_constant/SGA3_17.pdf",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      },
+      {
+        "key": "sga3",
+        "url": null,
+        "path": "AUDIT_WAITING_PAPERS_20261206/latex_sources/SGA3_EN/03_SGA3_EN_COMPLETE_READER.tex",
+        "sha256": "5d3933f9599a1151ff13f90588666ec03942fbc8601998e4fec9229e70eb8a9f",
+        "locator": "VII_A Section7.4 theorem, proof7.4.1-7.4.2; XVII AppendixII2.1-2.2",
+        "status": "supplied translation exact locators opened",
+        "record": "p01_new_variable_sources.json"
+      },
+      {
+        "key": "sga3",
+        "url": "https://webusers.imj-prg.fr/~patrick.polo/SGA3/Expo17.pdf",
+        "path": "tmp/sources/p01_new_constant/SGA3_17.pdf",
+        "sha256": "687f333c4f86221e7898f44c1706845d8e0b79af50ab31f3ed9a3b0f696ae25b",
+        "locator": "AppendixII PropositionB.2.1 and TheoremB.2.2, printed369-370/originalmarginal624-625",
+        "status": "exact French text opened",
+        "note": "Gille-Polo edition footer version xy du18/11/08; colleague download reused",
+        "record": "p01_new_variable_sources.json"
+      }
+    ],
+    "snowden": [
+      {
+        "key": "snowden",
+        "role": "proof input",
+        "status": "opened exact primary HTML; local fetch unavailable",
+        "locator": "Lecture 6, Cartier duality, perfect-field decomposition, and The p-torsion of an elliptic curve / of an abelian variety sections",
+        "use": "standard finite-group splitting, ordinary/supersingular p-torsion, and equality of étale and multiplicative ranks",
+        "primary_url": "https://public.websites.umich.edu/asnowden/teaching/2013/679/L06.html",
+        "access_date": "2026-12-06",
+        "sha256": "",
+        "source_version": "2013 lecture notes, page accessed 6 December 2026",
+        "temporary_local_file": "",
+        "limitation": "No downloaded source hash; access method stated explicitly.",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "milne": [
+      {
+        "key": "milne",
+        "role": "proof input",
+        "status": "opened exact primary PDF through web reader; local fetch unavailable",
+        "locator": "Part I Theorem 3.2, p.17, and Proposition 3.9, pp.19–20",
+        "use": "extension of rational maps to abelian varieties from nonsingular varieties, and constancy of rational affine-line maps",
+        "primary_url": "https://www.jmilne.org/math/CourseNotes/AV.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "",
+        "source_version": "Version 2.0; cover dated 16 March 2008",
+        "temporary_local_file": "",
+        "limitation": "No downloaded source hash; access method stated explicitly.",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauerIII": [
+      {
+        "key": "brauerIII",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Artin Theorem 3.1 and Corollary 3.2, printed pp.98–99",
+        "use": "higher relative Gm vanishing for the regular relative-curve situation over the regular one-dimensional affine line",
+        "primary_url": "https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/Alltenlectures.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "a8363a9b172fc802cea23b593050f80c6c09dd030f1441c7e8ee409826f9e405",
+        "source_version": "Primary scan of the 1968 volume",
+        "temporary_local_file": "tmp/sources/p01_new_constant/GrothBrauerIII.pdf",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "qin": [
+      {
+        "key": "qin",
+        "role": "context and cited comparison",
+        "status": "opened exact primary source",
+        "locator": "Introduction Theorem 1.1 and Corollary 1.2, pp.1–2; proof outline p.4",
+        "use": "contextual Artin–Grothendieck fibration comparison and the stated prime-to-characteristic finite errors; not used as a proof of the whole affine-line p-primary group",
+        "primary_url": "https://arxiv.org/pdf/2012.01324v2",
+        "access_date": "2026-12-06",
+        "sha256": "279b551c480120530943db4da4741e7121af4fee8d0ab048b2c58fd273c6e43e",
+        "source_version": "arXiv v2 dated 25 March 2024; internal title date 26 March 2024; publication 26 April 2024",
+        "temporary_local_file": "tmp/sources/p01_new_constant/QinFibrations.pdf",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer-esser-nontorsion": [
+      {
+        "key": "brauer-esser-nontorsion",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Theorem 2.4 and its proof, author pp.4–5",
+        "use": "torsion of full H2(Gm) on normal surfaces over algebraic closures of finite fields; proof supplies torsion henselian local class groups",
+        "primary_url": "https://web.math.princeton.edu/~le3339/NonTorsionBrauerGroups.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "e00553c48ab76e9cd7365aab712f237a860f06ed3c826808c9209ddd9e9d80eb",
+        "source_version": "Author PDF of the 2023 published article",
+        "temporary_local_file": "tmp/sources/p01_new_constant/Esser.pdf",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer-greco-traverso": [
+      {
+        "key": "brauer-greco-traverso",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Proposition 1.4(a), p.328; Propositions 5.1–5.2, p.339; Corollary 5.7, p.341",
+        "use": "elementary subintegral/conductor witness and seminormalization under polynomial and separable field extension",
+        "primary_url": "https://www.numdam.org/item/CM_1980__40_3_325_0.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "7f8bd551bb8e57ab80019bca5a47fb4f15c7a03dff78fad976c49fc5774fbc3b",
+        "source_version": "Published Numdam scan; Proposition 5.1–5.2 formulas visually inspected",
+        "temporary_local_file": "tmp/sources/p01_new_constant/GrecoTraverso.pdf",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer-traverso-1970": [
+      {
+        "key": "brauer-traverso-1970",
+        "role": "direct original credit and proof input",
+        "status": "opened exact primary source",
+        "locator": "Theorem 3.6, pp.593–595; introduction p.586",
+        "use": "Picard homotopy invariance iff seminormality for noetherian reduced rings with finite normalization",
+        "primary_url": "https://www.numdam.org/item/ASNSP_1970_3_24_4_585_0.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "afe930a6d659184ad9120700d29ca074bb8371444861ecd7e577fea73881265b",
+        "source_version": "Published Numdam scan",
+        "temporary_local_file": "tmp/sources/p01_new_constant/Traverso1970.pdf",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer-weibel-laurent": [
+      {
+        "key": "brauer-weibel-laurent",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Lemma 1.5.1 and Remark 1.5.2, p.355; Theorems 5.2 and 5.5, pp.365 and 367",
+        "use": "Laurent Picard decomposition, NPic functor and its seminormal relation, and the torsion-free H1_et(Z) term",
+        "primary_url": "https://sites.math.rutgers.edu/~weibel/archive/papers-dir/Pic-contracted.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "97881a1022c7a9e2eff3623b1d4a04355fcab9c89f98ddf8f4703cbe0f17862e",
+        "source_version": "Author-hosted scan of the published 1991 article",
+        "temporary_local_file": "tmp/sources/p01_new_constant/WeibelPic.pdf",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer-zarhin-finite-characteristic": [
+      {
+        "key": "brauer-zarhin-finite-characteristic",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Theorem 1.2; Theorem 2.6, p.662; Corollary 2.7 and Remark 2.8, p.663",
+        "use": "Tate homomorphisms and semisimplicity over finitely generated finite-characteristic fields; almost-all-primes finite-level comparison including characteristic two",
+        "primary_url": "https://d-nb.info/1372515275/34",
+        "access_date": "2026-12-06",
+        "sha256": "03a53b0e11282ed6136cd68305dd18524724ccaabad53d61c62528361007bcae",
+        "source_version": "Published 2014 PDF",
+        "temporary_local_file": "tmp/sources/p01_new_constant/Zarhin2014.pdf",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer-schreieder-duality": [
+      {
+        "key": "brauer-schreieder-duality",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Appendix A, Lemma A.3, author p.33",
+        "use": "integral pro-étale Poincare duality for smooth pure-dimensional varieties over a field with invertible coefficient prime; no characteristic-zero restriction imposed on this lemma",
+        "primary_url": "https://www.iag.uni-hannover.de/fileadmin/iag/homepages/schreieder/publications/moving.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "28ec27f8ee8ef3fec412088e08f26d9dbed46d7b791bb4637ac2cbcb7f93b0d8",
+        "source_version": "Author PDF dated 15 August 2024; published article metadata verified at epiga.episciences.org/14989, 24 December 2024",
+        "temporary_local_file": "tmp/sources/p01_new_constant/SchreiederMoving.pdf",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer-keller-higher-bsd": [
+      {
+        "key": "brauer-keller-higher-bsd",
+        "role": "prior-work overlap and comparison",
+        "status": "opened exact primary source",
+        "locator": "Theorem 1, p.918, and Theorem 3, p.919",
+        "use": "prior rank/one-prime finiteness equivalence and prime-to-characteristic finiteness over smooth projective geometric bases; constant case under the stated NS and Picard smoothness assumptions",
+        "primary_url": "https://ems.press/content/serial-article-files/26477",
+        "access_date": "2026-12-06",
+        "sha256": "947d89ab9935267af3b45a535d569e3833655c6764ff6888d421a137425f9a84",
+        "source_version": "Published PDF, revised 5 April 2019",
+        "temporary_local_file": "tmp/sources/p01_new_constant/Keller2019.pdf",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer-milne-jacobian-theta": [
+      {
+        "key": "brauer-milne-jacobian-theta",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Theorem 6.6, p.186; proof pp.187–188; Summary 6.11, p.189; visually read scan",
+        "use": "theta autoduality and integral principal polarization of a pointed Jacobian",
+        "primary_url": "https://www.jmilne.org/math/articles/1986c.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "553ee26a78f33be6fd5bcfdd18966dfe93866338afa85bea71e269c2a41e7db4",
+        "source_version": "Author-hosted original chapter scan",
+        "temporary_local_file": "tmp/sources/p01_new_constant/MilneJacobian.pdf",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer-milne-finite-duality": [
+      {
+        "key": "brauer-milne-finite-duality",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Chapter III §7, Theorem 7.8, p.285; Chapter I §3, Remark 3.10, p.47",
+        "use": "positive-characteristic local duality between compact local abelian points and discrete H1, and henselian/completion comparison; Chapter I Theorem 3.2 alone has characteristic-zero scope",
+        "primary_url": "https://www.jmilne.org/math/Books/ADTnot.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "2c6195ec76a974f3f336c77cb71cc3845b018aad2d43136716b3477a3bc5fb31",
+        "source_version": "Second edition, 2006; only the locators stated here are newly checked in this range",
+        "temporary_local_file": "tmp/sources/p01_new_constant/MilneADT.pdf",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      },
+      {
+        "key": "brauer-milne-finite-duality",
+        "url": "https://www.jmilne.org/math/Books/ADTnot.pdf",
+        "path": "tmp/sources/p01_new_root/milne_adt.pdf",
+        "sha256": "2c6195ec76a974f3f336c77cb71cc3845b018aad2d43136716b3477a3bc5fb31",
+        "locator": "II Proposition2.1/Remark2.2 pp163-165; Proposition2.3; Proposition2.6 p169",
+        "status": "exact primary text opened",
+        "record": "p01_new_variable_sources.json"
+      },
+      {
+        "key": "milne_adt",
+        "url": "https://www.jmilne.org/math/Books/ADTnot.pdf",
+        "path": "tmp/sources/p01_new_root/milne_adt.pdf",
+        "bytes": 2136045,
+        "sha256": "2c6195ec76a974f3f336c77cb71cc3845b018aad2d43136716b3477a3bc5fb31",
+        "authors": "Milne, James S.",
+        "title": "Arithmetic duality theorems",
+        "year": "2006",
+        "locator": "I Theorem4.10 pp56–57; I§6 pp73–83, esp6.2/6.3/6.13/6.14; I Remark3.7 p46",
+        "use": "Finite local/global duality and real2-terms; conditional6.14 not used to remove compact Selmer",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-shin-projective": [
+      {
+        "key": "brauer-shin-projective",
+        "role": "proof input",
+        "status": "opened exact primary source",
+        "locator": "Theorem 1.1, p.354 (explicitly credited to Gabber)",
+        "use": "cohomological Brauer exact sequence for a Brauer–Severi scheme over any base; trivial bundle class gives projective-bundle invariance",
+        "primary_url": "https://msp.org/pjm/2023/324-2/pjm-v324-n2-p07-p.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "d9ab2b4c1c03ce43dbf61b17632e64e00d0689ec721edd16b0e166cb7aabc185",
+        "source_version": "Published 2023 PDF",
+        "temporary_local_file": "tmp/sources/p01_new_constant/ShinProjective.pdf",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer-kato-trihan": [
+      {
+        "key": "brauer-kato-trihan",
+        "role": "proof input",
+        "status": "opened exact primary author-uploaded published PDF through web reader; direct download unavailable",
+        "locator": "Published introduction p.537 and precise theorem p.541",
+        "use": "one finite primary Tate–Shafarevich part for any prime implies full BSD over a global function field",
+        "primary_url": "https://www.researchgate.net/profile/Fabien-Trihan/publication/227273997_On_the_conjectures_of_Birch_and_Swinnerton-Dyer_in_characteristic_p0/links/0deec516a32349d19b000000/On-the-conjectures-of-Birch-and-Swinnerton-Dyer-in-characteristic-p0.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "",
+        "source_version": "Published 2003 article; online 16 May 2003",
+        "temporary_local_file": "",
+        "limitation": "No downloaded source hash; access method stated explicitly.",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer-katz-mazur-level": [
+      {
+        "key": "brauer-katz-mazur-level",
+        "role": "proof input",
+        "status": "exact indexed primary PDF page opened in web reader; local PDF download failed; no complete-book read claimed",
+        "locator": "Corollary 4.7.2 and its proof, printed p.117; exact primary PDF web text, lines3634–3635 of opened page",
+        "use": "for N>=3 the naive full-level-N moduli problem is represented by a smooth affine curve over Z[1/N]",
+        "primary_url": "https://math.bu.edu/people/jsweinst/AWS/Files/KatzMazurArithmeticModuli.pdf#page=64",
+        "access_date": "2026-12-06",
+        "sha256": "",
+        "source_version": "Original 1985 book; primary hosted scan indexed in the web reader",
+        "temporary_local_file": "",
+        "limitation": "No downloaded source hash; access method stated explicitly.",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "stacks": [
+      {
+        "key": "stacks",
+        "role": "proof input",
+        "status": "opened exact primary HTML tags and numbered statements",
+        "locator": "Tags 03P2 (Theorem 59.22.4), 01XB (Lemma 30.2.2), 03RD (Theorem 59.67.10), 03RF (Lemma 59.67.11), 0CNF (Lemma 29.47.9), 02O2 (Lemma 30.18.1), 0ATT/38.33.8, 0BGJ (Theorem 54.14.5), 0BI3 (Lemma 54.15.6)",
+        "use": "affine quasi-coherent acyclicity; Tsen; universal-homeomorphism Frobenius criterion; Chow compactification and surface/embedded resolution",
+        "primary_url": "https://stacks.math.columbia.edu/",
+        "access_date": "2026-12-06",
+        "sha256": "",
+        "source_version": "Online statements accessed 6 December 2026",
+        "temporary_local_file": "",
+        "limitation": "No downloaded source hash; access method stated explicitly.",
+        "record": "p01_new_constant_sources.tsv"
+      },
+      {
+        "key": "stacks",
+        "url": "https://stacks.math.columbia.edu/tag/0B91",
+        "locator": "Lemma36.30.4, both parts and proof",
+        "status": "verified: exact primary HTML opened",
+        "use": "Proper finite-presentation pushforward of a line bundle flat over the base is perfect and commutes with arbitrary base change; applies on each etale chart of the gerbe.",
+        "sha256": "",
+        "record": "p01_late_source_access.tsv"
+      }
+    ],
+    "brauer-gabber-azumaya": [
+      {
+        "key": "brauer-gabber-azumaya",
+        "role": "proof input",
+        "status": "opened exact primary source, shared same-paper audit",
+        "locator": "Theorem 1.1, p.1",
+        "use": "torsion Gm classes on schemes with an ample invertible sheaf are represented by Azumaya algebras",
+        "primary_url": "https://www.math.columbia.edu/~dejong/papers/2-gabber.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "c10a572d306d167b850f93ac6ae3024b058eac4043eba1b7c6ea4ab136d83023",
+        "source_version": "Author note A result of Gabber",
+        "temporary_local_file": "tmp/sources/p01_new_root/gabber_azumaya.pdf",
+        "limitation": "",
+        "record": "p01_new_constant_sources.tsv"
+      },
+      {
+        "key": "gabber_azumaya",
+        "url": "https://www.math.columbia.edu/~dejong/papers/2-gabber.pdf",
+        "path": "tmp/sources/p01_new_root/gabber_azumaya.pdf",
+        "bytes": 156063,
+        "sha256": "c10a572d306d167b850f93ac6ae3024b058eac4043eba1b7c6ea4ab136d83023",
+        "authors": "de Jong, Aise Johan",
+        "title": "A result of Gabber",
+        "year": "2003",
+        "locator": "Theorem1.1 p1",
+        "use": "Ample line gives Azumaya representatives of cohomological Brauer torsion",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "Grothendieck-cote12": [
+      {
+        "key": "Grothendieck-cote12",
+        "role": "historical assertions actually compared",
+        "status": "primary manuscript scan visually reread",
+        "locator": "Montpellier cote 12, PDF scans 078 and 082, manuscript folios 77 and 81",
+        "use": "constant-Jacobian H2 example and the later broad H>=2 vanishing assertion; no author-notification history inferred",
+        "primary_url": "https://grothendieck.umontpellier.fr/12.pdf",
+        "access_date": "2026-12-06",
+        "sha256": "0c0c508557a9e571457b16b2706382871e7066f9b21fe720f392f0459fd808b9",
+        "source_version": "Primary Montpellier archive scan",
+        "temporary_local_file": "reference_cache/p01_brauer/Grothendieck_cote12.pdf",
+        "limitation": "Mathematical content checked against the scan; unsupported notification history is not verified.",
+        "record": "p01_new_constant_sources.tsv"
+      }
+    ],
+    "brauer-gt-correction": [
+      {
+        "key": "brauer-gt-correction",
+        "url": "https://intlpress.com/api/bgcloud-front/resource/pdf/volume/1806604805575438338-1806604805575438338-fe67207966aeb8faabb890ab8fd04116.pdf",
+        "path": "tmp/sources/p01_new_variable/gt_correction_published.pdf",
+        "sha256": "dafc5aaff6703210ab03d10ee4d23b7ec6cddc8b6c84eb3c29fd5b9afe55e7cd",
+        "locator": "Theorem1.1 p828; Remark1.2 p829",
+        "status": "exact primary text opened",
+        "note": "Published 2009 version; arXiv v3 lacks Remark1.2",
+        "record": "p01_new_variable_sources.json"
+      },
+      {
+        "key": "gt_correction",
+        "url": "https://arxiv.org/pdf/0806.0658",
+        "path": "tmp/sources/p01_new_root/gt_correction.pdf",
+        "bytes": 192366,
+        "sha256": "4066bb2b575be826530d3ef04c2e319caacec91c1e8ddb1ffd933d8685e29807",
+        "authors": "González-Avilés, Cristian D.; Tan, Ki-Seng",
+        "title": "The generalized Cassels–Tate dual exact sequence for1-motives",
+        "year": "2009",
+        "locator": "arXivv3 main theorem; published Remark1.2 checked separately",
+        "use": "arXiv file lacks the correction remark; published DOI10.4310/MRL.2009.v16.n5.a6 is the cited version",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-katz-serre-tate": [
+      {
+        "key": "brauer-katz-serre-tate",
+        "url": "https://web.math.princeton.edu/~nmk/old/serretatelocmod.pdf",
+        "path": "tmp/sources/p01_new_variable/katz_serre_tate.pdf",
+        "sha256": "9c1209a71dbcd8f14da7cc42cf768fcfabaf43d2dc317483a992d5ceaf377938",
+        "locator": "Theorem2.1(1)-(4) pp148-149; construction pp149-152",
+        "status": "exact primary text opened",
+        "note": "Extend incoming locator through p152",
+        "record": "p01_new_variable_sources.json"
+      }
+    ],
+    "brauer-katz-modular": [
+      {
+        "key": "brauer-katz-modular",
+        "url": "https://web.math.princeton.edu/~nmk/old/padicpropMFMS.pdf",
+        "path": "tmp/sources/p01_new_variable/katz_modular.pdf",
+        "sha256": "f9c14dc0c8da65bbe355926d149141b548a03e4016b883c4b800b14150cc2b1a",
+        "locator": "Section1.4 pp81-82",
+        "status": "exact primary text opened",
+        "note": "Finite flat j-map; etale away from0,1728; pairing components",
+        "record": "p01_new_variable_sources.json"
+      }
+    ],
+    "brauer-illusie-cartier": [
+      {
+        "key": "brauer-illusie-cartier",
+        "url": "https://www.numdam.org/item/ASENS_1979_4_12_4_501_0.pdf",
+        "path": "tmp/sources/p01_new_variable/illusie_cartier.pdf",
+        "sha256": "bf9b783b4f5f255133c68ccb544aec029f25828aa943a744ccb6958d51f218d8",
+        "locator": "0, Theorem2.1.17/Corollary2.1.18 p517; equations2.1.22-24 p518; Section2.2 pp519-520",
+        "status": "exact primary text opened",
+        "note": "Logarithmic Cartier exact sequence and iterated exact forms",
+        "record": "p01_new_variable_sources.json"
+      }
+    ],
+    "brauer-ga-cassels-cup": [
+      {
+        "key": "brauer-ga-cassels-cup",
+        "url": "https://www.ms.u-tokyo.ac.jp/journal/pdf/jms100207.pdf",
+        "path": "tmp/sources/p01_new_variable/ga_cassels_cup.pdf",
+        "sha256": "f839d6ffb84120141cf1e4fd8ee40b7e7b9e349341e93a664d3fc029f10f9ff6",
+        "locator": "Appendix equations10-11 pp411-412",
+        "status": "exact primary text opened",
+        "note": "Derived Poincare cup and Cassels-Tate",
+        "record": "p01_new_variable_sources.json"
+      }
+    ],
+    "brauer-ces-selmer-finiteness": [
+      {
+        "key": "brauer-ces-selmer-finiteness",
+        "url": "https://arxiv.org/pdf/1408.1151",
+        "path": "tmp/sources/p01_new_variable/ces_selmer.pdf",
+        "sha256": "40c49772e5163ebbbecddfdbba81b67d40ac193dfeb04efacfbe7c1f76680791",
+        "locator": "Theorem3.2 and Example3.4, PDFp8",
+        "status": "exact primary text opened",
+        "note": "Finiteness for all global-field isogeny Selmer groups",
+        "record": "p01_new_variable_sources.json"
+      }
+    ],
+    "brauer-milne-wc-addendum": [
+      {
+        "key": "brauer-milne-wc-addendum",
+        "url": "https://www.numdam.org/item/ASENS_1972_4_5_2_261_0.pdf",
+        "path": "tmp/sources/p01_new_variable/milne_addendum.pdf",
+        "sha256": "2cb68323a500c48a72851fdd60642589433f10073c174975512c5fdc617a4a41",
+        "locator": "Theorem p261",
+        "status": "exact primary text opened",
+        "note": "Equal-characteristic local duality",
+        "record": "p01_new_variable_sources.json"
+      }
+    ],
+    "brauer-auel-antieau-pair": [
+      {
+        "key": "brauer-auel-antieau-pair",
+        "url": "https://math.dartmouth.edu/~auel/papers/docs/AA_g1c.pdf",
+        "path": "tmp/sources/p01_new_variable/auel_antieau.pdf",
+        "sha256": "af0c98f606b998ba54f5fa110e1ebed80f8ce8c15612ebe67641772041dc77d1",
+        "locator": "Section2.1 pp5-6, Proposition2.1 and Definition2.2",
+        "status": "exact primary text opened",
+        "note": "Barsotti-Weil and degree-zero Tate/Leray interpretation",
+        "record": "p01_new_variable_sources.json"
+      }
+    ],
+    "brauer-gt-support": [
+      {
+        "key": "brauer-gt-support",
+        "url": "https://arxiv.org/abs/math/0608587",
+        "path": "tmp/sources/p01_new_root/gt_support.pdf",
+        "sha256": "5c207c77d58896b0d870f9f530ce29aa5143265f5ab0a785bce524a8d62acbac",
+        "locator": "Main Theorem and equation6",
+        "status": "exact primary text opened; use published2009 correction",
+        "record": "p01_new_variable_sources.json"
+      },
+      {
+        "key": "gt_support",
+        "url": "https://arxiv.org/pdf/math/0608587",
+        "path": "tmp/sources/p01_new_root/gt_support.pdf",
+        "bytes": 142870,
+        "sha256": "5c207c77d58896b0d870f9f530ce29aa5143265f5ab0a785bce524a8d62acbac",
+        "authors": "González-Avilés, Cristian D.; Tan, Ki-Seng",
+        "title": "A generalization of the Cassels–Tate dual exact sequence",
+        "year": "2007",
+        "locator": "Main theorem and equation(6)",
+        "use": "Unconditional pro-Selmer dual sequence; must apply2009 completion correction",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-conrad-lang-neron": [
+      {
+        "key": "brauer-conrad-lang-neron",
+        "url": "https://virtualmath1.stanford.edu/~conrad/papers/Kktrace.pdf",
+        "path": "reference_cache/p01_brauer/brauer_BConrad2006.pdf",
+        "sha256": "f73508a447bd0110aa5c2646f2cde9a70f96055b6a5f6846112b88c8d15611ec",
+        "locator": "Theorem7.1 and Corollary7.2",
+        "status": "exact primary text opened; pre-existing cache reused",
+        "record": "p01_new_variable_sources.json"
+      }
+    ],
+    "brauer-sga4-affine-p": [
+      {
+        "key": "brauer-sga4-affine-p",
+        "url": "https://fabrice.orgogozo.perso.math.cnrs.fr/SGA4/originaux/SGA4-Xo.pdf",
+        "path": "AUDIT_WAITING_PAPERS_20261206/latex_sources/SGA4_FR/current/10/10.tex",
+        "sha256": "cdf9665f4cea90dccdf349c2ca5ced282983e7cf8b0ca34deb1116fa537bc418",
+        "locator": "ExposéX Theorem5.1",
+        "status": "supplied French text opened; original scan retrieval HTTP503",
+        "record": "p01_new_variable_sources.json"
+      }
+    ],
+    "brauer-fuchs-abelian": [
+      {
+        "key": "brauer-fuchs-abelian",
+        "url": "https://doi.org/10.1007/978-3-319-19422-6_3",
+        "path": null,
+        "sha256": null,
+        "locator": "Chapter3 Theorem5.3 p96 (countable finite-height); Theorem5.2 is bounded-group theorem",
+        "status": "publisher chapter metadata opened; actual-book indexed excerpt only for theorem numbering; full page inaccessible",
+        "note": "Needed group criterion independently proved in audit report; do not mark full-page verification",
+        "record": "p01_new_variable_sources.json"
+      },
+      {
+        "key": "brauer-fuchs-abelian",
+        "url": "https://ndl.ethernet.edu.et/bitstream/123456789/53818/1/L%C3%A1szl%C3%B3%20Fuchs.pdf#page=117",
+        "locator": "Chapter3, Theorems5.1–5.3, printed pp95–96; exact statement and proof of5.3 on p96",
+        "status": "verified: exact indexed primary book text opened, including proof; local PDF download unavailable",
+        "use": "Countable p-group with no nonzero element of infinite height is a direct sum of finite cyclic groups; countability is essential.",
+        "sha256": "",
+        "record": "p01_late_source_access.tsv"
+      }
+    ],
+    "brauer-bucur-kedlaya": [
+      {
+        "key": "bucur_kedlaya",
+        "url": "https://www.numdam.org/item/10.5802/jtnb.810.pdf",
+        "path": "tmp/sources/p01_new_root/bucur_kedlaya.pdf",
+        "bytes": 778769,
+        "sha256": "243b8695ff95f602b16bb872954220e9d0120b84d0402940165d1ccbb350b4e4",
+        "authors": "Bucur, Alina; Kedlaya, Kiran S.",
+        "title": "The probability that a complete intersection is smooth",
+        "year": "2012",
+        "locator": "Lemma2.1; Corollary2.7 and surrounding proof",
+        "use": "Finite-field complete intersections; small-point jets and high-degree tail",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      },
+      {
+        "key": "brauer-bucur-kedlaya",
+        "url": "https://jtnb.centre-mersenne.org/item/10.5802/jtnb.810.pdf",
+        "locator": "Theorem1.2, printed p543, in addition to Lemma2.1/Corollary2.7",
+        "status": "verified: primary page visually read by root and separate referee",
+        "use": "Restriction-space cardinality and local factor corrected from q^z to q^(s z) for s equations; positivity and interpolation bound unchanged.",
+        "sha256": "d2c2e546c337a357ad2b0ea78ba1f7b4d3b163217ec8ac8dc57cf80cd4c57efe",
+        "record": "p01_late_source_access.tsv"
+      }
+    ],
+    "brauer-poonen-containing": [
+      {
+        "key": "poonen_containing",
+        "url": "https://arxiv.org/pdf/1012.0628",
+        "path": "tmp/sources/p01_new_root/poonen_containing.pdf",
+        "bytes": 148604,
+        "sha256": "bac5b39b376df12329f17cc67f81b9d22af5044b7174c501b7ba0ac0eb7b3d9b",
+        "authors": "Poonen, Bjorn",
+        "title": "Smooth hypersurface sections containing a given subscheme over a finite field",
+        "year": "2008",
+        "locator": "Theorem1.1",
+        "use": "Pointed sections survive smooth cuts",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-kahn-chow": [
+      {
+        "key": "kahn_chow",
+        "url": "https://www.numdam.org/item/ASENS_2003_4_36_6_977_0.pdf",
+        "path": "tmp/sources/p01_new_root/kahn_chow.pdf",
+        "bytes": 280157,
+        "sha256": "76c10d7458106729eae7804f9554adc00e872f1d85ddd66f7f2f9269c201f536",
+        "authors": "Kahn, Bruno",
+        "title": "Équivalences rationnelle et numérique sur certaines variétés de type abélien sur un corps fini",
+        "year": "2003",
+        "locator": "1.5,1.9,1.10 p982; Cor2.2 p982;3.6 pp988–990; Cor3.8 p990; Th5.1–5.2 pp998–1000",
+        "use": "Universal Tate–Beilinson/Weil–étale equivalence already known; attribution corrected",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-milne-cm": [
+      {
+        "key": "milne_cm",
+        "url": "https://www.jmilne.org/math/articles/1999bP.pdf",
+        "path": "tmp/sources/p01_new_root/milne_cm.pdf",
+        "bytes": 343582,
+        "sha256": "8a5a670a77cc814667f6268b35451a1c23b726bc43cda379c67bfaf32306c181",
+        "authors": "Milne, James S.",
+        "title": "Lefschetz motives and the Tate conjecture",
+        "year": "1999",
+        "locator": "Theorem7.1, author p25",
+        "use": "CM Hodge implies Tate for finite-field abelian varieties",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-fu-vial": [
+      {
+        "key": "fu_vial",
+        "url": "https://www.math.uni-bielefeld.de/~vial/CubicFourfolds.pdf",
+        "path": "tmp/sources/p01_new_root/fu_vial.pdf",
+        "bytes": 429388,
+        "sha256": "7745643fa70365aedda2f3d1b96d52f4e17bf0022653a74724cfba85cb8e6eed",
+        "authors": "Fu, Lie; Vial, Charles",
+        "title": "Cubic fourfolds, Kuznetsov components, and Chow motives",
+        "year": "2023",
+        "locator": "Lemma5.1, author p11, full proof",
+        "use": "Lemma5.1 supplies the nearby curve-supported diagonal argument; the present finite-field surface-supported result is distinct",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-geisser-weil": [
+      {
+        "key": "geisser_weil",
+        "url": "https://arxiv.org/pdf/math/0404425",
+        "path": "tmp/sources/p01_new_root/geisser_weil.pdf",
+        "bytes": 263509,
+        "sha256": "1e740fd58ea2220c10ab63f45d4a52c208bebdc5e7b86d8d54f1d5ea79aa0276",
+        "authors": "Geisser, Thomas",
+        "title": "Weil–étale cohomology over finite fields",
+        "year": "2004",
+        "locator": "Theorems7.1,8.4,9.3,9.5",
+        "use": "Rational decomposition, all-twists K/L/T equivalence, divisor and curve cases",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-ctss": [
+      {
+        "key": "ctss",
+        "url": "https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/CTSansucSoule.pdf",
+        "path": "tmp/sources/p01_new_root/ctss.pdf",
+        "bytes": 3415514,
+        "sha256": "a492c4a8b87e90644100ddf86be329a437b9617cde2f18ee0911f7eb96c9f647",
+        "authors": "Colliot-Thélène, Jean-Louis; Sansuc, Jean-Jacques; Soulé, Christophe",
+        "title": "Torsion dans le groupe de Chow de codimension deux",
+        "year": "1983",
+        "locator": "Theorem1 p780; Proposition4 p788",
+        "use": "Full CH² torsion finite inclp and degree-zero CH_0 of finite-field surfaces finite",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-mvw": [
+      {
+        "key": "mvw",
+        "url": "https://www.claymath.org/library/monographs/cmim02.pdf",
+        "path": "tmp/sources/p01_new_root/mvw.pdf",
+        "bytes": 1404431,
+        "sha256": "1197e239873e2a7f7f4dcbd1d115af67281a6d0867eff8816cc630b86b67f020",
+        "authors": "Mazza, Carlo; Voevodsky, Vladimir; Weibel, Charles",
+        "title": "Lecture notes on motivic cohomology",
+        "year": "2006",
+        "locator": "(14.5.1);15.12–15.15 pp123–124",
+        "use": "Mayer–Vietoris, projective bundle, blowup and Gysin",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-balkan-schreieder": [
+      {
+        "key": "balkan_schreieder",
+        "url": "https://www.iag.uni-hannover.de/fileadmin/iag/homepages/schreieder/publications/birational_invariants_and_cycle_conjectures.pdf",
+        "path": "tmp/sources/p01_new_root/balkan_schreieder.pdf",
+        "bytes": 448244,
+        "sha256": "2e1eb3ef01e946e2ab4e3b9ad6a9d288518cc2f532b819037d04da0e603548b3",
+        "authors": "Balkan, Samet; Schreieder, Stefan",
+        "title": "Cycle conjectures and birational invariants over finite fields",
+        "year": "2026",
+        "locator": "Corollary1.3; Theorem7.1 and Remark7.2",
+        "use": "Odd-dimensional middle-codimension test and rational blowup reduction",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-lichtenbaum-curves": [
+      {
+        "key": "lichtenbaum_curves",
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E70A59FA79C01CDBCD940699A72A6F59/S0010437X04001150a.pdf/the-weil-etale-topology-on-schemes-over-finite-fields.pdf",
+        "path": "tmp/sources/p01_new_root/lichtenbaum_curves.pdf",
+        "bytes": 269878,
+        "sha256": "5a307a09d637cf653251307b6bc56fe88d204286c7c161e826929c06cb28e644",
+        "authors": "Lichtenbaum, Stephen",
+        "title": "The Weil–étale topology on schemes over finite fields",
+        "year": "2005",
+        "locator": "Theorem6.1 pp697–698",
+        "use": "Integral Weil–étale curve groups and generator conventions",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-melo-viviani": [
+      {
+        "key": "melo_viviani",
+        "url": "https://arxiv.org/pdf/1007.4519",
+        "path": "tmp/sources/p01_new_root/melo_viviani.pdf",
+        "bytes": 629626,
+        "sha256": "16855562278a880ece3094e3b2da9265699983ef789cbf06b40342164b169947",
+        "authors": "Melo, Margarida; Viviani, Filippo",
+        "title": "The Picard group of the compactified universal Jacobian",
+        "year": "2014",
+        "locator": "equation(6.1); Lemma6.2, author p22",
+        "use": "Determinant-of-cohomology weight d+1−g",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-vhs-cm": [
+      {
+        "key": "vhs_cm",
+        "url": "https://hexagonmath.org/pdf/2610.00259v2",
+        "path": "tmp/sources/p01_new_root/vhs_cm.pdf",
+        "bytes": 528565,
+        "sha256": "9be30b902500875b75a47fc828e15f58291a1ea18b55fbeae8da9cc15a3005f9",
+        "authors": "van Hoften, Pol; Sempliner, Jack",
+        "title": "The Hodge conjecture for CM abelian varieties",
+        "year": "2026",
+        "locator": "TheoremI p1;§1.1.3 p2; introduction pp1–4",
+        "use": "Exact external CM-Hodge statement and Tate consequence read; entire proof not independently audited",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-openai-cm": [
+      {
+        "key": "openai_cm",
+        "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf",
+        "path": "tmp/sources/p01_new_root/openai_cm.pdf",
+        "bytes": 427045,
+        "sha256": "6e3e66a407773ad5091d4cb48d9b4dc55a69c58fb0948a88daf19f3bb21bf27b",
+        "authors": "OpenAI",
+        "title": "The rational Hodge conjecture for CM abelian varieties",
+        "year": "2026",
+        "locator": "Theorem1.1 p1; introduction pp1–4",
+        "use": "Exact external CM-Hodge scope read; entire proof not independently audited or formal-rerun",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-mazur-rubin-comparing": [
+      {
+        "key": "poitou_mazur_rubin",
+        "url": "https://arxiv.org/pdf/0904.3709",
+        "path": "tmp/sources/p01_new_root/poitou_mazur_rubin.pdf",
+        "bytes": 375933,
+        "sha256": "3254bed3e6ebfa9f9bd8268ba66526e7b44374ea514d03795fb34e883d9c905a",
+        "authors": "Mazur, Barry; Rubin, Karl",
+        "title": "Ranks of twists of elliptic curves and Hilbert’s tenth problem",
+        "year": "2010",
+        "locator": "§3 Definition3.1 and Lemma3.2, author p8",
+        "use": "Nearby finite2-Selmer orthogonality; generalq proof instead uses Milne finite duality",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-scavia-suzuki": [
+      {
+        "key": "scavia_suzuki",
+        "url": "https://api.algebraicgeometry.nl/Article/21173/2025-5-019.pdf",
+        "path": "tmp/sources/p01_new_root/scavia_suzuki.pdf",
+        "bytes": 562479,
+        "sha256": "4e88a300cfa97c61eb7484752e42c1964e9e1f4614392860f60bbdeef403a864",
+        "authors": "Scavia, Federico; Suzuki, Fumiaki",
+        "title": "Two coniveau filtrations and algebraic equivalence over finite fields",
+        "year": "2025",
+        "locator": "Proposition6.2 and Remark6.3 p729",
+        "use": "Neighboring integral cycle cokernel versus unramifiedH³; distinct from CH² finite generation",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-ct-kahn": [
+      {
+        "key": "ct_kahn",
+        "url": "https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/CTKahnKtheory11oct2012.pdf",
+        "path": "tmp/sources/p01_new_root/ct_kahn.pdf",
+        "bytes": 466641,
+        "sha256": "97b57ec099a306209cf82e588746c9ca673bc8bb5741d8e65d17ee9f5e825a39",
+        "authors": "Colliot-Thélène, Jean-Louis; Kahn, Bruno",
+        "title": "Cycles de codimension2 et H³ non ramifié pour les variétés sur les corps finis",
+        "year": "2013",
+        "locator": "Proposition3.2 author pp14–15",
+        "use": "Same surfacesupport hypothesis gives finite unramifiedH³, vanishing for almost all ell",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-brion-normal": [
+      {
+        "key": "brion_normal",
+        "url": "https://arxiv.org/pdf/math/0702518",
+        "path": "tmp/sources/p01_new_root/brion_normal.pdf",
+        "sha256": "331bfbd1a279659c85372af9bad133d255f2eb5e4fd0c2a2856f8e2cb96dbcd8",
+        "bytes": 245959,
+        "authors": "Brion, Michel",
+        "title": "Some basic results on actions of non-affine algebraic groups",
+        "year": "2010",
+        "locator": "Examples5.2–5.4, author pp14–16",
+        "use": "Contextual pinching/shear examples; characteristic2 parameter repair separately verified",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-weil-ii": [
+      {
+        "key": "weil_ii",
+        "url": "https://www.numdam.org/item/PMIHES_1980__52__137_0.pdf",
+        "path": "tmp/sources/p01_new_root/weil_ii.pdf",
+        "sha256": "b06eea61bf9cb2b596c162f5befcf85d1be69828910a6107c8aa3a99c4afcc71",
+        "bytes": 13547082,
+        "authors": "Deligne, Pierre",
+        "title": "La conjecture de Weil. II",
+        "year": "1980",
+        "locator": "Corollary3.3.9 printed p207, preceding weight argument",
+        "use": "Smooth proper purity used in the two-boundary invariant argument",
+        "status": "exact primary locator opened; scope as recorded",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-weibel-kbook": [
+      {
+        "key": "weibel_kbook_iv",
+        "url": "https://sites.math.rutgers.edu/~weibel/Kbook/Kbook.IV.pdf",
+        "path": "tmp/sources/p01_new_root/weibel_kbook_iv.pdf",
+        "sha256": "9f1c1b8cccfe19d547c27dd04c61f198fd7a0cddd0018a0b84442b00fa575248",
+        "bytes": 882504,
+        "authors": "Weibel, Charles A.",
+        "title": "The K-book: An introduction to algebraic K-theory, Chapter IV",
+        "year": "2013",
+        "locator": "Theorem1.12 and Corollary1.13, author chapter PDF p10",
+        "use": "Directly opened exposition of Quillen finite-field K-groups; original1972 article page unavailable and not used as sole proof support",
+        "status": "exact primary author-text statement and displayed derivation opened",
+        "access_date": "2026-12-06",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "brauer-hartlieb-pi": [
+      {
+        "key": "hartlieb_pi",
+        "authors": "Hartlieb, Moritz; Pi, Weite",
+        "title": "Brauer groups of smooth loci in linear systems and torsors over Jacobians of plane curves",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2606.11842v2",
+        "download_url": "https://arxiv.org/pdf/2606.11842v2",
+        "sha256": "67f197c3895ab1a020eff543ed156f4c1632a895f3cd05d23053612e703de69b",
+        "locator": "Section0 convention (complex numbers); Lemma4.4 and Theorem4.5, printed p16, proof read; Lemmas4.1–4.3/Section3 comparison also read",
+        "status": "verified: primary PDF and official HTML, statements and used comparison proof read on6December2026",
+        "use": "Context: relative Jacobian torsor group of universal smooth degree-d plane curves over C is Z/d for d>=4; Abel–Jacobi Brauer period d for odd d, d/2 for even d. Distinguish finite-field arbitrary-base period comparison; no dependency of its proof.",
+        "record": "p01_new_root_sources.json"
+      }
+    ],
+    "YuanSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@article{YuanSurface,\n  author = {Yuan, Xinyi},\n  title = {Positivity of Hodge bundles of abelian varieties over some function fields},\n  journal = {Compositio Mathematica},\n  volume = {157},\n  year = {2021},\n  pages = {1964--2000},\n  doi = {10.1112/S0010437X21007430},\n  url = {https://arxiv.org/abs/1808.03960},\n  note = {Verified 6 December 2026: Theorems 1.1, 1.6, 4.3, 4.5; Lemmas 4.2, 4.4; section 4.2 and its four-step proof; original-field and same-generic-variety scope matched}\n}"
+      }
+    ],
+    "PoonenSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@article{PoonenSurface,\n  author = {Poonen, Bjorn},\n  title = {Bertini theorems over finite fields},\n  journal = {Annals of Mathematics},\n  volume = {160},\n  year = {2004},\n  pages = {1099--1127},\n  doi = {10.4007/annals.2004.160.1099},\n  url = {https://math.mit.edu/~poonen/papers/bertini.pdf},\n  note = {Verified 6 December 2026: Theorem 1.1 and positive-density proof setup; simultaneous ambient/fiber use matched to Yuan section 4.2 Step 4}\n}"
+      }
+    ],
+    "SGAOneSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@book{SGAOneSurface,\n  author = {Grothendieck, Alexander and others},\n  title = {Rev\\^etements \\'etales et groupe fondamental (SGA 1)},\n  series = {Documents Math{\\'e}matiques},\n  volume = {3},\n  publisher = {Soci{\\'e}t{\\'e} Math{'e}matique de France},\n  year = {2003},\n  url = {https://arxiv.org/abs/math/0206203},\n  note = {Verified 6 December 2026: Supplied SGA1 reader: Expose V Corollary 1.5 and Corollary 1.8 following Proposition 1.8; IX Theorem 6.1 and Corollary 6.4; X Theorem 1.3, Corollaries 1.4 and 3.3--3.4; XI section 2, Theorem 2.1, Proposition 6.4, Corollary 6.6, Propositions 6.7--6.8 and Corollary 6.10. Corrected-edition page numbers not matched and omitted}\n}"
+      }
+    ],
+    "SGATwoSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@book{SGATwoSurface,\n  author = {Grothendieck, Alexander and others},\n  title = {Cohomologie locale des faisceaux coh\\'erents et th\\'eor\\`emes de Lefschetz locaux et globaux (SGA 2)},\n  series = {Documents Math{\\'e}matiques},\n  volume = {4},\n  publisher = {Soci{\\'e}t{\\'e} Math{'e}matique de France},\n  year = {2005},\n  url = {https://arxiv.org/abs/math/0511279},\n  note = {Verified 6 December 2026: Supplied SGA2 reader: Expose XII Corollary 3.5 and preceding hypotheses; projective smooth ambient of dimension at least three satisfies depth and regularity requirements}\n}"
+      }
+    ],
+    "SGASevenSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@book{SGASevenSurface,\n  author = {Grothendieck, Alexander and others},\n  title = {Groupes de monodromie en g\\'eom\\'etrie alg\\'ebrique (SGA 7 I)},\n  series = {Lecture Notes in Mathematics},\n  volume = {288},\n  publisher = {Springer},\n  year = {1972},\n  doi = {10.1007/BFb0068688},\n  url = {https://wstein.org/sga/sga/7-1/7-1t_350.jpeg},\n  note = {Verified 6 December 2026: Original scans pp. 321, 350--351 viewed: Expose IX section 1.1 formulas (1.1.1)--(1.1.3), Proposition 3.5, Remark 3.5.1. Printed inclusion in 3.5(ii) is reversed; the paper proves and uses the corrected direction}\n}"
+      }
+    ],
+    "KleimanSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@incollection{KleimanSurface,\n  author = {Kleiman, Steven L.},\n  title = {The standard conjectures},\n  booktitle = {Motives},\n  series = {Proceedings of Symposia in Pure Mathematics},\n  volume = {55},\n  number = {1},\n  publisher = {American Mathematical Society},\n  year = {1994},\n  pages = {3--20},\n  url = {https://download.uni-mainz.de/mathematik/Algebraische%20Geometrie/Lehre/WS23.Padische1994.Kleiman.Standard.Conjectures.pdf},\n  note = {Verified 6 December 2026: Section 5, printed p.17 visually read; Hodge index for surfaces in arbitrary characteristic supports NS pairing}\n}"
+      }
+    ],
+    "DeligneSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@article{DeligneSurface,\n  author = {Deligne, Pierre},\n  title = {La conjecture de Weil. I},\n  journal = {Publications Math\\'ematiques de l'IH\\'ES},\n  volume = {43},\n  year = {1974},\n  pages = {273--307},\n  doi = {10.1007/BF02684373},\n  url = {https://www.numdam.org/item/PMIHES_1974__43__273_0/},\n  note = {Verified 6 December 2026: Section 1.5 trace formula and Theorem 1.6 pp.275--276; Frobenius polynomial independence, weights and point bounds. Section 1.15 p.279 also checked in Brauer component}\n}"
+      }
+    ],
+    "StacksSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@misc{StacksSurface,\n  author = {{The Stacks Project Authors}},\n  title = {The Stacks Project},\n  year = {2026},\n  url = {https://stacks.math.columbia.edu/},\n  note = {Verified 6 December 2026: Tags 023Q, 023T, 02NS, 02OS, 02UI, 06BB, 07S7, 0892, 0B5U, 0B5V, 0BEM, 0BJ8, 0FVC, 0FVV, 0FVZ opened at exact statements; see tag/hash manifest. Accessed 6 December 2026}\n}"
+      }
+    ],
+    "MorrowSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@article{MorrowSurface,\n  author = {Morrow, Matthew},\n  title = {A variational Tate conjecture in crystalline cohomology},\n  journal = {Journal of the European Mathematical Society},\n  volume = {21},\n  number = {11},\n  year = {2019},\n  pages = {3467--3511},\n  doi = {10.4171/JEMS/907},\n  url = {https://arxiv.org/abs/1408.6783},\n  note = {Verified 6 December 2026: Proposition 4.1, Lemma 4.2 and Theorem 4.3; de Jong attribution and surfaces-to-all-varieties scope matched}\n}"
+      }
+    ],
+    "AmbrosiSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@article{AmbrosiSurface,\n  author = {Ambrosi, Emiliano},\n  title = {A note on the behaviour of the Tate conjecture under finitely generated field extensions},\n  journal = {Pure and Applied Mathematics Quarterly},\n  volume = {14},\n  number = {3--4},\n  year = {2018},\n  pages = {515--527},\n  url = {https://arxiv.org/abs/1810.06480},\n  note = {Verified 6 December 2026: Conjecture 1.1.1, definition of T(K,i,ell), and Corollary 1.2.3; all finite fields of a fixed characteristic required for finitely generated-field conclusion}\n}"
+      }
+    ],
+    "EKQSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@misc{EKQSurface,\n  author = {Ertl, Veronika and Keller, Timo and Qin, Yanshuai},\n  title = {Comparison of different Tate conjectures},\n  year = {2025},\n  eprint = {2012.01337},\n  archivePrefix = {arXiv},\n  version = {4},\n  url = {https://arxiv.org/abs/2012.01337v4},\n  note = {Verified 6 December 2026: Proposition 2.6, Theorem 2.7 and Remark 4.13 (author p.56); divisor splitting/Brauer comparison and prior irregularity-zero reduction. Version dated 1 August 2025}\n}"
+      }
+    ],
+    "KahnDivisorsSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@article{KahnDivisorsSurface,\n  author = {Kahn, Bruno},\n  title = {Sur la conjecture de Tate pour les diviseurs},\n  journal = {Essential Number Theory},\n  volume = {2},\n  year = {2023},\n  pages = {83--92},\n  url = {https://webusers.imj-prg.fr/~bruno.kahn/preprints/Tate-pour-les-diviseurs-ENT.pdf},\n  note = {Verified 6 December 2026: Published Theorems 6 and 8, pp.88--89, opened by targeted reviewer; arXiv current numbering differs. Reduction to surfaces and extension of base fields matched}\n}"
+      }
+    ],
+    "KahnSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@misc{KahnSurface,\n  author = {Kahn, Bruno},\n  title = {An approach to the Tate conjecture for surfaces over a finite field},\n  year = {2025},\n  eprint = {2505.07337},\n  archivePrefix = {arXiv},\n  url = {https://arxiv.org/abs/2505.07337v1},\n  note = {Verified 6 December 2026: Theorem 1.1 and Remark 1.2(a): trivial Galois action on NS retained. Author version of 13 May 2025 section 3.2.4 and Corollary 3.3 checked for normalization example; no contradiction to its existential claim asserted}\n}"
+      }
+    ],
+    "preceding": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@misc{preceding,\n  title = {The divisor Tate conjecture on simply connected surfaces, after Yuan},\n  year = {2026},\n  url = {https://hexagonmath.org/2612.00004v3},\n  note = {\\emph{The divisor Tate conjecture on simply connected surfaces, after Yuan}, Hexagon 2612.00004v3 (2026), Theorem A. \\url{https://hexagonmath.org/2612.00004v3}.},\n  verification = {verified},\n  verificationdate = {2026-12-06},\n  verificationrecord = {records/p01_citation_audit.tsv; key preceding}\n}"
+      },
+      {
+        "key": "preceding",
+        "url": "https://hexagonmath.org/2612.00004v3",
+        "locator": "TheoremA and the complete20-page public version; attached/public source byte comparison",
+        "status": "verified: public API source and public PDF opened; complete proof rechecked in this run",
+        "use": "Earlier fixed-field simply connected criterion and its complete Hilbert-square alternative; source74638bytes.",
+        "sha256": "dabf1ae7709037dc6163eac717a932e59165a31047ff3656d2f92a85985f32aa",
+        "record": "p01_late_source_access.tsv"
+      }
+    ],
+    "brauer-pari-support": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@misc{brauer-pari-support,\n  author = {{The PARI Group}},\n  title = {PARI/GP user's guide: Elliptic curves},\n  year = {2026},\n  url = {https://pari.math.u-bordeaux.fr/dochtml/html-stable/Elliptic_curves.html},\n  note = {The PARI Group, user's guide, PARI/GP 2.19.1, elliptic curve entries \\texttt{ellrank}, \\texttt{ell2cover}, \\texttt{elltors} and \\texttt{ellglobalred}. \\url{https://pari.math.u-bordeaux.fr/dochtml/html-stable/Elliptic_curves.html}.},\n  verification = {verified},\n  verificationdate = {2026-12-06},\n  verificationrecord = {records/p01_citation_audit.tsv; key brauer-pari-support}\n}"
+      },
+      {
+        "key": "brauer-pari-support",
+        "url": "https://pari.math.u-bordeaux.fr/dochtml/html-stable/Elliptic_curves.html",
+        "locator": "ellrank technical explanation; ell2cover; elltors; ellglobalred",
+        "status": "verified: exact official reference entries opened",
+        "use": "Unconditional two-descent rank bounds, Cassels-pairing correction, locally soluble covers, torsion and conductor; analytic-rank routines are not used.",
+        "sha256": "",
+        "record": "p01_late_source_access.tsv"
+      }
+    ],
+    "HYZSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@article{HYZSurface,\n  author = {Hamacher, Paul and Yang, Ziquan and Zhao, Xiaolei},\n  title = {On the Tate conjecture for divisors on varieties with $h^{2,0}=1$ in positive characteristics},\n  journal = {Journal f{\"u}r die reine und angewandte Mathematik},\n  volume = {827},\n  year = {2025},\n  pages = {1--58},\n  doi = {10.1515/crelle-2025-0042},\n  url = {https://arxiv.org/abs/2207.11904v4},\n  note = {Verified 6 December 2026: Theorem C; p at least 5, minimality, pg=K squared=1, q=0 and ample canonical class retained}\n}"
+      }
+    ],
+    "GuoYangSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@misc{GuoYangSurface,\n  author = {Guo, Haoyang and Yang, Ziquan},\n  title = {The Tate conjecture for surfaces of geometric genus one---embracing singularities},\n  year = {2025},\n  eprint = {2501.18541},\n  archivePrefix = {arXiv},\n  version = {2},\n  url = {https://arxiv.org/abs/2501.18541v2},\n  note = {Verified 6 December 2026: Theorem 1.2; p at least 5, minimality, pg=K squared=1, h10=h01=0, no ample-canonical assumption. Version dated 11 June 2025}\n}"
+      }
+    ],
+    "BiswasHogadiSurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@article{BiswasHogadiSurface,\n  author = {Biswas, Indranil and Hogadi, Amit},\n  title = {On the fundamental group of a variety with quotient singularities},\n  journal = {International Mathematics Research Notices},\n  year = {2015},\n  number = {5},\n  pages = {1421--1444},\n  doi = {10.1093/imrn/rnt261},\n  url = {https://arxiv.org/abs/1311.6086v1},\n  note = {Verified 6 December 2026: Corollary 1.3 and surrounding all-characteristics scope; geometric pi1 of Hilbert scheme equals abelianization for n at least two}\n}"
+      }
+    ],
+    "FogartySurface": [
+      {
+        "record": "earlier verified BibTeX source audit",
+        "entry": "@article{FogartySurface,\n  author = {Fogarty, John},\n  title = {Algebraic families on an algebraic surface},\n  journal = {American Journal of Mathematics},\n  volume = {90},\n  number = {2},\n  year = {1968},\n  pages = {511--521},\n  doi = {10.2307/2373541},\n  url = {https://pi.math.cornell.edu/~mike/7670-fa20/references/fogarty-1968.pdf},\n  note = {Verified 6 December 2026: Proposition 2.3 and Theorem 2.4 printed p.517 visually read; Corollary 2.6 p.518 read. Connectedness, smooth dimension2n and birational Hilbert--Chow matched}\n}"
+      }
+    ]
+  },
+  "metadata": {
+    "YuanSurface": {
+      "author": "Yuan, Xinyi",
+      "title": "Positivity of Hodge bundles of abelian varieties over some function fields",
+      "year": "2021",
+      "url": "https://doi.org/10.1112/S0010437X21007430",
+      "locators": []
+    },
+    "brauer-bucur-kedlaya": {
+      "author": "Bucur, Alina and Kedlaya, Kiran S.",
+      "title": "The probability that a complete intersection is smooth",
+      "year": "2012",
+      "url": "https://jtnb.centre-mersenne.org/item/10.5802/jtnb.810.pdf",
+      "locators": [
+        "Lemma2.1; Corollary2.7 and surrounding proof",
+        "Theorem1.2, printed p543, in addition to Lemma2.1/Corollary2.7"
+      ]
+    },
+    "brauer-poonen-containing": {
+      "author": "Poonen, Bjorn",
+      "title": "Smooth hypersurface sections containing a given subscheme over a finite field",
+      "year": "2008",
+      "url": "https://arxiv.org/pdf/1012.0628",
+      "locators": [
+        "Theorem1.1"
+      ]
+    },
+    "PoonenSurface": {
+      "author": "Poonen, Bjorn",
+      "title": "Bertini theorems over finite fields",
+      "year": "2004",
+      "url": "https://doi.org/10.4007/annals.2004.160.1099",
+      "locators": []
+    },
+    "SGAOneSurface": {
+      "author": "Grothendieck, Alexander and others",
+      "title": "Rev\\^etements \\'etales et groupe fondamental (SGA 1)",
+      "year": "2003",
+      "url": "https://arxiv.org/abs/math/0206203",
+      "locators": []
+    },
+    "SGATwoSurface": {
+      "author": "Grothendieck, Alexander and others",
+      "title": "Cohomologie locale des faisceaux coh\\'erents et th\\'eor\\`emes de Lefschetz locaux et globaux (SGA 2)",
+      "year": "2005",
+      "url": "https://arxiv.org/abs/math/0511279",
+      "locators": []
+    },
+    "SGASevenSurface": {
+      "author": "Grothendieck, Alexander and others",
+      "title": "Groupes de monodromie en g\\'eom\\'etrie alg\\'ebrique (SGA 7 I)",
+      "year": "1972",
+      "url": "https://wstein.org/sga/sga/7-1/7-1t_350.jpeg",
+      "locators": []
+    },
+    "KleimanSurface": {
+      "author": "Kleiman, Steven L.",
+      "title": "The standard conjectures",
+      "year": "1994",
+      "url": "https://download.uni-mainz.de/mathematik/Algebraische%20Geometrie/Lehre/WS23.Padische1994.Kleiman.Standard.Conjectures.pdf",
+      "locators": []
+    },
+    "DeligneSurface": {
+      "author": "Deligne, Pierre",
+      "title": "La conjecture de Weil. I",
+      "year": "1974",
+      "url": "https://www.numdam.org/item/PMIHES_1974__43__273_0/",
+      "locators": []
+    },
+    "StacksSurface": {
+      "author": "{The Stacks Project Authors}",
+      "title": "The Stacks Project",
+      "year": "2026",
+      "url": "https://stacks.math.columbia.edu/",
+      "locators": []
+    },
+    "MorrowSurface": {
+      "author": "Morrow, Matthew",
+      "title": "A variational Tate conjecture in crystalline cohomology",
+      "year": "2019",
+      "url": "https://doi.org/10.4171/JEMS/907",
+      "locators": []
+    },
+    "AmbrosiSurface": {
+      "author": "Ambrosi, Emiliano",
+      "title": "A note on the behaviour of the Tate conjecture under finitely generated field extensions",
+      "year": "2018",
+      "url": "https://arxiv.org/abs/1810.06480",
+      "locators": []
+    },
+    "brauer-gabber-azumaya": {
+      "author": "de Jong, Aise Johan",
+      "title": "A result of Gabber",
+      "year": "2003",
+      "url": "https://www.math.columbia.edu/~dejong/papers/2-gabber.pdf",
+      "locators": [
+        "Theorem 1.1, p.1",
+        "Theorem1.1 p1"
+      ]
+    },
+    "brauerIII": {
+      "author": "Grothendieck, Alexander",
+      "title": "Le groupe de Brauer III: Exemples et compléments",
+      "year": "1968",
+      "url": "https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/Alltenlectures.pdf",
+      "locators": [
+        "Artin Theorem 3.1 and Corollary 3.2, printed pp.98–99"
+      ]
+    },
+    "qin": {
+      "author": "Qin, Yanshuai",
+      "title": "On the Brauer groups of fibrations",
+      "year": "2024",
+      "url": "https://arxiv.org/pdf/2012.01324v2",
+      "locators": [
+        "Introduction Theorem 1.1 and Corollary 1.2, pp.1–2; proof outline p.4"
+      ]
+    },
+    "stacks": {
+      "author": "{The Stacks Project Authors}",
+      "title": "The Stacks Project",
+      "year": "2026",
+      "url": "https://stacks.math.columbia.edu/tag/0B91",
+      "locators": [
+        "Tags 03P2 (Theorem 59.22.4), 01XB (Lemma 30.2.2), 03RD (Theorem 59.67.10), 03RF (Lemma 59.67.11), 0CNF (Lemma 29.47.9), 02O2 (Lemma 30.18.1), 0ATT/38.33.8, 0BGJ (Theorem 54.14.5), 0BI3 (Lemma 54.15.6)",
+        "Lemma36.30.4, both parts and proof"
+      ]
+    },
+    "sga3": {
+      "author": "Raynaud, Michel",
+      "title": "Groupes algébriques unipotents. Extensions entre groupes unipotents et groupes de type multiplicatif",
+      "year": "1970",
+      "url": "https://webusers.imj-prg.fr/~patrick.polo/SGA3/Expo17.pdf",
+      "locators": [
+        "Exposé XVII, Lemma 3.9(i), corrected pp.333–334 (original marginal pp.549–550); §7.4 and Appendix II B.2.1–B.2.2, corrected pp.369–370 (marginal pp.624–625)",
+        "VII_A Section7.4 theorem, proof7.4.1-7.4.2; XVII AppendixII2.1-2.2",
+        "AppendixII PropositionB.2.1 and TheoremB.2.2, printed369-370/originalmarginal624-625"
+      ]
+    },
+    "snowden": {
+      "author": "Snowden, Andrew",
+      "title": "Lecture 6: Group schemes 2",
+      "year": "2013",
+      "url": "https://public.websites.umich.edu/asnowden/teaching/2013/679/L06.html",
+      "locators": [
+        "Lecture 6, Cartier duality, perfect-field decomposition, and The p-torsion of an elliptic curve / of an abelian variety sections"
+      ]
+    },
+    "milne": {
+      "author": "Milne, James S.",
+      "title": "Abelian varieties",
+      "year": "2008",
+      "url": "https://www.jmilne.org/math/CourseNotes/AV.pdf",
+      "locators": [
+        "Part I Theorem 3.2, p.17, and Proposition 3.9, pp.19–20"
+      ]
+    },
+    "brauer_BQin2021Uniform": {
+      "author": "Qin, Yanshuai",
+      "title": "On geometric {Brauer} groups and {Tate--Shafarevich} groups",
+      "year": "2021",
+      "url": "https://arxiv.org/abs/2012.01681v2",
+      "locators": [
+        "Theorem 5.2, author/arXiv PDF pp.14--15, including its proof"
+      ]
+    },
+    "EKQSurface": {
+      "author": "Ertl, Veronika and Keller, Timo and Qin, Yanshuai",
+      "title": "Comparison of different Tate conjectures",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2012.01337v4",
+      "locators": []
+    },
+    "brauer_BBhattScholze2017": {
+      "author": "Bhatt, Bhargav and Scholze, Peter",
+      "title": "Projectivity of the {Witt} vector affine {Grassmannian}",
+      "year": "2017",
+      "url": "https://people.mpim-bonn.mpg.de/scholze/Witt.pdf",
+      "locators": [
+        "Definition 2.1, printed p.4; Definitions 3.1–3.2, printed p.10; Theorem 4.1(ii) and Proposition 4.5, especially Witt length one"
+      ]
+    },
+    "brauer_BJaffe1994": {
+      "author": "Jaffe, David B.",
+      "title": "Coherent functors, with application to torsion in the {Picard} group",
+      "year": "1994",
+      "url": "https://arxiv.org/abs/alg-geom/9410009v1",
+      "locators": [
+        "Proposition 10.8 and Theorem 10.11, PDF pp.42--43"
+      ]
+    },
+    "KahnDivisorsSurface": {
+      "author": "Kahn, Bruno",
+      "title": "Sur la conjecture de Tate pour les diviseurs",
+      "year": "2023",
+      "url": "https://webusers.imj-prg.fr/~bruno.kahn/preprints/Tate-pour-les-diviseurs-ENT.pdf",
+      "locators": []
+    },
+    "brauer_c_riou2014": {
+      "author": "Riou, Jo\\\"el",
+      "title": "Classes de {Chern}, morphismes de {Gysin}, puret\\'e absolue",
+      "year": "2014",
+      "url": "https://www.numdam.org/item/AST_2014__363-364__301_0.pdf",
+      "locators": [
+        "Proposition 2.5.13, Remark 2.5.14, Corollary 3.1.2"
+      ]
+    },
+    "brauer_c_dejong1996": {
+      "author": "de Jong, A. Johan",
+      "title": "Smoothness, semi-stability and alterations",
+      "year": "1996",
+      "url": "https://www.numdam.org/item/PMIHES_1996__83__51_0.pdf",
+      "locators": [
+        "Theorem 4.1 and Remark 4.2 (p.66), Lemma 4.11 and section 4.12 (pp.67--68)"
+      ]
+    },
+    "brauer_DCTSkorobogatov2019": {
+      "author": "Colliot-Th{\\'e}l{\\`e}ne, Jean-Louis and Skorobogatov, Alexei N.",
+      "title": "The {Brauer--Grothendieck} group",
+      "year": "2019",
+      "url": "https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/BGgroup_book.pdf",
+      "locators": [
+        "section 1.4.1, Proposition 1.4.5 and following cup-residue formulas, pp.36--37",
+        "Theorem 3.5.4, p.88; Proposition 3.8.3, p.100; Theorem 4.5.1(v), p.118; Corollary 5.1.4, p.129; author draft 31 October 2019"
+      ]
+    },
+    "brauer_BGrothendieckBrauerII1966": {
+      "author": "Grothendieck, Alexander",
+      "title": "Le groupe de {Brauer}: {II}. Th\\'eories cohomologiques",
+      "year": "1966",
+      "url": "https://www.numdam.org/item/SB_1964-1966__9__287_0.pdf",
+      "locators": [
+        "Proposition 1.4 and Corollary 1.8 (PDF pp.6 and 8)"
+      ]
+    },
+    "brauer_BRobert2023AbelianSchemes": {
+      "author": "Robert, Damien",
+      "title": "Theory of abelian varieties and their moduli spaces",
+      "year": "2023",
+      "url": "https://www.math.u-bordeaux.fr/~damienrobert/pro/publications/books/avtheory.pdf",
+      "locators": [
+        "Proposition 2.4.1 and Theorem 2.4.3, printed pp.20--21"
+      ]
+    },
+    "brauer_BMoonenDuality2011": {
+      "author": "Moonen, Ben and van der Geer, Gerard and Edixhoven, Bas",
+      "title": "Abelian varieties: Chapter {VII}, Duality",
+      "year": "2011",
+      "url": "https://www.math.ru.nl/personal/bmoonen/BookAV/DualAV2.pdf",
+      "locators": [
+        "Corollaries 7.23 and 7.25, pp.106--107, with visual inspection of the inversion formula"
+      ]
+    },
+    "brauer_Lan2021": {
+      "author": "Lan, Kai-Wen",
+      "title": "Arithmetic compactifications of {PEL}-type {Shimura} varieties",
+      "year": "2008",
+      "url": "https://www.kwlan.org/articles/cpt-PEL-type-thesis-revision-dense.pdf",
+      "locators": [
+        "Theorem 1.3.2.3 and Lemma 1.3.2.8, printed pp.26--27"
+      ]
+    },
+    "brauer_BConrad2006": {
+      "author": "Conrad, Brian",
+      "title": "Chow's {$K/k$}-image and {$K/k$}-trace, and the {Lang--N\\'eron} theorem",
+      "year": "2006",
+      "url": "https://virtualmath1.stanford.edu/~conrad/papers/Kktrace.pdf",
+      "locators": [
+        "Theorems 2.1 and 7.1"
+      ]
+    },
+    "brauer_BKeller2016": {
+      "author": "Keller, Timo",
+      "title": "On the {Tate--Shafarevich} group of abelian schemes over higher dimensional bases over finite fields",
+      "year": "2016",
+      "url": "https://www.timo-keller.de/articles/TateShafarevich.pdf",
+      "locators": [
+        "Lemma 2.17, printed p.7, including its proof",
+        "Lemma 2.17, printed p.7, including its proof; Theorem 4.4, author pp.10–11, reread"
+      ]
+    },
+    "brauer_c_deligne1968": {
+      "author": "Deligne, Pierre",
+      "title": "Th\\'eor\\`eme de {Lefschetz} et crit\\`eres de d\\'eg\\'en\\'erescence de suites spectrales",
+      "year": "1968",
+      "url": "https://www.numdam.org/item/PMIHES_1968__35__107_0.pdf",
+      "locators": [
+        "Proposition 2.4 and equation (2.5), printed p.111"
+      ]
+    },
+    "brauer_BTate1966": {
+      "author": "Tate, John",
+      "title": "Endomorphisms of abelian varieties over finite fields",
+      "year": "1966",
+      "url": "https://pazuki.perso.math.cnrs.fr/index_fichiers/Tate66.pdf",
+      "locators": [
+        "Main Theorem, section 1, and Lemma 1, pp.134--135"
+      ]
+    },
+    "KahnSurface": {
+      "author": "Kahn, Bruno",
+      "title": "An approach to the Tate conjecture for surfaces over a finite field",
+      "year": "2025",
+      "url": "https://webusers.imj-prg.fr/~bruno.kahn/preprints/Tentative3.pdf",
+      "locators": []
+    },
+    "brauer_Welters1995": {
+      "author": "Welters, Gerald E.",
+      "title": "On the \\'etale cohomology of torsors for abelian schemes",
+      "year": "1995",
+      "url": "https://www.jstage.jst.go.jp/article/tmj1949/47/3/47_3_297/_pdf",
+      "locators": [
+        "Propositions 4.6 and 4.10, pp.323--324, and introduction"
+      ]
+    },
+    "brauer_HuybrechtsMattei2025": {
+      "author": "Huybrechts, Daniel and Mattei, Dominique",
+      "title": "Splitting unramified {Brauer} classes by abelian torsors and the period-index problem",
+      "year": "2025",
+      "url": "https://doi.org/10.1007/s00208-025-03161-2",
+      "locators": [
+        "Theorems 1.1 and 1.2 in the publisher full text"
+      ]
+    },
+    "brauer_BStacksSmoothLift": {
+      "author": "{The Stacks Project Authors}",
+      "title": "The {Stacks Project}, Tag 0H74",
+      "year": "2026",
+      "url": "https://stacks.math.columbia.edu/tag/0H74",
+      "locators": [
+        "Lemma 15.13.3"
+      ]
+    },
+    "brauer_BStacksClosedPushout": {
+      "author": "{The Stacks Project Authors}",
+      "title": "The {Stacks Project}, Tag 0B7M",
+      "year": "2026",
+      "url": "https://stacks.math.columbia.edu/tag/0B7M",
+      "locators": [
+        "Lemma 37.67.8"
+      ]
+    },
+    "brauer_BStacksPushoutMorphisms": {
+      "author": "{The Stacks Project Authors}",
+      "title": "The {Stacks Project}, Tag 0CYY",
+      "year": "2026",
+      "url": "https://stacks.math.columbia.edu/tag/0CYY",
+      "locators": [
+        "Lemma 37.67.9(4)"
+      ]
+    },
+    "brauer_BStacksConnectedUnits": {
+      "author": "{The Stacks Project Authors}",
+      "title": "The {Stacks Project}, Tag 0E0L",
+      "year": "2026",
+      "url": "https://stacks.math.columbia.edu/tag/0E0L",
+      "locators": [
+        "Lemma 36.32.6"
+      ]
+    },
+    "brauer_BStacksCohomColimits": {
+      "author": "{The Stacks Project Authors}",
+      "title": "The {Stacks Project}, Tag 073D",
+      "year": "2026",
+      "url": "https://stacks.math.columbia.edu/tag/073D",
+      "locators": [
+        "section 69.5, especially Lemma 69.5.1"
+      ]
+    },
+    "brauer_BStacksPerfectEtale": {
+      "author": "{The Stacks Project Authors}",
+      "title": "The {Stacks Project}, Tag 04DY",
+      "year": "2026",
+      "url": "https://stacks.math.columbia.edu/tag/04DY",
+      "locators": [
+        "section 59.45, Theorems 59.45.1--2, Remark 3 and Proposition 4"
+      ]
+    },
+    "brauer_StacksRegularUFD": {
+      "author": "{The Stacks Project Authors}",
+      "title": "The {Stacks Project}, Tag 0AG0",
+      "year": "2026",
+      "url": "https://stacks.math.columbia.edu/tag/0AG0",
+      "locators": [
+        "Lemma 15.123.2"
+      ]
+    },
+    "brauer_StacksDegreeConstant": {
+      "author": "{The Stacks Project Authors}",
+      "title": "The {Stacks Project}, Tag 0B9T",
+      "year": "2026",
+      "url": "https://stacks.math.columbia.edu/tag/0B9T",
+      "locators": [
+        "Lemma 36.32.2"
+      ]
+    },
+    "brauer_StacksDegreeCurve": {
+      "author": "{The Stacks Project Authors}",
+      "title": "The {Stacks Project}, Tag 0AYR",
+      "year": "2026",
+      "url": "https://stacks.math.columbia.edu/tag/0AYR",
+      "locators": [
+        "Definition 33.44.1"
+      ]
+    },
+    "brauer_DeligneFinitude": {
+      "author": "Deligne, Pierre",
+      "title": "Th\\'eor\\`emes de finitude en cohomologie $\\ell$-adique",
+      "year": "1977",
+      "url": "https://publications.ias.edu/sites/default/files/Number32.pdf",
+      "locators": [
+        "Theorem 1.1 and Corollary 1.10, printed pp.233 and 236",
+        "Finitude Theorem 1.1, printed p.233; Theorem 1.9, printed p.236"
+      ]
+    },
+    "brauer_MilneAV": {
+      "author": "Milne, J. S.",
+      "title": "Abelian varieties",
+      "year": "1986",
+      "url": "https://www.jmilne.org/math/xnotes/AVs.pdf",
+      "locators": [
+        "Theorem 15.1, revised pp.27--28"
+      ]
+    },
+    "brauer_MoretBailly1985": {
+      "author": "Moret-Bailly, Laurent",
+      "title": "M\\'etriques permises",
+      "year": "1985",
+      "url": "https://www.numdam.org/item/AST_1985__127__29_0.pdf",
+      "locators": [
+        "Proposition 2.7.9 and Corollary 2.7.10, printed p.43"
+      ]
+    },
+    "brauer_Groth12": {
+      "author": "Grothendieck, Alexander",
+      "title": "Unpublished notes, cote 12",
+      "year": "",
+      "url": "https://grothendieck.umontpellier.fr/12.pdf",
+      "locators": [
+        "PDF pages 071 and 073--082, visually, especially 075/079 (archival folios74/78)"
+      ]
+    },
+    "brauer_Yuan2020": {
+      "author": "Yuan, Xinyi",
+      "title": "Comparison of arithmetic {Brauer} groups with geometric {Brauer} groups",
+      "year": "2020",
+      "url": "https://arxiv.org/abs/2011.12897",
+      "locators": [
+        "Theorem 1.3, pp.3--4, and introduction attribution paragraph"
+      ]
+    },
+    "brauer_GeisserTS": {
+      "author": "Geisser, Thomas H.",
+      "title": "{Tate}'s conjecture and the {Tate--Shafarevich} group over global function fields",
+      "year": "2018",
+      "url": "https://arxiv.org/abs/1801.02406",
+      "locators": [
+        "abstract and Theorem 1.1"
+      ]
+    },
+    "brauer_GeisserSurfaces": {
+      "author": "Geisser, Thomas H.",
+      "title": "Brauer and {N\\'eron--Severi} groups of surfaces over finite fields",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2401.03709",
+      "locators": [
+        "primary arXiv abstract and Theorem 1.1, with publisher abstract/metadata",
+        "primary arXiv abstract and Theorem 1.1, with publisher abstract/metadata; Introduction p.1 reread"
+      ]
+    },
+    "brauer_GuptaKrishna": {
+      "author": "Gupta, Rahul and Krishna, Amalendu",
+      "title": "Duality theorem over finite fields and applications to {Brauer} groups",
+      "year": "2026",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0021869326000153",
+      "locators": [
+        "publisher full introduction, Theorems 1.3 and 1.4 (also 1.5 for scope)"
+      ]
+    },
+    "preceding": {
+      "author": "",
+      "title": "The divisor Tate conjecture on simply connected surfaces, after Yuan",
+      "year": "2026",
+      "url": "https://hexagonmath.org/2612.00004v3",
+      "locators": [
+        "TheoremA and the complete20-page public version; attached/public source byte comparison"
+      ]
+    },
+    "brauer-gt-support": {
+      "author": "González-Avilés, Cristian D. and Tan, Ki-Seng",
+      "title": "A generalization of the Cassels–Tate dual exact sequence",
+      "year": "2007",
+      "url": "https://arxiv.org/pdf/math/0608587",
+      "locators": [
+        "Main Theorem and equation6",
+        "Main theorem and equation(6)"
+      ]
+    },
+    "brauer-pari-support": {
+      "author": "{The PARI Group}",
+      "title": "PARI/GP user's guide: Elliptic curves",
+      "year": "2026",
+      "url": "https://pari.math.u-bordeaux.fr/dochtml/html-stable/Elliptic_curves.html",
+      "locators": [
+        "ellrank technical explanation; ell2cover; elltors; ellglobalred"
+      ]
+    },
+    "brauer-milne-finite-duality": {
+      "author": "Milne, James S.",
+      "title": "Arithmetic duality theorems",
+      "year": "2006",
+      "url": "https://www.jmilne.org/math/Books/ADTnot.pdf",
+      "locators": [
+        "Chapter III §7, Theorem 7.8, p.285; Chapter I §3, Remark 3.10, p.47",
+        "II Proposition2.1/Remark2.2 pp163-165; Proposition2.3; Proposition2.6 p169",
+        "I Theorem4.10 pp56–57; I§6 pp73–83, esp6.2/6.3/6.13/6.14; I Remark3.7 p46"
+      ]
+    },
+    "brauer-mazur-rubin-comparing": {
+      "author": "Mazur, Barry and Rubin, Karl",
+      "title": "Ranks of twists of elliptic curves and Hilbert’s tenth problem",
+      "year": "2010",
+      "url": "https://arxiv.org/pdf/0904.3709",
+      "locators": [
+        "§3 Definition3.1 and Lemma3.2, author p8"
+      ]
+    },
+    "brauer-weil-ii": {
+      "author": "Deligne, Pierre",
+      "title": "La conjecture de Weil. II",
+      "year": "1980",
+      "url": "https://www.numdam.org/item/PMIHES_1980__52__137_0.pdf",
+      "locators": [
+        "Corollary3.3.9 printed p207, preceding weight argument"
+      ]
+    },
+    "brauer-mvw": {
+      "author": "Mazza, Carlo and Voevodsky, Vladimir and Weibel, Charles",
+      "title": "Lecture notes on motivic cohomology",
+      "year": "2006",
+      "url": "https://www.claymath.org/library/monographs/cmim02.pdf",
+      "locators": [
+        "(14.5.1);15.12–15.15 pp123–124"
+      ]
+    },
+    "brauer-ctss": {
+      "author": "Colliot-Thélène, Jean-Louis and Sansuc, Jean-Jacques and Soulé, Christophe",
+      "title": "Torsion dans le groupe de Chow de codimension deux",
+      "year": "1983",
+      "url": "https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/CTSansucSoule.pdf",
+      "locators": [
+        "Theorem1 p780; Proposition4 p788"
+      ]
+    },
+    "brauer-fu-vial": {
+      "author": "Fu, Lie and Vial, Charles",
+      "title": "Cubic fourfolds, Kuznetsov components, and Chow motives",
+      "year": "2023",
+      "url": "https://www.math.uni-bielefeld.de/~vial/CubicFourfolds.pdf",
+      "locators": [
+        "Lemma5.1, author p11, full proof"
+      ]
+    },
+    "brauer-geisser-weil": {
+      "author": "Geisser, Thomas",
+      "title": "Weil–étale cohomology over finite fields",
+      "year": "2004",
+      "url": "https://arxiv.org/pdf/math/0404425",
+      "locators": [
+        "Theorems7.1,8.4,9.3,9.5"
+      ]
+    },
+    "brauer-lichtenbaum-curves": {
+      "author": "Lichtenbaum, Stephen",
+      "title": "The Weil–étale topology on schemes over finite fields",
+      "year": "2005",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E70A59FA79C01CDBCD940699A72A6F59/S0010437X04001150a.pdf/the-weil-etale-topology-on-schemes-over-finite-fields.pdf",
+      "locators": [
+        "Theorem6.1 pp697–698"
+      ]
+    },
+    "brauer-kahn-chow": {
+      "author": "Kahn, Bruno",
+      "title": "Équivalences rationnelle et numérique sur certaines variétés de type abélien sur un corps fini",
+      "year": "2003",
+      "url": "https://www.numdam.org/item/ASENS_2003_4_36_6_977_0.pdf",
+      "locators": [
+        "1.5,1.9,1.10 p982; Cor2.2 p982;3.6 pp988–990; Cor3.8 p990; Th5.1–5.2 pp998–1000"
+      ]
+    },
+    "brauer-milne-cm": {
+      "author": "Milne, James S.",
+      "title": "Lefschetz motives and the Tate conjecture",
+      "year": "1999",
+      "url": "https://www.jmilne.org/math/articles/1999bP.pdf",
+      "locators": [
+        "Theorem7.1, author p25"
+      ]
+    },
+    "brauer-vhs-cm": {
+      "author": "van Hoften, Pol and Sempliner, Jack",
+      "title": "The Hodge conjecture for CM abelian varieties",
+      "year": "2026",
+      "url": "https://hexagonmath.org/pdf/2610.00259v2",
+      "locators": [
+        "TheoremI p1;§1.1.3 p2; introduction pp1–4"
+      ]
+    },
+    "brauer-openai-cm": {
+      "author": "OpenAI",
+      "title": "The rational Hodge conjecture for CM abelian varieties",
+      "year": "2026",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf",
+      "locators": [
+        "Theorem1.1 p1; introduction pp1–4"
+      ]
+    },
+    "brauer-balkan-schreieder": {
+      "author": "Balkan, Samet and Schreieder, Stefan",
+      "title": "Cycle conjectures and birational invariants over finite fields",
+      "year": "2026",
+      "url": "https://www.iag.uni-hannover.de/fileadmin/iag/homepages/schreieder/publications/birational_invariants_and_cycle_conjectures.pdf",
+      "locators": [
+        "Corollary1.3; Theorem7.1 and Remark7.2"
+      ]
+    },
+    "brauer-melo-viviani": {
+      "author": "Melo, Margarida and Viviani, Filippo",
+      "title": "The Picard group of the compactified universal Jacobian",
+      "year": "2014",
+      "url": "https://arxiv.org/pdf/1007.4519",
+      "locators": [
+        "equation(6.1); Lemma6.2, author p22"
+      ]
+    },
+    "brauer-brion-normal": {
+      "author": "Brion, Michel",
+      "title": "Some basic results on actions of non-affine algebraic groups",
+      "year": "2010",
+      "url": "https://arxiv.org/pdf/math/0702518",
+      "locators": [
+        "Examples5.2–5.4, author pp14–16"
+      ]
+    },
+    "brauer-shin-projective": {
+      "author": "Shin, Minseon",
+      "title": "The cohomological Brauer group of weighted projective spaces and stacks",
+      "year": "2023",
+      "url": "https://msp.org/pjm/2023/324-2/pjm-v324-n2-p07-p.pdf",
+      "locators": [
+        "Theorem 1.1, p.354 (explicitly credited to Gabber)"
+      ]
+    },
+    "brauer-kato-trihan": {
+      "author": "Kato, Kazuya and Trihan, Fabien",
+      "title": "On the conjectures of Birch and Swinnerton-Dyer in characteristic p>0",
+      "year": "2003",
+      "url": "https://www.researchgate.net/profile/Fabien-Trihan/publication/227273997_On_the_conjectures_of_Birch_and_Swinnerton-Dyer_in_characteristic_p0/links/0deec516a32349d19b000000/On-the-conjectures-of-Birch-and-Swinnerton-Dyer-in-characteristic-p0.pdf",
+      "locators": [
+        "Published introduction p.537 and precise theorem p.541"
+      ]
+    },
+    "brauer-zarhin-finite-characteristic": {
+      "author": "Zarhin, Yuri G.",
+      "title": "Abelian varieties over fields of finite characteristic",
+      "year": "2014",
+      "url": "https://d-nb.info/1372515275/34",
+      "locators": [
+        "Theorem 1.2; Theorem 2.6, p.662; Corollary 2.7 and Remark 2.8, p.663"
+      ]
+    },
+    "brauer-milne-jacobian-theta": {
+      "author": "Milne, James S.",
+      "title": "Jacobian varieties",
+      "year": "1986",
+      "url": "https://www.jmilne.org/math/articles/1986c.pdf",
+      "locators": [
+        "Theorem 6.6, p.186; proof pp.187–188; Summary 6.11, p.189; visually read scan"
+      ]
+    },
+    "brauer-keller-higher-bsd": {
+      "author": "Keller, Timo",
+      "title": "On an analogue of the conjecture of Birch and Swinnerton-Dyer for abelian schemes over higher dimensional bases over finite fields",
+      "year": "2019",
+      "url": "https://ems.press/content/serial-article-files/26477",
+      "locators": [
+        "Theorem 1, p.918, and Theorem 3, p.919"
+      ]
+    },
+    "brauer-esser-nontorsion": {
+      "author": "Esser, Louis",
+      "title": "Non-torsion Brauer groups in positive characteristic",
+      "year": "2023",
+      "url": "https://web.math.princeton.edu/~le3339/NonTorsionBrauerGroups.pdf",
+      "locators": [
+        "Theorem 2.4 and its proof, author pp.4–5"
+      ]
+    },
+    "brauer-schreieder-duality": {
+      "author": "Schreieder, Stefan",
+      "title": "A moving lemma for cohomology with support",
+      "year": "2024",
+      "url": "https://www.iag.uni-hannover.de/fileadmin/iag/homepages/schreieder/publications/moving.pdf",
+      "locators": [
+        "Appendix A, Lemma A.3, author p.33"
+      ]
+    },
+    "brauer-katz-mazur-level": {
+      "author": "Katz, Nicholas M. and Mazur, Barry",
+      "title": "Arithmetic moduli of elliptic curves",
+      "year": "1985",
+      "url": "https://math.bu.edu/people/jsweinst/AWS/Files/KatzMazurArithmeticModuli.pdf#page=64",
+      "locators": [
+        "Corollary 4.7.2 and its proof, printed p.117; exact primary PDF web text, lines3634–3635 of opened page"
+      ]
+    },
+    "brauer-weibel-laurent": {
+      "author": "Weibel, Charles A.",
+      "title": "Pic is a contracted functor",
+      "year": "1991",
+      "url": "https://sites.math.rutgers.edu/~weibel/archive/papers-dir/Pic-contracted.pdf",
+      "locators": [
+        "Lemma 1.5.1 and Remark 1.5.2, p.355; Theorems 5.2 and 5.5, pp.365 and 367"
+      ]
+    },
+    "brauer-greco-traverso": {
+      "author": "Greco, Silvio and Traverso, Carlo",
+      "title": "On seminormal schemes",
+      "year": "1980",
+      "url": "https://www.numdam.org/item/CM_1980__40_3_325_0.pdf",
+      "locators": [
+        "Proposition 1.4(a), p.328; Propositions 5.1–5.2, p.339; Corollary 5.7, p.341"
+      ]
+    },
+    "brauer-gt-correction": {
+      "author": "González-Avilés, Cristian D. and Tan, Ki-Seng",
+      "title": "The generalized Cassels–Tate dual exact sequence for1-motives",
+      "year": "2009",
+      "url": "https://arxiv.org/pdf/0806.0658",
+      "locators": [
+        "Theorem1.1 p828; Remark1.2 p829",
+        "arXivv3 main theorem; published Remark1.2 checked separately"
+      ]
+    },
+    "brauer-ces-selmer-finiteness": {
+      "author": "Česnavičius, Kęstutis",
+      "title": "$p$-Selmer growth in extensions of degree $p$",
+      "year": "2017",
+      "url": "https://arxiv.org/pdf/1408.1151",
+      "locators": [
+        "Theorem3.2 and Example3.4, PDFp8"
+      ]
+    },
+    "brauer-milne-wc-addendum": {
+      "author": "Milne, James S.",
+      "title": "Weil--Châtelet groups over local fields: addendum",
+      "year": "1972",
+      "url": "https://www.numdam.org/item/ASENS_1972_4_5_2_261_0.pdf",
+      "locators": [
+        "Theorem p261"
+      ]
+    },
+    "brauer-auel-antieau-pair": {
+      "author": "Antieau, Benjamin and Auel, Asher",
+      "title": "Explicit descent on elliptic curves and splitting Brauer classes",
+      "year": "",
+      "url": "https://math.dartmouth.edu/~auel/papers/docs/AA_g1c.pdf",
+      "locators": [
+        "Section2.1 pp5-6, Proposition2.1 and Definition2.2"
+      ]
+    },
+    "brauer-ga-cassels-cup": {
+      "author": "González-Avilés, Cristian D.",
+      "title": "Brauer groups and Tate--Shafarevich groups",
+      "year": "2003",
+      "url": "https://www.ms.u-tokyo.ac.jp/journal/pdf/jms100207.pdf",
+      "locators": [
+        "Appendix equations10-11 pp411-412"
+      ]
+    },
+    "brauer-illusie-cartier": {
+      "author": "Illusie, Luc",
+      "title": "Complexe de de Rham--Witt et cohomologie cristalline",
+      "year": "1979",
+      "url": "https://www.numdam.org/item/ASENS_1979_4_12_4_501_0.pdf",
+      "locators": [
+        "0, Theorem2.1.17/Corollary2.1.18 p517; equations2.1.22-24 p518; Section2.2 pp519-520"
+      ]
+    },
+    "brauer-katz-serre-tate": {
+      "author": "Katz, Nicholas M.",
+      "title": "Serre--Tate local moduli",
+      "year": "1981",
+      "url": "https://web.math.princeton.edu/~nmk/old/serretatelocmod.pdf",
+      "locators": [
+        "Theorem2.1(1)-(4) pp148-149; construction pp149-152"
+      ]
+    },
+    "brauer-fuchs-abelian": {
+      "author": "Fuchs, László",
+      "title": "Abelian Groups",
+      "year": "2015",
+      "url": "https://ndl.ethernet.edu.et/bitstream/123456789/53818/1/L%C3%A1szl%C3%B3%20Fuchs.pdf#page=117",
+      "locators": [
+        "Chapter3 Theorem5.3 p96 (countable finite-height); Theorem5.2 is bounded-group theorem",
+        "Chapter3, Theorems5.1–5.3, printed pp95–96; exact statement and proof of5.3 on p96"
+      ]
+    },
+    "brauer-katz-modular": {
+      "author": "Katz, Nicholas M.",
+      "title": "$p$-adic properties of modular schemes and modular forms",
+      "year": "1973",
+      "url": "https://web.math.princeton.edu/~nmk/old/padicpropMFMS.pdf",
+      "locators": [
+        "Section1.4 pp81-82"
+      ]
+    },
+    "brauer-sga4-affine-p": {
+      "author": "Artin, Michael and Grothendieck, Alexander and Verdier, Jean-Louis",
+      "title": "Théorie des topos et cohomologie étale des schémas, SGA4, TomeIII",
+      "year": "1973",
+      "url": "https://fabrice.orgogozo.perso.math.cnrs.fr/SGA4/originaux/SGA4-Xo.pdf",
+      "locators": [
+        "ExposéX Theorem5.1"
+      ]
+    },
+    "HYZSurface": {
+      "author": "Hamacher, Paul and Yang, Ziquan and Zhao, Xiaolei",
+      "title": "On the Tate conjecture for divisors on varieties with $h^{2,0}=1$ in positive characteristics",
+      "year": "2025",
+      "url": "https://doi.org/10.1515/crelle-2025-0042",
+      "locators": []
+    },
+    "GuoYangSurface": {
+      "author": "Guo, Haoyang and Yang, Ziquan",
+      "title": "The Tate conjecture for surfaces of geometric genus one---embracing singularities",
+      "year": "2025",
+      "url": "https://arxiv.org/abs/2501.18541v2",
+      "locators": []
+    },
+    "BiswasHogadiSurface": {
+      "author": "Biswas, Indranil and Hogadi, Amit",
+      "title": "On the fundamental group of a variety with quotient singularities",
+      "year": "2015",
+      "url": "https://doi.org/10.1093/imrn/rnt261",
+      "locators": []
+    },
+    "FogartySurface": {
+      "author": "Fogarty, John",
+      "title": "Algebraic families on an algebraic surface",
+      "year": "1968",
+      "url": "https://doi.org/10.2307/2373541",
+      "locators": []
+    },
+    "brauer_GillibertGillibert2019": {
+      "author": "Gillibert, Jean and Gillibert, Pierre",
+      "title": "On the splitting of the {Kummer} exact sequence",
+      "year": "2019",
+      "url": "https://pmb.centre-mersenne.org/article/PMB_2019___2_19_0.pdf",
+      "locators": [
+        "Corollary 1.2, section 1.4 and Proposition 1.4, pp.20--22"
+      ]
+    },
+    "brauer-ct-kahn": {
+      "author": "Colliot-Thélène, Jean-Louis and Kahn, Bruno",
+      "title": "Cycles de codimension2 et H³ non ramifié pour les variétés sur les corps finis",
+      "year": "2013",
+      "url": "https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/CTKahnKtheory11oct2012.pdf",
+      "locators": [
+        "Proposition3.2 author pp14–15"
+      ]
+    },
+    "brauer-scavia-suzuki": {
+      "author": "Scavia, Federico and Suzuki, Fumiaki",
+      "title": "Two coniveau filtrations and algebraic equivalence over finite fields",
+      "year": "2025",
+      "url": "https://api.algebraicgeometry.nl/Article/21173/2025-5-019.pdf",
+      "locators": [
+        "Proposition6.2 and Remark6.3 p729"
+      ]
+    },
+    "brauer-weibel-kbook": {
+      "author": "Weibel, Charles A.",
+      "title": "The K-book: An introduction to algebraic K-theory, Chapter IV",
+      "year": "2013",
+      "url": "https://sites.math.rutgers.edu/~weibel/Kbook/Kbook.IV.pdf",
+      "locators": [
+        "Theorem1.12 and Corollary1.13, author chapter PDF p10"
+      ]
+    },
+    "brauer-traverso-1970": {
+      "author": "Traverso, Carlo",
+      "title": "Seminormality and Picard group",
+      "year": "1970",
+      "url": "https://www.numdam.org/item/ASNSP_1970_3_24_4_585_0.pdf",
+      "locators": [
+        "Theorem 3.6, pp.593–595; introduction p.586"
+      ]
+    },
+    "brauer-hartlieb-pi": {
+      "author": "Hartlieb, Moritz and Pi, Weite",
+      "title": "Brauer groups of smooth loci in linear systems and torsors over Jacobians of plane curves",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2606.11842v2",
+      "locators": [
+        "Section0 convention (complex numbers); Lemma4.4 and Theorem4.5, printed p16, proof read; Lemmas4.1–4.3/Section3 comparison also read"
+      ]
+    }
+  }
+}

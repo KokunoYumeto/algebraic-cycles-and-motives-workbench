@@ -1,0 +1,68 @@
+{
+  "record_kind": "Independent reconstruction logical-freeze and persistence receipt",
+  "status": "SAVED_AND_HASH_VERIFIED",
+  "mathematical_status": "COMPLETE",
+  "agent": "/root/p01_elliptic_fresh",
+  "model_identity_as_provided": "GPT-6 Astra, ChatGPT Pro mode",
+  "reasoning_effort": "Not exposed by runtime; no effort setting asserted",
+  "logical_freeze_at_utc": "2026-12-06T23:02:00+00:00",
+  "logical_freeze_sha256": "9803e7b5f9bbb118ba68f82ad2848b8b887e4a3169d56e8f5bd1a4a1e51af72d",
+  "logical_freeze_utf8_bytes": 48653,
+  "persisted_and_verified_at_utc": "2026-12-06T23:19:37+00:00",
+  "persistence_delay": "The complete record was logically frozen while the execution workspace was offline. The saved file is the exact frozen text; pending-at-logical-freeze statements in it were not altered.",
+  "proof": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_elliptic_fresh_independent.md",
+    "bytes": 48653,
+    "sha256": "9803e7b5f9bbb118ba68f82ad2848b8b887e4a3169d56e8f5bd1a4a1e51af72d",
+    "mode": "0o444"
+  },
+  "statement_only_input": {
+    "path": "/workspace/scratch/26bba572f9b0/tmp/p01_elliptic_classification_statement_only.tex",
+    "bytes": 1612,
+    "sha256": "e690971758ea9ed79cd45567eabce135ce4e459d7d063b6f26bcd90674139a28",
+    "mode": "0o644"
+  },
+  "finite_control_script": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_elliptic_fresh_finite_controls.py",
+    "bytes": 3508,
+    "sha256": "bdd14f0f1057748e6b3a4e9117bdf54c9811fb4f3acb6e6626dcdac8b758bea3",
+    "mode": "0o444"
+  },
+  "finite_control_log": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_elliptic_fresh_finite_controls.log.json",
+    "bytes": 5380,
+    "sha256": "645f05c996f886bb8b81ffc768e1f25be3db2c5afcf021003bb5a6648801c0eb",
+    "mode": "0o444"
+  },
+  "superseded_partial": {
+    "path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_elliptic_fresh_initial_partial_SUPERSEDED.md",
+    "bytes": 27245,
+    "sha256": "c61a85e4ae357833c498d60c3f54e58447b2bc116dcc6f8a23d8d76645d14881",
+    "mode": "0o444",
+    "status": "SUPERSEDED: incomplete initial draft, retained verbatim as historical evidence; not the final reconstruction"
+  },
+  "exposure_at_persistence": {
+    "manuscript_statement_only": true,
+    "other_manuscript_or_draft_read": false,
+    "other_agent_reconstruction_read": false,
+    "public_primary_sources_used": true,
+    "root_checks_and_source_leads": "Disclosed in the frozen record; no manuscript proof text supplied",
+    "manuscript_comparison_authorized": false,
+    "manuscript_comparison_started": false
+  },
+  "finite_controls": {
+    "previous_clean_run_log_verified": true,
+    "rerun_during_persistence": false,
+    "clean_directory_initial_and_final": [
+      "p01_elliptic_fresh_finite_controls.py"
+    ],
+    "invocation": "python3 -I p01_elliptic_fresh_finite_controls.py",
+    "returncode": 0,
+    "stderr": "",
+    "status": "PASS",
+    "false_control_verdict": "REJECTED_AS_REQUIRED",
+    "scope": "Finite abstract-group indexing; not a computational proof of the geometric theorem"
+  },
+  "proof_marked_read_only": true,
+  "checksums_path": "/workspace/scratch/26bba572f9b0/audit_work/records/p01_elliptic_fresh_independent.sha256"
+}

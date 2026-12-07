@@ -1,0 +1,443 @@
+{
+  "message": 1,
+  "file": "incoming/telegram_001/01_2612.00004v4/VOL_III_A_MOTIVES_papers_tate_brauer.tex",
+  "sha256": "84cf95496181f2eba42e0dd4953fb9a5b1a2f9848ffa899d62c0a62ce3e7370a",
+  "bytes": 483861,
+  "lines": 4301,
+  "words": 63996,
+  "added_statements": [
+    {
+      "line": 233,
+      "labels": [
+        "thm-affine-line-torsors"
+      ]
+    },
+    {
+      "line": 240,
+      "labels": [
+        "cor-affine-line-brauer"
+      ]
+    },
+    {
+      "line": 465,
+      "labels": [
+        "thm-brauer-slope-covers"
+      ]
+    },
+    {
+      "line": 498,
+      "labels": [
+        "cor-brauer-prescribed-surface-slope"
+      ]
+    },
+    {
+      "line": 505,
+      "labels": [
+        "cor-brauer-pointed-surface-tests"
+      ]
+    },
+    {
+      "line": 522,
+      "labels": [
+        "cor-brauer-prescribed-zeta"
+      ]
+    },
+    {
+      "line": 592,
+      "labels": [
+        "lem-brauer-proper-section-descent"
+      ]
+    },
+    {
+      "line": 753,
+      "labels": [
+        "thm-brauer-relative-period"
+      ]
+    },
+    {
+      "line": 813,
+      "labels": [
+        "prop-brauer-conductor-period"
+      ]
+    },
+    {
+      "line": 839,
+      "labels": [
+        "cor-brauer-surface-gluing"
+      ]
+    },
+    {
+      "line": 1251,
+      "labels": [
+        "lem-affine-line-finite-flat"
+      ]
+    },
+    {
+      "line": 1357,
+      "labels": [
+        "thm-brauer-affine-bases"
+      ]
+    },
+    {
+      "line": 1450,
+      "labels": [
+        "cor-brauer-affine-prank-zero"
+      ]
+    },
+    {
+      "line": 1483,
+      "labels": [
+        "thm-brauer-wild-all-affines"
+      ]
+    },
+    {
+      "line": 1520,
+      "labels": [
+        "thm-brauer-affine-multiplicative"
+      ]
+    },
+    {
+      "line": 1547,
+      "labels": [
+        "cor-brauer-affine-torus"
+      ]
+    },
+    {
+      "line": 1567,
+      "labels": [
+        "ex-brauer-cusp-finite-defect"
+      ]
+    },
+    {
+      "line": 1585,
+      "labels": [
+        "thm-brauer-bounded-wild-remainder"
+      ]
+    },
+    {
+      "line": 1611,
+      "labels": [
+        "prop-brauer-cusp-exponents"
+      ]
+    },
+    {
+      "line": 1645,
+      "labels": [
+        "cor-brauer-weak-normal-height"
+      ]
+    },
+    {
+      "line": 1796,
+      "labels": [
+        "prop-brauer-infinite-period-cyclic"
+      ]
+    },
+    {
+      "line": 1833,
+      "labels": [
+        "thm-brauer-wild-shears"
+      ]
+    },
+    {
+      "line": 1863,
+      "labels": [
+        "thm-brauer-elliptic-bsd-test"
+      ]
+    },
+    {
+      "line": 1898,
+      "labels": [
+        "thm-brauer-elliptic-global-converse"
+      ]
+    },
+    {
+      "line": 1936,
+      "labels": [
+        "cor-brauer-elliptic-uniform"
+      ]
+    },
+    {
+      "line": 1955,
+      "labels": [
+        "thm-brauer-modular-inflation"
+      ]
+    },
+    {
+      "line": 1985,
+      "labels": [
+        "cor-brauer-finite-modular-tests"
+      ]
+    },
+    {
+      "line": 2000,
+      "labels": [
+        "thm-brauer-relative-saturation"
+      ]
+    },
+    {
+      "line": 2020,
+      "labels": [
+        "cor-brauer-surface-relative-finiteness"
+      ]
+    },
+    {
+      "line": 2047,
+      "labels": [
+        "thm-brauer-surface-full-lattice"
+      ]
+    },
+    {
+      "line": 2098,
+      "labels": [
+        "prop-brauer-nodal-saturation"
+      ]
+    },
+    {
+      "line": 2125,
+      "labels": [
+        "ex-brauer-surface-lattice-rank"
+      ]
+    },
+    {
+      "line": 2130,
+      "labels": [
+        "thm-brauer-abelian-shear-tate"
+      ]
+    },
+    {
+      "line": 2155,
+      "labels": [
+        "thm-brauer-finite-torus-transform"
+      ]
+    },
+    {
+      "line": 2193,
+      "labels": [
+        "cor-brauer-twisted-torus-all-primes"
+      ]
+    },
+    {
+      "line": 2211,
+      "labels": [
+        "thm-brauer-seminormal-norm"
+      ]
+    },
+    {
+      "line": 2240,
+      "labels": [
+        "ex-brauer-seminormal-norm-cusp"
+      ]
+    },
+    {
+      "line": 2251,
+      "labels": [
+        "thm-brauer-exact-seminormal-height"
+      ]
+    },
+    {
+      "line": 2296,
+      "labels": [
+        "cor-brauer-affine-homotopy-defect"
+      ]
+    },
+    {
+      "line": 2651,
+      "labels": [
+        "thm-brauer-variable-wild-curves"
+      ]
+    },
+    {
+      "line": 2686,
+      "labels": [
+        "prop-brauer-zero-prank-lie"
+      ]
+    },
+    {
+      "line": 2703,
+      "labels": [
+        "cor-brauer-nonsplit-affine-curves"
+      ]
+    },
+    {
+      "line": 2726,
+      "labels": [
+        "thm-brauer-poincare-edge"
+      ]
+    },
+    {
+      "line": 2750,
+      "labels": [
+        "cor-brauer-poincare-multiples"
+      ]
+    },
+    {
+      "line": 2764,
+      "labels": [
+        "cor-brauer-curve-pairing"
+      ]
+    },
+    {
+      "line": 2781,
+      "labels": [
+        "cor-brauer-nonseparated-curve-edge"
+      ]
+    },
+    {
+      "line": 2794,
+      "labels": [
+        "ex-brauer-doubled-nil-line"
+      ]
+    },
+    {
+      "line": 2813,
+      "labels": [
+        "thm-brauer-elliptic-cylinder-periods"
+      ]
+    },
+    {
+      "line": 2948,
+      "labels": [
+        "cor-brauer-elliptic-cylinder-finite-period"
+      ]
+    },
+    {
+      "line": 2986,
+      "labels": [
+        "thm-brauer-ordinary-cartier"
+      ]
+    },
+    {
+      "line": 3066,
+      "labels": [
+        "thm-brauer-universal-ordinary-cylinder"
+      ]
+    },
+    {
+      "line": 3170,
+      "labels": [
+        "cor-brauer-ordinary-test-affine"
+      ]
+    },
+    {
+      "line": 3202,
+      "labels": [
+        "thm-brauer-ordinary-surface-cylinder"
+      ]
+    },
+    {
+      "line": 3302,
+      "labels": [
+        "thm-brauer-elliptic-cylinder-classification"
+      ]
+    },
+    {
+      "line": 3521,
+      "labels": [
+        "cor-brauer-smooth-affine-primary-edge"
+      ]
+    },
+    {
+      "line": 3556,
+      "labels": [
+        "ex-brauer-modular-affine-cylinder"
+      ]
+    },
+    {
+      "line": 3592,
+      "labels": [
+        "thm-brauer-all-affine-primary-edge"
+      ]
+    },
+    {
+      "line": 3613,
+      "labels": [
+        "ex-brauer-affine-threefold-primary-edge"
+      ]
+    },
+    {
+      "line": 3631,
+      "labels": [
+        "thm-brauer-seminormal-elliptic-cylinder"
+      ]
+    },
+    {
+      "line": 3681,
+      "labels": [
+        "thm-brauer-arithmetic-corank"
+      ]
+    },
+    {
+      "line": 3741,
+      "labels": [
+        "prop-brauer-arithmetic-spectra"
+      ]
+    },
+    {
+      "line": 3788,
+      "labels": [
+        "cor-brauer-number-ring-exact"
+      ]
+    },
+    {
+      "line": 3832,
+      "labels": [
+        "thm-brauer-finite-support"
+      ]
+    },
+    {
+      "line": 3880,
+      "labels": [
+        "thm-brauer-two-boundary"
+      ]
+    },
+    {
+      "line": 3931,
+      "labels": [
+        "thm-brauer-snc-regulator"
+      ]
+    },
+    {
+      "line": 3976,
+      "labels": [
+        "cor-brauer-snc-descent"
+      ]
+    },
+    {
+      "line": 3990,
+      "labels": [
+        "ex-brauer-two-quadric-ranks"
+      ]
+    },
+    {
+      "line": 4012,
+      "labels": [
+        "thm-brauer-surface-supported-chow"
+      ]
+    },
+    {
+      "line": 4027,
+      "labels": [
+        "cor-brauer-uniruled-boundary"
+      ]
+    },
+    {
+      "line": 4047,
+      "labels": [
+        "prop-brauer-abelian-weil",
+        "item-brauer-weil-comparison",
+        "item-brauer-weil-numerical",
+        "item-brauer-weil-phantom",
+        "item-brauer-weil-generation"
+      ]
+    },
+    {
+      "line": 4069,
+      "labels": [
+        "prop-brauer-diagonal-comparison",
+        "item-brauer-diagonal-full",
+        "item-brauer-diagonal-odd",
+        "item-brauer-diagonal-rational"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+PASS: Hilbert-square chart, inverse, involution, discriminant over Z.
+PASS: in characteristic 2 the reduced boundary pulls back with multiplicity 1; boundary map has inseparable degree 2.
+PASS: incidence pairing = (a^2 h^2 - 2 nu^2)(alpha.gamma) + 2 a^2(alpha.h)(gamma.h).
+PASS: negative control omitting the degree-two normalization is rejected; P^2 gives 3 a^2 - 2 nu^2.
+PASS: adjunction/Chern expansion and Noether check; quintic surface (K^2,c2,pg)=(5,55,4).
+PASS: Chern-ratio limit is 1; wrong sign in the quadratic Chern term is rejected.
+PASS: Fermat quotient exponent test for r=5,7; r=3 negative control has a fixed surface point.
+PASS: good-reduction control rejects V subset V^perp and supports V^perp subset V.
+PASS: norm descent is degree times identity on invariants; finite-order extension does not make every class invariant over the original field.
+ALL EXACT CHECKS PASSED; existence, descent, and citation claims require the printed proofs.

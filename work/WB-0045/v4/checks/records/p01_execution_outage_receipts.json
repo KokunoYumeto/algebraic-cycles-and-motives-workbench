@@ -1,0 +1,34 @@
+{
+  "first_observed_utc": "2026-12-06 22:35 UTC (approximate)",
+  "last_failed_exec_utc": "2026-12-06 23:15:04 UTC",
+  "restored_utc": "2026-12-06 23:18:31 UTC",
+  "files_observed_intact": true,
+  "reextracted": false,
+  "retries": [
+    {
+      "utc": "2026-12-06 22:59:50 UTC",
+      "operation": "read-only pwd",
+      "outcome": "exec_command failed: CreateProcess { message: \"Io(Custom { kind: Other, error: \\\"failed to query exec-server capabilities: exec-server connection attempt failed: failed to connect to exec-server websocket `wss://10-225-8-17-3bf904f942374866aad9b675681a8f00-20793.gateway.applied-caas26.internal.api.openai.org/`: HTTP error: 502 Bad Gateway\\\" })\" }"
+    },
+    {
+      "utc": "2026-12-06 23:05:39 UTC",
+      "operation": "read-only pwd",
+      "outcome": "exec_command failed: CreateProcess { message: \"Io(Custom { kind: Other, error: \\\"failed to query exec-server capabilities: exec-server connection attempt failed: failed to connect to exec-server websocket `wss://10-225-8-17-3bf904f942374866aad9b675681a8f00-20793.gateway.applied-caas26.internal.api.openai.org/`: HTTP error: 502 Bad Gateway\\\" })\" }"
+    },
+    {
+      "utc": "2026-12-06 23:10:40 UTC",
+      "command": "pwd",
+      "outcome": "HTTP 502 Bad Gateway"
+    },
+    {
+      "utc": "2026-12-06 23:15:04 UTC",
+      "command": "pwd",
+      "outcome": "exec_command failed: CreateProcess { message: \"Io(Custom { kind: Other, error: \\\"failed to query exec-server capabilities: exec-server connection attempt failed: failed to connect to exec-server websocket `wss://10-225-8-17-3bf904f942374866aad9b675681a8f00-20793.gateway.applied-caas26.internal.api.openai.org/`: HTTP error: 502 Bad Gateway\\\" })\" }"
+    }
+  ],
+  "additional_attempt": {
+    "operation": "apply_patch checkpoint_04_due_failure.json",
+    "outcome": "Failed to write file; exit code 1; wall time 16.9 seconds"
+  },
+  "decision": "Retain existing verified workspace changes, save pending logically frozen records, reconcile against checkpoint 03 without overwriting newer files."
+}

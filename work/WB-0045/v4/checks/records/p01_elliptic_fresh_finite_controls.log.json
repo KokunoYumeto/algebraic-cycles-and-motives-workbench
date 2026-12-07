@@ -1,0 +1,288 @@
+{
+  "execution_mode": "python3 -I",
+  "final_directory_contents": [
+    "p01_elliptic_fresh_finite_controls.py"
+  ],
+  "initial_directory_contents": [
+    "p01_elliptic_fresh_finite_controls.py"
+  ],
+  "result": {
+    "definition_based_false_controls": [
+      {
+        "A_lengths": [
+          1,
+          3
+        ],
+        "A_ulm": [
+          1,
+          0,
+          1
+        ],
+        "B_lengths": [
+          2,
+          2
+        ],
+        "B_ulm": [
+          0,
+          2
+        ],
+        "common_p_torsion_dimension": 2,
+        "false_claim": "Same group order and same p-torsion dimension determine the group",
+        "p": 2,
+        "verdict": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "A_lengths": [
+          1,
+          3
+        ],
+        "A_ulm": [
+          1,
+          0,
+          1
+        ],
+        "B_lengths": [
+          2,
+          2
+        ],
+        "B_ulm": [
+          0,
+          2
+        ],
+        "common_p_torsion_dimension": 2,
+        "false_claim": "Same group order and same p-torsion dimension determine the group",
+        "p": 3,
+        "verdict": "REJECTED_AS_REQUIRED"
+      },
+      {
+        "A_lengths": [
+          1,
+          3
+        ],
+        "A_ulm": [
+          1,
+          0,
+          1
+        ],
+        "B_lengths": [
+          2,
+          2
+        ],
+        "B_ulm": [
+          0,
+          2
+        ],
+        "common_p_torsion_dimension": 2,
+        "false_claim": "Same group order and same p-torsion dimension determine the group",
+        "p": 5,
+        "verdict": "REJECTED_AS_REQUIRED"
+      }
+    ],
+    "definition_based_positive_controls": [
+      {
+        "cyclic_lengths": [
+          1,
+          3
+        ],
+        "element_count": 16,
+        "finite_ulm_invariants": [
+          1,
+          0,
+          1
+        ],
+        "p": 2,
+        "shift_under_p_image": "PASS",
+        "socle_dimensions_of_p_power_images": [
+          2,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "cyclic_lengths": [
+          1,
+          3
+        ],
+        "element_count": 81,
+        "finite_ulm_invariants": [
+          1,
+          0,
+          1
+        ],
+        "p": 3,
+        "shift_under_p_image": "PASS",
+        "socle_dimensions_of_p_power_images": [
+          2,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "cyclic_lengths": [
+          1,
+          3
+        ],
+        "element_count": 625,
+        "finite_ulm_invariants": [
+          1,
+          0,
+          1
+        ],
+        "p": 5,
+        "shift_under_p_image": "PASS",
+        "socle_dimensions_of_p_power_images": [
+          2,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "cyclic_lengths": [
+          2,
+          2
+        ],
+        "element_count": 16,
+        "finite_ulm_invariants": [
+          0,
+          2
+        ],
+        "p": 2,
+        "shift_under_p_image": "PASS",
+        "socle_dimensions_of_p_power_images": [
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "cyclic_lengths": [
+          2,
+          2
+        ],
+        "element_count": 81,
+        "finite_ulm_invariants": [
+          0,
+          2
+        ],
+        "p": 3,
+        "shift_under_p_image": "PASS",
+        "socle_dimensions_of_p_power_images": [
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "cyclic_lengths": [
+          2,
+          2
+        ],
+        "element_count": 625,
+        "finite_ulm_invariants": [
+          0,
+          2
+        ],
+        "p": 5,
+        "shift_under_p_image": "PASS",
+        "socle_dimensions_of_p_power_images": [
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "cyclic_lengths": [
+          1,
+          2,
+          4
+        ],
+        "element_count": 128,
+        "finite_ulm_invariants": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "p": 2,
+        "shift_under_p_image": "PASS",
+        "socle_dimensions_of_p_power_images": [
+          3,
+          2,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "cyclic_lengths": [
+          1,
+          2,
+          3
+        ],
+        "element_count": 729,
+        "finite_ulm_invariants": [
+          1,
+          1,
+          1
+        ],
+        "p": 3,
+        "shift_under_p_image": "PASS",
+        "socle_dimensions_of_p_power_images": [
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "cyclic_lengths": [
+          2,
+          3
+        ],
+        "element_count": 32,
+        "finite_ulm_invariants": [
+          0,
+          1,
+          1
+        ],
+        "p": 2,
+        "shift_under_p_image": "PASS",
+        "socle_dimensions_of_p_power_images": [
+          2,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "cyclic_lengths": [
+          3,
+          4
+        ],
+        "element_count": 128,
+        "finite_ulm_invariants": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "p": 2,
+        "shift_under_p_image": "PASS",
+        "socle_dimensions_of_p_power_images": [
+          2,
+          2,
+          2,
+          1,
+          0
+        ]
+      }
+    ],
+    "scope": "Finite abstract groups only; no geometric claim certified.",
+    "status": "PASS"
+  },
+  "returncode": 0,
+  "stderr": ""
+}
