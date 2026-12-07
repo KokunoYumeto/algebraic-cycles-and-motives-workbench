@@ -1,0 +1,35 @@
+{
+  "source_sha256": "f16ab6823adebcbceb98ce239181213151fba0a34cb13f9a169b2c04ced70b38",
+  "pdf_sha256": "037697ecf2e351558f47444f52f728cbf62aae42fcb7b3a590601970c3cbefdc",
+  "completed_utc": "2026-12-06T23:50:36.986310+00:00",
+  "pages": 15,
+  "passes": [
+    {
+      "pass": 1,
+      "exit_code": 0,
+      "overfull_hboxes_pt": [],
+      "undefined_warning_lines": []
+    },
+    {
+      "pass": 2,
+      "exit_code": 0,
+      "overfull_hboxes_pt": [],
+      "undefined_warning_lines": []
+    },
+    {
+      "pass": 3,
+      "exit_code": 0,
+      "overfull_hboxes_pt": [],
+      "undefined_warning_lines": []
+    }
+  ],
+  "final_no_undefined": true,
+  "final_no_overfull_above_2pt": true,
+  "command": [
+    "pdflatex",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "AUDIT_GEOMETRY_PAPERS_20261206_01.tex"
+  ],
+  "reason": "Final abstract credit names Kerr and Yang explicitly to avoid attribution ambiguity."
+}

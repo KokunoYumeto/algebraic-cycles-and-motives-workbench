@@ -1,0 +1,24 @@
+{
+  "paper": "01_kerr_yang_cyclotomic",
+  "state": "posting-ready",
+  "completed_utc": "2026-12-06T23:55:51.123907+00:00",
+  "source_sha256": "f16ab6823adebcbceb98ce239181213151fba0a34cb13f9a169b2c04ced70b38",
+  "pdf_sha256": "037697ecf2e351558f47444f52f728cbf62aae42fcb7b3a590601970c3cbefdc",
+  "pages": 15,
+  "events": 63,
+  "mathematics_findings": 11,
+  "credit_and_citation_findings": 2,
+  "presentation_findings": 6,
+  "gates": [
+    "all original statements and proofs checked",
+    "statement-only same-model independent main-theorem re-proofs",
+    "separate checks of every new proof",
+    "all cited source locators checked",
+    "scientific programs isolated replayed",
+    "complete editorial work and exact deposit sheet",
+    "fresh full-body referee and final editorial acceptance",
+    "three final pdfLaTeX passes, zero final warnings and overfull boxes",
+    "every-page visual coverage and newcomer/expert readings",
+    "final event records consolidated"
+  ]
+}

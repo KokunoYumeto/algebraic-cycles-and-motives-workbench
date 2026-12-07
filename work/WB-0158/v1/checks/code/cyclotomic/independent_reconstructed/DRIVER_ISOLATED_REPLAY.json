@@ -1,0 +1,79 @@
+{
+  "checker_case_counts": {
+    "denominator_cases": 400,
+    "homogeneity_cases": 14,
+    "mobius_trace_cases": 1016,
+    "sign_cases": 125,
+    "two_adic_tower_cases": 960
+  },
+  "checker_output_identical_to_first_reconstruction_replay": true,
+  "checker_output_sha256": "07c94b42b33c280f81174da99bde7317c3cd9a194a67030e4672bbc4972f4814",
+  "checker_total_cases": 2515,
+  "command_argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "-B",
+    "replay.py",
+    "--work-root",
+    "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/work/independent01_driver_replay_aa3czsxx_nested"
+  ],
+  "cwd": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/work/independent01_driver_replay_aa3czsxx",
+  "delivered_and_replayed_inputs_identical": true,
+  "exit_code": 0,
+  "final_files": [
+    "REPLAY.json",
+    "check_results.json",
+    "checks.py",
+    "replay.py",
+    "replay_stderr.txt",
+    "replay_stdout.txt",
+    "requirements.txt"
+  ],
+  "initial_files": [
+    "checks.py",
+    "replay.py",
+    "requirements.txt"
+  ],
+  "input_sha256": {
+    "checks.py": "0d83eb10313e22d6ff22c841bef48ddd67590a9cf060823ad63cfd426ac1b198",
+    "replay.py": "5dba1c3bbdb48ddb44ec5f66ab31a1e1d08479ba395f258b316874dce642249a",
+    "requirements.txt": "47fd19021144e071cc43b6e265aafada0056abe89724ad95bd6e3a8e37995b94"
+  },
+  "nested_checker_replay": {
+    "command_argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-I",
+      "-B",
+      "checks.py"
+    ],
+    "cwd": "/workspace/scratch/8c71f5d0f6c2/audit_rebuilt/work/independent01_driver_replay_aa3czsxx_nested/independent01_reconstructed_8teqgwtc",
+    "delivered_and_replayed_inputs_identical": true,
+    "exit_code": 0,
+    "final_files": [
+      "check_results.json",
+      "checks.py",
+      "requirements.txt"
+    ],
+    "initial_files": [
+      "checks.py",
+      "requirements.txt"
+    ],
+    "input_sha256": {
+      "checks.py": "0d83eb10313e22d6ff22c841bef48ddd67590a9cf060823ad63cfd426ac1b198",
+      "requirements.txt": "47fd19021144e071cc43b6e265aafada0056abe89724ad95bd6e3a8e37995b94"
+    },
+    "no_external_mathematical_inputs": true,
+    "output_sha256": "07c94b42b33c280f81174da99bde7317c3cd9a194a67030e4672bbc4972f4814",
+    "provenance": "Fresh isolated replay of newly reconstructed source.",
+    "replay_driver_sha256": "5dba1c3bbdb48ddb44ec5f66ab31a1e1d08479ba395f258b316874dce642249a",
+    "status": "passed",
+    "stderr_empty": true,
+    "utc_finished": "2026-12-06T23:37:10.460013+00:00",
+    "utc_started": "2026-12-06T23:37:08.463601+00:00"
+  },
+  "provenance": "Fresh isolated replay of the delivered reconstructed replay driver; no historical-byte claim.",
+  "status": "passed",
+  "stderr_empty": true,
+  "utc_finished": "2026-12-06T23:37:10.466320+00:00",
+  "utc_started": "2026-12-06T23:37:08.433503+00:00"
+}

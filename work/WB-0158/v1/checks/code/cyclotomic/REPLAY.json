@@ -1,0 +1,28 @@
+{
+  "completed_utc": "2026-12-06T23:35:59.207830+00:00",
+  "command": [
+    "python",
+    "-I",
+    "-B",
+    "audit_cyclotomic.py"
+  ],
+  "empty_directory_inputs": [
+    {
+      "file": "audit_cyclotomic.py",
+      "sha256": "d62dcb9e12ed0e3850241b657cbda8d47e2b7f749550c91019940d746779ece9"
+    },
+    {
+      "file": "geometry_cases.json",
+      "sha256": "ab768725b42e1f8b602b7cd58fb287cf6d045024fae91d4c6fd57d07cf42defb"
+    },
+    {
+      "file": "requirements.txt",
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc"
+    }
+  ],
+  "exit_code": 0,
+  "stdout_matches_delivered_output_byte_for_byte": true,
+  "stdout_sha256": "ae98c0f84b530bbda960031ea305effd1a7608ad79004ca0f33609c2b04efb21",
+  "stderr_bytes": 0,
+  "status": "PASS"
+}

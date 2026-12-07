@@ -1,0 +1,8 @@
+Paper 01 reconstructed supplemental checks: PASSED
+homogeneity_cases: 14
+sign_cases: 125
+denominator_cases: 400
+two_adic_tower_cases: 960
+mobius_trace_cases: 1016
+total_cases: 2515
+output: check_results.json

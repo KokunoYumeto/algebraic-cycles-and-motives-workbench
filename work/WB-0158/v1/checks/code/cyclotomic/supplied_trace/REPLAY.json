@@ -1,0 +1,18 @@
+{
+  "completed_utc": "2026-12-06T23:35:59.536976+00:00",
+  "command": [
+    "python",
+    "-I",
+    "-B",
+    "trace_denominator.py"
+  ],
+  "clean_directory_inputs": [
+    "trace_denominator.py",
+    "requirements.txt"
+  ],
+  "exit_code": 0,
+  "stdout_matches_original_json_values": true,
+  "program_sha256": "49428c1224beb3ed53828a76997567f5008df29f53c111cd46d6990c065986fa",
+  "stdout_sha256": "6dd725192cb5fb97d3fb1ff35f6cd5f34367b8b437396f84eb4bd370b954a1e6",
+  "status": "PASS"
+}

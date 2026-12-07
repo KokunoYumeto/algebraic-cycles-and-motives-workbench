@@ -1,0 +1,221 @@
+{
+  "changed_pages": [
+    1,
+    2
+  ],
+  "comparison": "Exact decoded RGB pixel equality; equal page dimensions.",
+  "current_pdf_sha256": "037697ecf2e351558f47444f52f728cbf62aae42fcb7b3a590601970c3cbefdc",
+  "current_render_directory": "/tmp/paper01_visual_final_kq3_wl5z",
+  "current_source_sha256": "f16ab6823adebcbceb98ce239181213151fba0a34cb13f9a169b2c04ced70b38",
+  "date_utc": "2026-12-06T23:51:39.083281+00:00",
+  "pages": [
+    {
+      "changed_pixels": 265213,
+      "current_rgb_sha256": "8f265c2e855ddd131157001fbce5ae5641ed378a2b4bb05e110e91057fcf73b8",
+      "difference_bbox_pixels": [
+        153,
+        538,
+        1089,
+        1583
+      ],
+      "page": 1,
+      "pixel_identical": false,
+      "previous_rgb_sha256": "41c1f2ab19afe8bf3467eb326e0a423526412b84b9e0d9d1d2b4afbad094fe2c",
+      "size_pixels": [
+        1241,
+        1754
+      ]
+    },
+    {
+      "changed_pixels": 297221,
+      "current_rgb_sha256": "e5ac1051b7a7fcbf62fb750018c3a8baeeaadb4593c7aa70712a302edc4d8d2d",
+      "difference_bbox_pixels": [
+        152,
+        156,
+        1088,
+        1483
+      ],
+      "page": 2,
+      "pixel_identical": false,
+      "previous_rgb_sha256": "3f027acfed22487e3b34e8d3c6fe58ce76e04b845e2313b2d0db72e6a62cd8d3",
+      "size_pixels": [
+        1241,
+        1754
+      ]
+    },
+    {
+      "changed_pixels": 0,
+      "current_rgb_sha256": "285f0b6f7a5f4d44f81c27f6a67692fc729aa31a41a066245930c14899cea7e7",
+      "difference_bbox_pixels": null,
+      "page": 3,
+      "pixel_identical": true,
+      "previous_rgb_sha256": "285f0b6f7a5f4d44f81c27f6a67692fc729aa31a41a066245930c14899cea7e7",
+      "size_pixels": [
+        1241,
+        1754
+      ]
+    },
+    {
+      "changed_pixels": 0,
+      "current_rgb_sha256": "0b3a9ef4386e0f73d26eed205468d1ca3849d159c4d30de9f6a62bd4516cd196",
+      "difference_bbox_pixels": null,
+      "page": 4,
+      "pixel_identical": true,
+      "previous_rgb_sha256": "0b3a9ef4386e0f73d26eed205468d1ca3849d159c4d30de9f6a62bd4516cd196",
+      "size_pixels": [
+        1241,
+        1754
+      ]
+    },
+    {
+      "changed_pixels": 0,
+      "current_rgb_sha256": "9a9536389dbcb0021410dea6b789ca69f5481c9d2f85d60118f298c5ce46698f",
+      "difference_bbox_pixels": null,
+      "page": 5,
+      "pixel_identical": true,
+      "previous_rgb_sha256": "9a9536389dbcb0021410dea6b789ca69f5481c9d2f85d60118f298c5ce46698f",
+      "size_pixels": [
+        1241,
+        1754
+      ]
+    },
+    {
+      "changed_pixels": 0,
+      "current_rgb_sha256": "21833cea85aebead73518d49b392a02ec7692bdbe80bc32c3e14b99835b7c425",
+      "difference_bbox_pixels": null,
+      "page": 6,
+      "pixel_identical": true,
+      "previous_rgb_sha256": "21833cea85aebead73518d49b392a02ec7692bdbe80bc32c3e14b99835b7c425",
+      "size_pixels": [
+        1241,
+        1754
+      ]
+    },
+    {
+      "changed_pixels": 0,
+      "current_rgb_sha256": "2b4899330c670a4edaebe7958d16f917841bbf4b7ca817e231037c951e397484",
+      "difference_bbox_pixels": null,
+      "page": 7,
+      "pixel_identical": true,
+      "previous_rgb_sha256": "2b4899330c670a4edaebe7958d16f917841bbf4b7ca817e231037c951e397484",
+      "size_pixels": [
+        1241,
+        1754
+      ]
+    },
+    {
+      "changed_pixels": 0,
+      "current_rgb_sha256": "095712a4929698788def3da4510db1e8f869495630eec320ba9c8f637f5d41bd",
+      "difference_bbox_pixels": null,
+      "page": 8,
+      "pixel_identical": true,
+      "previous_rgb_sha256": "095712a4929698788def3da4510db1e8f869495630eec320ba9c8f637f5d41bd",
+      "size_pixels": [
+        1241,
+        1754
+      ]
+    },
+    {
+      "changed_pixels": 0,
+      "current_rgb_sha256": "1908b3cede374448d60642ba33b6be430e9029513b7826662601fb6da8fbd41d",
+      "difference_bbox_pixels": null,
+      "page": 9,
+      "pixel_identical": true,
+      "previous_rgb_sha256": "1908b3cede374448d60642ba33b6be430e9029513b7826662601fb6da8fbd41d",
+      "size_pixels": [
+        1241,
+        1754
+      ]
+    },
+    {
+      "changed_pixels": 0,
+      "current_rgb_sha256": "8b77bdf46f83999bc1060d621316bb0ff25d6e4480b6ab9d831c376a16de5097",
+      "difference_bbox_pixels": null,
+      "page": 10,
+      "pixel_identical": true,
+      "previous_rgb_sha256": "8b77bdf46f83999bc1060d621316bb0ff25d6e4480b6ab9d831c376a16de5097",
+      "size_pixels": [
+        1241,
+        1754
+      ]
+    },
+    {
+      "changed_pixels": 0,
+      "current_rgb_sha256": "22bfe5d8b4fa7b03f75177dc74f4e5ddfc43f05b33a2da82022b41b582bbaf65",
+      "difference_bbox_pixels": null,
+      "page": 11,
+      "pixel_identical": true,
+      "previous_rgb_sha256": "22bfe5d8b4fa7b03f75177dc74f4e5ddfc43f05b33a2da82022b41b582bbaf65",
+      "size_pixels": [
+        1241,
+        1754
+      ]
+    },
+    {
+      "changed_pixels": 0,
+      "current_rgb_sha256": "93fdd3746581060d5a835e6f7288269413431f9a76fc850be1810fb8fd8d94b1",
+      "difference_bbox_pixels": null,
+      "page": 12,
+      "pixel_identical": true,
+      "previous_rgb_sha256": "93fdd3746581060d5a835e6f7288269413431f9a76fc850be1810fb8fd8d94b1",
+      "size_pixels": [
+        1241,
+        1754
+      ]
+    },
+    {
+      "changed_pixels": 0,
+      "current_rgb_sha256": "c9c0d804569ece09b73fb425f25112b8cd8477b348e7dfbe6e76dfe1ea8ecd86",
+      "difference_bbox_pixels": null,
+      "page": 13,
+      "pixel_identical": true,
+      "previous_rgb_sha256": "c9c0d804569ece09b73fb425f25112b8cd8477b348e7dfbe6e76dfe1ea8ecd86",
+      "size_pixels": [
+        1241,
+        1754
+      ]
+    },
+    {
+      "changed_pixels": 0,
+      "current_rgb_sha256": "6071fba42758b26b3e6db0bfb0b906aaecde6cae262af8e2bdf23b829562ecd3",
+      "difference_bbox_pixels": null,
+      "page": 14,
+      "pixel_identical": true,
+      "previous_rgb_sha256": "6071fba42758b26b3e6db0bfb0b906aaecde6cae262af8e2bdf23b829562ecd3",
+      "size_pixels": [
+        1241,
+        1754
+      ]
+    },
+    {
+      "changed_pixels": 0,
+      "current_rgb_sha256": "3ab2955c75f824b88ff7beaa525be236f13d95dc24ca0e52cba99338b11dfbcd",
+      "difference_bbox_pixels": null,
+      "page": 15,
+      "pixel_identical": true,
+      "previous_rgb_sha256": "3ab2955c75f824b88ff7beaa525be236f13d95dc24ca0e52cba99338b11dfbcd",
+      "size_pixels": [
+        1241,
+        1754
+      ]
+    }
+  ],
+  "pixel_identical_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "previous_pdf_sha256": "b3056970351db07c0825d705b0fe3aaa56afa5f888df90f5a29e52bb51bb73e7",
+  "previous_render_directory": "/tmp/paper01_visual_rebuilt_8tejtrnh",
+  "renderer": "pdftoppm -png -r 150"
+}
