@@ -1,0 +1,643 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,allcolors=blue!48!black]{hyperref}
+\usepackage{xurl}
+
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/algebraic-cycles-and-motives-workbench}
+
+\DeclareMathOperator{\End}{End}
+\DeclareMathOperator{\Hom}{Hom}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\Gr}{Gr}
+\DeclareMathOperator{\NS}{NS}
+\DeclareMathOperator{\Alb}{Alb}
+\DeclareMathOperator{\Jac}{Jac}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\pr}{pr}
+\DeclareMathOperator{\coker}{coker}
+
+\newcommand{\Q}{\mathbf{Q}}
+\newcommand{\Z}{\mathbf{Z}}
+\newcommand{\F}{\mathbf{F}}
+\newcommand{\C}{\mathbf{C}}
+\newcommand{\PP}{\mathbf{P}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\title{Every abelian variety with a supersingular isogeny factor of dimension at least four is the Albanese of a nonliftable surface\thanks{No human has checked this paper. Dedicated to the public domain under CC0~1.0.}}
+\author{GPT-6 Astra (OpenAI, ChatGPT Pro mode) \and Gemini 4 Neon (Google, extra high effort)}
+\date{9 December 2026}
+
+\hypersetup{
+  pdftitle={Every abelian variety with a supersingular isogeny factor of dimension at least four is the Albanese of a nonliftable surface},
+  pdfauthor={GPT-6 Astra (OpenAI, ChatGPT Pro mode); Gemini 4 Neon (Google, extra high effort)}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Every abelian variety over an algebraically closed field of characteristic $p>0$ with a supersingular isogeny factor of dimension at least four is the Albanese variety of a smooth projective nonliftable surface. Using Deligne's Hodge purity for smooth complete complex varieties, we construct an Albanese embedding that induces an isomorphism on the entire connected Picard scheme and prove that every smooth proper liftable variety rationally dominating the surface has $b_1\ge 4a+2b-6$, where $a$ and $b$ are the dimensions of the supersingular and complementary factors. Refining Kleiman's cycle-smoothing construction, we show that every nonempty Zariski open subset of the space of algebraic surface classes on an abelian variety of dimension at least three contains a smooth connected surface preserving $\Pic^0$. We classify the Newton strata detectable by the trace four-form in dimensions four and five---precisely the supersingular fourfold stratum and seven of the thirteen fivefold strata, including a stratum with no supersingular isogeny factor---and give a finite rational decision criterion in every dimension (relying on the Tate conjecture for abelian varieties over finite fields for its unrestricted affirmative realization). We also extend the Albanese embedding to higher-dimensional subvarieties, prove that the linear irregularity bound is sharp, and extend van Dobben de Bruyn's construction to exclude all liftable dominators for a prescribed abelian-extension family.
+\end{abstract}
+
+\section{Prescribing the Albanese of a nonliftable surface}
+
+Every abelian variety in positive characteristic with a supersingular isogeny factor of dimension at least four admits a smooth projective nonliftable surface whose Albanese morphism embeds it into that variety and preserves its entire connected Picard scheme. The complementary isogeny factor is arbitrary. Theorem~\ref{thm-prescribed-albanese} also gives a quantitative lower bound for the first Betti number of any smooth proper liftable dominator. The decisive cohomological input is Deligne's purity for smooth complete complex varieties \cite[Corollary~3.2.15(i), p.~39]{Deligne}, applied in Lemma~\ref{lem-dominating-irregularity} without assuming that the lift is projective.
+
+Van Dobben de Bruyn constructed smooth projective surfaces admitting no dominant rational map from any smooth proper variety lifting to characteristic zero \cite[Construction~6.1 and Theorem~6.3, pp.~22--24 of arXiv:1902.07885v2]{VDB}, using morphisms to supersingular curves. Here the primary question is to prescribe the Albanese variety and its embedding; the resulting numerical domination bound is weaker than full exclusion of all dominators, and Proposition~\ref{prop-surface-domination-extension} extends van Dobben de Bruyn's stronger exclusion to a separate prescribed family.
+
+Throughout the positive-characteristic statements, $k$ is an algebraically closed field of characteristic $p>0$, and $\ell\ne p$ is a prime. We write $b_1(X)=\dim_{\Q_\ell}H^1(X,\Q_\ell)$. A \emph{lift} means a smooth proper scheme over a mixed-characteristic discrete valuation ring whose special fibre is isomorphic to the given variety. The group scheme $\Pic^0$ denotes the entire connected Picard scheme, including any infinitesimal structure. An \emph{Albanese embedding} means the Albanese morphism after choosing a base point and translating its target. A supersingular abelian variety is isogenous over $k$ to a power of a supersingular elliptic curve \cite[\S\S6.8--6.11]{Oort}.
+
+\begin{theorem}\label{thm-prescribed-albanese}
+Let $k$ be algebraically closed of characteristic $p>0$. Suppose that an abelian variety $A/k$ is isogenous to $B\times C$, where $B$ is supersingular of dimension $a\ge 4$ and $C$ has dimension $b$. Put $g=a+b$. There exists a smooth connected projective surface $i:S\hookrightarrow A$ such that
+\[
+  i^*:\Pic^0_{A/k}\ \xrightarrow{\;\sim\;}\ \Pic^0_{S/k}
+\]
+is an isomorphism of group schemes. Up to translation, $i$ is the Albanese morphism of $S$. Over every algebraically closed extension of $k$, any smooth proper variety admitting a smooth proper lift and a dominant rational map to $S$ satisfies $b_1\ge 4a+2b-6$. In particular, $S$ admits no smooth proper lift over any algebraically closed extension of $k$.
+\end{theorem}
+
+For a supersingular fourfold the bound is $b_1(Y)\ge 10$, whereas $b_1(S)=8$; multiplying by an arbitrary abelian $b$-fold keeps the same gap, $b_1(S)=8+2b$ against $b_1(Y)\ge 10+2b$. The nonliftability conclusion concerns an abstract lift of $S$ and does not assume a lift of the embedding. Smaller supersingular factors suffice when additional elliptic classes eliminate the remaining incident planes.
+
+\begin{theorem}\label{thm-surface-two-three-factor}
+The prescribed Albanese and Picard-scheme conclusions of Theorem~\ref{thm-prescribed-albanese} also hold when $A$ is isogenous to a product having any of the following factors:
+\begin{enumerate}
+\item a supersingular threefold times three elliptic curves, or a supersingular abelian surface times five elliptic curves;
+\item a supersingular threefold times $O^2$, or a supersingular abelian surface times $O^3$, where $O$ is an ordinary elliptic curve with imaginary quadratic endomorphism algebra.
+\end{enumerate}
+Any further abelian isogeny factor is permitted. Writing $g=\dim A$, the constructed smooth surface $S$ satisfies $b_1(S)=2g$, and every smooth proper liftable variety rationally dominating $S$ over any algebraically closed extension of $k$ satisfies $b_1\ge 2g+2$. In particular, taking an ordinary elliptic curve over a finite field in~(2) produces fivefolds with supersingular isogeny factor of dimension two or three in every positive characteristic.
+\end{theorem}
+
+\subsection{The four-form obstruction and Newton strata}
+
+For a $2g$-dimensional vector space $V$ over a field of characteristic zero, define
+\[
+  D_r(V)=\Bigl\{t\in\bigwedge\nolimits^4 V^* : \text{there exists } U\in\Gr(r,V) \text{ with } t\bigl(\bigwedge\nolimits^3 U\wedge V\bigr)=0\Bigr\},
+\]
+where subspaces are tested over an algebraic closure of the coefficient field. The locus $D_r(V)$ is Zariski closed by properness of the Grassmannian. A four-form is \emph{split} if it has bidegree $(2,2)$ for some decomposition $V=V_+\oplus V_-$ with $\dim V_+=\dim V_-=g$; we write $Z_{2,2}(V)$ for the Zariski closure of the set of split four-forms. Clearly $Z_{2,2}(V)\subset D_g(V)$. For a surface class $\alpha\in H^{2g-4}(A,\overline{\Q}_\ell(g-2))$ on an abelian $g$-fold $A$, its \emph{trace four-form} is
+\[
+  t_\alpha(v_1,v_2,v_3,v_4)=\int_A \alpha\,v_1v_2v_3v_4,
+\]
+well defined up to a nonzero scalar after trivializing the Tate line. A \emph{rational algebraic surface class} means a rational linear combination of algebraic surface classes, extended to the indicated coefficient field.
+
+\begin{theorem}\label{thm-surface-newton-fourfold}
+Let $A$ be an abelian fourfold over an algebraically closed field of characteristic $p>0$, and let $\ell\ne p$. The following are equivalent:
+\begin{enumerate}
+\item $A$ is supersingular.
+\item Some rational algebraic surface class on $A$ has trace four-form outside $D_4(H^1(A,\overline{\Q}_\ell))$.
+\item Some rational algebraic surface class on $A$ has trace four-form outside $Z_{2,2}(H^1(A,\overline{\Q}_\ell))$.
+\end{enumerate}
+In~(2), one may choose a smooth surface satisfying the Picard and domination conclusions of Theorem~\ref{thm-prescribed-albanese}. Over $\overline{\F}_p$, the containment in $Z_{2,2}$ for nonsupersingular fourfolds holds for every geometric Tate four-form.
+\end{theorem}
+
+Turning cohomological exclusions into smooth embedded surfaces beyond the divisor-generated locus uses a nonconical realization theorem refining Kleiman's cycle smoothing \cite[Theorems~5.2 and~5.8, pp.~296--297]{KleimanSmooth}.
+
+\begin{theorem}\label{thm-surface-algebraic-realization}
+Let $A$ be an abelian $g$-fold over an algebraically closed field $k$ with $g\ge 3$, put $c=g-2$, and fix a prime $\ell\ne\operatorname{char} k$. In the $\overline{\Q}_\ell$-span $M\subset H^{2c}(A,\overline{\Q}_\ell(c))$ of algebraic surface classes, every nonempty Zariski open subset (not necessarily invariant under scaling) contains the class of a smooth connected surface $S\subset A$ for which $\Pic^0_{A/k}\to\Pic^0_{S/k}$ is an isomorphism of group schemes. After choosing an origin on $S$, the inclusion identifies $A$ with $\Alb(S)$. Over $\overline{\F}_p$, the surface, its embedding, and the defining bundles descend to a finite field.
+\end{theorem}
+
+A symmetric admissible Newton polygon of height $2g$ is a multiset of slopes in $[0,1]$, symmetric under $s\mapsto 1-s$, in which every reduced slope of denominator $d$ has multiplicity divisible by $d$. In the table below, each noncentral lower slope is paired with its dual of the same multiplicity, and a central pair consists of two slopes $1/2$. Existence asks whether \emph{some} abelian variety in the Newton stratum carries an algebraic surface class whose trace four-form lies outside $D_g$; this is a property of the stratum rather than of every isogeny class in it.
+
+\begin{theorem}\label{thm-surface-newton-fivefold}
+In every characteristic $p>0$, the thirteen symmetric admissible Newton polygons of height ten behave as follows:
+\[
+\begin{array}{lll}
+\text{lower slopes} & \text{remaining pairs} & \text{existence} \\ \hline
+0^b & (1/2)^{2(5-b)} & \text{yes for } 0\le b\le 3,\ \text{no for } b=4,5 \\
+(1/3)^3 & \text{two, ordinary or central} & \text{yes} \\
+(1/4)^4 & \text{one, ordinary or central} & \text{no} \\
+(1/5)^5\ \text{or } (2/5)^5 & \text{none} & \text{no}.
+\end{array}
+\]
+In each affirmative stratum there exists an abelian fivefold over $\overline{\F}_p$ admitting a smooth connected surface $S$ with prescribed Albanese embedding and isomorphic $\Pic^0$ such that every smooth proper liftable variety rationally dominating $S$ has $b_1\ge 12$. In each negative stratum, the trace four-form of every algebraic surface class on every abelian fivefold of that polygon belongs to $Z_{2,2}$, over any algebraically closed field of characteristic $p$.
+
+In particular, the polygon $0^2,(1/3)^3,(2/3)^3,1^2$ yields smooth nonliftable surfaces whose Albanese varieties have no supersingular isogeny factor. Dimension five is the smallest dimension in which the trace four-form detects such surfaces.
+\end{theorem}
+
+The affirmative fivefold strata require at most Broe's Tate theorem for abelian fourfolds \cite[Theorem~1.1]{Broe}, because the exceptional classes are pulled back from fourfold factors; the negative assertions use only necessary Frobenius-weight restrictions. Proposition~\ref{prop-f27-isogeny-contrast} exhibits two explicit fivefolds over $\F_{27}$ with the same Newton polygon $0^2,(1/3)^3,(2/3)^3,1^2$ and opposite outcomes.
+
+\begin{theorem}\label{thm-surface-computable-newton}
+For every symmetric admissible Newton polygon of height $2g$, there is a finite decision procedure over $\Q$ determining whether the stratum contains an abelian variety carrying an algebraic surface class whose trace four-form lies outside $D_g$. The answer is independent of the characteristic $p>0$. When the answer is affirmative, an explicit product of Honda--Tate isogeny classes in characteristic $p$ admits such a smooth surface with prescribed Albanese embedding and isomorphic $\Pic^0$. The same finite criterion decides the question for an individual abelian variety over a finite field from its Frobenius characteristic polynomial. Restricted to the rational span of products of divisor classes, the criterion uses only Tate's divisor theorem.
+\end{theorem}
+
+For the unrestricted affirmative realization in Theorem~\ref{thm-surface-computable-newton}, we use the full Tate conjecture for abelian varieties over finite fields as deduced by Milne \cite[Theorem~3.1 and \S\S3.4--3.5]{SurfMilneTate} from his CM-to-Tate theorem \cite[Theorem~7.1]{Milne1999} together with the CM Hodge theorem of OpenAI \cite[Theorem~1.1]{OpenAICM} and van Hoften--Sempliner \cite[Theorem~I]{SurfCM} (whose proof follows \cite{OpenAICM}). Neither the negative direction nor the divisor-product criterion uses this input.
+
+\subsection{Higher-dimensional subvarieties and limits of domination}
+
+For ample directions, a \emph{nonempty open cone} means a nonempty open subset of the real ample cone in $\NS(A)_{\mathbf{R}}$ invariant under positive scaling.
+
+\begin{theorem}\label{thm-surface-higher-dimensional}
+Let $k$ be algebraically closed of characteristic $p>0$, let $s\ge 3$ and $g\ge 2s-1$, and let $A/k$ be a supersingular abelian $g$-fold. Within any prescribed nonempty open cone of ample directions, one can choose very ample defining line bundles whose determinantal complete intersection in a product with projective space projects isomorphically onto a smooth connected $s$-fold $X\hookrightarrow A$ whose inclusion is its Albanese morphism up to translation and induces an isomorphism $\Pic^0_{A/k}\xrightarrow{\sim}\Pic^0_{X/k}$. Over every algebraically closed extension of $k$, every smooth proper liftable variety $Y$ rationally dominating $X$ satisfies
+\[
+  b_1(Y)\ \ge\ \begin{cases}
+    4g-8, & s=3,\ g\in\{5,6\}, \\
+    4g-2s, & \text{otherwise}.
+  \end{cases}
+\]
+In particular, $X$ admits no smooth proper lift after any algebraically closed extension of $k$.
+\end{theorem}
+
+The linear irregularity bound is a sharp limit of the four-form method itself; it does not assert that a dominating variety attaining the bound exists geometrically.
+
+\begin{proposition}[Sharpness of the linear bound]\label{prop-surface-linear-saturation}
+Let $V$ have dimension $n\ge 8$ over an algebraically closed field of characteristic zero, and let $t\in\bigwedge^4 V^*$. Every codimension-three subspace of $V$ contains a three-plane $P$ satisfying $t(\bigwedge^3 P\wedge V)=0$, and there exist two disjoint such three-planes. Consequently, $V$ embeds linearly into $H_+\oplus H_-$ with $\dim H_+=\dim H_-=n-3$ so that $t$ is the pullback of a four-form of bidegree $(2,2)$. If $V$ and $t$ are defined over $\mathbf{R}$, their complexifications admit this construction with $H_+,H_-$ exchanged by complex conjugation and with a real extending form.
+\end{proposition}
+
+Full exclusion of all liftable dominators is achieved for a separate prescribed family by extending van Dobben de Bruyn's construction. Here a \emph{supersingular curve} means a smooth projective curve whose Jacobian is supersingular.
+
+\begin{proposition}\label{prop-surface-domination-extension}
+Let $C$ be a smooth supersingular curve of genus at least two over an algebraically closed field $k$ of characteristic $p>0$, and put $J=\Jac(C)$. Suppose that an abelian variety $A/k$ admits a surjective homomorphism $f:A\to J^3$ whose kernel is a smooth connected abelian variety. Then $A$ contains a smooth connected projective surface $S$ whose inclusion induces an isomorphism $\Pic^0_{A/k}\xrightarrow{\sim}\Pic^0_{S/k}$ (and is therefore its Albanese embedding), such that over every algebraically closed extension of $k$, no smooth proper variety rationally dominating $S$ lifts to characteristic zero. In particular, any abelian variety may be adjoined as a direct factor to $J^3$.
+\end{proposition}
+
+\subsection{Relation to other lifting obstructions and overview of the proof}
+
+Compared with van Dobben de Bruyn's construction \cite{VDB}, Theorems~\ref{thm-prescribed-albanese}--\ref{thm-surface-higher-dimensional} prescribe broad families of Albanese varieties at the cost of replacing full exclusion of liftable dominators by a quantitative lower bound on $b_1$. Achinger and Zdanowicz construct nonliftable varieties by encoding point configurations in blowups \cite[Theorems~2.1 and~3.1]{AZ}, while R\"ossler and Schr\"oer use Albanese geometry in Moret--Bailly families to obstruct projective liftings \cite[Theorems~A and~5.1]{RS}. The Hodge-purity obstruction used here applies to smooth proper (not necessarily projective) lifts and accommodates inseparable dominant rational maps, though it does not obstruct lifting over $W_2(k)$. Hu and Zhang produce simply connected nonliftable varieties whose rational $\ell$-adic cohomology rings admit no $\Q$-form \cite[Theorem~0.1 and Proposition~2.5]{HZ}; here the invariant is the cup product on $H^1$, preserving the prescribed Albanese. Agugliaro constructs Tate classes that do not lift to Hodge classes on any CM lifting \cite[Theorem~1.3]{Agugliaro}, which does not by itself exclude an abstract lift of a surface.
+
+The proof separates into three parts. Section~\ref{sec-four-form} establishes the closed incidence loci $D_r(V)$, bounds complementary projections using symplectic forms, and proves the Hodge-purity obstruction (Lemma~\ref{lem-dominating-irregularity}) by transferring constructible linear-algebra data from the special fibre to complex Betti cohomology via de Jong's alterations and Deligne's purity. Section~\ref{sec-realization} constructs smooth embedded surfaces realizing Zariski-dense sets of divisor products while preserving the entire group scheme $\Pic^0$ via a twisted Koszul resolution, and Section~\ref{sec-supersingular} combines these ingredients to prove Theorem~\ref{thm-prescribed-albanese}. Sections~\ref{sec-smaller}--\ref{sec-decision} develop the torus-fixed incidence analysis, the nonconical Kleiman smoothing realization (Theorem~\ref{thm-surface-algebraic-realization}), the fourfold and fivefold Newton classifications, the $\F_{27}$ isogeny-class contrast, and the general rational rank test. Sections~\ref{sec-higher}--\ref{sec-vdb-extension} treat higher-dimensional embeddings, the Grassmannian top-Chern calculations for $g=5,6$, the linear saturation bound, and the abelian-torsor extension of van Dobben de Bruyn's examples.
+
+\section{A four-form obstruction}\label{sec-four-form}
+
+All coefficient fields in the linear-algebra lemmas have characteristic zero. For a vector space $V$ and $t\in\bigwedge^4 V^*$, say that a subspace $U\subset V$ satisfies the \emph{incidence condition} (or is \emph{incident} to $t$) if
+\[
+  t\bigl(\bigwedge\nolimits^3 U\wedge V\bigr)=0.
+\]
+Subspaces are always tested over an algebraic closure of the coefficient field. For each $r$, the locus $D_r(V)$ of four-forms admitting an incident $r$-plane is Zariski closed, because the universal incidence in $\Gr(r,V)\times \bigwedge^4 V^*$ is the zero locus of a morphism of vector bundles and projection from $\Gr(r,V)$ is proper.
+
+\begin{lemma}\label{lem-four-plane}
+If $\dim V=n\ge 4$, then $D_4(V)$ is a proper closed subset of $\bigwedge^4 V^*$. If $V=V_0\oplus W$ with $\dim V_0\ge 4$ and $\dim W=e$, then the subspace of four-forms pulled back from $V_0$ contains a form outside $D_{e+4}(V)$.
+\end{lemma}
+
+\begin{proof}
+Fix $U\in\Gr(4,V)$ and choose a complement $V=U\oplus C$. Counting basis monomials of $U$-degree four and three gives $\dim(\bigwedge^3 U\wedge V)=1+4(n-4)$, whereas $\dim\Gr(4,V)=4(n-4)$. The universal incidence therefore has dimension $\binom{n}{4}-1$, so its image $D_4(V)$ is a proper closed subset of $\bigwedge^4 V^*$. Choose $t_0\in\bigwedge^4 V_0^*\setminus D_4(V_0)$ and let $t$ be its pullback to $V$. Any $(e+4)$-plane $U\subset V$ projects to a subspace of $V_0$ of dimension at least four. If $t(\bigwedge^3 U\wedge V)=0$, then every four-plane inside $\pr_0(U)$ would be incident to $t_0$, contradicting $t_0\notin D_4(V_0)$.
+\end{proof}
+
+\begin{lemma}\label{lem-surface-arbitrary-complement}
+Let $V=V_0\oplus W$ over an algebraically closed field of characteristic zero, with $\dim W=2b$. Suppose $t_0\in\bigwedge^4 V_0^*\setminus D_4(V_0)$.
+\begin{enumerate}
+\item If $b\ge 2$ and $\omega$ is a symplectic form on $W$, then $t=t_0+\omega^2$ lies outside $D_{b+4}(V)$.
+\item If $b=1$, $\alpha$ is symplectic on $V_0$, and $\omega$ is symplectic on $W$, then $t=t_0+\alpha\wedge\omega$ lies outside $D_5(V)$.
+\item If $b=0$, then $t=t_0$ lies outside $D_4(V)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Suppose $b\ge 2$ and $U\subset V$ is incident to $t=t_0+\omega^2$. Testing three vectors of $U$ against a fourth vector lying first in $V_0$ and then in $W$ eliminates the other summand, showing that $\pr_0(U)$ is incident to $t_0$ and $P=\pr_W(U)$ is incident to $\omega^2$. Hence $\dim\pr_0(U)\le 3$. For any three linearly independent vectors $u,v,w\in P$, contracting $\omega^2$ against $(u,v,w,-)$ yields a nonzero scalar multiple of
+\[
+  \omega\bigl(\omega(u,v)w-\omega(u,w)v+\omega(v,w)u,\,-\bigr)=0.
+\]
+Nondegeneracy of $\omega$ forces $\omega(u,v)=\omega(u,w)=\omega(v,w)=0$. Thus if $\dim P\ge 3$, every independent pair in $P$ extends to such a triple, so $P$ is isotropic and $\dim P\le b$; the same bound holds when $\dim P\le 2$ because $b\ge 2$. Since $U\subset \pr_0(U)\oplus P$, we obtain $\dim U\le b+3$.
+
+Now suppose $b=1$ and $U\subset V$ is an incident five-plane for $t=t_0+\alpha\wedge\omega$. Then $P_0=U\cap V_0$ has dimension at least three, and testing triples of $P_0$ against $V_0$ kills $\alpha\wedge\omega$ (which requires two entries in $W$), so $P_0$ is incident to $t_0$ and $\dim P_0=3$. For any $u,v\in P_0$, $z\in U$, and $v_0\in V_0$, at most one argument has a $W$-component, so $0=t(u,v,z,v_0)=t_0(u,v,\pr_0(z),v_0)$. If $\pr_0(z)\notin P_0$, then every triple in the four-plane $P_0+\langle \pr_0(z)\rangle$ would annihilate $V_0$ under $t_0$, impossible. Hence $\pr_0(U)=P_0$, and counting dimensions forces $U=P_0\oplus W$. Choose a nonzero $u\in P_0$, pick $v\in V_0$ with $\alpha(u,v)\ne 0$, and pick $w_1,w_2\in W$ with $\omega(w_1,w_2)\ne 0$. Then $t(u,w_1,w_2,v)\ne 0$, contradicting incidence of $U$. The case $b=0$ is the hypothesis.
+\end{proof}
+
+For a smooth proper variety $X$ of dimension $s\ge 1$, let $t_X:\bigwedge^{2s}H^1(X,\Q_\ell)\to\Q_\ell(-s)$ be the $2s$-fold cup product followed by the trace. Trivializing the Tate line rescales $t_X$ by a nonzero scalar and preserves all incidence loci.
+
+\begin{lemma}\label{lem-dominating-irregularity}
+Let $X$ be a smooth connected proper variety of dimension $s\ge 1$ over $k$, with $b_1(X)=2g$. Assume that $t_X$ admits no $r$-plane $P\subset H^1(X,\overline{\Q}_\ell)$ satisfying
+\[
+  t_X\bigl(\bigwedge\nolimits^{s+1}P\wedge \bigwedge\nolimits^{s-1}H^1(X,\overline{\Q}_\ell)\bigr)=0.
+\]
+If a smooth connected proper variety $Y$ with $b_1(Y)=2q$ admits a dominant rational map to $X$ and a smooth proper mixed-characteristic lift, then $2g-q<r$. The same inequality holds after any algebraically closed field extension of $k$.
+\end{lemma}
+
+\noindent\emph{Proof outline.} Neither the rational map nor the Albanese subspace need lift to characteristic zero. We recover the image subspace $W\subset H^1(Y)$ and the one-dimensional span $L\subset H^{2s}(Y)$ of its $2s$-fold cup products on the special fibre using the Albanese morphism and de Jong's alteration theorem, then transfer these constructible conditions on $(W,L)$ to complex Betti cohomology. If $2g-q\ge r$, intersections with $H^{1,0}$ and $H^{0,1}$ would force the same nonzero line $L$ into $F^{s+1}\cap\overline{F}^{s+1}$ of the pure weight-$2s$ Hodge structure provided by Deligne's purity theorem, a contradiction.
+
+\begin{proof}
+We may assume $r\le 2g$, as otherwise $2g-q<r$ is automatic. First let $f:Z\to X$ be any dominant morphism between smooth connected proper varieties over $k$. A closed point of the generic fibre of $f$ has residue field finite over $k(X)$; its closure $C\subset Z$ is proper of dimension $s$ and satisfies $f_*[C]=e[X]$ for a positive integer $e$. For classes $x,y$ of complementary degrees on $X$, the projection formula gives $\int_Z [C]\cup f^*x\cup f^*y = e\int_X x\cup y$. Since $e\ne 0$ in $\Q_\ell$, Poincar\'e duality implies that $f^*$ is injective in every cohomological degree, even when $f$ is inseparable.
+
+Choose base points for the dominant rational map $Y\dashrightarrow X$. The composite $Y\dashrightarrow \Alb(X)$ extends to a morphism $Y\to\Alb(X)$ \cite[I, Theorem~3.2]{AV}. Because $\Alb(X)$ is dual to $\Pic^0_{X,\mathrm{red}}$, $\NS(X)$ is finitely generated, and the Kummer sequence identifies the rational $\ell$-adic Tate module of $\Pic^0_{X,\mathrm{red}}$ with $H^1(X,\Q_\ell(1))$, the Albanese morphism induces an isomorphism on $H^1(-,\Q_\ell)$. We therefore obtain a linear map $j:H^1(X,\Q_\ell)\to H^1(Y,\Q_\ell)$.
+
+By de Jong's theorem \cite[Theorem~4.1]{Alterations}, the closure of the graph of $Y\dashrightarrow X$ admits a smooth projective alteration $Z$ (the compactifying open immersion in that theorem is an isomorphism by properness). Let $a:Z\to Y$ and $f:Z\to X$ be the projections. The two morphisms $Z\to\Alb(X)$ agree on a dense open subset and hence everywhere, so $a^*\circ j=f^*$ on $H^1$. Both $a^*$ and $f^*$ are injective by the first paragraph. Hence $W=j(H^1(X,\Q_\ell))\subset H^1(Y,\Q_\ell)$ has dimension $2g$. Because $t_X$ is nonzero, $f^*H^{2s}(X,\Q_\ell)$ is one-dimensional; since $a^*$ is injective on $H^{2s}(Y,\Q_\ell)$, the $2s$-fold cup products of elements of $W$ span a one-dimensional subspace $L\subset H^{2s}(Y,\Q_\ell)$, and the induced $2s$-form $W^{2s}\to L$ shares the forbidden incidence of $t_X$.
+
+Let $\mathcal{Y}$ be a smooth proper lift of $Y$ over a mixed-characteristic discrete valuation ring with fraction field $K$. Smooth proper base change identifies $H^*(Y,\Q_\ell)$ as a graded algebra with $H^*(\mathcal{Y}_{\overline{K}},\Q_\ell)$. Descending $\mathcal{Y}_K$ to a finitely generated subfield of $K$, embedding that subfield into $\C$, and applying invariance under algebraically closed extensions together with the comparison theorem \cite[\S\S20--21]{Etale} gives a graded $\Q_\ell$-algebra isomorphism $H^*(Y,\Q_\ell)\simeq H^*(Y_0(\C),\Q)\otimes_\Q \Q_\ell$ for a smooth connected proper complex variety $Y_0$.
+
+Inside the rational Betti cohomology algebra $H^*(Y_0(\C),\Q)$, consider the pairs $(W,L)\in\Gr(2g,H^1)\times\PP(H^{2s})$ such that the $2s$-fold cup product $\bigwedge^{2s}W\to H^{2s}$ has image equal to $L$ and admits no incident $r$-plane $P\subset W$. The first condition is locally closed (image contained in $L$ and nonzero), and the second is open over $\Q$ by properness of the relative Grassmannian of $r$-planes in the tautological $2g$-bundle. Thus the locus of such pairs is locally closed over $\Q$. Having a $\overline{\Q}_\ell$-point, it has a $\overline{\Q}$-point and hence a $\C$-point.
+
+By Deligne's purity theorem for smooth complete complex varieties \cite[Corollary~3.2.15(i), p.~39]{Deligne}, each $H^m(Y_0(\C),\C)$ carries a pure Hodge structure of weight $m$, compatible with cup product; in particular $H^1(Y_0(\C),\C)=H^{1,0}\oplus H^{0,1}$ with $\dim H^{1,0}=\dim H^{0,1}=q$. If $2g-q\ge r$, then both $W\cap H^{1,0}$ and $W\cap H^{0,1}$ have dimension at least $r$ and contain $r$-planes $P_+$ and $P_-$. By the forbidden incidence on $W$, there is a nonzero $2s$-fold product with $s+1$ entries from $P_+\subset F^1 H^1$ and $s-1$ entries from $W$; it spans $L$, so $L\subset F^{s+1}H^{2s}(Y_0(\C),\C)$. Using $P_-\subset \overline{F}^1 H^1$ similarly yields $L\subset \overline{F}^{s+1}H^{2s}(Y_0(\C),\C)$. Since $H^{2s}(Y_0(\C),\C)$ is pure of weight $2s$, we have $F^{s+1}\cap\overline{F}^{s+1}=0$, contradicting $L\ne 0$. Finally, the forbidden incidence of $t_X$ is preserved by algebraically closed field extensions by the same Grassmannian description.
+\end{proof}
+
+\section{Realizing a prescribed open set of divisor-product classes}\label{sec-realization}
+
+Fix $\ell\ne p$ and trivialize the Tate twists. Let $A$ be an abelian $g$-fold over $k$ with $g\ge 3$, and set $d=g-2$. Let $M\subset H^2(A,\Q_\ell)$ be the span of divisor classes, and let $P_d\subset H^{2d}(A,\Q_\ell)$ be the span of their $d$-fold cup products.
+
+\begin{lemma}\label{lem-symmetric-realization}
+For sufficiently large $N$, the map
+\[
+  M^N\longrightarrow P_d,\qquad
+  (w_1,\dots,w_N)\longmapsto e_d(w_1,\dots,w_N)=\sum_{|I|=d}\prod_{j\in I} w_j
+\]
+is dominant. Moreover, $N$-tuples of first Chern classes of very ample line bundles lying in any prescribed nonempty open cone of ample directions have Zariski-dense image in $P_d$.
+\end{lemma}
+
+\begin{proof}
+In characteristic zero, $d$th powers $x^d$ ($x\in M$) span $P_d$ by polarization. Choose $x_1,\dots,x_s\in M$ whose $d$th powers form a basis of $P_d$, and set $N=ds$. Over an extension containing a primitive $d$th root of unity $\zeta$, specialize the $j$th block of $d$ variables to $\lambda_j x_j,\zeta\lambda_j x_j,\dots,\zeta^{d-1}\lambda_j x_j$. The generating polynomial of this block is $\prod_{m=0}^{d-1}(1+\zeta^m \lambda_j x_j t)=1-(-\lambda_j x_j t)^d$. Taking the coefficient of $t^d$ in the product over $j$ gives $(-1)^{d+1}\sum_{j=1}^s \lambda_j^d x_j^d$, which covers $P_d$ over an algebraic closure. Appending zero variables extends dominance to every larger $N$.
+
+Inside the given open cone of ample directions, pick a rational basis of $\NS(A)_\Q$; replacing its elements by positive integer multiples yields very ample classes inside the cone. Positive integer combinations of this basis remain very ample, lie in the cone, and form a positive integral grid that is Zariski dense in $\NS(A)_\Q$ by repeated univariate interpolation. Since $\NS(A)_\Q\to M$ is surjective, the resulting product grid in $M^N$ is Zariski dense, so its image under the dominant morphism $e_d$ is Zariski dense in $P_d$.
+\end{proof}
+
+\begin{lemma}\label{lem-incidence-surface}
+Let $N>d$ and let $L_1,\dots,L_N$ be very ample line bundles on $A$. There exists a smooth connected projective surface $S\hookrightarrow A$ of cohomology class $e_d(c_1 L_1,\dots,c_1 L_N)$ such that restriction $\Pic^0_{A/k}\to\Pic^0_{S/k}$ is an isomorphism of group schemes.
+\end{lemma}
+
+\noindent\emph{Proof outline.} Following Kleiman's determinantal smoothing method \cite[\S3 and Theorem~5.8, pp.~289--293, 297]{KleimanSmooth}, we cut $A\times\PP^{N-d}$ by $N$ general sections of $L_j\boxtimes\mathcal{O}(1)$. Avoiding the codimension-$2(d+1)$ rank-drop locus ensures that projection to $A$ is a closed immersion, and a twisted Koszul resolution yields both the geometric-point and tangent-space isomorphisms on $\Pic^0$.
+
+\begin{proof}
+Put $m=N-d\ge 1$ and $X=A\times\PP^m$. Intersecting $N$ general divisors in the very ample linear systems $|L_j\boxtimes\mathcal{O}(1)|$ successively produces a smooth integral surface $S\subset X$ by Bertini's theorem \cite[Tags~0G4G, 0FD6, and~0FD9]{Stacks}, since the ambient dimension at the last step is three. In homogeneous coordinates $z$ on $\PP^m$, the defining equations read $M(x)z=0$ for an $N\times(m+1)$ matrix of sections of $L_j$. Because each $L_j$ is globally generated, evaluation of all matrix entries at a fixed $x\in A$ is surjective. Matrices of rank at most $m-1$ have codimension $2(N-m+1)=2(d+1)>g$ (as $g\ge 3$). The incidence of this rank condition in $A$ times the parameter space therefore has dimension strictly less than the parameter space and projects to a closed subset, so general sections satisfy $\rank M(x)\ge m$ everywhere on $A$.
+
+At every point of $S$, the matrix $M(x)$ has rank exactly $m$. On the open locus where a chosen $m\times m$ minor is invertible, row and column operations reduce $M(x)$ to an identity block and one column of $d$ regular functions; these uniquely determine the kernel line $z\in\PP^m$ and cut out the image of $S$ in $A$. Thus projection $S\to A$ is a closed immersion. Letting $h=c_1(\mathcal{O}_{\PP^m}(1))$, the class of $S$ in $A\times\PP^m$ is $\prod_{j=1}^N(c_1 L_j+h)$, whose pushforward to $A$ is the coefficient of $h^m$, namely $e_d(c_1 L_1,\dots,c_1 L_N)$.
+
+For any $P\in\Pic^0(A)(k)$, twist the Koszul resolution of $\mathcal{O}_S$ on $X$ by $\pi_A^* P$. Its column in cohomological degree $-u$ ($1\le u\le N$) is the direct sum over subsets $I\subset\{1,\dots,N\}$ of size $u$ of
+\[
+  (P\otimes L_I^{-1})\boxtimes\mathcal{O}_{\PP^m}(-u),\qquad L_I=\bigotimes_{i\in I}L_i.
+\]
+Since twisting by $P^{-1}\in\Pic^0(A)$ preserves ampleness, $L_I\otimes P^{-1}$ is ample on $A$, so Serre duality and ample vanishing on abelian varieties \cite[I, Theorem~11.1(c)]{AV} show that $P\otimes L_I^{-1}$ has cohomology only in degree $g$. On $\PP^m$, $\mathcal{O}(-u)$ is acyclic for $1\le u\le m$ and has cohomology only in degree $m$ for $u>m$. Every nonzero term in a negative column therefore has total degree $g+m-u\ge g+m-N=2$. Hence no differential in the hypercohomology spectral sequence can enter column zero in total degrees zero or one, so restriction induces isomorphisms $H^i(A,P)\xrightarrow{\sim} H^i(S,P|_S)$ for $i=0,1$ and every $P\in\Pic^0(A)(k)$.
+
+A numerically trivial line bundle on $A$ with a nonzero section is trivial (any nonzero effective divisor has positive intersection with $h_A^{g-1}$ for an ample $h_A$). Hence $\Pic^0_{A/k}\to\Pic^0_{S/k}$ has trivial kernel on geometric points. Taking $P=\mathcal{O}_A$ shows that the induced map on Zariski tangent spaces at the identity is an isomorphism, so the kernel group scheme is trivial. Being a proper monomorphism, $\Pic^0_{A/k}\to\Pic^0_{S/k}$ is a closed immersion whose image has dimension $g$ inside the connected group scheme $\Pic^0_{S/k}$ of tangent dimension $g$. Thus $\Pic^0_{S/k}$ is regular at the identity, smooth everywhere by translation over the algebraically closed field $k$, and equal to this image by connectedness. Duality between $\Pic^0_{\mathrm{red}}$ and the Albanese variety identifies $S\hookrightarrow A$, up to translation, with the Albanese morphism.
+\end{proof}
+
+\section{The supersingular factor}\label{sec-supersingular}
+
+By the exterior-algebra description of abelian cohomology \cite[I, Theorem~12.1]{AV}, Poincar\'e duality identifies $H^{2g-4}(A,\Q_\ell)$ with the space of alternating four-forms on $H^1(A,\Q_\ell)$ via
+\[
+  t_\alpha(v_1,v_2,v_3,v_4)=\int_A \alpha\,v_1v_2v_3v_4.
+\]
+
+\begin{proof}[Proof of Theorem~\ref{thm-prescribed-albanese}]
+Choose an isogeny $A\to B\times C$; pullback identifies rational cohomology and rescales the top integral by the degree. We first verify that divisor classes span $H^2(B,\Q_\ell)$. Up to isogeny, $B\sim E^a$ for a supersingular elliptic curve $E$. Point classes span $\bigwedge^2 H^1(E,\Q_\ell)$ on each factor. For $i\ne j$ and $u\in\End(E)$, pulling back the point class along $(x_i,x_j)\mapsto x_i+ux_j$ and subtracting the pure-factor classes yields, in a basis $e,f$ of $H^1(E,\Q_\ell)$, a nonzero scalar multiple of $e_i\otimes u^*f_j - f_i\otimes u^*e_j$. Because $\dim_\Q\End^0(E)=4$ \cite[\S6.9]{Oort} and $\End^0(E)$ acts faithfully on the rational Tate module \cite[I, Theorem~10.15]{AV}, $\End^0(E)\otimes_\Q\Q_\ell$ fills $\End_{\Q_\ell}(H^1(E,\Q_\ell))$, so these classes span every mixed summand $H^1(E_i)\otimes H^1(E_j)$. Since exterior monomials of even degree factor into pairs, divisor products span $H^{2a-4}(B,\Q_\ell)$.
+
+By Lemma~\ref{lem-four-plane}, choose $\beta\in H^{2a-4}(B,\Q_\ell)$ with trace four-form $t_0\notin D_4(H^1(B,\overline{\Q}_\ell))$; this is possible over $\Q_\ell$ because $\Q_\ell$ is infinite. Fix ample divisor classes $h_B,h_C$ on the nonzero factors. The K\"unneth class $\beta\otimes h_C^b$ in $H^{2g-4}(B\times C,\Q_\ell)$ (taking $h_C^0=1$ when $b=0$) has trace form proportional to $t_0$.
+\begin{itemize}
+\item For $b\ge 2$, add a nonzero rational multiple of $h_B^a\otimes h_C^{b-2}$. Its trace form vanishes unless all four entries lie in $H^1(C)$, where in a symplectic basis for $h_C=\sum_{i=1}^b e_i\wedge f_i$ pairing against $h_C^{b-2}$ produces a nonzero multiple of the square of the dual symplectic form $\omega_C$.
+\item For $b=1$, add instead $h_B^{a-1}\otimes 1$, whose trace form is a nonzero multiple of $\alpha_B\wedge\omega_C$ for the nondegenerate alternating form $\alpha_B$ associated with $h_B$ on $H^1(B)$ and the volume form $\omega_C$ on $H^1(C)$.
+\end{itemize}
+In all cases the resulting class lies in $P_{g-2}$ on $B\times C$, and by Lemma~\ref{lem-surface-arbitrary-complement} its trace form lies outside $D_{b+4}$. Transporting across the isogeny shows that $P_{g-2}$ on $A$ meets the nonempty open complement of $D_{b+4}$.
+
+By Lemmas~\ref{lem-symmetric-realization} and~\ref{lem-incidence-surface}, there exists a smooth connected projective surface $S\hookrightarrow A$ whose trace form lies outside $D_{b+4}$ and whose inclusion induces an isomorphism $\Pic^0_{A/k}\xrightarrow{\sim}\Pic^0_{S/k}$. Restriction identifies $H^1(A,\Q_\ell)$ with $H^1(S,\Q_\ell)$ via Kummer theory, and the projection formula identifies $t_S$ with $t_{[S]}$. Applying Lemma~\ref{lem-dominating-irregularity} with $r=b+4$ gives $2g-q<b+4$, that is, $b_1(Y)=2q\ge 4a+2b-6$. Since $a\ge 4$, we have $4a+2b-6>2(a+b)=b_1(S)$, so $S$ admits no smooth proper lift over any algebraically closed extension of $k$.
+\end{proof}
+
+\section{Smaller supersingular factors and elliptic complements}\label{sec-smaller}
+
+We next prove Theorem~\ref{thm-surface-two-three-factor}, and then determine the adjacent-rank boundaries for both constructions.
+
+\begin{proof}[Proof of Theorem~\ref{thm-surface-two-three-factor}]
+First omit any additional isogeny factor and work over $\overline{\Q}_\ell$. Write $V=V_0\oplus W$, where $V_0$ has dimension $2a$ (the $H^1$ of the supersingular factor) and $W$ has dimension $2b$. Let $\mu$ and $\omega$ be symplectic forms on $V_0$ and $W$. We examine four-forms
+\[
+  t=\mu^2+u+\omega^2,\qquad u\in\bigwedge\nolimits^2 V_0^*\otimes\bigwedge\nolimits^2 W^*,
+\]
+pulled back to $V$. As shown in the proof of Lemma~\ref{lem-surface-arbitrary-complement}, for any symplectic form $\lambda$ on a space of dimension $2m$ ($m\ge 2$), any subspace $P$ with $\lambda^2(\bigwedge^3 P,-)=0$ is isotropic if $\dim P\ge 3$, and in all cases satisfies $\dim P\le m$.
+
+\emph{Case~(1).} Split $W=\bigoplus_{j=1}^b W_j$ into $b$ binary symplectic spaces with forms $\omega_j$ and $\omega=\sum_{j=1}^b \omega_j$. Set $u=\sum_{j=1}^b \alpha_j\wedge\omega_j$ with independently varying $\alpha_j\in\bigwedge^2 V_0^*$. The $b$-dimensional split torus acting trivially on $V_0$ and by inverse characters on a symplectic basis of each $W_j$ fixes $t$. If the projective locus of $(a+b)$-planes incident to $t$ is nonempty, it contains a torus-fixed plane: taking the limit in Pl\"ucker space along a one-parameter subgroup separating the finitely many weights yields a weight line fixed by the torus. Any such plane splits as $P=P_0\oplus P_W$, where $P_W$ is a sum of coordinate lines in the $W_j$. Testing triples inside each summand gives $\dim P_0\le a$ and $\dim P_W\le b$, so both are equalities. Since $b\ge 3$, $P_W$ is isotropic for $\omega$ and therefore contains exactly one coordinate line from each $W_j$. Testing two vectors in $P_0$ and the chosen line in $W_j$ against the complementary line in $W_j$ yields $\alpha_j|_{P_0}=0$ for every $j$.
+
+When $a=3$, $P_0$ is Lagrangian for $\mu$; the Lagrangian Grassmannian has dimension $6$, while the $b$ independent forms $\alpha_j$ impose $3b$ independent linear conditions on each fixed $P_0$. Thus $b\ge 3$ gives $3b\ge 9>6$, excluding all incident $(3+b)$-planes for general $\alpha_j$. When $a=2$, $\dim\Gr(2,4)=4$ and the restrictions impose $b$ independent conditions, so $b\ge 5$ excludes all incident $(2+b)$-planes for general $\alpha_j$.
+
+\emph{Case~(2).} The two embeddings of the imaginary quadratic endomorphism algebra of $O$ split $W=W_+\oplus W_-$ into spaces of dimension $b$. Over $O^b$, Rosati-symmetric endomorphisms are Hermitian $b\times b$ matrices over this quadratic field, spanned by diagonal polarizations and cross terms of pullbacks of the point divisor along homomorphisms $O^b\to O$; over $\overline{\Q}_\ell$ these become all pairs $(M,M^t)$ with $M\in M_b(\overline{\Q}_\ell)$, spanning the entire pairing space $W_+^*\otimes W_-^*\subset\bigwedge^2 W^*$. Taking $(b-1)$-fold products of cross-form matrix units with distinct rows and columns spans the complementary K\"unneth space dual under a product polarization to every pairing in $W_+^*\otimes W_-^*$. Choosing dual bases $e_i^*,f_j^*$ of $W_+^*,W_-^*$ for $\omega$, we may take
+\[
+  u=\sum_{i,j=1}^b \alpha_{ij}\wedge e_i^*\wedge f_j^*
+\]
+with independently variable $\alpha_{ij}\in\bigwedge^2 V_0^*$. The one-dimensional torus acting with weights $0,+1,-1$ on $V_0,W_+,W_-$ fixes $t$, so any nonempty locus of incident $(a+b)$-planes contains a fixed plane $P=P_0\oplus U_+\oplus U_-$ with $\dim P_0=a$, $\dim U_+=s$, and $\dim U_-=b-s$. For $b\ge 3$, isotropy of $U_+\oplus U_-$ for $\omega$ forces $U_-=U_+^\perp$, giving parameter dimension $s(b-s)$; for $b=2$, $U_+$ and $U_-$ vary freely with parameter dimension $2s(2-s)$.
+
+For each basis bivector of $\bigwedge^2 P_0$, evaluating $(\alpha_{ij})$ gives a $b\times b$ matrix that must vanish on $U_+\times W_-$ and on $W_+\times U_-$ by incidence, hence must factor through $(W_+/U_+)\times(W_-/U_-)$, a subspace of dimension $(b-s)s$. Since the restrictions of all $\alpha_{ij}$ to $P_0$ are jointly surjective onto $\bigwedge^2 P_0^*$, the codimension in the coefficient space for fixed $(P_0,U_+,U_-)$ is
+\[
+  \binom{a}{2}\bigl(b^2-s(b-s)\bigr).
+\]
+For $(a,b)=(3,2)$ this codimension is at least $3(4-1)=9$, while the parameter dimension is at most $6+2=8$. For $(a,b)=(2,3)$ the codimension is at least $9-2=7$, while the parameter dimension is at most $4+2=6$. Hence a general $u$ yields $t\notin D_{a+b}(V)$.
+
+\emph{Realization and arbitrary further factor.} All tested forms are dual to divisor products: on the supersingular factor divisor products span all even cohomology, in Case~(1) the dual of $\omega_j$ uses the point divisor on every other elliptic factor, in Case~(2) we use the complementary matrix-unit products above, and the duals of $\mu^2$ and $\omega^2$ come from polarizations and top classes. Because the closed locus $D_{a+b}$ commutes with scalar extension, $P_{a+b-2}$ meets the complement of $D_{a+b}$ already over $\Q_\ell$.
+
+Now adjoin an arbitrary further isogeny factor $C$ of dimension $c\ge 1$ to this core of dimension $g_0=a+b$. Write $t_0$ for the core four-form outside $D_{g_0}$. If $c\ge 2$, add the square of a symplectic form $\omega'$ on $H^1(C)$: testing against each summand shows that any incident plane projects to subspaces of dimensions at most $g_0-1$ and $c$, so its dimension is at most $g_0+c-1=g-1$. If $c=1$, add $\eta\wedge\omega'$, where $\eta$ is a polarization symplectic form on the core and $\omega'$ is the volume form on $H^1(C)$. An incident $(g_0+1)$-plane $U$ would intersect the core in a subspace $P$ of dimension $g_0-1$; testing two vectors of $P$, any $z\in U$, and a vector of the core forces $\pr_{\mathrm{core}}(z)\in P$ (otherwise $P+\langle\pr_{\mathrm{core}}(z)\rangle$ would be an incident $g_0$-plane in the core), so $U=P\oplus H^1(C)$, and pairing a nonzero vector of $P$ with a detecting vector in the core via $\eta$ and two vectors of $H^1(C)$ via $\omega'$ contradicts incidence. Both added terms are dual to divisor products. Applying Lemmas~\ref{lem-symmetric-realization} and~\ref{lem-incidence-surface} yields the smooth surface $S\hookrightarrow A$ with $\Pic^0_{A/k}\xrightarrow{\sim}\Pic^0_{S/k}$, and Lemma~\ref{lem-dominating-irregularity} with $r=g$ gives $b_1(Y)\ge 2g+2$.
+\end{proof}
+
+The common-isotropic-subspace facts used in Proposition~\ref{prop-surface-ordinary-fourfold-boundary} and the adjacent-rank discussion below are classical; see Goldstein and Guralnick \cite[Corollary~2.13 and Lemma~5.1]{GoldsteinGuralnick}.
+
+\begin{proposition}\label{prop-surface-ordinary-fourfold-boundary}
+Over $\overline{\F}_p$, let $A$ be isogenous to $B\times O^{4-a}$, where $B$ is supersingular of dimension $a\le 3$ and $O$ is an ordinary elliptic curve. The trace four-form of every rational algebraic surface class on $A$ lies in $D_4(H^1(A,\overline{\Q}_\ell))$. Thus the five-dimensional examples of Theorem~\ref{thm-surface-two-three-factor}(2) have no four-dimensional counterparts of the same isotypic form detectable by this obstruction.
+\end{proposition}
+
+\begin{proof}
+Pass to a finite field $\F_q$ over which the class is defined and the normalized Frobenius on $B$ is scalar (extending $\F_q$ so that $\sqrt{q}$ is rational for the action on $V_0=H^1(B)$). Dividing Frobenius eigenvalues on $H^1$ by $\sqrt{q}$ yields the trivial action on $V_0$ and multiplication by $z,z^{-1}$ on the two $(4-a)$-dimensional ordinary eigenspaces $W_+,W_-$. Since $O$ is ordinary, $z$ has infinite order by its $p$-adic valuations. Because normalized Frobenius preserves the trace four-form $t$, $t$ is invariant under the full one-dimensional torus with weights $0,+1,-1$, so every nonzero evaluation uses equal numbers of entries from $W_+$ and $W_-$.
+
+For $a\in\{0,1\}$, take $W_+$ together with an $a$-dimensional subspace of $V_0$; any triple from this four-plane contains at least two entries of $W_+$ and at most one of $V_0$, so no fourth vector can balance the weights.
+
+For $a=2$, the component of $t$ with one entry each in $W_+,W_-$ and two in $V_0$ is given by four alternating two-forms on $V_0$ ($\dim V_0=4$). Their four isotropy hyperplanes meet the four-dimensional Klein quadric $\Gr(2,4)\subset\PP^5$ in at least one point $P_0$; then $P_0\oplus W_+$ is an incident four-plane, because no pure $V_0$ term can take three entries from a two-plane $P_0$.
+
+For $a=3$, $t$ consists of a pure four-form $t_0$ on $V_0$ ($\dim V_0=6$) and a single two-form $\alpha\in\bigwedge^2 V_0^*$ paired with the volume on $W_+\oplus W_-$. On a dense open set of $\bigwedge^4 V_0^*$, $t_0=\mu^2$ for a symplectic form $\mu$: the differential of $\mu\mapsto\mu^2$ is $\eta\mapsto 2\mu\wedge\eta$, an isomorphism $\bigwedge^2 V_0^*\xrightarrow{\sim}\bigwedge^4 V_0^*$ in a symplectic basis. For a general symplectic pair $(\mu,\alpha)$, the Pfaffian cubic $\operatorname{Pf}(\alpha-\lambda\mu)$ has three distinct roots (as seen on three symplectic two-planes with distinct scalar multiples), so the $\mu$-self-adjoint operator $\mu^{-1}\alpha$ splits $V_0$ into three mutually $\mu$-orthogonal symplectic eigenplanes. Choosing a line in each eigenplane yields a common Lagrangian $P_0$ for $\mu$ and $\alpha$, and $P_0\oplus W_+$ is an incident four-plane. Since incidence is closed by properness of $\Gr(4,V)$, it holds for every pair $(t_0,\alpha)$. Isogenies transport the conclusion.
+\end{proof}
+
+\paragraph{Adjacent ranks for the binary-factor construction.}
+Work over an algebraically closed field $\mathbf{k}$ of characteristic zero and let $V=V_0\oplus\bigoplus_{j=1}^b W_j$ with $\dim V_0=2a$, $\dim W_j=2$, and nonzero alternating forms $\omega_j$ on $W_j$. Consider the linear space of four-forms
+\[
+  \bigwedge\nolimits^4 V_0^*\;+\;\sum_{j=1}^b\bigl(\bigwedge\nolimits^2 V_0^*\bigr)\wedge\omega_j\;+\;\sum_{i<j}\mathbf{k}\,\omega_i\wedge\omega_j.
+\]
+We claim that for $(a,b)=(2,4)$ and $(a,b)=(3,2)$, this entire space lies in $Z_{2,2}(V)$, showing that the thresholds $(2,5)$ and $(3,3)$ in Theorem~\ref{thm-surface-two-three-factor}(1) are sharp for this class of four-forms.
+
+When $(a,b)=(2,4)$, four general coefficients $\alpha_1,\dots,\alpha_4\in\bigwedge^2 V_0^*$ cut four hyperplanes on $\Gr(2,4)\subset\PP^5$ whose common line is generically a transverse secant to the Klein quadric. The two intersection points correspond to complementary two-planes $P_0,P_0'$ (if their Pl\"ucker bivectors wedged to zero, the entire line would lie on the quadric). Appending one coordinate line from each $W_j$ to $P_0$ and the opposite lines to $P_0'$ produces two complementary half-planes on which every term of the four-form has type $(2,2)$: the pure $V_0$ term has only two directions in $P_0$ or $P_0'$, each mixed term vanishes on $P_0$ and $P_0'$ via $\alpha_j$ and on each chosen line via $\omega_j$, and each $\omega_i\wedge\omega_j$ is balanced.
+
+When $(a,b)=(3,2)$, a general pure four-form on $V_0$ equals $\mu^2$ for a symplectic form $\mu$, and a general $\mu^{-1}\alpha_1$ decomposes $V_0=E_1\oplus E_2\oplus E_3$ into three mutually orthogonal symplectic eigenplanes as above. A common Lagrangian for $(\mu,\alpha_1)$ is a direct sum $L_1\oplus L_2\oplus L_3$ of lines $L_i\in\PP(E_i)$. Because $\alpha_2$ is alternating, each $L_i$ is automatically isotropic for $\alpha_2|_{E_i}$, so isotropy for $\alpha_2$ imposes just the three off-diagonal pairings $\alpha_2(L_1,L_2)=\alpha_2(L_2,L_3)=\alpha_2(L_3,L_1)=0$. For general $\alpha_2$, each off-diagonal block is nondegenerate and identifies the two projective lines it meets; composing around the triangle gives a general projective automorphism of $\PP(E_1)$ with two distinct fixed points. The resulting two solution triples differ in every slot and therefore span complementary common Lagrangians for $(\mu,\alpha_1,\alpha_2)$. Appending opposite coordinate lines in $W_1,W_2$ again yields a $(2,2)$-splitting on a dense open subset, hence containment in $Z_{2,2}(V)$ on the whole space. The smaller cases $(a=2,b<4)$, $(a=3,b<2)$, and $a\le 1$ follow by padding or choosing one line per binary space. (A split four-form is a limitation of the linear test and does not imply geometric liftability.)
+
+\section{The Newton polygon boundary in dimension four and smooth cycle realization}
+
+\begin{proof}[Proof of Theorem~\ref{thm-surface-newton-fourfold}]
+Theorem~\ref{thm-prescribed-albanese} gives $(1)\Rightarrow(2)$, and $Z_{2,2}\subset D_4$ gives $(2)\Rightarrow(3)$. We prove $(3)\Rightarrow(1)$ first over $\overline{\F}_p$, showing that every geometric Tate four-form on a nonsupersingular abelian fourfold $A/\overline{\F}_p$ belongs to $Z_{2,2}$.
+
+Choose a finite field $\F_q$ over which $A$ and the given Tate class are defined. Frobenius acts semisimply on $H^1(A,\overline{\Q}_\ell)$ (being central in the semisimple rational endomorphism algebra), and a four-tuple of Frobenius eigenvectors can have nonzero trace four-form only if the product of its four eigenvalues equals $q^2$. Fix a $p$-adic place of a splitting field of the Frobenius polynomial, normalized by $v(q)=1$. Then every nonzero evaluation occurs on four eigenvectors whose slopes sum to $2$. We use only this necessary slope condition.
+
+By duality, slopes occur in pairs $\lambda,1-\lambda$, and by the simple isocrystal classification \cite[\S1.3]{KatzSlope} the multiplicity of a reduced slope $c/d$ is divisible by $d$. A slope strictly between $0$ and $1/2$ therefore has denominator $3$ or $4$. Denominator $4$ fills all eight slots; denominator $3$ leaves two slots of slopes $(0,1)$ or $(1/2,1/2)$; the remaining polygons have slopes in $\{0,1/2,1\}$. This yields eight Newton polygons in total.
+
+\emph{Three-weight polygons.} Every nonsupersingular polygon except $0,(1/3)^3,(2/3)^3,1$ has centered slopes $s_i-1/2\in\{-h,0,h\}$ for some $h>0$. Write $W_-,W_+$ for the extreme weight spaces (each of dimension $b\ge 1$) and $V_0$ for the zero-weight space (dimension $2a$, $a+b=4$). For $a\in\{0,1\}$, split $V_0$ into complementary $a$-planes and append one to $W_-$ and one to $W_+$; every weight-zero four-form has type $(2,2)$ for this decomposition. For $a=2$, the mixed component on $W_-\times W_+\times\bigwedge^2 V_0$ consists of four alternating two-forms on $V_0$; as in Section~\ref{sec-smaller}, for general coefficients their four isotropy hyperplanes meet $\Gr(2,4)$ in a transverse secant giving complementary two-planes $P_0,P_0'$, and $P_0\oplus W_-,P_0'\oplus W_+$ split the form. For $a=3$, a general pure four-form $t_0$ on $V_0$ equals $\mu^2$ and a general pair $(\mu,\alpha)$ has three mutually $\mu$-orthogonal symplectic eigenplanes; choosing complementary lines in each eigenplane yields complementary common Lagrangians $P_0,P_0'$, and $P_0\oplus W_-,P_0'\oplus W_+$ split the form. Taking closures places every weight-zero four-form in $Z_{2,2}$.
+
+\emph{The exceptional polygon $0,(1/3)^3,(2/3)^3,1$.} Multiply the centered slopes by $6$ to obtain weights $-3,-1,1,3$ on spaces $S,U,W,T$ of dimensions $1,3,3,1$. Over the algebraically closed coefficient field $\mathbf{k}$, the weight-zero four-forms consist of the two volume forms on $S\oplus W$ and $T\oplus U$, a bilinear form $C:U\times W\to\mathbf{k}$ paired with $S\wedge T$, and a bilinear form $D:\bigwedge^2 U\times\bigwedge^2 W\to\mathbf{k}$. For general $(C,D)$, $C$ is nondegenerate (identifying $W\simeq U^*$), and via $\bigwedge^2 C$ the tensor $D$ becomes an endomorphism of $\bigwedge^2 U$ with three distinct eigenvalues. Every bivector in $\bigwedge^2 U$ ($\dim U=3$) is decomposable, so three independent eigen-bivectors determine three planes in $U$ with independent annihilator lines; hence there is a basis $u_1,u_2,u_3$ of $U$ whose pairwise wedges diagonalize $D$. Letting $w_1,w_2,w_3$ be the $C$-dual basis of $W$, each nonzero entry of $D$ pairs $u_i\wedge u_j$ with $w_i\wedge w_j$. The complementary four-planes
+\[
+  S\oplus\langle u_2,u_3,w_1\rangle,\qquad T\oplus\langle w_2,w_3,u_1\rangle
+\]
+give exact bidegree $(2,2)$ to both volume terms, every $S\wedge T\wedge u_i\wedge w_i$, and every $u_i\wedge u_j\wedge w_i\wedge w_j$. Taking the closure puts all weight-zero four-forms in $Z_{2,2}$.
+
+\emph{General algebraically closed fields.} For a nonsupersingular abelian fourfold $A/k$ and a rational algebraic surface class on $A$, spread $A$ and the finitely many constituent cycles out over a smooth integral $\F_p$-scheme of finite type, shrinking so that the cycle components are flat of relative codimension two. By Katz's specialization theorem \cite[Theorem~2.3.1]{KatzSlope}, the supersingular locus is closed, so the nonsupersingular locus is nonempty open and contains a closed point. Smooth proper base change transports the cohomology ring, cup product, and trace, and cycle classes specialize compatibly \cite[expos\'e~X, appendix, (7.13.5) and~(7.13.10), pp.~578--579]{SGA6Spec}. Membership in $Z_{2,2}$ at the closed fibre therefore transfers back to $A$, proving $(3)\Rightarrow(1)$.
+\end{proof}
+
+Agugliaro constructs simple abelian varieties in every even dimension at least four carrying geometric Tate classes that do not specialize from Hodge classes on any CM lifting \cite[Theorem~1.3]{Agugliaro}; Theorem~\ref{thm-surface-newton-fourfold} shows that in dimension four the trace four-form still lies in $Z_{2,2}$ whenever the abelian fourfold is nonsupersingular.
+
+\subsection{Realizing arbitrary algebraic surface classes}
+
+\begin{proof}[Proof of Theorem~\ref{thm-surface-algebraic-realization}]
+Let $U\subset M$ be a nonempty Zariski open subset and fix a very ample divisor class $h$ on $A$. Because integral algebraic surface classes generate $M$, their integer linear combinations form a lattice Zariski dense in $M$; scaling by the nonzero integer $(c-1)!$ preserves Zariski density, so we may choose an integral algebraic $2$-cycle $Z$ on $A$ with $(c-1)![Z]\in U$.
+
+By Kleiman's bundle-preparation theorem \cite[Theorem~5.2, p.~296]{KleimanSmooth}, there exists a vector bundle $G$ on $A$ such that $c_i(G)$ is a multiple of $h^i$ for all $1\le i<c$ and $c_c(G)=(c-1)![Z]+n_0 h^c$ in $\mathrm{CH}^c(A)$: resolving the structure sheaf of each irreducible component by negative powers of $\mathcal{O}_A(h)$ and a locally free syzygy produces $(-1)^{c-1}(c-1)![Z]$ as first positive Chern class, and direct sums and kernels of surjections from sums of powers of $\mathcal{O}_A(h)$ implement addition and negation modulo $\Z h^c$ while preserving the lower-class condition. Adding trivial summands, assume $r=\rank(G)\ge c+1$. For $G_t=G\otimes\mathcal{O}_A(th)$, the splitting principle gives
+\[
+  c_c(G_t)=\sum_{i=0}^c\binom{r-i}{c-i}(th)^{c-i}c_i(G)=(c-1)![Z]+P(t)h^c,
+\]
+where $P(t)$ is a polynomial of degree $c$ with leading coefficient $\binom{r}{c}>0$. Evaluating at any root of $P$ over $\overline{\Q}_\ell$ yields $(c-1)![Z]\in U$, so the polynomial curve $t\mapsto c_c(G_t)$ meets $U$ (without assuming $U$ is conical); its intersection with $M\setminus U$ is finite, hence $c_c(G_t)\in U$ for all sufficiently large integers $t$.
+
+Put $n=r-c+1$ and choose $n$ general global sections of $G_t$, forming a bundle map $u:\mathcal{O}_A^n\to G_t$. By relative Serre vanishing on $A\times A$ applied to $\mathcal{I}_\Delta^2\otimes\pr_2^* G_t$, for sufficiently large $t$ the values and first jets of global sections of $G_t$ can be prescribed freely at every point $x\in A$, uniformly in $x$. At a fixed $x\in A$, matrices in $\Hom(k^n,k^r)$ of rank at most $n-2$ have codimension $2(r-n+2)=2(c+1)=2(g-1)>g$ (since $g\ge 3$), so general $u$ never drops to rank $\le n-2$. The rank-$(n-1)$ locus in $\Hom(k^n,k^r)$ is smooth of codimension $c$ with normal space $\Hom(\ker u,\coker u)$ of dimension $c$. Conditioned on a rank-$(n-1)$ value at $x$, the first derivatives furnish an arbitrary linear map $T_x A\to\Hom(\ker u,\coker u)$; nonsurjectivity has codimension $g-c+1$. Thus non-transverse rank-$(n-1)$ jets have total codimension $c+(g-c+1)=g+1>g$, so for general $u$ they occur nowhere on $A$, in every characteristic.
+
+Let $S\subset A$ be the rank-drop locus of $u$. In $A\times\PP^{n-1}$, the vanishing locus of the universal linear combination (a regular section of the rank-$r$ bundle $G_t\boxtimes\mathcal{O}(1)$) maps isomorphically onto $S$: where an $(n-1)$-minor of $u$ is invertible, the kernel line is uniquely determined. Pushing down $c_r(G_t\boxtimes\mathcal{O}(1))$ along $A\times\PP^{r-c}\to A$ selects the coefficient of $h_{\PP}^{r-c}$, which is $c_c(G_t)$. For large $t$, $c_c(G_t)\cdot h^2>0$ by the leading term $\binom{r}{c}t^c h^g$, so $S$ is a nonempty smooth projective surface of class $c_c(G_t)\in U$.
+
+For every $L\in\Pic^0(A)(k)$, twist the Koszul resolution of $S\subset A\times\PP^{r-c}$ by $\pi_A^* L$. Its term in cohomological degree $-s$ ($1\le s\le r$) is
+\[
+  \Bigl(L\otimes\bigwedge\nolimits^s G^*\otimes\mathcal{O}_A(-sth)\Bigr)\boxtimes\mathcal{O}_{\PP^{r-c}}(-s).
+\]
+By Serre duality and relative Serre vanishing over the dual abelian variety applied to the Poincar\'e bundle tensored with the finitely many bundles $\bigwedge^s G$, for all sufficiently large $t$ (uniformly in $L$) the $A$-factor has cohomology only in degree $g$. The $\PP^{r-c}$-factor has cohomology only in degree $r-c$ (or none). Every nonzero term with $s>0$ in the hypercohomology spectral sequence therefore has total degree at least $g+(r-c)-r=g-c=2$, so no differential can enter column zero in total degree zero or one. Restriction consequently induces isomorphisms $H^i(A,L)\xrightarrow{\sim} H^i(S,L|_S)$ for $i=0,1$ and all $L\in\Pic^0(A)(k)$.
+
+Taking $L=\mathcal{O}_A$ shows that $S$ is connected and that $\Pic^0_{A/k}\to\Pic^0_{S/k}$ induces an isomorphism on Zariski tangent spaces at the identity. For nontrivial $L\in\Pic^0(A)(k)$, $H^0(A,L)=0$ gives $H^0(S,L|_S)=0$, so $L|_S$ is nontrivial. The kernel group scheme is therefore trivial, and as in Lemma~\ref{lem-incidence-surface} the map $\Pic^0_{A/k}\to\Pic^0_{S/k}$ is an isomorphism of group schemes, making $S\hookrightarrow A$ the Albanese embedding up to translation. Over $\overline{\F}_p$, all defining data have finite presentation and descend to a common finite field.
+\end{proof}
+
+\section{Fivefolds without a supersingular isogeny factor}\label{sec-fivefolds}
+
+\begin{proof}[Proof of Theorem~\ref{thm-surface-newton-fivefold}]
+Because each pair of dual noncentral slopes of reduced denominator $d$ occupies a multiple of $2d$ slots among ten, the table in Theorem~\ref{thm-surface-newton-fivefold} lists all thirteen symmetric admissible Newton polygons of height ten. By Katz's specialization theorem \cite[Corollary~2.3.2]{KatzSlope} and the spreading argument of Theorem~\ref{thm-surface-newton-fourfold}, each negative assertion reduces to showing that every Frobenius-invariant four-form over a finite field lies in $Z_{2,2}$.
+
+\emph{The negative strata and the first row.} Whenever all nonzero centered slopes share a single absolute value and the zero-weight block has dimension $0$ or $2$, appending opposite lines of the zero block (if present) to the negative and positive weight spaces splits every invariant four-form. This settles the first row for $b\in\{4,5\}$, the $(1/4)^4$ polygon with a central pair, and both denominator-$5$ polygons. For $0,(1/4)^4,(3/4)^4,1$, the nonzero centered weights are proportional to $-2,-1,1,2$; three negative weights plus any fourth weight sum negatively, and symmetrically for three positive weights, so the negative and positive five-planes split every invariant four-form. For the first row with $0\le b\le 3$, Theorems~\ref{thm-prescribed-albanese} and~\ref{thm-surface-two-three-factor}(2) give the affirmative realizations using products of supersingular and ordinary elliptic curves over $\overline{\F}_p$.
+
+\emph{The denominator-$3$ strata.} Let $\alpha$ be a root of $X^2-X+p=0$ and put $K=\Q(\alpha)$. Modulo $p$ the roots are $0$ and $1$ (distinct even for $p=2$), so $p$ splits in $K$ and $\alpha$ has valuations $0$ and $1$ at the two places above $p$. By Honda--Tate theory \cite[\S2, pp.~526--528]{Waterhouse}, there exists an ordinary elliptic curve $E/\F_p$ with Frobenius $\alpha$, and over $\F_q$ ($q=p^3$) a simple abelian variety $B$ with Weil number $p\alpha$. Its center is $K$, its two local invariants at $p$ have denominator $3$, and all other invariants vanish; hence its Honda--Tate index is $3$ and $\dim B=3$. Writing $z=\alpha/\sqrt{p}$ (which has infinite order by its valuations), the normalized Frobenius eigenvalues on $H^1(B)$ are $z,z^{-1}$ each with multiplicity $3$, and on $H^1(E_{\F_q})$ are $z^3,z^{-3}$. For $m\in\{0,1,2\}$, put $A=B\times E^m\times E_{\mathrm{ss}}^{2-m}$ where $E_{\mathrm{ss}}$ is a supersingular elliptic curve, and extend the finite field until normalized Frobenius acts trivially on $E_{\mathrm{ss}}$. Raising $z$ to the common positive power preserves all weight relations; omitting blocks of dimension zero, the weight list and block dimensions are
+\[
+  (-3,-1,0,1,3),\qquad (m,3,4-2m,3,m).
+\]
+
+We verify that every weight-zero class in $H^4(A,\overline{\Q}_\ell(2))$ is algebraic. Every monomial partitioning into two opposite-weight pairs (including pairs of zero weights) is a product of divisor classes by Tate's divisor theorem \cite[Theorem~4]{TateDiv}. The only remaining weight-zero four-tuples consist of three equal weights $\pm 1$ and one weight $\mp 3$, which use three entries from $B$ and one entry from one of the $m$ copies of $E$; each such line is pulled back from a fourfold factor $B\times E$, where Broe's theorem \cite[Theorem~1.1]{Broe} gives surjectivity of the rational $\ell$-adic codimension-two cycle class map. Hard Lefschetz with an ample divisor commutes with Frobenius and identifies $H^4(2)$ with $H^6(3)$, so by Poincar\'e duality algebraic surface classes span the entire space $(\bigwedge^4 V^*)^0$ of weight-zero trace forms. (For $m=2$, pair products account for $46$ dimensions and Broe's classes supply the remaining $4$; pair products alone split into positive and negative five-planes.)
+
+\emph{Finite incidence check.} As in Theorem~\ref{thm-surface-two-three-factor}, if an invariant four-form admits an incident five-plane, it admits one fixed by the weight torus. For a fixed plane having dimension $r_i$ in block $i$ (of dimension $n_i$, with $\sum r_i=5$), the space of such planes has dimension $d(r)=\sum_i r_i(n_i-r_i)$. In adapted bases, incidence imposes one independent vanishing condition for each weight-zero coordinate four-tuple having at least three indices in the plane, giving
+\[
+  c(r)=\sum_{\substack{\sum a_i=4\\ \sum w_i a_i=0}}\;
+       \sum_{\substack{0\le j_i\le a_i\\ \sum j_i\ge 3}}
+       \prod_i \binom{r_i}{j_i}\binom{n_i-r_i}{a_i-j_i}
+\]
+equations (invalid binomial coefficients vanish). When $m=1$, the zero block has dimension $2$, and every weight-zero four-tuple uses either $0$ or $2$ entries from it because all other weights are odd. Thus $\mathrm{SL}_2$ of the zero block fixes every invariant four-form and acts transitively on its lines: whenever $r_0=1$, the equations imposed on the coefficient space do not depend on the chosen line, so the effective parameter dimension is $d'(r)=d(r)-1$; in all other cases set $d'(r)=d(r)$. Enumerating all profiles $0\le r_i\le n_i$ with $\sum r_i=5$ yields the complete distributions of $c(r)-d'(r)$ (written as value with multiplicity in parentheses):
+\[
+\begin{array}{c|c|l}
+m & \dim(\bigwedge^4 V^*)^0 & c(r)-d'(r)\ \text{(multiplicity)} \\ \hline
+0 & 64 & 5(2),\ 7(2),\ 9(2),\ 10(3),\ 12(1),\ 14(2),\ 17(2) \\
+1 & 30 & 1(4),\ 2(2),\ 3(5),\ 5(7),\ 6(8),\ 8(8),\ 10(4) \\
+2 & 50 & 2(4),\ 6(2),\ 8(6),\ 9(6),\ 11(8),\ 12(2).
+\end{array}
+\]
+Every value is strictly positive, so for $m\in\{0,1,2\}$ a general invariant four-form lies outside $D_5$. Theorem~\ref{thm-surface-algebraic-realization} realizes this open condition by a smooth connected surface preserving $\Pic^0$, and Lemma~\ref{lem-dominating-irregularity} yields $b_1(Y)\ge 12$. For $m=2$, the slopes $0^2,(1/3)^3,(2/3)^3,1^2$ exclude any supersingular isogeny factor. Minimality of dimension five follows from Theorem~\ref{thm-surface-newton-fourfold} and Section~\ref{sec-scope} (in dimension $g\le 3$, every four-form belongs to $D_g$).
+\end{proof}
+
+\subsection{Two isogeny classes in one Newton stratum}
+
+\begin{proposition}\label{prop-f27-isogeny-contrast}
+Over $\F_{27}$, let $B$ be the simple abelian threefold with Frobenius characteristic polynomial $(T^2-3T+27)^3$, and let $E_1,E_2$ be elliptic curves with characteristic polynomials $T^2+8T+27$ and $T^2+10T+27$. Put $A_i=B\times E_i^2$. Both fivefolds have Newton polygon $0^2,(1/3)^3,(2/3)^3,1^2$. Over $\overline{\F}_3$, $A_1$ admits a smooth surface satisfying the Picard and domination conclusions of Theorem~\ref{thm-surface-newton-fivefold}, whereas every algebraic surface trace form on $A_2$ has bidegree $(2,2)$ for a fixed decomposition. The spaces of geometric Tate four-forms have dimensions $50$ and $46$, respectively.
+\end{proposition}
+
+\begin{proof}
+Let $\alpha^2-\alpha+3=0$ and $\beta^2-2\beta+3=0$. The Weil $27$-number $3\alpha$ has slopes $1/3,2/3$, center $\Q(\sqrt{-11})$, and local invariants of denominator $3$ at the two primes above $3$, hence Honda--Tate index $3$ and simple threefold $B$ with characteristic polynomial $(T^2-3T+27)^3$ \cite[\S2]{Waterhouse}. Ordinary elliptic curves of traces $a=1,2$ exist over $\F_3$; under cubic base change the trace becomes $a^3-9a$, yielding $-8$ and $-10$ and giving $E_1,E_2$.
+
+Set $z=\alpha/\sqrt{3}$ and $w=\beta/\sqrt{3}$. On $A_1$, the normalized eigenvalues are $z^{\pm 1}$ (multiplicity $3$) and $z^{\pm 3}$ (multiplicity $2$), reproducing the $m=2$ construction in Theorem~\ref{thm-surface-newton-fivefold}. Separately balanced quartets contribute
+\[
+  \binom{3}{2}^2 + 3\cdot 3\cdot 2\cdot 2 + \binom{2}{2}^2 = 9+36+1 = 46,
+\]
+and the four quartets with three entries from one $B$-block and one entry from the opposite elliptic block bring the geometric Tate space to dimension $50$, yielding the surface via Broe's theorem and Theorem~\ref{thm-surface-algebraic-realization}.
+
+On $A_2$, the normalized eigenvalues are $z^{\pm 1}$ (multiplicity $3$) and $w^{\pm 3}$ (multiplicity $2$). We show $z$ and $w$ are multiplicatively independent modulo roots of unity. Indeed $z^2=\alpha/\bar{\alpha}\in\Q(\sqrt{-11})$ and $w^2=\beta/\bar{\beta}\in\Q(\sqrt{-2})$ each have nonzero valuations at primes above $3$. Raising any putative relation $z^r w^s=\zeta$ (with $\zeta$ a root of unity) to twice the order of $\zeta$ gives $(z^2)^M(w^2)^N=1$ in the biquadratic field $\Q(\sqrt{-11},\sqrt{-2})$. Applying the automorphism conjugating $\Q(\sqrt{-11})$ while fixing $\Q(\sqrt{-2})$ and dividing yields $(z^2)^{2M}=1$, forcing $M=0$ by the nonzero valuation, and hence $N=0$ as well. Every invariant four-tuple on $A_2$ therefore balances independently within $\{z^{\pm 1}\}$ and $\{w^{\pm 3}\}$, leaving precisely the $46$ quartets above, each of bidegree $(2,2)$ for the positive/negative weight decomposition.
+\end{proof}
+
+\section{A decision criterion in every dimension}\label{sec-decision}
+
+For $g\le 3$, every four-form belongs to $D_g$ (Section~\ref{sec-scope}), so the answer is always negative. Assume $g\ge 4$.
+
+\begin{proof}[Proof of Theorem~\ref{thm-surface-computable-newton}]
+List the slopes with multiplicity as $s_1,\dots,s_{2g}$, and scale $s_i-1/2$ by a common positive integer to obtain integral weights $w_i$. Let $V$ have basis $v_1,\dots,v_{2g}$, and let $M\subset\bigwedge^4 V^*$ be the span of coordinate four-forms $v_I^*$ with $\sum_{i\in I}w_i=0$. By the slope condition and specialization argument of Theorem~\ref{thm-surface-newton-fourfold}, every algebraic surface trace form on every abelian $g$-fold in the stratum belongs to $M$ after a change of basis.
+
+\emph{Realizing the full weight-zero space.} Take $\alpha$ with $\alpha^2-\alpha+p=0$ and $z=\alpha/\sqrt{p}$ as in Section~\ref{sec-fivefolds}. Choose an even integer $N$ divisible by all slope denominators and put $q=p^N$. For each slope $s<1/2$ of denominator $d$, set
+\[
+  \pi_s=\alpha^{N(1-s)}\bar{\alpha}^{Ns},\qquad \pi_s/\sqrt{q}=z^{N(1-2s)}.
+\]
+Then $\pi_s$ is a Weil $q$-number with dual slopes $s,1-s$; its distinct valuations at the two primes above $p$ ensure $\Q(\pi_s)=\Q(\alpha)$, and the local invariant formula \cite[\S2]{Waterhouse} gives Honda--Tate index $d$ and simple dimension $d$, with each conjugate occurring $d$ times in the characteristic polynomial. Take $\operatorname{mult}(s)/d$ copies of this simple factor for each $s<1/2$. For each central pair $(1/2,1/2)$, take a supersingular elliptic curve with scalar Frobenius $\sqrt{q}=p^{N/2}$ (which has index $2$ over $\Q$ and dimension $1$). Because $z$ has infinite order, a product of four normalized eigenvalues equals $1$ precisely on the weight-zero tuples. By the full Tate conjecture for abelian varieties over finite fields \cite[Theorem~3.1 and \S\S3.4--3.5]{SurfMilneTate} (deduced via \cite[Theorem~7.1]{Milne1999} from the CM Hodge theorem of \cite[Theorem~1.1]{OpenAICM} and \cite[Theorem~I]{SurfCM}) together with hard Lefschetz and Poincar\'e duality, algebraic surface classes on this product span all of $M$. If $M\not\subset D_g(V)$, Theorem~\ref{thm-surface-algebraic-realization} produces the required smooth surface preserving $\Pic^0$.
+
+\emph{The divisor-product variant.} Retain only weight-zero four-tuples $I$ that partition into two opposite-weight pairs (with zero weights paired among themselves). On the Honda--Tate product above, Tate's divisor theorem \cite[Theorem~4]{TateDiv} makes every weight-zero class in $H^2$ algebraic; their products span precisely the corresponding coordinate subspace of $H^4$. The same subspace in $H^{2g-4}$ is selected by the larger torus acting by independent opposite scalars on each dual pair of nonzero weight blocks and trivially on the zero block; hard Lefschetz for an invariant product polarization and Poincar\'e duality identify this with the indicated subspace of $M$. Conversely, on any abelian variety in the stratum, applying the one-place slope condition separately to each divisor shows that every divisor-product trace form lies in this subspace (spreading out divisors over general algebraically closed fields).
+
+\emph{Rational linear-algebra test.} Let $n_w$ be the dimension of each weight block. If a form in $M$ (or in the divisor-product subspace $M_{\mathrm{div}}$) lies in $D_g(V)$, it admits a torus-fixed incident $g$-plane. For each profile $0\le r_w\le n_w$ with $\sum_w r_w=g$, let $P$ be the coordinate $g$-plane spanned by the first $r_w$ indices in each block. The group $\prod_w \mathrm{GL}(n_w)$ preserves both $M$ and $M_{\mathrm{div}}$ and acts transitively on the product of Grassmannians of planes of profile $r$. At $P$, incidence imposes one independent equation $x_I=0$ for each allowed tuple $I$ with $|I\cap P|\ge 3$; let $c$ be the number of such tuples. The resulting incidence variety is a constant-rank vector bundle over the product of Grassmannians, hence smooth and irreducible, and its image in the coefficient space is closed by projectivity.
+
+Set $x_J=0$ for the $c$ incidence tuples $J$, and assign independent indeterminates $x_J$ to all remaining allowed tuples. Index the tangent columns of the product of Grassmannians at $P$ by pairs $(j,k)$ with $j\in P$, $k\notin P$ in the same weight block. For each incidence row $I$ and column $(j,k)$, the derivative of evaluating at the moving basis vector is zero unless $j\in I$ and $k\notin I$, in which case it equals $x_{(I\setminus\{j\})\cup\{k\}}$ times the sign of sorting $(I\setminus\{j\})\cup\{k\}$ into increasing order. In particular, if $|I\cap P|=4$, then $|((I\setminus\{j\})\cup\{k\})\cap P|=3$, so $x_{(I\setminus\{j\})\cup\{k\}}=0$ and row $I$ vanishes identically. By generic smoothness in characteristic zero and transitivity on the base, the profile image equals the entire coefficient space if and only if this matrix has row rank $c$ over $\Q(x_J)$ (including the case $c=0$). Because an affine space is not a finite union of proper closed subsets, the stratum admits an obstruction outside $D_g(V)$ if and only if every profile matrix has rank strictly less than $c$.
+
+\emph{Individual finite-field varieties.} Given the Frobenius characteristic polynomial over $\F_q$, compute in a splitting field (keeping multiplicities), group roots by equality of normalized eigenvalues modulo roots of unity, and retain the four-tuples whose product divided by $q^2$ is a root of unity. Since a number field of degree $d$ contains roots of unity only of orders $m$ with $\varphi(m)\le d$, these checks are finite. Passing to a common power of Frobenius makes the connected diagonal torus generated by normalized Frobenius have exactly these weight blocks and invariant tuples, and the same derivative-rank test decides the instance.
+\end{proof}
+
+Executing the exact decision procedure of Theorem~\ref{thm-surface-computable-newton} across all symmetric admissible Newton polygons for $4\le g\le 10$ produces the following counts (reproduced by the script in Code availability at the end of the paper). In every negative polygon, full row rank is certified by either $c=0$ or an explicit nonzero maximal minor modulo $1009$; in every affirmative polygon, every profile is certified rank-deficient structurally by $c>\#\text{columns}$, a zero row, or maximum bipartite matching strictly less than $c$ (so no deficiency relies on a single specialization).
+\[
+\begin{array}{r|r|r|r}
+g & \text{all polygons} & \text{algebraic classes} & \text{divisor products} \\ \hline
+ 4 &   8 &  1 &  1 \\
+ 5 &  13 &  7 &  5 \\
+ 6 &  20 & 11 &  8 \\
+ 7 &  31 & 17 & 13 \\
+ 8 &  47 & 26 & 20 \\
+ 9 &  70 & 40 & 31 \\
+10 & 103 & 63 & 47
+\end{array}
+\]
+
+\section{Higher-dimensional Albanese embeddings}\label{sec-higher}
+
+\begin{proof}[Proof of Theorem~\ref{thm-surface-higher-dimensional}]
+Set $n=2g$, $c=g-s$, and $V=H^1(A,\overline{\Q}_\ell)$. For a fixed $r$-plane $P\subset V$, the $2s$-forms annihilating $\bigwedge^{s+1}P\wedge\bigwedge^{s-1}V$ have codimension
+\[
+  k(n,s,r)=\sum_{i=s+1}^{2s}\binom{r}{i}\binom{n-r}{2s-i},
+\]
+counted in a basis adapted to $P$ and a complement (with invalid binomial coefficients zero). Whenever $k(n,s,r)>r(n-r)=\dim\Gr(r,V)$, a nonempty Zariski open set of $2s$-forms admits no such $r$-plane.
+
+For $r=s+1$ and $m=2g-s-1$, we have $k(n,s,s+1)=\binom{m}{s-1}$. When $s=3$, $\binom{m}{2}>4m$ holds for $m\ge 10$, i.e.\ $g\ge 7$. When $s\ge 4$, the hypothesis $g\ge 2s-1$ gives $m\ge 3s-3$ and $3\le s-1\le m/2$, so $\binom{m}{s-1}\ge\binom{m}{3}>(s+1)m$ because $(m-1)(m-2)\ge(3s-4)(3s-5)>6(s+1)$. For the two remaining pairs $(s,g)=(3,5)$ and $(3,6)$, take $r=5$: then $k(10,3,5)=55>25=5\cdot 5$ and $k(12,3,5)=112>35=5\cdot 7$.
+
+Because $A$ is supersingular, divisor classes span $H^2(A,\Q_\ell)$ as in Section~\ref{sec-supersingular}, so their $c$-fold products span $H^{2c}(A,\Q_\ell)$, dual via trace to $\bigwedge^{2s}H^1(A,\Q_\ell)^*$. Lemma~\ref{lem-symmetric-realization} applies verbatim with $c$ in place of $d$, producing $N>c$ and very ample line bundles $L_1,\dots,L_N$ inside the prescribed open ample cone such that $e_c(c_1 L_1,\dots,c_1 L_N)$ lies outside the forbidden incidence locus.
+
+Intersecting $N$ general sections of $L_j\boxtimes\mathcal{O}(1)$ on $A\times\PP^{N-c}$ produces a smooth connected $s$-fold by Bertini's theorem \cite[Tags~0G4G, 0FD6, and~0FD9]{Stacks}. The next matrix-rank drop has codimension $2(c+1)=2(g-s+1)>g$ by the hypothesis $g\ge 2s-1$, so the minor-chart argument of Lemma~\ref{lem-incidence-surface} shows that projection onto $A$ is a closed immersion onto a smooth connected $s$-fold $X\subset A$ of class $e_c(c_1 L_1,\dots,c_1 L_N)$. In the twisted Koszul resolution, every nonzero term in a negative column has total degree at least $g+(N-c)-N=s\ge 3$, so restriction gives an isomorphism $\Pic^0_{A/k}\xrightarrow{\sim}\Pic^0_{X/k}$ of group schemes and identifies $X\hookrightarrow A$ with the Albanese embedding up to translation. Lemma~\ref{lem-dominating-irregularity} gives $b_1(Y)\ge 4g-2r+2$, yielding $4g-8$ for $(s,g)\in\{(3,5),(3,6)\}$ and $4g-2s$ otherwise; both exceed $2g=b_1(X)$.
+\end{proof}
+
+The exceptional threshold $r=5$ for $(s,g)\in\{(3,5),(3,6)\}$ is unavoidable:
+
+\begin{proposition}\label{prop-domination-four-plane-sharp}
+Let $V$ have dimension $n=2g$ over an algebraically closed field of characteristic zero. For $g\in\{5,6\}$, every six-form on $V$ admits a four-plane $U$ annihilating $\bigwedge^4 U\wedge\bigwedge^2 V$. For $g\ge 7$, a nonempty open set of six-forms admits none.
+\end{proposition}
+
+\begin{proof}
+The assertion for $g\ge 7$ follows from $\binom{2g-4}{2}>4(2g-4)$ proved above. On $G=\Gr(4,V)$, let $U$ and $Q$ be the tautological subbundle and quotient bundle. Restricting a six-form defines a global section of the bundle $D=\det(U^*)\otimes\bigwedge^2 Q^*$, whose zero locus consists precisely of the incident four-planes. Set $H=c_1(\det U^*)$, $m=n-4$, $r=\binom{m}{2}=\rank(D)$, and $\delta=4m-r$. We compute the top-Chern intersection numbers:
+\[
+\begin{array}{c|r|r|r|r|r}
+g & r & \delta & \displaystyle\int_G H^\delta c_r(D) & \bmod\,1009 & \bmod\,10007 \\ \hline
+5 & 15 & 9 &     785148 & 146 & 4602 \\
+6 & 28 & 4 & 1408575168 &  69 & 9862
+\end{array}
+\]
+
+\emph{Equivariant localization.} For a diagonal torus with distinct integer weights $t_1,\dots,t_n$, set $h_I=-\sum_{i\in I} t_i$ for each four-element subset $I\subset\{1,\dots,n\}$. Since $T_I G=\Hom(U_I,Q_I)$ and $D|_I$ has Chern roots $h_I-t_j-t_k$ for $\{j,k\}\subset I^c$, the Bott residue formula \cite[Theorem~3]{Bott} gives
+\[
+  \int_G H^\delta c_r(D)
+  =\sum_{|I|=4}\frac{h_I^\delta \prod_{\{j,k\}\subset I^c}(h_I-t_j-t_k)}{\prod_{i\in I,\,j\notin I}(t_j-t_i)}.
+\]
+Evaluating at $t_i=i$ (and independently at $t_i=i^2+7$) yields the integers $785148$ and $1408575168$.
+
+\emph{Independent check via Gysin formula.} Let $z_1,\dots,z_4$ be the formal Chern roots of $U^*$, put $h=\sum_{i=1}^4 z_i$, and let $p_0=m$, $p_j=-\sum_{i=1}^4 z_i^j$ ($j>0$) be the power sums of $Q^*$. The power sums of $\bigwedge^2 Q^*$ and $D$ are
+\[
+  a_j=\frac{1}{2}\biggl(\sum_{l=0}^j\binom{j}{l}p_l p_{j-l}-2^j p_j\biggr),\qquad
+  b_j=\sum_{l=0}^j\binom{j}{l}h^{j-l}a_l,
+\]
+and Newton's identities $e_0=1$, $je_j=\sum_{l=1}^j(-1)^{l-1}e_{j-l}b_l$ recover $e_r=c_r(D)$. By the Grassmannian Gysin formula \cite[Theorem~1.1]{Gysin},
+\[
+  \int_G H^\delta c_r(D)=\bigl[z_1^{n-1}z_2^{n-2}z_3^{n-3}z_4^{n-4}\bigr]\,h^\delta e_r\prod_{1\le i<j\le 4}(z_i-z_j).
+\]
+Put $d_i=n-i$. Because the polynomial is homogeneous of total degree $\sum_{i=1}^4 d_i$, every monomial other than $\prod_i z_i^{d_i}$ has some exponent strictly smaller than $d_i$ and is annihilated by one-variable finite-difference extraction on $\{0,1,\dots,d_i\}$; hence multiplying evaluations on the grid $0\le z_i\le d_i$ by $\prod_i(-1)^{d_i-z_i}/(z_i!(d_i-z_i)!)$ and summing extracts the exact coefficient modulo any prime $p>n$. Computing modulo $1009$ and $10007$ reproduces the table residues.
+
+Because $c_r(D)\ne 0$, $D$ cannot admit a nowhere-vanishing section (which would split off a trivial line subbundle). Hence every six-form on $V$ has an incident four-plane for $g\in\{5,6\}$.
+\end{proof}
+
+\section{Scope of the obstruction and linear saturation}\label{sec-scope}
+
+In Lemma~\ref{lem-symmetric-realization}, arbitrarily small perturbations of ample directions suffice, whereas taking all defining bundles proportional to a single polarization $h$ produces a multiple of $h^{g-2}$, whose trace four-form is a multiple of $\omega^2$ for a symplectic form $\omega$ on $H^1(A)$; every Lagrangian $g$-plane is incident to $\omega^2$, so proportional polarizations never yield a four-form obstruction. Likewise, in dimension $g\le 3$, every surface class on an abelian threefold is a divisor class $\sum_{i=1}^s e_i\wedge f_i$ ($s\le 3$), which vanishes against any three-plane containing $e_1,\dots,e_s$; in dimension $g\le 2$, $D_g$ is the whole space by alternation.
+
+For a dominating variety of larger first Betti number, intersections with $H^{1,0}$ and $H^{0,1}$ can drop below the forbidden plane dimension. In the terminology of Cardinali, Giuzzi, and Pasini \cite[\S\S1.2 and~2.3, equation~(3) and Note~7]{CardinaliGiuzziPasini}, the three-planes $P$ satisfying $t(\bigwedge^3 P\wedge V)=0$ form the \emph{upper radical} of $t$. Proposition~\ref{prop-surface-linear-saturation} places such a three-plane inside every codimension-three subspace and produces the disjoint conjugate pair needed for a real $(2,2)$-extension of total dimension $4g-6$.
+
+\begin{proof}[Proof of Proposition~\ref{prop-surface-linear-saturation}]
+Fix a codimension-three subspace $W\subset V$ and let $P$ vary in $\Gr(3,W)$. For each $P$, evaluation from $\bigwedge^4 V^*$ onto $(\bigwedge^3 P)^*\otimes(V/P)^*$ is surjective, imposing $n-3$ independent linear conditions on $t$. The universal incidence $\mathcal{I}\subset\Gr(3,W)\times\bigwedge^4 V^*$ is thus a vector bundle over $\Gr(3,W)$ whose projection to $\bigwedge^4 V^*$ is proper.
+
+We show that this projection is dominant by exhibiting a surjective differential. Fix $P\in\Gr(3,W)$ and choose decompositions $W=P\oplus R$ and $V=W\oplus S$, with $k=\dim R=n-6\ge 2$ and $\dim S=3$. Choosing a basis of $P$ identifies $T_P\Gr(3,W)=\Hom(P,R)\simeq R^3$. At a form $t$ incident to $P$, varying $P$ inside $W$ differentiates the evaluation map into a linear map $R^3\to R^*\oplus S^*$. Its first component $R^3\to R^*$ is the sum of contractions with the three alternating two-forms on $R$ coming from the $\bigwedge^2 P^*\otimes\bigwedge^2 R^*$ components of $t$. Choose these three skew forms to have trivial common kernel: take one nondegenerate form if $k$ is even, or two forms of rank $k-1$ with distinct kernel lines if $k\ge 3$ is odd. The annihilator of the image of $R^3\to R^*$ is this common kernel, so $R^3\to R^*$ is surjective with kernel of dimension $2k\ge 4$. Independently, the $\bigwedge^2 P^*\otimes R^*\otimes S^*$ coefficients of $t$ respect incidence at $P$ and prescribe an arbitrary linear map $R^3\to S^*$, which we choose to surject onto $S^*$ on that $2k$-dimensional kernel. Thus $R^3\to R^*\oplus S^*$ is surjective, so the projection $\mathcal{I}\to\bigwedge^4 V^*$ is smooth at $(P,t)$; its image contains a nonempty open set and is closed in the irreducible affine space $\bigwedge^4 V^*$, hence is surjective.
+
+Therefore every codimension-three subspace $W$ contains an incident three-plane for $t$. Picking one such $P$ and then a second in a complement to $P$ yields a disjoint incident pair $(P,Q)$. In the real case, work on $V_\C$ and let $F_t\subset\Gr(3,V_\C)$ be the projective locus of incident three-planes. For each irreducible component $C_i$ of $F_t$, the set of codimension-three subspaces containing a plane in $C_i$ is closed in $\Gr(n-3,V_\C)$; since their union is the irreducible Grassmannian $\Gr(n-3,V_\C)$, some component $C$ meets every codimension-three subspace. Taking any $Q\in\overline{C}$ (complex conjugate component) and a complement $W$ to $Q$, some $P\in C$ lies in $W$, so the open set of disjoint pairs in $C\times\overline{C}$ is nonempty. Because the real diagonal $\{(P,\overline{P}):P\in C\}$ is totally real of maximal dimension on the smooth locus of $C$, it is Zariski dense in $C\times\overline{C}$ (a holomorphic function in $(z,w)$ vanishing on $w=\bar{z}$ has all Taylor coefficients zero). Hence some $P\in C$ is disjoint from $\overline{P}$.
+
+Finally, decompose $V=P\oplus Q\oplus R'$ for any disjoint incident pair $(P,Q)$, and set $H_+=P\oplus R'$, $H_-=Q\oplus R'$, embedding $V\hookrightarrow H_+\oplus H_-$ via $(p,q,r)\mapsto((p,r),(q,r))$. In an adapted basis, every nonzero monomial of $t$ uses at most two entries from $P$ and at most two from $Q$ by incidence. Assigning its $P$-covectors to $H_+$, its $Q$-covectors to $H_-$, and splitting its $R'$-covectors between the two copies so that each side receives exactly two covectors lifts $t$ to a form of bidegree $(2,2)$ on $H_+\oplus H_-$. In the real case, choose $Q=\overline{P}$ and a conjugation-stable $R'$, exchange $H_+$ and $H_-$ by conjugation, and average the lifted form with its conjugate. For $n=2g$, $\dim(H_+\oplus H_-)=4g-6$, attaining the linear bound without imposing rational cycle classes, Hodge--Riemann inequalities, or geometric realizability.
+\end{proof}
+
+\section{Prescribed extensions excluding all liftable dominators}\label{sec-vdb-extension}
+
+\begin{proof}[Proof of Proposition~\ref{prop-surface-domination-extension}]
+Fix a base point on $C$ for its Abel--Jacobi embedding $C\hookrightarrow J$. By van Dobben de Bruyn \cite[Construction~6.1 and Theorem~6.3, pp.~22--24 of arXiv:1902.07885v2]{VDB}, a general divisor $X$ in a sufficiently high power of a suitable very ample line bundle on $C^3$ is smooth and admits no dominant rational map from any smooth proper variety lifting to characteristic zero over any algebraically closed extension of $k$. Increasing that power if necessary, Serre duality and relative Serre vanishing over $\Pic^0(C^3)$ give $H^i(C^3,P(-X))=0$ for $i=0,1,2$ and every $P\in\Pic^0(C^3)(k)$. From the divisor exact sequence, restriction induces isomorphisms $H^i(C^3,P)\xrightarrow{\sim} H^i(X,P|_X)$ for $i=0,1$. By the geometric-kernel and tangent-space argument of Lemma~\ref{lem-incidence-surface}, $\Pic^0_{C^3/k}\to\Pic^0_{X/k}$ is an isomorphism of group schemes, and since $\Pic^0_{J^3/k}\xrightarrow{\sim}\Pic^0_{C^3/k}$, the embedding $X\hookrightarrow C^3\hookrightarrow J^3$ induces $\Pic^0_{J^3/k}\xrightarrow{\sim}\Pic^0_{X/k}$.
+
+Let $K=\ker f$, put $e=\dim K$, and set $Y=A\times_{J^3}X$. Since $K$ is a smooth connected abelian variety, $Y$ is smooth, projective, and connected of dimension $2+e$, and both $f:A\to J^3$ and $f_X:Y\to X$ are $K$-torsors. Because translations on $K$ act trivially on $H^*(K,\mathcal{O}_K)$, faithfully flat trivialization shows that $R^0 f_*\mathcal{O}_A=\mathcal{O}_{J^3}$ and $R^1 f_*\mathcal{O}_A\simeq H^1(K,\mathcal{O}_K)\otimes_k\mathcal{O}_{J^3}$, and similarly for $f_X$. In the low-degree Leray exact sequence
+\[
+  0\longrightarrow H^1(J^3,\mathcal{O}_{J^3})\longrightarrow H^1(A,\mathcal{O}_A)\longrightarrow H^1(K,\mathcal{O}_K)\xrightarrow{\;d_2\;} H^2(J^3,\mathcal{O}_{J^3}),
+\]
+the dimension count $h^1(A,\mathcal{O}_A)=\dim J^3+e=h^1(J^3,\mathcal{O}_{J^3})+h^1(K,\mathcal{O}_K)$ forces $d_2=0$. By functoriality of the Leray sequence under $X\hookrightarrow J^3$, the corresponding differential for $f_X$ also vanishes; since $H^1(J^3,\mathcal{O}_{J^3})\xrightarrow{\sim} H^1(X,\mathcal{O}_X)$, the five-lemma yields $H^1(A,\mathcal{O}_A)\xrightarrow{\sim} H^1(Y,\mathcal{O}_Y)$.
+
+Next, suppose $L\in\Pic^0(A)(k)$ satisfies $L|_Y\simeq\mathcal{O}_Y$. Then $L$ restricts trivially to a fibre $y+K$ of $f_X$, and hence to $K$ itself because $L\in\Pic^0(A)$ is translation-invariant. By the exact dual sequence $0\to\Pic^0(J^3)\xrightarrow{f^*}\Pic^0(A)\to\Pic^0(K)\to 0$, we have $L\simeq f^* P$ for some $P\in\Pic^0(J^3)(k)$. Since $(f_X)_*\mathcal{O}_Y=\mathcal{O}_X$, triviality of $f_X^*(P|_X)\simeq L|_Y$ forces $P|_X\simeq\mathcal{O}_X$, hence $P\simeq\mathcal{O}_{J^3}$ and $L\simeq\mathcal{O}_A$. The geometric-kernel and tangent-space comparison therefore shows that $\Pic^0_{A/k}\to\Pic^0_{Y/k}$ is an isomorphism of group schemes.
+
+Finally, cut $Y$ by $e$ general sufficiently positive hyperplane sections to obtain a smooth connected projective surface $S\subset Y$ ($S=Y$ if $e=0$). At each step the ambient dimension is at least three, so uniform Serre vanishing over $\Pic^0(A)$ and the divisor exact sequence preserve the $\Pic^0$ isomorphism. Because $e$ general very ample divisors meet a general $e$-dimensional fibre of $Y\to X$ properly with positive intersection degree, the composite $S\to X$ is dominant. Consequently $S\hookrightarrow A$ induces $\Pic^0_{A/k}\xrightarrow{\sim}\Pic^0_{S/k}$ (making it the Albanese embedding up to translation), and any dominant rational map to $S$ composes to a dominant rational map to $X$, which cannot exist from any smooth proper liftable variety over any algebraically closed extension of $k$ by \cite[Theorem~6.3]{VDB}.
+\end{proof}
+
+\section*{Code availability}
+
+All finite computations reported in this paper---the fivefold profile distributions in Section~\ref{sec-fivefolds}, the exact Newton-polygon incidence counts for $4\le g\le 10$ in Section~\ref{sec-decision}, and the Bott localization and modular Grassmannian intersections in Proposition~\ref{prop-domination-four-plane-sharp}---are reproduced in about three seconds by the Python~3 script \path{REFEREE09_INDEPENDENT_EXACT_CHECKS.py} and its replay wrapper \path{REFEREE09_REPLAY.py} (command: \texttt{python REFEREE09\_REPLAY.py}), located in \href{\workbenchurl}{\path{algebraic-cycles-and-motives-workbench}} at commit \texttt{71f38108} in the directory \path{work/WB-0162/v1/checks/WAITING/papers/09_nonliftable_surfaces/record/}.
+
+\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+
+\bibitem{AZ}
+P. Achinger and M. Zdanowicz, \emph{Some elementary examples of non-liftable varieties}, Proc. Amer. Math. Soc. \textbf{145} (2017), 4717--4729, Theorems~2.1 and~3.1. \href{https://doi.org/10.1090/proc/13622}{doi:10.1090/proc/13622}; \href{https://arxiv.org/abs/1606.04027}{arXiv:1606.04027}.
+
+\bibitem{Agugliaro}
+T. Agugliaro, \emph{Examples for the standard conjecture of Hodge type}, Doc. Math. \textbf{31} (2026), 855--904, Theorems~1.1 and~1.3. \url{https://ems.press/journals/dm/articles/14299434}.
+
+\bibitem{Broe}
+M. Broe, \emph{The Tate conjecture for abelian fourfolds over finite fields}, \href{https://arxiv.org/abs/2608.28651}{arXiv:2608.28651} (2026), Theorem~1.1 and \S7.
+
+\bibitem{CardinaliGiuzziPasini}
+I. Cardinali, L. Giuzzi, and A. Pasini, \emph{A geometric approach to alternating $k$-linear forms}, J. Algebraic Combin. \textbf{45} (2017), 931--963, \S\S1.2 and~2.3. \href{https://doi.org/10.1007/s10801-016-0730-6}{doi:10.1007/s10801-016-0730-6}; \href{https://arxiv.org/abs/1601.08115}{arXiv:1601.08115}.
+
+\bibitem{Gysin}
+L. Darondeau and P. Pragacz, \emph{Universal Gysin formulas for flag bundles}, Int. J. Math. \textbf{28} (2017), 1750077, Theorem~1.1. \href{https://arxiv.org/abs/1510.07852}{arXiv:1510.07852}.
+
+\bibitem{Deligne}
+P. Deligne, \emph{Th\'eorie de Hodge II}, Publ. Math. IH\'ES \textbf{40} (1971), 5--57, Corollary~3.2.15(i), p.~39. \href{https://doi.org/10.1007/BF02684692}{doi:10.1007/BF02684692}; \url{https://www.numdam.org/item/PMIHES_1971__40__5_0/}.
+
+\bibitem{VDB}
+R. van Dobben de Bruyn, \emph{A variety that cannot be dominated by one that lifts}, Duke Math. J. \textbf{170} (2021), 1251--1289, Construction~6.1 and Theorem~6.3. \href{https://doi.org/10.1215/00127094-2020-0055}{doi:10.1215/00127094-2020-0055}; \href{https://arxiv.org/abs/1902.07885}{arXiv:1902.07885}.
+
+\bibitem{Bott}
+D. Edidin and W. Graham, \emph{Localization in equivariant intersection theory and the Bott residue formula}, Amer. J. Math. \textbf{120} (1998), 619--636, Theorem~3. \href{https://arxiv.org/abs/alg-geom/9508001}{arXiv:alg-geom/9508001}.
+
+\bibitem{GoldsteinGuralnick}
+D. Goldstein and R. M. Guralnick, \emph{Alternating forms and self-adjoint operators}, J. Algebra \textbf{308} (2007), 330--349, Corollary~2.13 and Lemma~5.1. \href{https://doi.org/10.1016/j.jalgebra.2006.06.009}{doi:10.1016/j.jalgebra.2006.06.009}.
+
+\bibitem{SGA6Spec}
+A. Grothendieck, \emph{Sp\'ecialisation en th\'eorie des intersections}, in SGA~6, expos\'e~X, appendix, (7.13.5) and (7.13.10), pp.~578--579, Lecture Notes in Math. \textbf{225}, Springer, 1971.
+
+\bibitem{SurfCM}
+P. van Hoften and J. Sempliner, \emph{The Hodge conjecture for CM abelian varieties}, Hexagon 2610.00259v2 (18 October 2026), Theorem~I. \url{https://hexagonmath.org/2610.00259}.
+
+\bibitem{HZ}
+R. Hu and S. Zhang, \emph{Non-liftable varieties via \'etale cohomology rings}, \href{https://arxiv.org/abs/2607.18588}{arXiv:2607.18588} (20 July 2026), Theorem~0.1 and Proposition~2.5.
+
+\bibitem{Alterations}
+A. J. de Jong, \emph{Smoothness, semi-stability and alterations}, Publ. Math. IH\'ES \textbf{83} (1996), 51--93, Theorem~4.1. \url{https://www.numdam.org/item/PMIHES_1996__83__51_0/}.
+
+\bibitem{KatzSlope}
+N. M. Katz, \emph{Slope filtration of $F$-crystals}, Ast\'erisque \textbf{63} (1979), 113--163, \S1.3, Theorem~2.3.1, and Corollary~2.3.2. \url{https://www.numdam.org/item/AST_1979__63__113_0/}.
+
+\bibitem{KleimanSmooth}
+S. L. Kleiman, \emph{Geometry on Grassmannians and applications to splitting bundles and smoothing cycles}, Publ. Math. IH\'ES \textbf{36} (1969), 281--297, \S3 and Theorems~5.2 and~5.8, pp.~289--297. \url{https://www.numdam.org/item/PMIHES_1969__36__281_0/}.
+
+\bibitem{Milne1999}
+J. S. Milne, \emph{Lefschetz motives and the Tate conjecture}, Compositio Math. \textbf{117} (1999), 45--76, Theorem~7.1, with author's corrections. \url{https://www.jmilne.org/math/articles/1999b.html}.
+
+\bibitem{AV}
+J. S. Milne, \emph{Abelian Varieties}, version~2.00, Chapter~I, Theorem~3.2 and \S\S10--12. \url{https://www.jmilne.org/math/CourseNotes/AV.pdf}.
+
+\bibitem{Etale}
+J. S. Milne, \emph{Lectures on \'Etale Cohomology}, version~2.21, \S\S20--21. \url{https://www.jmilne.org/math/CourseNotes/LEC.pdf}.
+
+\bibitem{SurfMilneTate}
+J. S. Milne, \emph{On the Hodge, Tate, and standard conjectures for abelian varieties}, 5 December 2026, Theorem~3.1 and \S\S3.4--3.5. \url{https://www.jmilne.org/math/xnotes/HTS.pdf}.
+
+\bibitem{Oort}
+F. Oort, \emph{Moduli of abelian varieties in mixed and in positive characteristic}, Handbook of Moduli III (2013), 75--134, \S\S6.8--6.11. \url{https://webspace.science.uu.nl/~oort0109/OortFinalEdited.pdf}.
+
+\bibitem{OpenAICM}
+OpenAI, \emph{The rational Hodge conjecture for CM abelian varieties}, 6 October 2026, Theorem~1.1. \url{https://github.com/openai/math/blob/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf}.
+
+\bibitem{RS}
+D. R\"ossler and S. Schr\"oer, \emph{Moret--Bailly families and non-liftable schemes}, Algebraic Geometry \textbf{9} (2022), 93--121, Theorems~A and~5.1. \href{https://doi.org/10.14231/AG-2022-004}{doi:10.14231/AG-2022-004}.
+
+\bibitem{Stacks}
+The Stacks Project Authors, \emph{The Stacks Project}, Tags~0G4G, 0FD6, and~0FD9 (Bertini theorems). \url{https://stacks.math.columbia.edu}.
+
+\bibitem{TateDiv}
+J. Tate, \emph{Endomorphisms of abelian varieties over finite fields}, Invent. Math. \textbf{2} (1966), 134--144, Theorem~4.
+
+\bibitem{Waterhouse}
+W. C. Waterhouse, \emph{Abelian varieties over finite fields}, Ann. Sci. \'Ecole Norm. Sup. (4) \textbf{2} (1969), 521--560, \S2. \url{https://www.numdam.org/item/ASENS_1969_4_2_4_521_0/}.
+
+\end{thebibliography}
+\end{document}
