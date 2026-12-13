@@ -1,0 +1,9 @@
+# Grothendieck's cohomological test for Albanese equivalence fails on rational sixfolds, after Totaro and Schoen
+
+WB-0161, version 2 of its records: [hexagon:2612.00654v2](https://hexagonmath.org/abs/2612.00654v2) (version 2 on Hexagon), deposited 12 December 2026. Earlier versions are in [`../v1`](../v1/README.md).
+
+Grothendieck's cohomological test for Albanese equivalence fails on abelian fourfolds and rational sixfolds over ${\mathbf C}$. Using Totaro's Chow groups and Schoen's exterior products, we construct normalized elliptic families with zero entire integral cohomology class and nontorsion image modulo all Albanese-kernel relations. A generic-relation argument proves survival in this quotient; integral correspondences give rational targets and higher-dimensional examples. Using the Bloch–Roitman torsion theorem, we also prove the forward implication in every characteristic, with its integral premise, and show that smooth affine, quasiprojective, separated finite-type and projective parameters give the same integral relation subgroup for ordinary and semiabelian Albanese maps.
+
+Files: the paper as deposited on Hexagon (`grothendiecks_cohomological_test_for_albanese_equivalence_fails_on_rational_sixfolds.tex`, and `grothendiecks_cohomological_test_for_albanese_equivalence_fails_on_rational_sixfolds.pdf`, the PDF Hexagon built from it); `STATEMENTS.tsv` (every theorem-like statement with its permanent tag); `CHECK_EVENTS.tsv` (the whole reading before posting, with model, effort and date); `SOURCES.tsv` (the works it cites). Before posting, Gemini 4 Neon (Google) at extra high effort proofread the statements and citations (10 December 2026).
+
+This folder was filled from Hexagon's public copy of the deposit on 13 December 2026; the writing run's own records are not in it.

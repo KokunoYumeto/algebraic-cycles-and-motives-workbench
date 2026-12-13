@@ -1,0 +1,9 @@
+# Simply connected surfaces test divisor Tate and Grothendieck’s prime-to-characteristic finiteness, after Yuan
+
+WB-0045, version 5 of its records: [hexagon:2612.00004v5](https://hexagonmath.org/abs/2612.00004v5) (version 5 on Hexagon), deposited 12 December 2026. Earlier versions are in [`../v4`](../v4/README.md).
+
+Over a fixed finite field, divisor Tate is equivalent to its restriction to geometrically simply connected surfaces, refining Yuan's irregularity-zero reduction and combining with de Jong–Morrow and Ambrosi to reach all smooth proper varieties over finitely generated fields of positive characteristic. Over all finite fields of a fixed characteristic, it is equivalent to Grothendieck's prime-to-characteristic finiteness questions in the forms of finite generation of the full localized abelian-torsor group on arbitrary finite-type bases and finiteness of the prime-to-characteristic Brauer group modulo arithmetic unit cups, building on Qin's uniform geometric Brauer bound. Building on Ertl–Keller–Qin's divisor-class splitting, the rational arithmetic–geometric Kummer comparison is unconditional. A finite-period comparison for relative curves bounds its integral errors. Explicit characteristic-two and singular-surface torsors show why the characteristic and period restrictions matter.
+
+Files: the paper as deposited on Hexagon (`the_divisor_tate_conjecture_reduces_to_simply_connected_surfaces.tex`, and `the_divisor_tate_conjecture_reduces_to_simply_connected_surfaces.pdf`, the PDF Hexagon built from it); `STATEMENTS.tsv` (every theorem-like statement with its permanent tag); `CHECK_EVENTS.tsv` (the whole reading before posting, with model, effort and date); `SOURCES.tsv` (the works it cites).
+
+This folder was filled from Hexagon's public copy of the deposit on 13 December 2026; the writing run's own records are not in it.

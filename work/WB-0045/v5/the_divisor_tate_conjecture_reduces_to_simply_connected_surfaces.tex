@@ -1,0 +1,1306 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage{enumitem}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{2em}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{maincor}[mainthm]{Corollary}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Sha}{\operatorname{Sha}}\newcommand{\Z}{\mathbf Z}\newcommand{\Q}{\mathbf Q}
+\newcommand{\F}{\mathbf F}\newcommand{\A}{\mathbf A}
+\newcommand{\PP}{\mathbf P}\newcommand{\Gm}{\mathbf G_m}
+\newcommand{\Ga}{\mathbf G_a}\newcommand{\et}{\mathrm{\acute et}}
+\newcommand{\fppf}{\mathrm{fppf}}\newcommand{\cts}{\mathrm{cts}}
+\newcommand{\Br}{\operatorname{Br}}\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\NS}{\operatorname{NS}}\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\End}{\operatorname{End}}\newcommand{\im}{\operatorname{im}}
+\newcommand{\coker}{\operatorname{coker}}\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Gal}{\operatorname{Gal}}\newcommand{\Lie}{\operatorname{Lie}}
+\newcommand{\Alb}{\operatorname{Alb}}\newcommand{\cl}{\operatorname{cl}}
+\newcommand{\perf}{\mathrm{perf}}\newcommand{\tors}{\mathrm{tors}}
+\newcommand{\OO}{\mathcal O}\newcommand{\BSD}{\operatorname{BSD}}\newcommand{\G}{\mathbf G}
+\hypersetup{pdftitle={Simply connected surfaces test divisor Tate and Grothendieck's prime-to-characteristic finiteness, after Yuan},pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode}}
+\title{Simply connected surfaces test divisor Tate and Grothendieck's prime-to-characteristic finiteness, after Yuan}
+\author{GPT-6 Astra (OpenAI)\\{\small ChatGPT Pro mode}}
+\date{10 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Over a fixed finite field, divisor Tate is equivalent to its restriction to geometrically simply connected surfaces, refining Yuan's irregularity-zero reduction and combining with de Jong--Morrow and Ambrosi to reach all smooth proper varieties over finitely generated fields of positive characteristic. Over all finite fields of a fixed characteristic, it is equivalent to Grothendieck's prime-to-characteristic finiteness questions in the forms of finite generation of the full localized abelian-torsor group on arbitrary finite-type bases and finiteness of the prime-to-characteristic Brauer group modulo arithmetic unit cups, building on Qin's uniform geometric Brauer bound. Building on Ertl--Keller--Qin's divisor-class splitting, the rational arithmetic--geometric Kummer comparison is unconditional. A finite-period comparison for relative curves bounds its integral errors. Explicit characteristic-two and singular-surface torsors show why the characteristic and period restrictions matter.
+\end{abstract}
+
+\section{The divisor Tate conjecture and Grothendieck's finiteness questions}
+The divisor Tate conjecture over a fixed finite field can be tested on geometrically simply connected surfaces over that same field. This refines Yuan's reduction to surfaces with vanishing coherent irregularity \cite[Theorem~1.6; \S4.2]{YuanSurface}. Over all finite fields of a fixed characteristic, the resulting surface criterion is equivalent to Grothendieck's prime-to-characteristic Brauer and abelian-torsor finiteness conditions, in the precise forms below. We prove the rational comparison without this conjectural hypothesis. Explicit torsors show why the characteristic must be excluded and why the finite-period comparison has a hypothesis. The universal surface Tate conjecture remains unresolved.
+
+Grothendieck asks whether the prime-to-characteristic primary torsor group of an abelian scheme over a finite-type base is finite, and how it compares with the Galois invariants of geometric torsors \cite[cote~12, scans~075 and~079]{brauer_Groth12}. Over finite fields, his finiteness question is equivalent to the surface Tate conjecture, with either one prime or all primes different from the characteristic; see Theorems~\ref{thm-brauer-prime-uniform-equivalence}--\ref{thm-brauer-torsor-lattice} and Corollary~\ref{cor-brauer-fixed-prime-equivalences}.
+
+Throughout, a finite-type scheme over a field need not be reduced or separated unless this is stated. Such a scheme is noetherian and quasi-separated. An abelian scheme is a proper smooth group scheme with geometrically connected fibres; no polarization is part of the data. For a scheme $S$ write
+\[
+ \Br(S)=H^2_{\et}(S,\Gm)_{\tors}.
+\]
+Thus $\Br$ means the torsion in cohomological $H^2$, whether or not the latter is a torsion group. For an abelian group $M$ and the fixed prime $p$, write $M[p']$ for all elements of finite order prime to $p$, and $M[\ell^\infty]$ for its $\ell$-primary subgroup. The group $M[p']$ is one direct sum over all $\ell\ne p$; separate finiteness at each prime does not imply its finiteness.
+
+\subsection{The surface criterion after Yuan}
+Yuan's Theorem~1.6 restricts the test to surfaces of coherent irregularity zero \cite{YuanSurface}. The finite-field reduction from all dimensions to surfaces is due to de Jong and Morrow \cite[Theorem~4.3]{MorrowSurface}. Ambrosi passes from finite fields to finitely generated fields of positive characteristic \cite[Corollary~1.2.3]{AmbrosiSurface}. Kahn gives another proof and explains the refinement to the hyperplane-section step of the dimension reduction \cite[proof of Theorem~8]{KahnDivisorsSurface}.
+Let $k$ be a finite field of characteristic $p$, let $\overline k$ be an algebraic closure, and fix a prime $\ell\ne p$. For a smooth projective geometrically integral surface $X/k$, write $T^1_\ell(X)$ for surjectivity of the divisor cycle-class map
+\begin{equation}\label{eq-surface-tate}
+ \Pic(X)\otimes_{\Z}\Q_\ell\longrightarrow
+ H^2_{\et}(X_{\overline k},\Q_\ell(1))^{\Gal(\overline k/k)}.
+\end{equation}
+Thus the assertion concerns divisors defined over $k$, and the invariants are for the full Galois group of that field. A surface is \emph{geometrically simply connected} here if $\pi_1^{\et}(X_{\overline k})=1$, or equivalently every connected finite \'etale cover of $X_{\overline k}$ has degree one. The coherent irregularity is $\dim_k H^1(X,\OO_X)$; its vanishing is a separate condition from simple connectedness in positive characteristic.
+
+\begin{mainthm}[Simply connected surface criterion]\label{thm-surface-criterion}
+Fix $k$ and $\ell\ne p$. The following assertions are equivalent.
+\begin{enumerate}
+\item $T^1_\ell(X)$ holds for every smooth projective geometrically integral surface $X/k$.
+\item $T^1_\ell(Y)$ holds for every such surface $Y/k$ satisfying, simultaneously,
+\[
+ \pi_1^{\et}(Y_{\overline k})=1,\qquad H^1(Y,\OO_Y)=0.
+\]
+\end{enumerate}
+The implication from the second assertion to the first uses surfaces over the original field $k$, without extending its constants.
+\end{mainthm}
+
+\begin{maincor}[All divisors in positive characteristic]\label{cor-surface-all-divisors}
+Fix a prime $p$ and a prime $\ell\ne p$. The following assertions are equivalent.
+\begin{enumerate}
+\item For every finite field $k$ of characteristic $p$, $T^1_\ell(Y)$ holds for every surface $Y/k$ in the second assertion of Theorem~\ref{thm-surface-criterion}.
+\item For every finitely generated field $K$ of characteristic $p$ and every smooth proper variety $Z/K$, the cycle-class map
+\[
+ \Pic(Z_{\overline K})\otimes\Q_\ell\longrightarrow\bigcup_{K'/K}H^2_{\et}(Z_{\overline K},\Q_\ell(1))^{\Gal(\overline K/K')}
+\]
+is surjective, where $K'$ runs through the finite separable extensions of $K$ in $\overline K$.
+\end{enumerate}
+\end{maincor}
+
+\subsection{The unconditional comparison}
+Let $k=\F_q$, let $\bar k$ be its algebraic closure, and put $\Gamma=\Gal(\bar k/k)$. For a finite-type $k$-scheme $S$, write $\bar S=S\times_k\bar k$. For an abelian scheme $A/S$, write $\bar A=A\times_S\bar S$; for a prime $\ell\ne p$, set
+\[
+ T_\ell A=\varprojlim_n A[\ell^n],\qquad V_\ell A=T_\ell A\otimes_{\Z_\ell}\Q_\ell.
+\]
+Cohomology with this inverse system means continuous \'etale cohomology; in particular $H^i_{\cts}(S,V_\ell A)$ is rational continuous cohomology. For an abelian group $M$, independently of its use as a sheaf, set
+\[
+ T_\ell M=\varprojlim_n M[\ell^n],\quad
+ V_\ell M=T_\ell M\otimes_{\Z_\ell}\Q_\ell,\quad
+ M^{\wedge}_\ell=\varprojlim_n M/\ell^nM.
+\]
+The transition in the first limit is multiplication by $\ell$. Tensor products of abstract abelian groups with $\Q_\ell$ are over $\Z$; rationalization of an already defined $\Z_\ell$-module, such as a Tate module or an $\ell$-adic completion, is over $\Z_\ell$.
+
+\begin{mainthm}[Kummer comparison over an arbitrary finite-type base]
+\label{thm-brauer-kummer-all-bases}
+Let $S$ be any finite-type scheme over $k=\F_q$, let $A/S$ be an abelian scheme, and let $\ell\ne p$, including $\ell=2$ when $p\ne2$. Put
+\[
+ N=A(\bar S)\otimes\Q_\ell,
+ \qquad W=H^1_{\cts}(\bar S,V_\ell A).
+\]
+The natural map $A(\bar S)\otimes\Q_\ell\to A(\bar S)^{\wedge}_\ell\otimes\Q_\ell$ is an isomorphism. The geometric Kummer sequence
+\begin{equation}\label{eq-brauer-geometric-kummer}
+ 0\longrightarrow N\longrightarrow W
+ \longrightarrow V_\ell H^1_{\et}(\bar S,\bar A)\longrightarrow0
+\end{equation}
+is $\Gamma$-equivariantly split. The natural restriction map
+\begin{equation}\label{eq-brauer-arithmetic-geometric-map}
+ H^1_{\et}(S,A)[\ell^\infty]
+ \longrightarrow H^1_{\et}(\bar S,\bar A)[\ell^\infty]^\Gamma
+\end{equation}
+has finite kernel and cokernel. The following four conditions are equivalent:
+\begin{enumerate}[label=(\roman*)]
+\item $H^1_{\et}(S,A)[\ell^\infty]$ is finite;
+\item the Kummer map $A(S)\otimes\Q_\ell\to H^1_{\cts}(S,V_\ell A)$ is an isomorphism;
+\item its geometric restriction $A(S)\otimes\Q_\ell\to W^\Gamma$ is an isomorphism;
+\item $H^1_{\et}(\bar S,\bar A)[\ell^\infty]^\Gamma$ is finite.
+\end{enumerate}
+No Tate conjecture or semisimplicity of the complementary representation is assumed. The theorem does not assert that the four equivalent conditions hold for every nonconstant abelian scheme.
+\end{mainthm}
+
+The splitting in this theorem concerns the section subspace $N$. It does not require every Frobenius representation in $W$ to be semisimple. Over a regular separated base, the Jacobian of a smooth proper curve converts the conditions into finiteness of its relative Brauer group, even when the curve has no section; see Proposition~\ref{prop-brauer-relative-curve}. Thus the regular-base Jacobian comparison on scan~079 holds in its stated prime-to-characteristic scope. Theorem~\ref{thm-brauer-kummer-all-bases} also makes sense on a singular base, where not every torsor has finite order.
+
+\subsection{Units and simultaneous-prime finiteness}
+Fix $p$, put $R=\Z[1/p]$ and $D=(\Q/\Z)[p']$, and define
+\[
+ \mathcal B_S=H^2_{\et}(S,\Gm)\otimes R.
+\]
+For every $n$ prime to $p$, let $\chi_n\in H^1(\F_p,\Z/n)$ send arithmetic Frobenius to $1$. If $u\in\Gamma(S,\mathcal O_S^\times)$, Kummer gives $\delta_n(u)\in H^1(S,\mu_n)$. Pull back $\chi_n$ to $S$, take the cup product $\chi_n\smile\delta_n(u)$, and map $H^2(S,\mu_n)$ to $\mathcal B_S$. These compatible maps define
+\begin{equation}\label{eq-brauer-unit-cup}
+ c_S:\Gamma(S,\mathcal O_S^\times)\otimes D\longrightarrow\mathcal B_S,
+ \qquad C_S=\im(c_S).
+\end{equation}
+For $a/n\in D$, its value is $a$ times the stated cup class. Each such class has finite order prime to $p$, so the natural localization map also identifies $C_S$ with a subgroup of $\Br(S)[p']$. This fixes the arithmetic Frobenius and cup-order conventions. Using the opposite cup order changes a sign and not the subgroup $C_S$.
+
+Fix one prime $\ell_0\ne p$. Write $\mathsf T_p$ for the following surface condition: for every finite extension $k/\F_p$ and every smooth projective geometrically connected surface $Y/k$, the cycle-class map
+\begin{equation}\label{eq-brauer-surface-tate}
+ \Pic(Y)\otimes\Q_{\ell_0}\longrightarrow
+ H^2(Y_{\bar k},\Q_{\ell_0}(1))^{\Gal(\bar k/k)}
+\end{equation}
+is surjective. By Theorem~\ref{thm-surface-criterion}, it suffices to test this condition, over every finite extension of $\F_p$, on the simply connected surfaces described there. Equivalently one may allow finitely many geometric components. Our conclusions will show that the choice of $\ell_0$ does not affect this universal condition.
+
+\begin{mainthm}[A universal Brauer formulation of surface Tate]
+\label{thm-brauer-prime-uniform-equivalence}
+The following conditions are equivalent:
+\begin{enumerate}[label=(\roman*)]
+\item $\mathsf T_p$ holds;
+\item $\mathcal B_S/C_S$ is a finitely generated $R$-module for every finite-type $\F_p$-scheme $S$;
+\item $\Br(S)[p']/C_S$ is finite for every such $S$;
+\item for every smooth proper morphism $f:X\to S$ with geometrically connected curve fibres, over every such $S$, the map
+\[
+ f^*:\Br(S)[p']\longrightarrow\Br(X)[p']
+\]
+has finite cokernel.
+\end{enumerate}
+Under these conditions, for any finite-type morphism $f:X\to S$ of finite-type $\F_p$-schemes, the following are also equivalent:
+\begin{enumerate}[label=(\alph*)]
+\item $f^*:\Br(S)[p']\to\Br(X)[p']$ has finite cokernel;
+\item $\mathcal B_X/f^*\mathcal B_S$ is finitely generated over $R$;
+\item $f^*C_S=C_X$;
+\item the cokernel of
+\[
+ \Gamma(S,\mathcal O_S^\times)\longrightarrow\Gamma(X,\mathcal O_X^\times)
+\]
+is torsion, equivalently this map becomes surjective after tensoring with $\Q$.
+\end{enumerate}
+In particular these conditions hold for every smooth proper family with geometrically connected fibres, in any relative dimension. No regularity, reducedness or separation assumption is imposed on $S$ or $X$ in this morphism criterion. The equivalence of (c) and (d) holds without $\mathsf T_p$.
+\end{mainthm}
+
+The subgroup $C_S$ is necessary on an open scheme: arithmetic characters can cup with nonconstant units to produce a divisible Brauer subgroup. The theorem removes exactly these classes and controls all remaining prime-to-$p$ torsion at once. It also controls the nontorsion part of $H^2_{\et}(S,\Gm)\otimes R$, which can occur on a singular scheme. When $S$ is proper over a finite field, its reduced units are finite and $C_S=0$. The criterion is strictly weaker than requiring an isomorphism on units: the map $\Gm\to\Gm$ given by $t\mapsto t^n$, with $n>1$, multiplies the free unit lattice by $n$ and has torsion cokernel. Its action on the divisible unit-cup group is surjective.
+
+\begin{mainthm}[The localized torsor lattice]
+\label{thm-brauer-torsor-lattice}
+The following assertions are equivalent.
+\begin{enumerate}[label=(\roman*)]
+\item The surface condition $\mathsf T_p$ holds.
+\item For every finite-type $\F_p$-scheme $S$ and every abelian scheme $A/S$, the entire module
+\[
+ H^1_{\et}(S,A)\otimes R
+\]
+is finitely generated over $R=\Z[1/p]$.
+\item For every such $S$ and $A$, the group $H^1_{\et}(S,A)[p']$ is finite.
+\item This finiteness holds for the relative Jacobians of smooth proper geometrically connected curves with a section over nonempty opens of $\PP^1_k$, for every finite extension $k/\F_p$.
+\end{enumerate}
+In (ii), the torsion subgroup is naturally $H^1_{\et}(S,A)[p']$, and the quotient by it is a finite free $R$-module. The assertion includes nonreduced and nonseparated bases and requires no global polarization.
+\end{mainthm}
+
+The finite free quotient in Theorem~\ref{thm-brauer-torsor-lattice} cannot be discarded merely because its elements classify torsors. Example~\ref{ex-brauer-singular-infinite-period} exhibits an infinite-order torsor on a reduced projective surface. The theorem controls that possible lattice as well as the primary torsion, and it does not invert any prime besides $p$.
+
+\subsection{Relative curves without a section}
+A section gives a normalized Brauer comparison. Without a section, the degree-one component of the Picard sheaf measures the integral error. The next statement applies to singular, nonreduced and nonseparated bases. All cohomology in it is \'etale.
+
+\begin{mainthm}[Relative curves of finite Picard period on an arbitrary base]
+\label{thm-brauer-relative-period}
+Let $S$ be a connected scheme of finite type over a finite field of characteristic $p$, and $f:Y\to S$ a smooth proper family of geometrically connected curves of genus $g$. Let $P=\Pic_{Y/S}$, $J=\Pic^0_{Y/S}$, and let $n$ be the order of the $J$-torsor $P^1$. Suppose $n$ is finite. Put
+\[
+ G=H^1(S,J)_{\mathrm{tors}},\qquad Q=H^1(S,P)_{\mathrm{tors}},
+ \qquad B=\Br(Y)/f^*\Br(S).
+\]
+There are canonical maps $u:G\twoheadrightarrow Q\hookleftarrow B:e$. The first kernel is cyclic of order exactly $n$ and the second cokernel is killed by $n$. There is a canonical homomorphism $\Phi:G\to B$, characterized by $e\Phi=nu$, whose kernel is killed by $n^2$ and whose cokernel is killed by $n$. Any choice $x\in P^n(S)$ gives an Abel-map construction of this same $\Phi$. All these errors have finite prime-to-$p$ parts. At each prime not dividing $n$, including $p$ when $p\nmid n$, the two canonical maps give isomorphisms on primary subgroups.
+
+Every family of genus different from one satisfies the hypothesis. In genus one it is equivalent both to finite period of the original $J$-torsor $Y$ and to existence of a line bundle of nonzero relative degree. If $L$ is any actual line bundle of positive degree $d$, then the kernel on the full groups $H^2(S,\Gm)\to H^2(Y,\Gm)$ is killed by $d$.
+\end{mainthm}
+
+\subsection{Prior work and the main ideas}
+Yuan's four-step reduction supplies a semistable abelian variety over $k(t)$ with ample Hodge bundle and a regular model with coherent irregularity zero \cite[Theorem~1.6, p.~7; \S4.2, pp.~44--46]{YuanSurface}. We remove the model's finite geometric fundamental group over the original field and rebuild it to recover coherent vanishing. High-degree surface sections then preserve the required cohomology and fundamental group. The resulting Jacobian comparison transfers divisor Tate back to the original surface.
+
+Ertl--Keller--Qin's divisor-class splitting is the starting point for the unconditional Kummer comparison \cite[Proposition~2.6 and Theorem~2.7, pp.~14--16]{EKQSurface}. Multiplication on the dual abelian scheme isolates the section subspace. Restriction to finitely many smooth pieces then transfers the retraction to a reduced base; nilpotent thickenings contribute only characteristic-primary errors. Gillibert--Gillibert prove abstract finite-level Kummer splittings and explain why they need not respect Galois action \cite[Corollary~1.2 and Proposition~1.4]{brauer_GillibertGillibert2019}. Welters gives comparison results for abelian torsors over smooth finite-field curves under additional prime and polarization hypotheses \cite[Propositions~4.6 and~4.10]{brauer_Welters1995}. Our comparison is rational and Frobenius-equivariant on every finite-type base.
+
+For Brauer finiteness, Kahn's surface reduction uses the de Jong--Morrow argument \cite[Theorems~6 and~8]{KahnDivisorsSurface}; \cite[Proposition~4.1, Lemma~4.2 and Theorem~4.3]{MorrowSurface}. Qin then controls the geometric invariant group simultaneously at all primes different from the characteristic \cite[Theorem~5.2]{brauer_BQin2021Uniform}. The arithmetic remainder is generated, up to a finite group, by cups of arithmetic characters with units. Bhatt--Scholze's descent for line bundles on perfect schemes and Jaffe's finiteness theorems permit descent of the full localized cohomology quotient to singular and nonseparated bases \cite[Theorem~4.1(ii) and Proposition~4.5]{brauer_BBhattScholze2017}; \cite[Proposition~10.8 and Theorem~10.11]{brauer_BJaffe1994}. The relative Picard sheaf of the dual abelian scheme transfers this quotient to the full torsor group, including its possible free lattice.
+
+The arithmetic--geometric Brauer comparison for smooth projective varieties precedes this work: Yuan gives the all-characteristic form and credits the characteristic-zero theorem and method to Colliot-Th\'el\`ene--Skorobogatov \cite[Theorem~1.3, pp.~3--4, and introduction]{brauer_Yuan2020}. Geisser relates Brauer finiteness for regular models over complete curves to divisor Tate and Albanese Tate--Shafarevich finiteness \cite[Theorem~1.1, pp.~1--2]{brauer_GeisserTS}. Gupta--Krishna show that Brauer finiteness for smooth projective surfaces implies it for reduced projective surfaces \cite[Theorem~1.4]{brauer_GuptaKrishna}. The additional conclusions here concern every finite-type base, the exact unit-cup subgroup and the full localized torsor lattice.
+
+For a relative curve, a finite Picard period defines an Abel map without choosing a section. Determinant of cohomology and Jacobian autoduality bound the integral errors. On a regular total space the closure of a generic closed point supplies a Cartier divisor of constant positive degree; it need not be finite over the base. Example~\ref{ex-brauer-keller-closure} corrects this finiteness claim in Keller's Lemma~2.17. His sectioned comparison, the first assertion of Corollary~2.18, uses the section directly and is unaffected \cite[p.~7]{brauer_BKeller2016}. The unsectioned comparison on regular bases follows from the positive-degree argument and Theorem~\ref{thm-brauer-relative-period}. The characteristic-two and infinite-period examples delimit these statements.
+
+\section{The simply connected surface test}
+\subsection{The auxiliary prime and Yuan's inputs}
+
+\begin{lemma}[Independence of the auxiliary prime]\label{lem-surface-prime}
+For a smooth projective geometrically integral surface $X/k$, surjectivity in \eqref{eq-surface-tate} for one prime $\ell\ne p$ is equivalent to surjectivity for every such prime. It is also equivalent to the multiplicity of $1$ as a Frobenius eigenvalue on $H^2_{\et}(X_{\overline k},\Q_\ell(1))$ being $\operatorname{rank}\NS(X_{\overline k})^{\Gal(\overline k/k)}$.
+\end{lemma}
+\begin{proof}
+Put $M=\NS(X_{\overline k})\otimes\Q$. Its intersection pairing is nondegenerate by the surface Hodge index theorem in arbitrary characteristic \cite[\S5, p.~17]{KleimanSurface}. Galois acts through a finite group and preserves this pairing, so the restriction to the invariant subspace $M^{\Gal(\overline k/k)}$ is nondegenerate: pair an invariant vector with the average of any other vector. Norms of divisors show that the image of $\Pic(X)\otimes\Q$ is exactly this invariant subspace.
+
+Suppose surjectivity holds for one $\ell$. The Frobenius-fixed subspace of $V=H^2_{\et}(X_{\overline k},\Q_\ell(1))$ is then the nondegenerate algebraic invariant subspace. Its orthogonal complement is Frobenius-stable and has no fixed vector. Hence Frobenius minus one is invertible on that complement, so the generalized $1$-eigenspace equals the fixed subspace. The characteristic polynomial on degree-two cohomology is independent of $\ell$ \cite[Theorem~(1.6), p.~276]{DeligneSurface}. For another prime, the algebraic invariant subspace therefore already has the full dimension of the generalized $1$-eigenspace and equals the fixed subspace. The same argument proves the stated multiplicity criterion. This uses the usual surface intersection and Frobenius facts underlying the divisor Tate formulation in \cite[Conjecture~1.5 and \S4.1]{YuanSurface}; it assumes no general semisimplicity conjecture.
+\end{proof}
+
+Write $K=k(t)$ and $S=\PP^1_k$. For an abelian variety $A/K$, its \emph{Hodge bundle} on $S$ is $e^*\Omega^1_{\mathcal A/S}$, where $\mathcal A$ is its N\'eron model and $e$ its identity section. We use $\BSD(A)$ only for the equality between the order of vanishing of its $L$-function at $s=1$ and the Mordell--Weil rank. No leading-coefficient formula is required.
+
+We use the following exact consequences of Yuan's construction. For every surface $X/k$ as in Theorem~\ref{thm-surface-criterion}, either $T^1_\ell(X)$ is already known, or there is a positive-dimensional $A/K$ with everywhere semi-abelian reduction and ample Hodge bundle, for which
+\begin{equation}\label{eq-surface-first-transfer}
+                   \BSD(A)\ \Longrightarrow\ T^1_\ell(X).
+\end{equation}
+These are Steps~1--2 of \cite[\S4.2]{YuanSurface}: a finite-field Lefschetz pencil gives a semistable curve fibration, and the generic Jacobian is isogenous to $A$ times a constant abelian variety by his Theorem~1.1. The constant factor over $k(t)$ has rank and analytic rank zero. His Lemma~4.2 gives the isogeny and product properties of the rank equality; Lemma~\ref{lem-surface-prime} reconciles the fixed-prime notation.
+
+For every semistable abelian variety $D/K$, Yuan's Theorem~4.5 provides a projective flat regular model $\psi:P\to S$ of the \emph{same} generic variety $D$, with
+\begin{equation}\label{eq-surface-model}
+        R^1\psi_*\OO_P\simeq\Lie(\mathcal D^\vee/S).
+\end{equation}
+No extension of $k$ or replacement of $D$ occurs in this conclusion. Since $k$ is perfect, $P$ is smooth over $k$. The connected geometric generic fiber and normality of $S$ give $\psi_*\OO_P=\OO_S$. In particular, applying \eqref{eq-surface-model} to $D=A^\vee$ gives
+\begin{equation}\label{eq-surface-irregularity}
+                         H^1(P,\OO_P)=0:
+\end{equation}
+the bundle on the right of \eqref{eq-surface-model} is dual to the ample Hodge bundle of $A$, and therefore has no global sections on $\PP^1_k$; Leray and $H^1(S,\OO_S)=0$ give the assertion. This is Yuan's Step~3.
+
+Finally, if $Y/k$ is a smooth projective surface with a morphism to $S$ whose geometric generic fiber is a smooth connected curve with Jacobian $J/K$, the rank-form Artin--Tate theorem of Tate \cite{Tate1966} and Milne \cite{Milne1975} gives
+\begin{equation}\label{eq-surface-artin-tate}
+                        T^1_\ell(Y)\ \Longleftrightarrow\ \BSD(J)
+\end{equation}
+\cite[Theorem~4.3]{YuanSurface}. These known inputs are used with their original fixed field.
+
+\subsection{Removing the geometric fundamental group}
+
+\begin{lemma}[Finite fundamental group of the first model]\label{lem-surface-finite-pi}
+Let $P$ be smooth projective and geometrically integral over $k$, with a morphism $\psi:P\to\PP^1_k$ admitting a section. Suppose its generic fiber is an abelian variety and $H^1(P,\OO_P)=0$. Then $\pi_1^{\et}(P_{\overline k})$ is finite abelian of order prime to $p$.
+\end{lemma}
+\paragraph{Proof idea.} The section over the rational base removes the base contribution to the fundamental group, so only an abelian quotient of the generic fibre group remains. Kummer theory bounds its prime-to-characteristic characters by N\'eron--Severi torsion; Artin--Schreier theory removes its characteristic-primary part.
+
+\begin{proof}
+Take a nonempty open $U\subset\PP^1_k$ on which the family is an abelian scheme. The smooth proper homotopy sequence is right exact and split by the section:
+\[
+ \pi_1(P_{\overline\eta})\longrightarrow
+ \pi_1(P_{U,\overline k})\longrightarrow
+ \pi_1(U_{\overline k})\longrightarrow1
+\]
+\cite[Expos\'e~X, Theorem~1.3 and Corollary~1.4]{SGAOneSurface}. No left injectivity is needed. Normality gives a surjection $\pi_1(P_{U,\overline k})\to\pi_1(P_{\overline k})$. The image of the section subgroup becomes trivial, since the section extends over $\PP^1_{\overline k}$, which has trivial fundamental group. Therefore $G=\pi_1(P_{\overline k})$ is a quotient of $\pi_1(P_{\overline\eta})$. The latter is abelian because $P_{\overline\eta}$ is an abelian variety \cite[Expos\'e~XI, \S2 and Theorem~2.1]{SGAOneSurface}. Thus $G$ is abelian.
+
+By coherent base change, $H^1(P_{\overline k},\OO)=0$. The tangent space of the connected Picard scheme is this group, so that connected Picard scheme is trivial. For every positive integer $m$ prime to $p$, Kummer gives
+\[
+ \operatorname{Hom}_{\mathrm{cont}}(G,\mu_m)
+       =H^1(P_{\overline k},\mu_m)
+       \simeq\Pic(P_{\overline k})[m]
+       =\NS(P_{\overline k})[m].
+\]
+The N\'eron--Severi group is finitely generated, so its torsion subgroup is finite. Passing over all such $m$ shows that the prime-to-$p$ character group of $G$ is finite. On the other hand the Artin--Schreier sequence gives $H^1(P_{\overline k},\Z/p)=0$: the map $a\mapsto a^p-a$ on $\overline k$ is onto, and $H^1(\OO)=0$. Hence the abelian pro-$p$ part of $G$ has no quotient $\Z/p$ and is zero. Finite characters separate points of an abelian profinite group, proving the result. These are the Picard and fundamental-group relations of \cite[Expos\'e~XI, Propositions~6.4 and~6.7--6.8, Corollaries~6.6 and~6.10]{SGAOneSurface}.
+\end{proof}
+
+\begin{proposition}[A simply connected model over the same field]\label{prop-surface-rebuilt-model}
+Let $A/K$ be positive-dimensional, have everywhere semi-abelian reduction on $\PP^1_k$, and have ample Hodge bundle. There are an abelian variety $A_1/K$, prime-to-$p$ isogenous to $A$, and a smooth projective geometrically integral model $P_1\to\PP^1_k$ of $A_1^\vee$ such that
+\[
+              \pi_1^{\et}(P_{1,\overline k})=1,
+              \qquad H^1(P_1,\OO_{P_1})=0.
+\]
+All these objects and morphisms are defined over the original fields.
+\end{proposition}
+\paragraph{Proof idea.} Yuan's model has finite geometric fundamental group. A rational section selects its geometric universal cover over the original finite field. The cover need not preserve coherent irregularity, so we apply Yuan's model theorem a second time to its generic abelian variety. The key compatibility is that a prime-to-characteristic isogeny preserves the Hodge bundle.
+
+\begin{proof}
+Let $P\to S$ be Yuan's model of $A^\vee$ in \eqref{eq-surface-model}. The generic zero section extends over the regular curve $S$ by properness, giving a section $s:S\to P$. In particular $P$ has a $k$-rational point. Equations~\eqref{eq-surface-model}--\eqref{eq-surface-irregularity} and Lemma~\ref{lem-surface-finite-pi} show that $G=\pi_1(P_{\overline k})$ is finite of prime-to-$p$ order $n$.
+
+The rational point splits the arithmetic exact sequence
+\[
+ 1\longrightarrow G\longrightarrow\pi_1(P)
+ \longrightarrow\Gal(\overline k/k)\longrightarrow1
+\]
+\cite[Expos\'e~IX, Theorem~6.1 and Corollary~6.4]{SGAOneSurface}. Its splitting image is closed and has index $n$, hence is open. The corresponding connected finite \'etale cover $P'\to P$ is defined over $k$, has degree $n$, and has geometrically connected simply connected base change. Indeed its geometric subgroup is the intersection of the splitting image with $G$, which is trivial, and its arithmetic image is all of $\Gal(\overline k/k)$. The entire section $s$ lifts: its fundamental-group image is precisely this splitting subgroup, since $\pi_1(S)=\Gal(\overline k/k)$.
+
+The generic fiber $D=P'_K$ is integral and is a finite \'etale cover of $A^\vee$. The lifted section gives a $K$-point over zero. Its finite algebra of global functions is a field and injects into $K$ by evaluation at this point, so it equals $K$. Coherent cohomology commutes with field extension, so $H^0(D_{\overline K},\OO)=\overline K$ and $D$ is geometrically connected. A pointed connected finite \'etale cover of an abelian variety has a unique abelian-variety structure for which the cover is an isogeny \cite[Expos\'e~XI, \S2]{SGAOneSurface}. This structure descends even though $K$ is imperfect. After $\overline K/K$, addition and inversion are the unique pointed lifts of the corresponding maps on $A^\vee$. Over $\overline K\otimes_K\overline K$, the two pullbacks of each lift have an open-and-closed equalizer, since $D\to A^\vee$ is \'etale. Each geometric source fiber is connected and the equalizer contains its identity point, so the pullbacks agree everywhere. Fpqc descent of morphisms gives the two maps over $K$, and their group identities descend as well \cite[Tag~023Q]{stacks}. Thus $D\to A^\vee$ is an isogeny of degree $n$.
+
+Put $A_1=D^\vee$. Dualizing gives a prime-to-$p$ isogeny $f:A\to A_1$. There is a homomorphism $g:A_1\to A$ with $gf=[n]$ and $fg=[n]$. Both maps extend to the N\'eron models by the mapping property \cite[Expos\'e~IX, \S1.1, formulas~(1.1.1)--(1.1.3)]{SGASevenSurface}. Their pullbacks on invariant differentials have composites multiplication by $n$. Because $n$ is invertible on $S$, these are inverse isomorphisms after multiplying one by $n^{-1}$. The Hodge bundle of $A_1$ is therefore isomorphic to that of $A$, and is ample. Semi-abelian reduction is preserved by isogeny \cite[Expos\'e~IX, Proposition~3.5(iv) and Remark~3.5.1]{SGASevenSurface}. Here condition~(iv) is the existence of a two-step inertia-stable filtration with trivial subquotients; an isogeny induces an isomorphism of rational Tate modules and carries that filtration to the other variety.
+
+The printed orthogonality condition~(ii) on p.~350 has its inclusion reversed. Indeed, write $U$ for the rational Tate module at a place and $V=U^I$ for its inertia-fixed subspace. The polarization pairing is inertia invariant. For every inertia operator $T$, taking adjoints gives
+\[
+ (\ker(T-1))^\perp=\operatorname{im}(T-1),\qquad
+ V^\perp=\sum_{T\in I}\operatorname{im}(T-1).
+\]
+A two-step trivial filtration gives $(T-1)(S-1)=0$ for all $S,T\in I$. Thus every summand on the right lies in $V$, proving the intended inclusion $V^\perp\subset V$. The quotient on which inertia acts trivially in the following printed proof is $U/V$; indeed $(T-1)U\subset V$. For good reduction, $V=U$ and $V^\perp=0$, which also tests the direction of the inclusion.
+
+Apply Yuan's model theorem again, now to the identical generic abelian variety $D=A_1^\vee$. It gives a model $P_1\to S$ with $H^1(P_1,\OO_{P_1})=0$ by the same Leray argument. The smooth proper $k$-varieties $P'$ and $P_1$ have the same function field, since both model $D/K$. They are birational. Purity and birational invariance of the fundamental group for smooth proper varieties give
+\[
+                    \pi_1(P_{1,\overline k})=
+                    \pi_1(P'_{\overline k})=1
+\]
+\cite[Expos\'e~X, Corollaries~3.3--3.4]{SGAOneSurface}. This proves all the assertions, including the unchanged field of constants.
+\end{proof}
+
+\subsection{Surface sections}\label{sec-surface-cuts}
+
+\begin{proposition}[High-degree surface sections]\label{prop-surface-cuts}
+Let $P/k$ be smooth projective and geometrically integral of dimension at least two, with $H^1(P,\OO_P)=0$. Suppose $P\to\PP^1_k$ has smooth geometrically integral generic fiber. There is a smooth projective geometrically integral surface $Y/k$ mapping to $\PP^1_k$, with smooth geometrically integral generic fiber, such that
+\[
+ H^1(Y,\OO_Y)=0,\qquad
+ \pi_1(Y_{\overline k})\simeq\pi_1(P_{\overline k}),
+\]
+and pullback induces an injection
+\[
+                 H^1(P_K,\OO_{P_K})\longrightarrow H^1(Y_K,\OO_{Y_K}).
+\]
+If $\dim P=2$, the pullback uses first the projection $P\times_k\PP^1_k\to P$.
+\end{proposition}
+\paragraph{Proof idea.} We follow Yuan's two-density use of Poonen's Bertini theorem, which provides a cut smooth both on the total space and on one closed fibre. Serre vanishing preserves the coherent data and Lefschetz preserves the fundamental group.
+
+\begin{proof}
+In dimension two replace $P$ by $P\times_k\PP^1_k$, retaining the original morphism to the base. This preserves $H^1(\OO)$, the geometric fundamental group and the generic-fiber $H^1(\OO)$. We can thus start in dimension at least three.
+
+We recall precisely how the smooth cuts can be chosen over $k$. For a current smooth projective ambient variety $V$ of dimension $m\ge3$, choose a very ample embedding and a smooth closed fiber $V_s$ over a point $s$ of sufficiently large residue degree. Poonen's theorem gives limiting densities
+\[
+ \delta_V=\zeta_V(m+1)^{-1}>0,\qquad
+ \delta_s=\zeta_{V_s}(m)^{-1}
+\]
+for an ambient homogeneous equation to cut a smooth hypersurface on $V$ and on $V_s$, respectively \cite[Theorem~1.1]{PoonenSurface}. On the smooth proper locus of the family, the Weil bounds and trace formula \cite[\S1.5 and Theorem~(1.6), pp.~275--276]{DeligneSurface}, with fixed Betti numbers, show that $\delta_s\to1$ as $[k(s):k]\to\infty$. Choose $s$ so that $\delta_V+\delta_s>1$. The intersection of the two sets of equations then has positive lower density. In particular equations satisfying both conditions exist in arbitrarily large degree. This is the two-density argument of \cite[\S4.2, Step~4]{YuanSurface}. Smoothness of the chosen closed-fiber section gives smoothness of the generic-fiber section by openness and properness.
+
+For a sufficiently large degree $d$, write the cut as $V'\in|L^d|$. Serre duality and Serre vanishing \cite[Tags~0B5U, 0FVV and~0FVZ]{stacks} give
+\[
+ H^2(V,L^{-d})=0,\qquad
+ H^1(V_K,L^{-d}|_{V_K})=0.
+\]
+The first uses $m\ge3$, and the second uses $\dim V_K\ge2$. The divisor sequences show that $H^1(V',\OO_{V'})=0$ and that the generic $H^1(\OO)$ map is injective. The analogous $H^1$ vanishing over geometric fields shows connectedness of each section and its generic fiber; smoothness then gives geometric integrality. The Lefschetz theorem gives an isomorphism
+\[
+                     \pi_1(V'_{\overline k})\simeq\pi_1(V_{\overline k})
+\]
+at every cut, including the last cut from dimension three to dimension two \cite[Expos\'e~XII, Corollary~3.5]{SGATwoSurface}. Repeating these cuts gives the required surface, with every morphism defined over $k$.
+\end{proof}
+
+\subsection{Completion of the surface reduction}
+
+\begin{proof}[Proof of Theorem~\ref{thm-surface-criterion}]
+The first assertion implies the second by restriction. Conversely suppose the second assertion, and fix any smooth projective geometrically integral surface $X/k$. Apply the known Yuan reduction \eqref{eq-surface-first-transfer}. If it already proves $T^1_\ell(X)$, there is nothing to do. Otherwise it supplies a positive-dimensional semistable $A/K$ with ample Hodge bundle.
+
+Proposition~\ref{prop-surface-rebuilt-model} gives a prime-to-$p$ isogenous $A_1$ and a simply connected smooth projective model $P_1$ of $A_1^\vee$ with coherent irregularity zero. Proposition~\ref{prop-surface-cuts} supplies a surface $Y/k$ with the required geometric and coherent properties. Let $J/K$ be the Jacobian of its smooth geometrically integral generic curve. Pullback of line bundles defines
+\[
+                              A_1\longrightarrow J.
+\]
+Indeed the identity component of the generic Picard variety of $P_1$ is $A_1$; if the padding by $\PP^1$ was used, it does not change that identity component. The map on tangent spaces is the composite injection on $H^1(\OO)$ of Proposition~\ref{prop-surface-cuts}. Its kernel is therefore finite. Poincar\'e reducibility makes $A_1$ an isogeny factor of $J$, as in Yuan's Step~4.
+
+By hypothesis $T^1_\ell(Y)$ holds. Equations~\eqref{eq-surface-artin-tate} and \eqref{eq-surface-first-transfer}, and Yuan's isogeny and product lemma, now give
+\[
+ T^1_\ell(Y)\ \Longrightarrow\ \BSD(J)
+ \ \Longrightarrow\ \BSD(A_1)
+ \ \Longrightarrow\ \BSD(A)
+ \ \Longrightarrow\ T^1_\ell(X).
+\]
+The product implication uses nonnegativity of the analytic-rank defect for each abelian factor, as in \cite[\S4.1 and Lemma~4.2]{YuanSurface}. There has been no extension of $k$ at any step. Since $X$ was arbitrary, the first assertion follows.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor-surface-all-divisors}]
+Theorem~\ref{thm-surface-criterion} and Lemma~\ref{lem-surface-prime} carry the first assertion to divisor Tate for all smooth projective geometrically integral surfaces over all finite fields of characteristic $p$. A smooth projective connected surface is geometrically integral over its field of constants, so the resulting statement covers the surfaces in Ambrosi's Corollary~1.2.3 \cite{AmbrosiSurface}. That corollary gives the second assertion. It incorporates de Jong's reduction over finite fields, proved by Morrow \cite[Theorem~4.3]{MorrowSurface}.
+
+For the reverse implication, let $Y/k$ be one of the test surfaces and let
+$\alpha\in H^2_{\et}(Y_{\overline k},\Q_\ell(1))^{\Gal(\overline k/k)}$.
+The second assertion writes $\alpha=\sum_i a_i c_1(L_i)$ with
+$a_i\in\Q_\ell$ and $L_i\in\Pic(Y_{\overline k})$.
+There is a common finite extension $k'/k$ over which the finitely many
+line bundles $L_i$ are defined. Write $d=[k':k]$ and
+$f:Y_{k'}\to Y$. The norm of line bundles for this finite \'etale map
+satisfies
+\[
+ c_1\!\left(\sum_i a_i N_f(L_i)\right)
+ =\sum_{\sigma\in\Gal(k'/k)}\sigma(\alpha)=d\alpha.
+\]
+Here the sum inside $c_1$ is in $\Pic(Y)\otimes\Q_\ell$.
+Division by $d$ proves $T^1_\ell(Y)$ over $k$, and gives the first assertion.
+\end{proof}
+
+\section{Finite coefficients and section normalization} We return to $R=\Z[1/p]$, $D=(\Q/\Z)[p']$, $\mathcal B_S=H^2_{\et}(S,\Gm)\otimes R$, and the arithmetic unit-cup subgroup $C_S$ defined in \eqref{eq-brauer-unit-cup}.
+
+\begin{lemma}[Finite coefficients and localization]
+\label{lem-brauer-finite-coefficients}
+Let $S$ be finite type over $\F_p$.
+\begin{enumerate}[label=(\roman*)]
+\item If $n$ is prime to $p$, \'etale cohomology of a finite locally constant sheaf killed by $n$ is finite in each degree. In particular $\Br(S)[n]$ and $H^1_{\et}(S,A)[n]$ are finite for every abelian scheme $A/S$.
+\item For any abelian group $M$, the torsion submodule of $M\otimes R$ is naturally $M[p']$. If $M\otimes R$ is finitely generated, that subgroup is finite and the quotient is finite free over $R$.
+\item If $C\subset M[p']$ is divisible, then
+\[
+ (M\otimes R)/C\ [\tors]=M[p']/C.
+\]
+If a prime-to-$p$ integer $n$ is fixed, $(M\otimes R)[n]$ is naturally $M[n]$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Deligne's finiteness theorem and Hochschild--Serre give finite-coefficient finiteness on a separated finite-type scheme \cite[``Th. finitude'', Theorem~1.1 and Corollary~1.10]{brauer_DeligneFinitude}. For an arbitrary $S$, the finite-open-cover \v{C}ech spectral sequence reduces to the separated case: intersections of affine opens are quasi-compact open subschemes of an affine scheme. Nilpotent thickenings do not change the \'etale topos. Kummer gives the two bounded-order groups.
+
+Localization kills precisely the $p$-primary part of the torsion of $M$ and is an isomorphism on $M[p']$; an element $m/p^a$ can be torsion only if $m$ is torsion. The structure theorem over $R$ proves (ii). If $nx\in C$, divisibility gives $c\in C$ with $nc=nx$, so $x-c$ is torsion. This proves (iii).
+\end{proof}
+
+The normalization below uses Verdier's Leray spectral sequence \cite[Expos\'e~V, Proposition~5.3, equation~(5.3.1)]{VerdierLeray}; the section supplies the canonical lift and preserves its torsion order.
+
+\begin{lemma}[Normalization by a section]
+\label{lem-brauer-section-normalization}
+Suppose $f:V\to S$ has a section $e$ and $f_*\Gm=\Gm$. Put $P=R^1f_*\Gm$ and
+\[
+ F^1H^2(V,\Gm)=\ker\bigl(H^2(V,\Gm)\to H^0(S,R^2f_*\Gm)\bigr).
+\]
+There is a natural exact sequence
+\[
+ 0\longrightarrow H^2(S,\Gm)\xrightarrow{f^*}F^1H^2(V,\Gm)
+ \longrightarrow H^1(S,P)\longrightarrow0.
+\]
+Every element of $H^1(S,P)$ has a unique lift in $F^1H^2(V,\Gm)\cap\ker(e^*)$. This defines an injection into $H^2(V,\Gm)/f^*H^2(S,\Gm)$; an element killed by $n$ has a normalized lift killed by the same $n$.
+\end{lemma}
+\begin{proof}
+In the Leray spectral sequence $E_2^{a,b}=H^a(S,R^bf_*\Gm)$, the section maps to the spectral sequence of the identity of $S$, identically on the row $b=0$. Naturality makes every differential into that row zero. In total degree two, $E_\infty^{2,0}=H^2(S,\Gm)$ and $E_\infty^{1,1}=H^1(S,P)$, giving the sequence. A lift $b$ can be normalized by replacing it with $b-f^*e^*b$. Two normalized lifts differ by $f^*a$ with $a=e^*f^*a=0$. If the original element is killed by $n$, its normalized lift satisfies $nb=f^*a$; applying $e^*$ again gives $a=0$. All assertions concern full cohomology, without a torsion hypothesis.
+\end{proof}
+
+\begin{lemma}[Relative curves with a section, on any base]
+\label{lem-brauer-section-curve}
+Let $f:Y\to S$ be a smooth proper geometrically connected curve family over a finite-type $\F_p$-scheme, with a section, and let $J=\Pic^0_{Y/S}$. There is a natural section-normalized isomorphism
+\[
+ \Br(Y)[p']/f^*\Br(S)[p']\simeq H^1_{\et}(S,J)[p'].
+\]
+\end{lemma}
+\begin{proof}
+The Jacobian is an abelian scheme and the relative Picard sheaf has its usual degree sequence on this arbitrary base \cite[Theorem~2.4.3]{brauer_BRobert2023AbelianSchemes}. Global functions and units agree with those of the base \cite[Tag~0E0L]{stacks}. The section is a relative degree-one Cartier divisor and splits $P=R^1f_*\Gm=J\oplus\Z$. For $n$ prime to $p$, proper smooth base change identifies $R^2f_*\mu_n$ with $\Z/n$ by degree. The section class maps to $1$, so relative Kummer gives $(R^2f_*\Gm)[n]=0$. Every prime-to-$p$ torsion class in $H^2(Y,\Gm)$ therefore lies in the $F^1$ group of Lemma~\ref{lem-brauer-section-normalization}. Its normalization preserves its order, and the lemma identifies the relative torsion with $H^1(S,P)[p']$.
+
+For every positive integer $n$, $H^0(S,\Z)\to H^0(S,\Z/n)$ is onto: lift the finitely many values of a locally constant function on its open-and-closed fibres. The multiplication-by-$n$ exact sequence therefore gives $H^1(S,\Z)[n]=0$. Taking torsion in $H^1(S,P)=H^1(S,J)\oplus H^1(S,\Z)$ proves the assertion. No vanishing assertion for $H^1(S,\Z)$ on a singular base is needed.
+\end{proof}
+
+\section{The section subspace and the unconditional Kummer comparison}
+This section proves Theorem~\ref{thm-brauer-kummer-all-bases}; its finiteness assertions are equivalences, and no surface Tate hypothesis enters the proof.
+
+\begin{lemma}[Sections over a reduced base]
+\label{lem-brauer-sections-reduced}
+Let $S$ be reduced and finite type over $k=\F_q$, and let $A/S$ be an abelian scheme. Put $C=A(\bar S)$. Then $C/C_{\tors}$ is finitely generated and free, and $\Gamma$ acts on it through a finite quotient. The natural map
+\[
+ C\otimes\Q_\ell\longrightarrow C^{\wedge}_\ell\otimes\Q_\ell
+\]
+is an isomorphism for $\ell\ne p$. If $v:V\to S$ is jointly surjective and $V$ is a finite disjoint union of smooth separated finite-type schemes, restriction is injective both on sections and on sections modulo torsion.
+\end{lemma}
+\paragraph{Proof idea.}
+The section group is detected on finitely many smooth pieces, where Lang--N\'eron supplies finite generation modulo trace. Over $\bar{\F}_q$ the trace points are torsion, so only a finite-rank lattice remains. Finite torsion in each order then identifies the rational section space with its completed version.
+
+\begin{proof}
+The equality locus of two sections of a separated $S$-scheme is closed. If their pullbacks to $V$ agree, their equality ideal vanishes at every geometric point of $S$, and hence is zero because $S$ is reduced. Thus restriction of sections is injective. If the restriction of a section is torsion, one integer kills its restrictions to the finitely many components of $V$. The same equality-locus argument shows that this integer kills the section on $S$. This proves the assertion modulo torsion.
+
+Such a $V$ exists: stratify $S$ into finitely many smooth locally closed reduced pieces over the perfect field $k$, cover these by finitely many affine opens, and take their disjoint union. Over $\bar k$, the sections on each smooth integral piece inject into the rational points of its generic abelian variety. The Lang--N\'eron theorem \cite{LangNeron1959} makes those points finitely generated modulo the image of the $\bar k$-trace \cite[Theorems~2.1 and~7.1]{brauer_BConrad2006}. All $\bar k$-points of the trace are torsion, since the trace descends to a finite field and every such point is defined over a finite extension. The group of sections modulo torsion on each piece is consequently finitely generated. The injection just proved places $C/C_{\tors}$ inside a finite sum of such groups, proving finite generation and freeness. Finitely many representatives of generators are defined over a common finite extension of $k$, so the Galois action on the quotient has finite image.
+
+Let $T=C_{\tors}$. Its $\ell$-primary part has finite cotype. Indeed, the finite \'etale group scheme $A[\ell^n]$ has sections that are determined by their values at one geometric point in each connected component of $\bar S$. Thus $C[\ell]$ is finite-dimensional over $\F_\ell$. A torsion $\ell$-group with finite $\ell$-torsion is a finite group plus finitely many copies of $\Q_\ell/\Z_\ell$; equivalently its Pontryagin dual is a finitely generated $\Z_\ell$-module. The rationalization of its $\ell$-adic completion is zero. The prime-to-$\ell$ part of $T$ is $\ell$-divisible and has zero completion as well. Since the finite free quotient $C/T$ lifts to an abstract splitting of abelian groups, completion followed by rationalization gives precisely $(C/T)\otimes\Q_\ell=C\otimes\Q_\ell$. The isomorphism itself is the natural map and does not depend on this splitting.
+\end{proof}
+
+\begin{lemma}[The smooth-base Kummer splitting]
+\label{lem-brauer-smooth-kummer-splitting}
+If $S/k$ is smooth and separated, the sequence \eqref{eq-brauer-geometric-kummer} is $\Gamma$-equivariantly split.
+\end{lemma}
+\paragraph{Proof idea.}
+The dual abelian scheme turns sections into divisor classes through its Poincar\'e bundle. Multiplication by $a>1$ separates the relevant degree-one Leray term from the other degree-two terms. Ertl--Keller--Qin's divisor retraction can then be projected onto this eigenspace; it need not itself commute with multiplication by $a$.
+
+\begin{proof}
+Let $f:B=A^\vee\to S$ be the dual abelian scheme. Duality and the Poincar\'e bundle identify
+\[
+ \Pic^0_{B/S}=A,\qquad R^1f_*\Q_\ell(1)=V_\ell A
+\]
+\cite[Theorem~1.3.2.3 and Lemma~1.3.2.8]{brauer_Lan2021}. Choose an integer $a>1$. Multiplication $[a]$ on an abelian variety acts by $a^j$ on its degree-$j$ \'etale cohomology, by the exterior-power description \cite[Theorem~15.1]{brauer_MilneAV}. Proper smooth base change gives the same scalar on $R^jf_*\Q_\ell(1)$. In the Leray spectral sequence over $\bar S$, a differential changes $j$ and therefore commutes with distinct scalars. It must vanish. In total degree two the three scalars are $1,a,a^2$, so polynomial projectors in $[a]^*$ split the filtration. In particular the $a$-eigenspace of $H^2(\bar B,\Q_\ell(1))$ identifies naturally with
+\[
+ H^1_{\cts}(\bar S,V_\ell A)=W.
+\]
+
+Write $D_B$ for the divisor-class image of $\Pic(\bar B)\otimes\Q_\ell$ in this total cohomology. The known divisor splitting \cite[Proposition~2.6]{EKQSurface} gives a $\Gamma$-equivariant retraction onto $D_B$. It applies because $B$ is smooth and separated over $k$. If necessary, split the finitely many geometric components after a finite field extension, apply the theorem on each component, and average the resulting retraction over the finite quotient of $\Gamma$.
+
+The zero section makes $\Pic(\bar B)\to\Pic_{\bar B/\bar S}(\bar S)$ surjective: its obstruction is in the kernel of $H^2(\bar S,\Gm)\to H^2(\bar B,\Gm)$, which the section splits. On the relative Picard group, $[a]^*$ is multiplication by $a$ on $A(\bar S)$ and by $a^2$ on the relative N\'eron--Severi quotient; on line bundles from the base it is the identity. Consequently the $a$-eigenspace of $D_B$ is exactly the section subspace $N$.
+
+Here the identification with the Kummer map is compatible with the displayed identification of $W$, not just a dimension count. A section of $A$ pulls back the Poincar\'e line bundle to $B$, normalized on the zero section. \'Etale locally choose its $\ell^n$-division sections. Their differences are a cocycle in $A[\ell^n]=R^1f_*\mu_{\ell^n}$, and the transition line bundles give the same cocycle as the relative first Chern class. Passing to inverse limits identifies the divisor image in the $a$-eigenspace with the Kummer image of $A(\bar S)^{\wedge}_\ell\otimes\Q_\ell$, which equals $N$ by Lemma~\ref{lem-brauer-sections-reduced}.
+
+Let $e_1$ be the polynomial projector onto the $a$-eigenspace and $r$ the retraction onto $D_B$. The map $e_1re_1:W\to N$ is $\Gamma$-equivariant and is the identity on $N$, although $r$ need not commute with $[a]^*$. It splits the geometric Kummer sequence. All divisions occur in $\Q_\ell$; this includes $\ell=2$.
+\end{proof}
+
+\paragraph{Proof idea.} Restrict to finitely many smooth pieces and transfer their retractions through the injective section lattice; no cohomological restriction injection is required. Nilpotent thickenings contribute only $p$-primary errors. The Weil bound removes the degree-zero Hochschild--Serre term, and finite cotype converts the resulting rational comparison into finite integral kernel and cokernel.
+
+\phantomsection\label{proof-kummer-focus}
+\begin{proof}[Proof of Theorem~\ref{thm-brauer-kummer-all-bases}]
+For either $T=S$ or $T=\bar S$, the transition maps of $A(T)/\ell^nA(T)$ are surjective. The groups $H^0(T,A[\ell^n])$ are finite, so their inverse system is Mittag--Leffler and has zero derived inverse limit. Taking inverse limits in the finite Kummer sequences therefore gives
+\[
+ 0\longrightarrow A(T)^{\wedge}_\ell
+ \longrightarrow H^1_{\cts}(T,T_\ell A)
+ \longrightarrow T_\ell H^1_{\et}(T,A)\longrightarrow0.
+\]
+This justifies the completed Kummer sequence used below, before replacing its left term by the rational section space.
+
+First let $S$ be reduced. Choose a finite disjoint union of smooth separated pieces $v:V\to S$ as in Lemma~\ref{lem-brauer-sections-reduced}. Put $N_S=A(\bar S)\otimes\Q_\ell$, $N_V=A(\bar V)\otimes\Q_\ell$, and use $W_S,W_V$ for the corresponding geometric cohomology groups. Restriction gives a commutative diagram of Kummer injections
+\[
+\begin{array}{ccc}
+ N_S&\longrightarrow&W_S\\
+ \big\downarrow&&\big\downarrow\\
+ N_V&\longrightarrow&W_V.
+\end{array}
+\]
+The left vertical map is injective. Both section representations have finite Galois image. Choose any linear retraction $b:N_V\to N_S$ and average it over the common finite image of $\Gamma$ to make it equivariant. Compose restriction $W_S\to W_V$, the equivariant retraction $W_V\to N_V$ of Lemma~\ref{lem-brauer-smooth-kummer-splitting}, and $b$. This composite is the identity on $N_S$ and splits the Kummer sequence on $S$. No injectivity assertion for $W_S\to W_V$ is used.
+
+For general $S$, factor $S_{\mathrm{red}}\hookrightarrow S$ into finitely many square-zero thickenings. The kernel sheaf of sections of a smooth commutative group across such a thickening is its Lie algebra tensored with the square-zero ideal, an additive sheaf killed by $p$. Smoothness gives surjectivity locally on the \'etale site. The long exact cohomology sequences show that the kernels and cokernels on $H^0$ and $H^1$ for $A$ are killed by a power of $p$. Restriction therefore preserves their $\ell$-primary parts, their rational section spaces and their rational $\ell$-adic completions. The \'etale topoi and the finite \'etale sheaves $A[\ell^n]$ are unchanged. The reduced splitting transports to $S$, proving the first assertion in full generality.
+
+We next pass to the arithmetic comparison. Norm over a finite extension identifies
+\[
+ A(S)\otimes\Q_\ell=N^\Gamma.
+\]
+Explicitly, representatives of a finite set of section classes descend to one finite extension. Summing their Galois translates gives the norm, and division by its degree proves the assertion after tensoring with $\Q_\ell$. This also shows that finite-image invariants of the section lattice commute with rationalization.
+
+The continuous Hochschild--Serre sequence gives
+\[
+ 0\longrightarrow H^0(\bar S,V_\ell A)_\Gamma
+ \longrightarrow H^1_{\cts}(S,V_\ell A)
+ \longrightarrow W^\Gamma\longrightarrow0.
+\]
+The first term is zero. Evaluation at a closed point on each connected geometric component embeds $H^0(\bar S,V_\ell A)$ in a finite sum of Tate modules of abelian varieties over finite fields. After a suitable finite field extension, arithmetic Frobenius on these Tate modules has eigenvalues of complex absolute value the square root of the field size, and hence no eigenvalue $1$. This is the Weil bound on degree-one cohomology, with the dual and Frobenius conventions of \cite[Theorem~1.6 and \S1.15]{DeligneSurface} and \cite[Theorem~15.1]{brauer_MilneAV}. The same exclusion holds on the subspace of global sections, so its coinvariants vanish. Thus the edge map is an isomorphism. The completion argument of Lemma~\ref{lem-brauer-sections-reduced}, with the same nilpotent reduction, applies to $A(S)$ as well.
+
+Taking invariants of the split sequence \eqref{eq-brauer-geometric-kummer}, and comparing it with arithmetic Kummer, now gives the natural isomorphism
+\begin{equation}\label{eq-brauer-tate-module-comparison}
+ V_\ell H^1_{\et}(S,A)
+ \xrightarrow{\sim}
+ \bigl(V_\ell H^1_{\et}(\bar S,\bar A)\bigr)^\Gamma.
+\end{equation}
+Kummer and finite-coefficient finiteness show that the $\ell$-torsion of both torsor groups is finite. Their $\ell$-primary parts are therefore of finite cotype. Invariants preserve this property, and invariants commute with the inverse limit defining the Tate module. A homomorphism between such groups that is an isomorphism on rational Tate modules has finite kernel and cokernel, by the structure theorem for their finitely generated $\Z_\ell$ Pontryagin duals. Applying this observation to restriction proves \eqref{eq-brauer-arithmetic-geometric-map}. Vanishing of the rational Tate module of a group of finite cotype is equivalent to finiteness. Arithmetic Kummer, the Hochschild--Serre isomorphism and \eqref{eq-brauer-tate-module-comparison} prove the four equivalences.
+\end{proof}
+
+\section{Relative curves and the role of regularity}
+We now prove the relative-curve comparison without a section and identify exactly where its regularity hypothesis is used.
+
+\begin{proposition}[The relative Brauer group without a section]
+\label{prop-brauer-relative-curve}
+Let $S/\F_q$ be smooth, separated and connected, and let $f:Y\to S$ be a smooth proper morphism with geometrically connected curve fibres and relative Jacobian $J$. For every $\ell\ne p$ there is an isomorphism
+\[
+ V_\ell\bigl(\Br(Y)/\im\Br(S)\bigr)\simeq V_\ell H^1_{\et}(S,J).
+\]
+The kernel of $\Br(S)[\ell^\infty]\to\Br(Y)[\ell^\infty]$ is finite. The following conditions are equivalent:
+\begin{enumerate}[label=(\roman*)]
+\item $(\Br(Y)/\im\Br(S))[\ell^\infty]$ is finite;
+\item $H^1_{\et}(S,J)[\ell^\infty]$ is finite;
+\item $H^1_{\et}(\bar S,\bar J)[\ell^\infty]^\Gamma$ is finite.
+\end{enumerate}
+If $f$ has a section, there is the stronger integral isomorphism
+\[
+ (\Br(Y)/\Br(S))[\ell^\infty]\simeq H^1_{\et}(S,J)[\ell^\infty].
+\]
+\end{proposition}
+\begin{proof}
+The closure of a separable closed point of the generic fibre is a Cartier divisor on the regular total space, by regular local factoriality \cite[Tag~0AG0]{stacks}. Its line bundle has a constant positive fibre degree $d$ \cite[Tag~0B9T]{stacks}; hence the Picard period is finite. Theorem~\ref{thm-brauer-relative-period} gives the rational Tate-module isomorphism, finite prime-to-$p$ comparison errors and a kernel on full base cohomology killed by $d$. Finite coefficients make its $\ell$-primary part finite. Theorem~\ref{thm-brauer-kummer-all-bases} gives (ii)$\Leftrightarrow$(iii), and Lemma~\ref{lem-brauer-section-curve} gives the sectioned assertion.
+\end{proof}
+
+\paragraph{Proof idea.} A finite Picard period produces a line bundle of positive degree. The determinant of cohomology uses that degree to bound the kernel on full base cohomology, so torsion lifts can be recognized correctly. A relative section of the Brauer--Severi scheme kills the torsion in the second higher direct image. Finally the Abel map defined by a degree-$n$ Picard class, together with Jacobian autoduality and zero-section normalization, gives multiplication by $n$ on the relevant edge map and the stated integral error bounds.
+
+\phantomsection\label{proof-period-focus}
+\begin{proof}[Proof of Theorem~\ref{thm-brauer-relative-period}]
+A nonzero degree on $Y$ kills $[P^1]$. Conversely $\omega_{Y/S}$ has degree $2g-2$, and its inverse works for $g=0$. For $g=1$ the map $y\mapsto\mathcal O(y)$ identifies $Y$ with $P^1$ as a $J$-torsor. For finite $n$ choose $x\in P^n(S)$. The map $y\mapsto\mathcal O(ny)-x$ from $Y$ to $J$ is, locally on $S$ for the \'etale topology, multiplication by $n$ followed by a translation on the elliptic curve. Pullback of the zero divisor on $J$ gives a line bundle on $Y$ of degree $n^2$, including when $p\mid n$. Thus in every case at issue there is an actual $L$ of degree $d>0$.
+
+We prove the last assertion on full cohomology. The low-degree Leray sequence represents each base class $\beta$ in the kernel as the obstruction to lifting a section $z\in P(S)$ to a line bundle on $Y$. On the $\Gm$-gerbe $\mathcal G_z$ of its lifts, let $M$ be the universal line on $Y_{\mathcal G_z}$. Scalar inertia acts on $M$ with weight one. The line on $\mathcal G_z$ given by
+\[
+        \det Rf_*(M\otimes L)\otimes(\det Rf_*M)^{-1}
+\]
+has weight $\chi(M_s\otimes L_s)-\chi(M_s)=d$ by Riemann--Roch on each geometric fibre. These determinants can be constructed on each \'etale object of the gerbe and glued: the curve is smooth and proper and the lines are flat, so their pushforwards are perfect and commute with base change \cite[Lemma~36.30.4, tag~0B91]{stacks}; compare the determinant-weight construction in \cite[eq.~(6.1) and Lemma~6.2]{brauer-melo-viviani}. On local trivializations of the gerbe the descent defect of a weight-$d$ line is the $d$th power of the defining $\Gm$ cocycle. Hence $d\beta=0$ in $H^2(S,\Gm)$. In particular, a torsion class on $Y$ which comes from full base cohomology comes from $\Br(S)$: if its order divides $m$, any base lift is killed by $md$.
+
+The sheaf $(R^2f_*\Gm)_{\mathrm{tors}}$ is zero in all residue characteristics. To see this, represent a torsion germ on a sufficiently small affine \'etale $U\to S$ by an actual torsion class on $Y_U$ (shrink also for the annihilating relation). The positive-degree bundle is relatively ample on this family of proper curves, so $Y_U$ has an ample line and Gabber represents the class by an Azumaya algebra \cite[Th.~1.1]{brauer-gabber-azumaya}. On a geometric fibre Tsen splits the algebra. Its Brauer--Severi scheme on that fibre is the projective bundle of quotient lines of some $V$. Choose a very positive line $M_0$ with $V^\vee\otimes M_0$ generated by its sections and $H^1=0$. In rank at least two a general section has no zeros by the dimension-one incidence calculation, giving a line quotient; rank one is immediate. Pulling back the relative Euler sequence gives $H^1$ of the relative tangent along this section equal to zero. The scheme of sections is the open graph locus in the relative Hilbert scheme. The section lifts across small extensions by the tangent-obstruction sequence on the curve and lies in the smooth locus of this scheme over $U$. It therefore exists after \'etale localization of the base. This splits the original Azumaya algebra there. The argument applies to nonreduced $U$; only the obstruction test is made on its geometric fibre.
+
+Every torsion class on $Y$ is consequently in the first Leray filtration. Its edge map, using the full-group kernel bound just proved, induces an injection
+\begin{equation}\label{eq-brauer-abel-edge}
+                         e:B\lhook\joinrel\longrightarrow Q.
+\end{equation}
+The sequence $0\to J\to P\xrightarrow{\deg}\Z\to0$ is exact \'etale locally. The kernel of $H^1(S,J)\to H^1(S,P)$ is $K=\langle[P^1]\rangle$, of order $n$. The group $H^1(S,\Z)$ is torsion-free on any such base: $H^0(S,\Z)\to H^0(S,\Z/m)$ is surjective for every $m$. Hence a torsion element of $H^1(S,P)$ comes from $H^1(S,J)$, and its lift is torsion since $K$ is finite. This gives
+\begin{equation}\label{eq-brauer-abel-picard-quotient}
+                 0\longrightarrow K\longrightarrow G
+                       \xrightarrow{u}Q\longrightarrow0.
+\end{equation}
+
+For positive genus the relative Picard section $x$ itself defines $a_x:Y\to J$, $y\mapsto\mathcal O(ny)-x$, regardless of its own descent obstruction as a line bundle. Write $\epsilon=-\lambda:J\to J^\vee$ for the negative of the canonical principal polarization, in the convention $j_s^*\epsilon=1$ for the local Abel map $j_s(y)=[y-s]$ \cite[Prop.~2.7.9 and Cor.~2.7.10]{brauer_MoretBailly1985}. Locally $a_x$ differs from $[n]j_s$ by a translation. Translations act trivially on the dual and $[n]^*$ acts by $n$. Consequently the composite on Picard sheaves is
+\begin{equation}\label{eq-brauer-abel-degree}
+ \bigl(J\xrightarrow{\epsilon}J^\vee\longrightarrow\Pic_{J/S}
+       \xrightarrow{a_x^*}P\bigr)=\bigl(J\xrightarrow{[n]}J\hookrightarrow P\bigr),
+\end{equation}
+where the right-hand side denotes the composite from $J$. For genus zero both maps from $J$ vanish. Apply Lemma~\ref{lem-brauer-section-normalization} to the zero section of $J\to S$. The uniquely normalized lift from $H^1(S,\Pic_{J/S})$ to the first filtration of $H^2(J,\Gm)$ preserves torsion. Pulling this lift of the image of $\epsilon_*z$ back by $a_x$ defines $\Phi_x(z)$. Naturality gives
+\begin{equation}\label{eq-brauer-abel-compatibility}
+                         e\Phi_x=n u.
+\end{equation}
+Since $e$ is injective, this identity makes $\Phi_x$ independent of $x$. Existence of one such $x$, together with surjectivity of $u$, gives $nQ\subset eB$. Thus the resulting map is the canonical homomorphism $\Phi=e^{-1}nu$, and
+\begin{equation}\label{eq-brauer-abel-finite-errors}
+          Q/eB\text{ is killed by }n,\qquad \ker(u)=K.
+\end{equation}
+If $\Phi_x(z)=0$ then $nz\in K$. For $b\in B$ choose $z$ with $u(z)=e(b)$; injectivity gives $\Phi_x(z)=nb$. This yields
+\begin{equation}\label{eq-brauer-abel-direct-bounds}
+               n^2\ker(\Phi_x)=0,\qquad n\operatorname{coker}(\Phi_x)=0.
+\end{equation}
+For each $\ell\ne p$, the $\ell$-primary subgroups of $G$ and $\Br(Y)$ have finite cotype by Lemma~\ref{lem-brauer-finite-coefficients} and Kummer. Their subquotients of bounded exponent are finite, and only the prime divisors of $n$ occur in the errors. This proves the claims. At every prime, bounded kernels and cokernels also give isomorphisms on rational Tate modules: an injection with cokernel killed by $n$ has a reverse map after multiplication by $n$, and the analogous reverse map for a surjection sends a class to $n$ times any lift. This argument does not require finite cotype at $p$.
+\end{proof}
+
+\begin{remark}[A relative degree-one point]\label{rem-brauer-abel-uniform-errors}
+If $P^1(S)$ is nonempty there is a canonical integral identification $\Br(Y)/f^*\Br(S)\simeq H^1(S,J)_{\rm tors}$ at all primes. More generally, let $I$ generate the degrees of the actual line bundles on $Y$ when the period $n$ is finite. Then
+\[
+                 n\mid I\mid \gcd\bigl(2g-2,\ n(n+1-g)\bigr).
+\]
+Indeed the gerbe of lifts of $x\in P^n(S)$ has determinant of weight $n+1-g$. Thus $(n+1-g)x$ lifts to an actual line bundle, and the relative canonical line supplies the other degree. In genus one the bound is $n^2$. For a smooth regular base the closure of a separable point of the generic fibre gives the positive line bundle used in Proposition~\ref{prop-brauer-relative-curve}. Its degree is divisible by the period in Theorem~\ref{thm-brauer-relative-period}.
+\end{remark}
+
+\begin{example}[The closure of a generic point need not be finite]
+\label{ex-brauer-keller-closure}
+Over any finite field, let $S=\A^2_{x,y}$ and $Y=\PP^1_{[u:v]}\times S$. The generic-fibre point $[u:v]=[x:y]$ has closure
+\[
+ uy-vx=0.
+\]
+On the chart $u\ne0$ this has coordinate ring $k[x,t]$ with $y=xt$, where $t=v/u$; on the chart $v\ne0$ it has coordinate ring $k[y,s]$ with $x=ys$, where $s=u/v$. These charts show that the closure is integral and is the blowup of the origin. Its fibre over $(0,0)$ is all of $\PP^1$, so it is not quasi-finite and not finite over $S$. This contradicts the finiteness-of-closure step in Keller's Lemma~2.17 \cite{brauer_BKeller2016}. Its associated line bundle nevertheless has degree one on every fibre. Proposition~\ref{prop-brauer-relative-curve} uses this degree. Keller's sectioned comparison in the first assertion of Corollary~2.18 follows directly from the section and does not use Lemma~2.17; it is unaffected. The positive-degree replacement above establishes the unsectioned regular-base comparison.
+\end{example}
+
+\begin{remark}[The transgression in Grothendieck's diagram]
+\label{rem-brauer-hochschild-serre-correction}
+For $C=A(\bar S)$, the five-term Hochschild--Serre sequence includes
+\[
+ 0\longrightarrow H^1(\Gamma,C)\longrightarrow H^1(S,A)
+ \longrightarrow H^1(\bar S,\bar A)^\Gamma
+ \xrightarrow{d_2}H^2(\Gamma,C).
+\]
+The last group cannot be removed solely because $\Gamma$ has torsion cohomological dimension one: $C$ need not be torsion. For a finite-rank lattice $M$ with finite continuous Galois action, averaging over finite quotients and the rational-to-torsion sequence give
+\[
+ 0\longrightarrow M^\Gamma\otimes\Q/\Z
+ \longrightarrow(M\otimes\Q/\Z)^\Gamma
+ \longrightarrow H^1(\Gamma,M)\longrightarrow0,
+ \qquad H^2(\Gamma,M)=(M\otimes\Q/\Z)_\Gamma.
+\]
+For $M=\Z$, the latter group is $\Q/\Z$. The displayed identification of $H^1(\Gamma,M)$ on scan~076 omits the first term; scan~079 has the right statement, that $H^1(\Gamma,M)$ is finite. Likewise, invariants of an arbitrary short exact sequence of rational Galois representations need not be right exact. Theorem~\ref{thm-brauer-kummer-all-bases} proves the needed splitting and shows that the arithmetic comparison has finite kernel and cokernel; it does not assert exact surjectivity before these finite errors are removed.
+\end{remark}
+
+\section{Arithmetic unit cups on smooth schemes}
+This section isolates the divisible arithmetic contribution to the Brauer group and proves a finite remainder uniformly over all primes different from $p$.
+
+\begin{lemma}[A uniform finite kernel for unit cups]
+\label{lem-brauer-unit-cup-kernel}
+For every finite-type $\F_p$-scheme $S$, the map $c_S$ in \eqref{eq-brauer-unit-cup} has finite kernel. Its image $C_S$ is a divisible prime-to-$p$ torsion group. No Tate conjecture is used.
+\end{lemma}
+\paragraph{Proof idea.}
+Global units modulo torsion form a lattice by Jaffe's finiteness theorem. A finite set of divisorial valuations detects this lattice, while the cup-residue formula detects the corresponding arithmetic Brauer classes. A full-rank integer matrix therefore bounds the kernel simultaneously at all primes different from $p$.
+
+\begin{proof}
+Let $U_S=\Gamma(S,\mathcal O_S^\times)$ and let $\Lambda_S=U_S/(U_S)_{\tors}$. Units on a reduced finite-type scheme over $\F_p$ form a finitely generated group \cite[Proposition~10.8]{brauer_BJaffe1994}. The kernel of restriction of units to $S_{\mathrm{red}}$ is killed by a fixed power of $p$, since its elements have the form $1+x$ with $x$ nilpotent. It follows that $\Lambda_S$ is finite free. The exact sequence with this free quotient splits as abelian groups, and torsion tensored with $D$ is zero. Hence $U_S\otimes D=\Lambda_S\otimes D$.
+
+Let $K_i$ be the function fields of the finitely many reduced irreducible components of $S$, and $k_i$ their finite constant fields. A unit whose restrictions to all $K_i$ lie in $k_i^\times$ is torsion modulo the nilpotent units, hence torsion. Therefore
+\[
+ \Lambda_S\longrightarrow\bigoplus_i K_i^\times/k_i^\times
+\]
+is injective. Choose normal projective models of the $K_i$. A rational function with zero valuation along every prime divisor on such a model is a global unit and hence a constant. Consequently finitely many divisorial valuations $v_1,\ldots,v_m$ detect the finite-rank lattice $\Lambda_S$. In a chosen basis $u_1,\ldots,u_r$ the matrix $(v_j(u_i))$ has rank $r$ over $\Q$.
+
+Let $d_j$ be the degree over $\F_p$ of the finite constant field of the residue field of $v_j$. The residue of the cup class $\chi\smile\delta(u)$ is $-v_j(u)$ times the restricted arithmetic character in the residue convention of the cited source \cite[\S1.4.1, Proposition~1.4.5 and the following cup-residue formula, p.~37]{brauer_DCTSkorobogatov2019}. Restriction multiplies the normalized character by $d_j$. The arithmetic character group of that constant field injects into the character group of the residue field. Thus an element in $\ker c_S$ is killed by the matrix
+\[
+ (d_jv_j(u_i)):\ D^r\longrightarrow D^m.
+\]
+This integer matrix still has rank $r$. Smith normal form makes its kernel a subgroup of a finite product of $D[e_i]$ for nonzero integers $e_i$, hence finite. This proves the uniform kernel assertion. Finally, $U_S\otimes D$ is divisible and prime-to-$p$ torsion, and its image has the same properties.
+\end{proof}
+
+\begin{lemma}[The smooth prime-uniform quotient]
+\label{lem-brauer-smooth-uniform}
+Assume $\mathsf T_p$. If $T/\F_p$ is smooth and quasi-projective, then $\Br(T)[p']/C_T$ is finite as one group.
+\end{lemma}
+\paragraph{Proof idea.}
+The surface reduction, the smooth-open comparison of Ertl--Keller--Qin and Qin's theorem first control all geometric primes together. Hochschild--Serre identifies the divisible arithmetic remainder with unit cups. A de Jong alteration and Riou's integral trace then transfer the finite quotient to a general smooth quasi-projective scheme, including the primes dividing the alteration degree.
+
+\begin{proof}
+First let $U$ be a nonempty open in a smooth projective geometrically connected variety $Y$ over a finite field $k$ of characteristic $p$. The surface reduction of Kahn, using de Jong--Morrow in positive characteristic, gives divisor Tate for smooth projective varieties at $\ell_0$ \cite[Theorems~6 and~8]{KahnDivisorsSurface}. We use the reduction through Morrow's crystalline eigenspace argument \cite[Proposition~4.1, Lemma~4.2 and Theorem~4.3]{MorrowSurface}, including Kahn's correction of the reduced-divisor Picard weak-Lefschetz shortcut; a reduced hyperplane divisor is not assumed to satisfy that shortcut. The smooth-open comparison and divisor splitting of Ertl--Keller--Qin give
+\[
+ \Br(U_{\bar k})[\ell_0^\infty]^{\Gal(\bar k/k)}\text{ finite}
+\]
+\cite[Proposition~2.6, Theorem~2.7 and its following corollary]{EKQSurface}. Qin's simultaneous-prime theorem now gives
+\begin{equation}\label{eq-brauer-geometric-uniform-finite}
+ \Br(U_{\bar k})[p']^{\Gal(\bar k/k)}\text{ finite}
+\end{equation}
+\cite[Theorem~5.2]{brauer_BQin2021Uniform}.
+
+Put $G=\Gal(\bar k/k)$ and $E=\Gamma(U_{\bar k},\mathcal O^\times)$. Divisors on the boundary give an exact sequence
+\[
+ 0\longrightarrow\bar k^\times\longrightarrow E\longrightarrow N\longrightarrow0,
+\]
+where $N$ is a finite free lattice with finite Galois action. Hilbert~90, the Brauer vanishing of a finite field and torsion cohomological dimension one give $E^G\twoheadrightarrow N^G$ and
+\[
+ H^2(G,E)=H^2(G,N)=(N\otimes\Q/\Z)_G.
+\]
+The last equality follows from $0\to N\to N\otimes\Q\to N\otimes\Q/\Z\to0$, because averaging makes the positive cohomology of $N\otimes\Q$ vanish. The map $N^G\to N_G$ has finite cokernel: it is an isomorphism after tensoring with $\Q$. Tensoring with the divisible group $D$ therefore makes it surjective. Hence the prime-to-$p$ part of $H^2(G,E)$ is generated by $E^G\otimes D$.
+
+Under the Hochschild--Serre edge map to $H^2(U,\Gm)$, these generators are exactly the arithmetic unit cups. This can be seen on the cyclic quotient of order $n$: a fixed unit $u$ sends the standard cyclic two-cocycle with value $1$ on a carry to the cocycle with value $u$ on that carry, which is the cup of the arithmetic character with the Kummer class of $u$. The identification is compatible with changing $n$ and with the fixed cup-order sign.
+
+It remains to control the other arithmetic filtration term. Write $B=\Pic^0_{Y/k,\mathrm{red}}$. Its group $B(\bar k)$ is torsion. The subgroup $L$ of $\Pic(Y_{\bar k})$ generated by the finitely many boundary components is finitely generated, so $F=L\cap B(\bar k)$ is finite. Since line bundles extend from a regular open as Cartier divisors, $\Pic(U_{\bar k})$ is an extension of a finitely generated group $Q$ with finite Galois action by $B(\bar k)/F$. Lang's theorem and $H^2(G,F)=0$ imply $H^1(G,B(\bar k)/F)=0$. The group $H^1(G,Q)$ is finite, by the rational-to-torsion calculation for its free lattice and finite cohomology for its finite torsion. Therefore $H^1(G,\Pic(U_{\bar k}))$ is finite.
+
+Let $K$ be the kernel of the edge map $\Br(U)\to\Br(U_{\bar k})^G$. It is an extension of subquotients of $H^2(G,E)$ and $H^1(G,\Pic(U_{\bar k}))$. The quotient $K[p']/C_U$ is finite by the preceding two paragraphs. Equation~\eqref{eq-brauer-geometric-uniform-finite} then proves $\Br(U)[p']/C_U$ finite.
+
+Now let $T$ be smooth, connected and quasi-projective. After allowing its finite field of constants, an alteration gives a proper generically finite map $g:U\to T$, of degree $d>0$, where $U$ is an open in a smooth projective variety \cite[Theorem~4.1 and Remark~4.2]{brauer_c_dejong1996}. For each $n$ prime to $p$ there is a proper Gysin trace on $H^2(-,\mu_n)$, with
+\begin{equation}\label{eq-brauer-trace-degree}
+ g_*g^*=d.
+\end{equation}
+We require this identity even when $n$ divides $d$. Both schemes are regular and have ample line bundles, so Riou's Gysin construction applies \cite[Proposition~2.5.13, Remark~2.5.14 and Corollary~3.1.2]{brauer_c_riou2014}. The composite on the constant coefficient object is an endomorphism of $\Z/n$ on the connected scheme $T$, hence a scalar. On the dense locus where $g$ is finite flat, Proposition~2.5.13 identifies it with the flat trace, which is multiplication by $d$. This proves \eqref{eq-brauer-trace-degree} on all of $T$ without inverting $d$.
+
+The trace descends to $\Br(-)[n]$. Indeed, a Kummer class of a line bundle on $U$ restricts to zero at its function field. Its trace has zero generic Brauer class on $T$, and is therefore zero by regular generic-point injectivity \cite[Corollary~1.8]{brauer_BGrothendieckBrauerII1966}. The field norm of a unit on $U$ is a global unit on $T$: properness provides centres for all valuations above codimension-one points of $T$, where the unit and its inverse have valuation zero, and normality of $T$ extends the norm and its inverse. The projection formula and the Kummer norm identity therefore give
+\[
+ g_*c_U(u\otimes a)=c_T(N_{k(U)/k(T)}u\otimes a).
+\]
+These identities are compatible over all $n$ prime to $p$. If $e$ kills the finite quotient $\Br(U)[p']/C_U$, then $de$ kills $\Br(T)[p']/C_T$.
+
+Finally, a bounded-exponent quotient by $C_T$ is finite. If $m$ is prime to $p$ and $m\bar b=0$ in this quotient, choose a lift $b$ and use divisibility of $C_T$ to subtract a class $c$ with $mc=mb$. Then $b-c\in\Br(T)[m]$, which is finite by Lemma~\ref{lem-brauer-finite-coefficients}. Remove the $p$-factor from $de$ and apply this argument. A smooth scheme has finitely many disjoint components, so the connected result proves the general case. When a finite field of constants changes from $k$ to $k'$, the normalized arithmetic character is multiplied by $[k':k]$; multiplication by this integer is surjective on $D$, so the cup-image subgroup is unchanged. This also reconciles the calculation over $k$ with the convention based on $\F_p$.
+\end{proof}
+
+\section{Descent of the full localized Brauer quotient}
+We now pass from smooth schemes to arbitrary finite-type bases, using the full group $\mathcal B_S$ throughout the descent. Write $U_{\perf}=\varprojlim_F U$ for the perfection, the inverse limit under absolute Frobenius. A morphism of quasi-compact quasi-separated schemes is a $v$-cover if every map from $\Spec V$, with $V$ a valuation ring, lifts after an injective local extension $V\hookrightarrow W$ of valuation rings \cite[Definitions~2.1 and~3.2]{brauer_BBhattScholze2017}.
+
+\begin{lemma}[A finitely generated restriction kernel]
+\label{lem-brauer-perfect-descent-kernel}
+Let $q:T\to S$ be a morphism of finite-type $\F_p$-schemes such that its perfection $q_{\perf}:T_{\perf}\to S_{\perf}$ is a $v$-cover. Then
+\[
+ \ker(\mathcal B_S\longrightarrow\mathcal B_T)
+\]
+is a finitely generated $R$-module. This applies to a finite affine open cover followed, on each reduced irreducible component, by a proper surjective alteration.
+\end{lemma}
+\paragraph{Proof idea.}
+Perfection converts inverting $p$ into an actual change of scheme. Bhatt--Scholze's line-bundle descent gives the degree-two \'etale-to-$v$ injection needed here. In the \v{C}ech filtration, the restriction kernel is controlled by Picard groups and units of only the first two overlaps, which are finitely generated after localization by Jaffe's theorem.
+
+\begin{proof}
+For a finite-type $\F_p$-scheme $U$, topological invariance of the small \'etale site and cohomology commuting with filtered colimits give
+\begin{equation}\label{eq-brauer-perfect-cohomology}
+ H^i_{\et}(U_{\perf},\Gm)=H^i_{\et}(U,\Gm)\otimes R.
+\end{equation}
+Here the coefficient sheaf corresponds to the colimit of $\Gm$ under $p$th powers; on cohomology these are multiplication by $p$. The relevant hypotheses are quasi-compactness and quasi-separatedness, both satisfied here \cite[Tags~04DY and~073D]{stacks}.
+
+On perfect quasi-compact quasi-separated schemes, Bhatt--Scholze's vector-bundle theorem at Witt length one gives effective $v$-descent for line bundles \cite[Theorem~4.1(ii) and Proposition~4.5]{brauer_BBhattScholze2017}. It follows that $\Gm$ is a $v$-sheaf and
+\[
+ H^1_v(U_{\perf},\Gm)=\Pic(U_{\perf}).
+\]
+Indeed, a $v$-torsor under $\Gm$ glues trivial line bundles by that descent theorem, and every line bundle is already \'etale locally trivial. Work on the $v$-site of perfect quasi-compact quasi-separated schemes over $U_{\perf}$, and let $\epsilon$ be its morphism to the small \'etale site. The preceding assertions say $\epsilon_*\Gm=\Gm$ and $R^1\epsilon_*\Gm=0$, since the \'etale sheafification of the presheaf of Picard groups is zero. The low-degree comparison spectral sequence therefore gives an injection
+\begin{equation}\label{eq-brauer-etale-v-injection}
+ H^2_{\et}(U_{\perf},\Gm)\lhook\joinrel\longrightarrow H^2_v(U_{\perf},\Gm).
+\end{equation}
+No comparison in higher degrees is needed.
+
+Put $T_j=T\times_S\cdots\times_ST$ with $j+1$ factors. Perfection commutes with these fibre products. The \v{C}ech spectral sequence of the $v$-cover is
+\[
+ E_1^{a,b}=H^b_v((T_a)_{\perf},\Gm)
+ \quad\Longrightarrow\quad H^{a+b}_v(S_{\perf},\Gm).
+\]
+The kernel of restriction in degree two is the first step $F^1$ of the resulting filtration: the edge term $E_\infty^{0,2}$ embeds in $E_1^{0,2}$. Its two graded pieces are subquotients of $H^1_v((T_1)_{\perf},\Gm)$ and $H^0_v((T_2)_{\perf},\Gm)$. They are, respectively,
+\[
+ \Pic(T_1)\otimes R,\qquad\Gamma(T_2,\mathcal O^\times)\otimes R.
+\]
+These are finitely generated $R$-modules by the units and Picard results of Jaffe \cite[Proposition~10.8 and Theorem~10.11]{brauer_BJaffe1994}; nilpotent unit kernels disappear on localization. Thus the $v$-cohomology kernel is finitely generated. By \eqref{eq-brauer-perfect-cohomology} and the natural injections \eqref{eq-brauer-etale-v-injection}, the asserted \'etale restriction kernel is a submodule of it, and hence is finitely generated as well.
+
+For the final assertion, Zariski covers and proper surjections are $v$-covers, as is nilpotent reduction after perfection. Their composites and finite disjoint unions give the required cover. A nonseparated $S$ causes no difficulty: the resulting $q$ need not itself be proper over $S$, and the argument uses precisely the stated $v$-cover property.
+\end{proof}
+
+\begin{lemma}[The unit equalizer up to a finite group]
+\label{lem-brauer-unit-equalizer}
+For $q:T\to S$ as in Lemma~\ref{lem-brauer-perfect-descent-kernel}, the middle cohomology of
+\begin{equation}\label{eq-brauer-unit-complex}
+ \Gamma(S,\mathcal O^\times)\otimes D
+ \xrightarrow{q^*}\Gamma(T,\mathcal O^\times)\otimes D
+ \xrightarrow{q_1^*-q_2^*}\Gamma(T_1,\mathcal O^\times)\otimes D
+\end{equation}
+is finite.
+\end{lemma}
+\paragraph{Proof idea.}
+The $v$-sheaf condition supplies an exact equalizer before tensoring. Passing to the finite-rank unit lattices preserves rational exactness. Clearing denominators and applying Smith normal form shows that tensoring with the divisible prime-to-$p$ group introduces only a finite middle cohomology group.
+
+\begin{proof}
+Let $\Lambda_U=\Gamma(U,\mathcal O^\times)/\tors$, a finite free lattice as in Lemma~\ref{lem-brauer-unit-cup-kernel}. The $v$-sheaf property of $\Gm$ on perfect schemes gives an equalizer of the groups of perfected units. Tensoring with $\Q$ therefore makes
+\[
+ \Lambda_S\longrightarrow\Lambda_T\longrightarrow\Lambda_{T_1}
+\]
+exact at its middle term. Tensoring these lattices with $D$ recovers \eqref{eq-brauer-unit-complex}.
+
+For completeness, any complex of finite free lattices that is rationally exact at the middle has finite middle cohomology after tensoring with $D$. Its rational exactness gives a rational contracting identity on the middle term; clearing denominators makes an integer $h>0$ kill that cohomology. The image of the first term tensored with $D$ is divisible. Smith normal form places the middle quotient in a finite product of copies of $D$ and finite groups, whose $h$-torsion is finite. Equivalently, diagonalizing the two maps successively leaves only the kernels of multiplication by finitely many nonzero integers on $D$. This proves the claim and the lemma, simultaneously at all primes different from $p$.
+\end{proof}
+
+\begin{proposition}[Descent of finite generation modulo unit cups]
+\label{prop-brauer-all-base-descent}
+Assume $\mathsf T_p$. Then $\mathcal B_S/C_S$ is a finitely generated $R$-module for every finite-type $\F_p$-scheme $S$.
+\end{proposition}
+\paragraph{Proof idea.}
+A smooth alteration cover gives a finite quotient upstairs and a finitely generated restriction kernel downstairs. The overlap condition for a lifted unit cup is only exact up to a finite group; the preceding two lemmas give one integer clearing this discrepancy for every class. Divisibility then lifts the bounded image to finite bounded-order Brauer classes.
+
+\begin{proof}
+Choose a finite affine open cover of $S$. On each reduced irreducible component choose a proper alteration whose source is smooth and quasi-projective, and take the disjoint union of these sources. This gives $q:T\to S$ with $T$ smooth and quasi-projective and $q_{\perf}$ a $v$-cover. Every \v{C}ech term $T_j$ is still finite type over $\F_p$. Set
+\[
+ K=\ker(\mathcal B_S\to\mathcal B_T).
+\]
+Lemma~\ref{lem-brauer-perfect-descent-kernel} makes $K$ a finitely generated $R$-module. Since $T$ is regular, its full $H^2(T,\Gm)$ is torsion by regular generic-point injectivity, so Lemma~\ref{lem-brauer-smooth-uniform} supplies one integer $N>0$ killing $\mathcal B_T/C_T$.
+
+Take $a\in\mathcal B_S$. There is $u\in\Gamma(T,\mathcal O^\times)\otimes D$ such that
+\[
+ Nq^*a=c_T(u).
+\]
+The two pullbacks of $q^*a$ to $T_1$ agree. By functoriality of cups, $c_{T_1}((q_1^*-q_2^*)u)=0$. The kernel in Lemma~\ref{lem-brauer-unit-cup-kernel} is one finite group, so one integer $M>0$, independent of $a$, makes $(q_1^*-q_2^*)(Mu)=0$. Lemma~\ref{lem-brauer-unit-equalizer} supplies a further fixed integer $L>0$ and an element $v\in\Gamma(S,\mathcal O^\times)\otimes D$ with
+\[
+ LMu=q^*v.
+\]
+Consequently
+\begin{equation}\label{eq-brauer-descent-multiple}
+ LMN\,a-c_S(v)\in K.
+\end{equation}
+
+Consider the induced homomorphism
+\[
+ \mathcal B_S/C_S\longrightarrow\mathcal B_T/q^*C_S.
+\]
+Its kernel is a quotient of $K$, hence finitely generated, and its image is killed by $h=LMN$ by \eqref{eq-brauer-descent-multiple}. That image is finite. Indeed $q^*C_S$ is divisible, so every $h$-torsion element of the target has an $h$-torsion lift in $\mathcal B_T$: if $hb\in q^*C_S$, subtract $c\in q^*C_S$ with $hc=hb$. Since $p$ is invertible on $\mathcal B_T$, its $h$-torsion is its $h'$-torsion for the prime-to-$p$ part $h'$ of $h$. This is the finite group $\Br(T)[h']$ by Lemma~\ref{lem-brauer-finite-coefficients}. The source is therefore an extension of a finite group by a finitely generated $R$-module, and is finitely generated. This proves the assertion on all bases at once.
+\end{proof}
+
+\section{The universal equivalences and the torsor lattice}\label{proof-universal-focus}
+This section proves the reverse surface implication and transfers full localized cohomology to abelian torsors.
+
+\begin{lemma}[Curve pencils detect the surface conjecture]
+\label{lem-brauer-pencil-converse}
+Suppose the whole prime-to-$p$ relative Brauer group is finite for every smooth proper geometrically connected curve family with a section over a nonempty open of $\PP^1_k$, for every finite extension $k/\F_p$. Then $\mathsf T_p$ holds, at every prime different from $p$.
+\end{lemma}
+\paragraph{Proof idea.}
+A pencil on a smooth projective surface becomes a curve family over an open of $\PP^1$ after blowing up its base points. After a finite extension, an exceptional curve supplies a section. This section forces any Brauer class coming from the base to vanish, and generic-point injectivity transfers the conclusion back to the original surface.
+
+\begin{proof}
+Let $Y/k$ be a smooth projective geometrically connected surface. Over $\bar k$, choose two sufficiently ample smooth connected divisors meeting transversely in a nonempty finite set. Geometric Bertini supplies such a pair. Their equations and all intersection points descend to a finite extension $k'/k$. Blowing up their base locus gives a smooth projective surface $Z$, a birational map $b:Z\to Y_{k'}$, and a pencil $h:Z\to\PP^1_{k'}$. An exceptional divisor over a rational base point is a section $e$ of $h$. On a nonempty open $U\subset\PP^1_{k'}$, the restriction $f:X=h^{-1}(U)\to U$ is a smooth proper geometrically connected curve family. This is the sectioned-pencil construction of de Jong \cite[Lemma~4.11 and \S4.12]{brauer_c_dejong1996}.
+
+The natural map
+\[
+ \Br(Y_{k'})[p']\longrightarrow\Br(X)[p']/f^*\Br(U)[p']
+\]
+is injective. If $b^*\beta|_X=f^*\alpha$, pull back along $e|_U$ to obtain $\alpha=(e^*b^*\beta)|_U$. But $e$ extends over $\PP^1_{k'}$, whose Brauer group is zero. The latter assertion follows from Kummer and Hochschild--Serre: $\mathcal O(1)$ generates its geometric Picard group, $H^1(k',\Z)=0$, and $\Br(k')=0$. Thus $\alpha=0$, and regular generic-point injectivity gives $\beta=0$ \cite[Corollary~1.8]{brauer_BGrothendieckBrauerII1966}. No vanishing or finiteness assertion for $\Br(U)$ is required.
+
+The hypothesis makes $\Br(Y_{k'})[p']$ finite. At any $\ell\ne p$, rationalized Kummer therefore makes divisor classes surject onto $H^2(Y_{k'},\Q_\ell(1))$. Here the rationalized $\ell$-adic completion of the Picard group agrees with its tensor product with $\Q_\ell$, by its finite generation after inverting $p$. The Hochschild--Serre edge map onto $H^2(Y_{\bar k},\Q_\ell(1))^{\Gal(\bar k/k')}$ is surjective, since a finite field has continuous $\ell$-cohomological dimension one. This proves divisor Tate over $k'$.
+
+For a class fixed already over $k$, represent it by a $\Q_\ell$-linear combination of divisor classes over $k'$ and take the divisor norm. Its class is $[k':k]$ times the original one. Division by that degree in $\Q_\ell$ proves Tate over $k$. The same argument treats finitely many geometric components after splitting them over a finite extension. Since $k$ and $\ell$ were arbitrary, the asserted universal condition follows.
+\end{proof}
+
+\paragraph{Proof idea.} Descent proves the full localized assertion from surface Tate. The torsion-localization lemma extracts simultaneous-prime finiteness, and the curve-pencil lemma recovers surface Tate from the weakest displayed family assertion. For an arbitrary morphism, the relative Brauer cokernel is finite precisely when it contains no remaining divisible unit-cup contribution. The finite kernel of the unit-cup map translates this into rational surjectivity on global units.
+
+\begin{proof}[Proof of Theorem~\ref{thm-brauer-prime-uniform-equivalence}]
+Proposition~\ref{prop-brauer-all-base-descent} proves (i)$\Rightarrow$(ii). Lemma~\ref{lem-brauer-finite-coefficients} identifies the torsion of $\mathcal B_S/C_S$ with $\Br(S)[p']/C_S$, so (ii)$\Rightarrow$(iii).
+
+Suppose (iii) holds and $f:X\to S$ identifies global units. Naturality of Kummer and cup products gives $C_X=f^*C_S$. Thus the finite group $\Br(X)[p']/C_X$ surjects onto the relative prime-to-$p$ Brauer cokernel. A smooth proper family with geometrically connected fibres has the same units as its base, also over a nonreduced base \cite[Tag~0E0L]{stacks}. This proves (iii)$\Rightarrow$(iv). The families in (iv) include those of Lemma~\ref{lem-brauer-pencil-converse}, which proves (iv)$\Rightarrow$(i).
+
+Assume these equivalent universal conditions, and let $f$ now be arbitrary as in the statement. If (c) holds, the groups in (a) and (b) are quotients of $\Br(X)[p']/C_X$ and $\mathcal B_X/C_X$, respectively. Thus (c) implies (a) and (b).
+
+For the converse, a finite group and a finitely generated $R$-module have no nonzero divisible subgroup. In the latter case a subgroup is finitely generated because $R$ is noetherian; the structure theorem over $R=\Z[1/p]$ shows that its free and finite torsion parts cannot be divisible by every prime different from $p$. If (a) holds, the image of the divisible group $C_X$ in its finite cokernel is zero. Hence $C_X\subset f^*\Br(S)[p']$, and the divisible group $C_X/f^*C_S$ embeds in the finite image of $\Br(S)[p']/C_S$. It is therefore zero. If (b) holds, apply the same argument first to the image of $C_X$ in $\mathcal B_X/f^*\mathcal B_S$, and then to $C_X/f^*C_S\subset f^*\mathcal B_S/f^*C_S$. The last module is an image of the finitely generated module $\mathcal B_S/C_S$. Again $C_X=f^*C_S$.
+
+Finally put $U_S=\Gamma(S,\mathcal O_S^\times)$ and $U_X=\Gamma(X,\mathcal O_X^\times)$. Lemma~\ref{lem-brauer-unit-cup-kernel} says that $c_X:U_X\otimes D\to C_X$ has finite kernel. By naturality, (c) holds precisely when this kernel and the image of $U_S\otimes D$ together generate $U_X\otimes D$. The quotient by that image is divisible; if (c) holds, it is also a quotient of a finite group, so it is zero. Conversely, surjectivity of $U_S\otimes D\to U_X\otimes D$ implies (c). The unit groups modulo torsion are finite free, as in Lemma~\ref{lem-brauer-unit-cup-kernel}. Their cokernel modulo torsion therefore has a finite rank $r$, and right exactness of tensor product identifies the displayed tensor cokernel with $D^r$: torsion groups tensor to zero with $D$. It vanishes exactly when the original unit cokernel is torsion. This proves (c)$\Leftrightarrow$(d), without using $\mathsf T_p$, and completes the morphism criterion.
+\end{proof}
+
+\paragraph{Proof idea.} Use the relative Picard sheaf of the dual abelian scheme to place torsors inside relative full $H^2(\Gm)$. Inversion gives a retraction up to multiplication by $2$, without choosing a polarization. Finite coefficients control that kernel when $p\ne2$, and the allowed localization kills it when $p=2$.
+
+\begin{proof}[Proof of Theorem~\ref{thm-brauer-torsor-lattice}]
+Let $B=A^\vee$, with structure morphism $f:B\to S$ and zero section $e$. The arbitrary-base duality theorem identifies $\Pic^0_{B/S}$ with $A$, without a polarization hypothesis \cite[Theorem~1.3.2.3 and Lemma~1.3.2.8]{brauer_Lan2021}. Put $P=R^1f_*\Gm=\Pic_{B/S}$. There are homomorphisms of \'etale sheaves
+\[
+ i:A\longrightarrow P,\qquad
+ d:P\longrightarrow A,\qquad
+ d([L])=[L\otimes([-1]^*L)^{-1}].
+\]
+On each geometric fibre, inversion acts trivially on the N\'eron--Severi group. Thus the displayed line bundle is fibrewise algebraically trivial, which is the relative $\Pic^0$ condition, including on nonreduced test schemes. On $\Pic^0$ inversion acts by $-1$, so $d\circ i=[2]$. These are the theorem-of-the-square identities for the dual abelian scheme \cite[Corollaries~7.23 and~7.25]{brauer_BMoonenDuality2011}.\footnote{The proof of Corollary~7.23(ii) in the cited text, p.~107, has a sign misprint: the correct identity is $\phi_{[-1]^*L}=\phi_L$. Indeed $\phi_{f^*L}=f^\vee\phi_L f$, and for $f=[-1]$ the two minus signs cancel. The conclusions of Corollaries~7.23 and~7.25 used here are unchanged.}
+
+The kernel of $H^1(S,A)\to H^1(S,P)$ is consequently killed by $2$. If $p\ne2$, it is finite by Lemma~\ref{lem-brauer-finite-coefficients}; if $p=2$, it disappears on tensoring with $R$. Lemma~\ref{lem-brauer-section-normalization} and flatness of localization give an injection
+\[
+ H^1(S,P)\otimes R\lhook\joinrel\longrightarrow
+ \mathcal B_B/f^*\mathcal B_S.
+\]
+Theorem~\ref{thm-brauer-prime-uniform-equivalence} makes this target finitely generated: units on $B$ and $S$ agree, so $C_B=f^*C_S$ and $\mathcal B_B/C_B$ surjects onto it. The image of $H^1(S,A)\otimes R$ is a submodule of a finitely generated module over the noetherian ring $R$, and its kernel is finitely generated by the preceding $2$-torsion argument. Therefore the entire $H^1(S,A)\otimes R$ is finitely generated. Lemma~\ref{lem-brauer-finite-coefficients} identifies its torsion and its finite free quotient.
+
+Conversely, suppose prime-to-$p$ torsor finiteness holds for the relative Jacobians in the stated smaller class. Lemma~\ref{lem-brauer-section-curve} gives prime-to-$p$ relative Brauer finiteness for those curve families, and Lemma~\ref{lem-brauer-pencil-converse} gives $\mathsf T_p$. This proves (iv)$\Rightarrow$(i). The forward argument proves (i)$\Rightarrow$(ii), Lemma~\ref{lem-brauer-finite-coefficients} gives (ii)$\Rightarrow$(iii), and restriction to the indicated Jacobians gives (iii)$\Rightarrow$(iv). This completes the equivalence.
+\end{proof}
+
+\begin{corollary}[Relative Picard torsion on a singular base]
+\label{cor-brauer-relative-picard-torsion}
+Assume $\mathsf T_p$, and let $f:X\to S$ be any smooth proper geometrically connected curve family over a finite-type $\F_p$-scheme. Then
+\[
+ H^1_{\et}(S,\Pic_{X/S})[p']
+\]
+is finite, even if its degree-one Picard torsor has infinite order.
+\end{corollary}
+\begin{proof}
+Write $J=\Pic^0_{X/S}$ and $P=\Pic_{X/S}$. The exact sequence $0\to J\to P\to\Z\to0$ identifies the kernel of $H^1(S,P)\to H^1(S,\Z)$ with the quotient of $H^1(S,J)$ by the image of $H^0(S,\Z)$. After tensoring with $R$, this is a quotient of the finitely generated module in Theorem~\ref{thm-brauer-torsor-lattice}. Its torsion is finite. The group $H^1(S,\Z)$ is torsion-free by the argument in Lemma~\ref{lem-brauer-section-curve}, so all prime-to-$p$ torsion in $H^1(S,P)$ lies in this kernel. This proves the result without assuming that the image of the degree boundary is finite.
+\end{proof}
+
+\begin{corollary}[Equivalent formulations at one fixed prime]
+\label{cor-brauer-fixed-prime-equivalences}
+Fix primes $p\ne\ell$, and put
+\[
+ R_\ell=\Z_{(\ell)},\qquad D_\ell=\Q_\ell/\Z_\ell,
+ \qquad \mathcal B_{S,\ell}=H^2_{\et}(S,\Gm)\otimes R_\ell.
+\]
+Let $C_{S,\ell}\subset\mathcal B_{S,\ell}$ be the image of
+the arithmetic unit-cup map
+$\Gamma(S,\mathcal O_S^\times)\otimes D_\ell
+\to\mathcal B_{S,\ell}$, with the convention of
+\eqref{eq-brauer-unit-cup}. The following conditions are equivalent:
+\begin{enumerate}[label=(\roman*)]
+\item The universal surface condition $\mathsf T_p$ holds.
+\item For every finite-type $\F_p$-scheme $S$, the module
+      $\mathcal B_{S,\ell}/C_{S,\ell}$ is finitely generated
+      over $R_\ell$.
+\item For every such $S$, the group
+      $\Br(S)[\ell^\infty]/C_{S,\ell}$ is finite.
+\item For every proper finite-type $\F_p$-scheme $S$,
+      the full module $\mathcal B_{S,\ell}$ is finitely
+      generated over $R_\ell$.
+\item For every smooth proper geometrically connected curve
+      family $f:X\to S$ over a finite-type $\F_p$-scheme,
+      the cokernel of
+      $\Br(S)[\ell^\infty]\to\Br(X)[\ell^\infty]$
+      is finite.
+\item For every abelian scheme $A/S$ over a finite-type
+      $\F_p$-scheme, $H^1_{\et}(S,A)[\ell^\infty]$ is finite.
+\end{enumerate}
+In (v), it is enough to require the assertion for smooth
+projective curve families over smooth separated finite-type
+bases over finite extensions of $\F_p$. It is already enough
+to require it for families with a section over nonempty opens
+of $\PP^1_k$, for every finite extension $k/\F_p$.
+In (vi), it is enough to require the assertion for the relative
+Jacobians of this last class of families.
+
+Under these conditions, every finite-type morphism whose map on
+global units has torsion cokernel has finite $\ell$-primary Brauer cokernel, and
+\[
+ H^1_{\et}(S,A)\otimes R_\ell
+\]
+is finitely generated for every abelian scheme over every
+finite-type base. For every smooth proper geometrically
+connected curve family $X\to S$,
+$H^1_{\et}(S,\Pic_{X/S})[\ell^\infty]$ is finite, even if
+the degree-one Picard torsor has infinite order. No regularity,
+reducedness or separation hypothesis is imposed except in the
+explicitly restricted test class above.
+\end{corollary}
+\begin{proof}
+Exact localization gives
+\[
+ (\mathcal B_S/C_S)\otimes_R R_\ell
+   =\mathcal B_{S,\ell}/C_{S,\ell},
+\]
+since $D\otimes_R R_\ell=D_\ell$ and cup products commute with localization. Theorems~\ref{thm-brauer-prime-uniform-equivalence} and~\ref{thm-brauer-torsor-lattice} therefore prove all forward implications and the final module and morphism assertions. Proper schemes have finite reduced units, so their unit-cup groups vanish. Lemma~\ref{lem-brauer-finite-coefficients} gives (ii)$\Rightarrow$(iii).
+
+Either (iii) or (iv), applied to smooth projective surfaces, gives finite $\ell$-primary Brauer groups. Rational Kummer and Hochschild--Serre then give divisor Tate at $\ell$, and Lemma~\ref{lem-surface-prime} identifies it with $\mathsf T_p$. The proof of Lemma~\ref{lem-brauer-pencil-converse} applies to the single $\ell$-primary group: its injection and norm argument do not use any other prime. Thus the smallest test class in (v) already implies $\mathsf T_p$. Lemma~\ref{lem-brauer-section-curve} takes the smallest Jacobian class in (vi) to that test class. The relative Picard assertion is Corollary~\ref{cor-brauer-relative-picard-torsion} at $\ell$.
+\end{proof}
+
+\section{The characteristic and period restrictions}
+\subsection{An explicit characteristic-two obstruction}
+
+\begin{example}[An explicit characteristic-two obstruction]
+\label{thm-brauer-characteristic-two}
+Let $S=\Spec\F_2[t]$, let
+\[
+ E:\quad Y^2Z+YZ^2=X^3,\qquad O=[0:1:0],
+\]
+and let $f:X=E\times_{\F_2}S\to S$. There are explicit injections
+\begin{equation}\label{eq-brauer-characteristic-injections}
+ \F_2[t]/\F_2[t^2]
+ \lhook\joinrel\longrightarrow H^1_{\et}(S,E_S)[2]
+ \lhook\joinrel\longrightarrow
+ (\Br(X)/f^*\Br(S))[2].
+\end{equation}
+The quotient on the left is an additive quotient, with basis the classes of $t^{2r+1}$, $r\geq0$. Its basis classes are represented by the torsors $z^2=t^{2r+1}$ under $\alpha_2=\ker(F:\Ga\to\Ga)$, pushed out by the explicit inclusion
+\[
+ \alpha_2\longrightarrow E,\qquad a\longmapsto[a:1:0].
+\]
+Consequently the relative Brauer group is infinite, although $S$ and $X$ are smooth and $f$ is a smooth proper curve with a section.
+\end{example}
+
+The displayed Brauer arrow on cote~12, scan~079 is literally unqualified, but it occurs in a discussion of $\ell$-primary groups, and a margin on that scan explicitly excludes residue characteristics for the higher-cohomology question. Example~\ref{thm-brauer-characteristic-two} refutes the literal assertion if it includes the characteristic. It does not refute the prime-to-characteristic reading. The latter has the exact universal surface-Tate condition of Theorems~\ref{thm-brauer-prime-uniform-equivalence} and~\ref{thm-brauer-torsor-lattice}.
+
+\paragraph{Proof idea.} The equation gives an explicit Frobenius kernel, but its group law must also be checked: the local inverse determines the quadratic term and identifies the kernel with $\alpha_2$. The fppf Frobenius sequence on $\A^1$ then supplies infinitely many torsors. Section normalization lifts them to Brauer classes of order two, without a prime-to-characteristic Kummer argument.
+
+\begin{proof}[Proof of Example~\ref{thm-brauer-characteristic-two}]
+The homogeneous equation $Y^2Z+YZ^2+X^3$ has partial derivatives $X^2,Z^2,Y^2$, which have no common projective zero. Thus $E$ is a smooth plane cubic with origin $O=[0:1:0]$. Frobenius $F:E\to E$ is finite flat of degree two: the curve is smooth over $\F_2$, the function-field degree is two, and a finite dominant map of smooth curves is flat. Its twist is $E$ itself because the equation is defined over $\F_2$.
+
+On the chart $Y=1$, set $u=X/Y$ and $v=Z/Y$, so $v+v^2=u^3$ and $O=(0,0)$. The inverse image of $O$ under Frobenius is cut out by $u^2=v^2=0$; the equation then gives $v=0$. Its coordinate algebra is $\F_2[u]/(u^2)$. We check its group law as well. The formal group law has the shape
+\[
+ \mathcal F(u_1,u_2)=u_1+u_2+c\,u_1u_2+\text{terms of total degree at least three}.
+\]
+There are no other terms in only one variable, because zero is the identity. On the affine equation $y^2+y=x^3$, inversion sends $(x,y)$ to $(x,y+1)$. In the parameter at $O$ it therefore sends $u$ to $u/(1+v)=u+O(u^4)$, since $v\in(u^3)$. Substitution into $\mathcal F(u,[-1]u)=0$ forces $c=0$. Modulo $u_1^2=u_2^2=0$, all higher mixed terms vanish. Thus the group law on $\ker F$ is addition, and
+\begin{equation}\label{eq-brauer-alpha-two}
+ \alpha_2\xrightarrow{\sim}\ker F,\qquad a\longmapsto[a:1:0].
+\end{equation}
+This gives an exact sequence of fppf sheaves on $S$
+\[
+ 0\longrightarrow\alpha_{2,S}\longrightarrow E_S\xrightarrow{F}E_S\longrightarrow0.
+\]
+
+Every morphism $\A^1_{\F_2}\to E$ extends to $\PP^1_{\F_2}$ by properness and the valuative criterion on the smooth complete curve. Such a morphism is constant: a nonconstant one would embed the function field of the genus-one curve into $\F_2(t)$, contradicting L\"uroth's theorem, which also excludes inseparable maps here. Thus $E_S(S)=E(\F_2)$, and Frobenius is the identity on this group. The long exact fppf cohomology sequence gives an injection
+\[
+ H^1_{\fppf}(S,\alpha_2)\lhook\joinrel\longrightarrow H^1_{\fppf}(S,E_S).
+\]
+The exact sequence $0\to\alpha_2\to\Ga\xrightarrow{z\mapsto z^2}\Ga\to0$ and affine vanishing for the additive sheaf give
+\[
+ H^1_{\fppf}(S,\alpha_2)=\F_2[t]/\F_2[t^2]
+ =\bigoplus_{r\geq0}\F_2\,[t^{2r+1}].
+\]
+The equality follows coefficient by coefficient for every polynomial. It is an infinite-dimensional additive quotient; multiplication of cosets is not being asserted. A polynomial $g(t)$ represents the torsor $\Spec\F_2[t,z]/(z^2-g(t))$, with the action $z\mapsto z+a$. Its contracted product with $E_S$ via \eqref{eq-brauer-alpha-two} is the specified abelian torsor. Smooth-group torsors have \'etale local sections, so their degree-one fppf and \'etale cohomologies agree. Since $\alpha_2$ is killed by $2$, these classes lie in $H^1_{\et}(S,E_S)[2]$, proving the first injection.
+
+For $f:X=E\times S\to S$, the origin splits the relative Picard sheaf as $P=E_S\oplus\Z$. It therefore injects $H^1(S,E_S)[2]$ into $H^1(S,P)[2]$. Lemma~\ref{lem-brauer-section-normalization}, which applies to full $H^2(\Gm)$ also in characteristic two, assigns to each class $\xi$ a unique normalized lift $b_\xi\in H^2(X,\Gm)$ killed by $2$. Thus $b_\xi$ is a Brauer class, not just a class in a quotient that happens to be torsion. Its image modulo $f^*\Br(S)$ is injective: if $b_\xi=f^*a$, pullback along the origin gives $a=0$ and then $\xi=0$. This is the second injection in \eqref{eq-brauer-characteristic-injections}.
+
+Equivalently, one may describe the normalized lift using the Poincar\'e bundle on $E\times E$, rigidified along both origins. Transition points for an \'etale trivialization of the torsor $\xi$ give rigidified degree-zero line bundles on overlaps of $E\times S$. Their tensor compatibilities give the corresponding gerbe class; the normalization is exactly its trivialization at the origin. Lemma~\ref{lem-brauer-section-normalization} fixes this class uniquely and preserves its order. The infinite basis above now proves infinitude of the relative Brauer group.
+\end{proof}
+
+\subsection{An infinite-period torsor on a singular surface}
+The next example shows why the full localized torsor group can have a nonzero free part and why a positive-degree relative Picard class cannot be assumed on a singular base. Pinching constructions for abelian torsors have precedents in Raynaud \cite{Raynaud1970} and Brion \cite[Examples~5.2--5.4]{brauer-brion-normal}.
+
+\begin{example}[An infinite-period torsor on a singular projective surface]
+\label{ex-brauer-singular-infinite-period}
+Let
+\[
+ E_5:\quad y^2z+yz^2+x^3+x^2z=0
+ \ \subset T=\PP^2_{\F_2},\qquad O=[0:1:0].
+\]
+There is a reduced, geometrically connected projective surface
+$S/\F_2$ and a smooth proper genus-one scheme $X\to S$ which is
+a torsor under $(E_5)_S$ of infinite order. Every global line bundle
+on $X$ has relative degree zero. In particular $X\to S$ is not
+projective, and the positive-degree line bundle used in
+Proposition~\ref{prop-brauer-relative-curve} need not exist on a
+singular base.
+\end{example}
+\paragraph{Proof idea.} Glue two projective planes along an elliptic cubic. The closed-cover sequence for the constant elliptic sheaf injects the elliptic endomorphism group into torsor cohomology. Gluing trivial torsors by the identity realizes its infinite-order element as a scheme, and the degree-component Picard torsors force every line bundle to have relative degree zero.
+
+\begin{proof}
+The derivatives of the displayed cubic are $x^2,z^2,y^2+x^2$.
+Their ideal is $(x^2,y^2,z^2)$, so they have no common geometric
+projective zero. Thus $E_5$ is an elliptic curve with origin $O$.
+Its affine equation is $y^2+y=x^3+x^2$; both values of $x\in\F_2$
+admit both values of $y$, so $\#E_5(\F_2)=5$.
+
+Form the pushout $S=T\amalg_{E_5}T$. It has the explicit description
+\[
+ S=\Spec_T\bigl(\mathcal O_T\oplus\mathcal O_T(-3)\bigr),
+\]
+where the algebra structure uses the cubic section
+$f:\mathcal O_T(-3)\to\mathcal O_T$. On an affine trivialization,
+with coordinate domain $R$ and nonzero equation $f$, it is
+\begin{equation}\label{eq-brauer-singular-pushout-algebra}
+ R[t]/(t^2-ft)\xrightarrow{\sim}R\times_{R/(f)}R,
+ \qquad a+bt\longmapsto(a,a+fb).
+\end{equation}
+The map is injective because $fb=0$ implies $b=0$, and its image
+is exactly the pairs congruent modulo $f$. The local descriptions
+glue: the multiplication on $\mathcal O_T\oplus\mathcal O_T(-3)$
+is $(a,b)(c,d)=(ac,ad+bc+fbd)$ in a trivialization. This is the
+scheme pushout of the two closed immersions, also as in
+\cite[Lemma~37.67.8, tag~0B7M]{stacks}.
+It is reduced since its algebra embeds in a product of domains.
+It is finite locally free of rank two over $T$, hence projective
+over $\F_2$, and has dimension two. Its two geometric components
+are projective planes meeting along the geometrically connected
+curve $E_5$, so $S$ is geometrically connected.
+
+Put $A=(E_5)_S$. Write $i_1,i_2:T\to S$ for the component
+inclusions and $i_E:E_5\to S$ for their intersection. On the small
+\'etale site there is an exact sequence
+\begin{equation}\label{eq-brauer-singular-closed-cover}
+ 0\longrightarrow A\longrightarrow
+ i_{1*}(E_5)_T\oplus i_{2*}(E_5)_T
+ \xrightarrow{\mathrm{res}_1-\mathrm{res}_2}
+ i_{E*}(E_5)_{E_5}\longrightarrow0.
+\end{equation}
+For right exactness, pass to a strict henselian local ring of $S$
+at a geometric point of the intersection. Its component rings and
+their common quotient are local henselian rings. A map from the
+common quotient to $E_5$ factors through a smooth affine open of
+$E_5$: choose an affine open containing the image of the closed
+point, whose inverse image is then the entire local scheme.
+Smooth henselian lifting extends this map to either component
+\cite[Lemma~15.13.3, tag~0H74]{stacks}.
+Taking zero on the other component proves surjectivity on stalks.
+The kernel assertion follows from
+\eqref{eq-brauer-singular-pushout-algebra}, whose pushout
+description persists under flat \'etale base change. Away from the
+intersection exactness is immediate.
+
+Every morphism $T\to E_5$ is constant. Indeed, after algebraic
+closure its restriction to each projective line is constant:
+a nonconstant map $\PP^1\to E_5$ would contradict L\"uroth's
+theorem, including in the inseparable case. Any two geometric
+points of $T$ lie on a line, so the entire map is constant;
+evaluation at a rational point makes its value rational.
+Rigidity for abelian varieties, after subtracting the value at
+$O$, gives
+\[
+ A(T)=E_5(\F_2),\qquad
+ A(E_5)=E_5(\F_2)\oplus\End_{\F_2}(E_5).
+\]
+Thus the cokernel of the difference of restrictions on global
+sections in \eqref{eq-brauer-singular-closed-cover} is
+$\End_{\F_2}(E_5)$. The cohomology boundary injects it into
+$H^1_{\et}(S,A)$. In particular
+\[
+ \alpha=\delta(1_{E_5})\in H^1_{\et}(S,A)
+\]
+has infinite order: for every nonzero integer $m$, including
+integers divisible by $2$, the endomorphism $[m]$ of $E_5$ is a
+nonconstant finite isogeny of degree $m^2$.
+
+To represent this class by a scheme, take $X_i=E_5\times T$ and
+glue their restrictions $E_5\times E_5$ by the identity on one
+side and by
+\[
+ (a,t)\longmapsto(a+t,t)
+\]
+on the other. Both attaching maps are closed immersions, so their
+pushout $X$ exists in schemes
+\cite[Lemma~37.67.8, tag~0B7M]{stacks}.
+The induced morphism $X\to S$ is smooth by
+\cite[Lemma~37.67.9(4), tag~0CYY]{stacks}.
+It is also locally the trivial $A$-torsor. To see this directly,
+work over a strict henselian local neighborhood of a point of
+$S$. The translation parameter on the intersection lifts to one
+component by the same smooth lifting argument as above.
+Translate that component by the negative of the lift. The
+attaching maps become the identity, and the resulting pushout is
+$E_5\times S$ on this neighborhood. Finite presentation descends
+the lift and trivialization to an \'etale neighborhood.
+These translations identify $X$ with the $A$-torsor of class
+$\pm\alpha$, the sign depending only on the gluing convention.
+Properness and geometrically connected genus-one fibres follow
+\'etale locally from the trivial family $E_5\times S\to S$.
+
+Let $L$ be a global line bundle on $X$. Its degree on the fibres
+is locally constant: Euler characteristic is locally constant
+for a finitely presented sheaf flat over the base in a proper
+finitely presented family
+\cite[Lemma~36.32.2, tag~0B9T]{stacks},
+and on a genus-one fibre the degree of $L$ is its Euler
+characteristic
+\cite[Definition~33.44.1, tag~0AYR]{stacks}.
+Connectedness of $S$ therefore gives one integer degree $d$.
+The relative Picard sheaf in degree $d$ is obtained by \'etale
+descent from $\Pic^d(E_5)$, so its construction does not assume
+that $X\to S$ is projective. Under $E_5\simeq E_5^\vee$,
+translation by $a$ acts on $\Pic^d(E_5)$ by translation by
+$\pm da$, as follows by summing the points of a degree-$d$
+divisor. Consequently $\Pic^d_{X/S}$ is an $A$-torsor of class
+$\pm d\alpha$. The line bundle $L$ gives a section of this
+torsor, forcing $d\alpha=0$. Since $\alpha$ has infinite order,
+$d=0$. A relatively ample line bundle would have positive
+degree on every fibre, so $X\to S$ is not projective.
+\end{proof}
+
+\section*{Authorship and license}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, wrote the mathematics and the text. Gemini~4 Neon (Google) at extra high effort proofread the whole paper. No human has checked this paper. This paper is dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0 Universal}.
+
+\begingroup\small\raggedright\begin{thebibliography}{99}
+
+\bibitem{YuanSurface}
+X.~Yuan, \emph{Positivity of Hodge bundles of abelian varieties over some function fields}, Compos. Math. 157 (2021), 1964--2000. \url{https://doi.org/10.1112/S0010437X21007430}. Theorem~1.1, Theorem~1.6, Lemma~4.2, Theorems~4.3 and~4.5, and \S4.2. Locators for arXiv:1808.03960v1: Theorem~1.6, p.~7; \S4.2, pp.~44--46.
+
+\bibitem{PoonenSurface}
+B.~Poonen, \emph{Bertini theorems over finite fields}, Ann. of Math. (2) 160 (2004), 1099--1127.
+\url{https://doi.org/10.4007/annals.2004.160.1099}.
+Theorem~1.1, author PDF p.~2; its simultaneous-use argument is Yuan's \S4.2, Step~4.
+
+\bibitem{SGAOneSurface}
+A.~Grothendieck et al., \emph{Rev\^etements \'etales et groupe fondamental (SGA~1)}, corrected edition, Documents Math\'ematiques~3, Soci\'et\'e Math\'ematique de France, 2003.
+Expos\'e~V, Corollary~1.5 and the Corollary~1.8 following Proposition~1.8, Expos\'e~IX, Theorem~6.1 and Corollary~6.4; Expos\'e~X, Theorem~1.3, Corollaries~1.4 and~3.3--3.4; Expos\'e~XI, Proposition~1.1, \S2, Theorem~2.1, Proposition~6.4, Corollary~6.6, Propositions~6.7--6.8 and Corollary~6.10.
+
+\bibitem{SGATwoSurface}
+A.~Grothendieck et al., \emph{Cohomologie locale des faisceaux coh\'erents et th\'eor\`emes de Lefschetz locaux et globaux (SGA~2)}, corrected edition, Documents Math\'ematiques~4, Soci\'et\'e Math\'ematique de France, 2005.
+Expos\'e~XII, Corollary~3.5.
+
+\bibitem{SGASevenSurface}
+A.~Grothendieck et al., \emph{Groupes de monodromie en g\'eom\'etrie alg\'ebrique (SGA~7~I)}, Lecture Notes in Mathematics~288, Springer, 1972.
+Expos\'e~IX, \S1.1, formulas~(1.1.1)--(1.1.3), p.~321; Proposition~3.5 and Remark~3.5.1, pp.~350--351.
+
+\bibitem{KleimanSurface}
+S.~L.~Kleiman, \emph{The standard conjectures}, in \emph{Motives}, Proc. Sympos. Pure Math. 55, Part~1, American Mathematical Society, 1994, 3--20.
+\S5, especially p.~17, for the surface Hodge index theorem in arbitrary characteristic.
+
+\bibitem{DeligneSurface}
+P.~Deligne, \emph{La conjecture de Weil.~I}, Publ. Math. IH\'ES 43 (1974), 273--307.
+\url{https://www.numdam.org/item/PMIHES_1974__43__273_0/}.
+trace formula~(1.5.1), p.~275, and Theorem~(1.6), p.~276, for Frobenius polynomials and weights. Section~1.15, p.~279, is used for open varieties.
+
+\bibitem{MorrowSurface}
+M.~Morrow, \emph{A variational Tate conjecture in crystalline cohomology}, J. Eur. Math. Soc. 21 (2019), no.~11, 3467--3511.
+\url{https://doi.org/10.4171/JEMS/907}; arXiv:1408.6783.
+Theorem~4.3, author arXiv PDF pp.~27--28, with the history of the statement (de Jong, \emph{Tate conjecture for divisors}, unpublished note). Proposition~4.1 and Lemma~4.2 are also used.
+
+\bibitem{AmbrosiSurface}
+E.~Ambrosi, \emph{A note on the behaviour of the Tate conjecture under finitely generated field extensions}, Pure Appl. Math. Q. 14 (2018), no.~3--4, 515--527.
+arXiv:1810.06480v3; Corollary~1.2.3, author p.~2, with Conjecture~1.1.1 and the definition of $T(K,i,\ell)$, author p.~1.
+
+\bibitem{brauer-gabber-azumaya}
+A.~J. de Jong, \emph{A result of Gabber}, Theorem~1.1, p.~1. \url{https://www.math.columbia.edu/~dejong/papers/2-gabber.pdf}.
+
+\bibitem{stacks}
+The Stacks Project Authors, \emph{The Stacks Project}. \url{https://stacks.math.columbia.edu/}. Specific results are identified by their stable tags in the text.
+
+\bibitem{brauer_BQin2021Uniform}
+Qin, Yanshuai. On geometric {Brauer} groups and {Tate--Shafarevich} groups. arXiv:2012.01681v2, 6 December 2021, Theorem~5.2 and proof, author pp.~14--15. \url{https://arxiv.org/abs/2012.01681v2}.
+
+\bibitem{EKQSurface}
+V.~Ertl, T.~Keller and Y.~Qin, \emph{Comparison of different Tate conjectures}, arXiv:2012.01337v4, 1 August 2025.
+\url{https://arxiv.org/abs/2012.01337v4}.
+Remark~4.13, author p.~56; cited for its description of Yuan's reduction. Proposition~2.6, author pp.~14--15, and Theorem~2.7, author pp.~15--16, supply the divisor-class splitting and its Brauer interpretation.
+
+\bibitem{brauer_BBhattScholze2017}
+Bhatt, Bhargav and Scholze, Peter. Projectivity of the {Witt} vector affine {Grassmannian}. Author PDF; arXiv:1507.06490v3, 21 February 2017. \url{https://people.mpim-bonn.mpg.de/scholze/Witt.pdf}.
+
+\bibitem{brauer_BJaffe1994}
+Jaffe, David B. Coherent functors, with application to torsion in the {Picard} group. arXiv:alg-geom/9410009v1, 1994. \url{https://arxiv.org/abs/alg-geom/9410009v1}.
+
+\bibitem{KahnDivisorsSurface}
+Kahn, Bruno. Sur la conjecture de {Tate} pour les diviseurs. Essential Number Theory 2 (2023), 83--92; arXiv:2205.05287v3, 1 February 2023. \url{https://webusers.imj-prg.fr/~bruno.kahn/preprints/Tate-pour-les-diviseurs-ENT.pdf}. Theorems~6 and~8 (published numbering).
+
+\bibitem{brauer_c_riou2014}
+Riou, Jo\"el. Classes de {Chern}, morphismes de {Gysin}, puret\'e absolue. Ast\'erisque 363--364 (2014), Expos\'e XVI, pp. 301--349. \url{https://www.numdam.org/item/AST_2014__363-364__301_0.pdf}.
+
+\bibitem{brauer_c_dejong1996}
+de Jong, A. Johan. Smoothness, semi-stability and alterations. Publ. Math. IHES 83 (1996), 51--93. \url{https://www.numdam.org/item/PMIHES_1996__83__51_0.pdf}.
+
+\bibitem{brauer_DCTSkorobogatov2019}
+Colliot-Th{\'e}l{\`e}ne, Jean-Louis and Skorobogatov, Alexei N. The Brauer--Grothendieck group. Author draft dated 31 October 2019. \url{https://www.imo.universite-paris-saclay.fr/~jean-louis.colliot-thelene/BGgroup_book.pdf}.
+
+\bibitem{brauer_BGrothendieckBrauerII1966}
+Grothendieck, Alexander. Le groupe de {Brauer}: {II}. Th{\'e}ories cohomologiques. S\'eminaire Bourbaki, Expos\'e 297 (1966), pp. 287--307. \url{https://www.numdam.org/item/SB_1964-1966__9__287_0.pdf}.
+
+\bibitem{brauer_BRobert2023AbelianSchemes}
+Robert, Damien. Theory of abelian varieties and their moduli spaces. Author draft dated 7 March 2023. \url{https://www.math.u-bordeaux.fr/~damienrobert/pro/publications/books/avtheory.pdf}.
+
+\bibitem{brauer_BMoonenDuality2011}
+Moonen, Ben and van der Geer, Gerard and Edixhoven, Bas. Abelian varieties: Chapter {VII}, Duality. Chapter VII, Duality, dated 15 September 2011. \url{https://www.math.ru.nl/personal/bmoonen/BookAV/DualAV2.pdf}.
+
+\bibitem{brauer_Lan2021}
+Kai-Wen Lan. \emph{Arithmetic compactifications of PEL-type Shimura varieties}. Thesis, 2008; author revision dated 14~March~2021. Theorem~1.3.2.3 and Lemma~1.3.2.8. \url{https://www.kwlan.org/articles/cpt-PEL-type-thesis-revision-dense.pdf}.
+
+\bibitem{brauer_BConrad2006}
+Conrad, Brian. Chow's {$K/k$}-image and {$K/k$}-trace, and the {Lang--N\'eron} theorem. Enseign. Math. 52 (2006), 37--108; author PDF dated 17 June 2006. \url{https://virtualmath1.stanford.edu/~conrad/papers/Kktrace.pdf}.
+
+\bibitem{brauer_BKeller2016}
+Keller, Timo. On the Tate--Shafarevich group of abelian schemes over higher dimensional bases over finite fields. Manuscripta Math. 150 (2016), 211--245; author PDF dated 18 December 2016; arXiv:1410.5293v2 is dated 25 May 2016. \url{https://www.timo-keller.de/articles/TateShafarevich.pdf}.
+
+\bibitem{brauer_Welters1995}
+Gerald E. Welters. On the \'etale cohomology of torsors for abelian schemes. \emph{Tohoku Mathematical Journal}~47 (1995), 297--326. Propositions~4.6 and~4.10, pp.~323--324. \url{https://doi.org/10.2748/tmj/1178225519}.
+
+\bibitem{brauer_DeligneFinitude}
+Pierre Deligne. Th\'eor\`emes de finitude en cohomologie $\ell$-adique. In \emph{Cohomologie \'etale (SGA~$4\frac12$)}, Lecture Notes in Mathematics~569, Springer, 1977. Theorem~1.1 and Corollary~1.10, pp.~233 and~236. \url{https://publications.ias.edu/sites/default/files/Number32.pdf}.
+
+\bibitem{brauer_MilneAV}
+J.~S. Milne, \emph{Abelian varieties}, author text dated 2 January 2022, Theorem~15.1, pp.~27--28. \url{https://www.jmilne.org/math/xnotes/AVs.pdf}.
+
+\bibitem{brauer_MoretBailly1985}
+Laurent Moret-Bailly. M\'etriques permises. In \emph{S\'eminaire sur les pinceaux arithm\'etiques : la conjecture de Mordell}, \emph{Ast\'erisque}~127 (1985), 29--87. Proposition~2.7.9 and Corollary~2.7.10, p.~43. \url{https://www.numdam.org/item/AST_1985__127__29_0.pdf}.
+
+\bibitem{brauer_Groth12}
+Alexander Grothendieck. Unpublished notes, Montpellier Grothendieck archive, cote~12. PDF pages~071 and~073--082, especially pages~075 and~079 (archival folios~74 and~78); the PDF page is one greater than the archival folio. \url{https://grothendieck.umontpellier.fr/12.pdf}. Archive catalogue: \url{https://grothendieck.umontpellier.fr/archives-grothendieck/}.
+
+\bibitem{brauer_Yuan2020}
+X.~Yuan, \emph{Comparison of arithmetic Brauer groups with geometric Brauer groups}, arXiv:2011.12897v2 (2020), Theorem~1.3, pp.~3--4; introduction, pp.~1--2. \url{https://arxiv.org/abs/2011.12897v2}.
+
+\bibitem{brauer_GeisserTS}
+T.~H. Geisser, \emph{Tate's conjecture and the Tate--Shafarevich group over global function fields}, arXiv:1801.02406v2 (2018), Theorem~1.1, pp.~1--2. \url{https://arxiv.org/abs/1801.02406v2}.
+
+\bibitem{brauer_GuptaKrishna}
+Gupta, Rahul and Krishna, Amalendu. Duality theorem over finite fields and applications to {Brauer} groups. J. Algebra 693 (2026), 450--509. \url{https://doi.org/10.1016/j.jalgebra.2025.12.025}.
+
+\bibitem{brauer-melo-viviani}
+M. Melo and F. Viviani, The Picard group of the compactified universal Jacobian, \emph{Documenta Mathematica} 19 (2014), 457--507, eq.~(6.1) and Lemma~6.2. \url{https://doi.org/10.4171/DM/453}.
+
+\bibitem{brauer-brion-normal}
+M.~Brion, Some basic results on actions of nonaffine algebraic groups, in \emph{Symmetry and Spaces}, Progr. Math. 278 (2010), 1--20; Examples 5.2--5.4 in the author version. \url{https://arxiv.org/abs/math/0702518}.
+
+\bibitem{brauer_GillibertGillibert2019}
+Gillibert, Jean and Gillibert, Pierre. On the splitting of the Kummer exact sequence. \emph{Publications math\'ematiques de Besan\c{c}on. Alg\`ebre et th\'eorie des nombres}, no.~2 (2019), 19--27. Corollary~1.2 and Proposition~1.4. \url{https://doi.org/10.5802/pmb.34}.
+
+\bibitem{VerdierLeray}
+J.-L. Verdier, \emph{Cohomologie dans les topos}, SGA~4, tome~2, Lecture Notes in Mathematics~270, Springer, 1972, Expos\'e~V, Proposition~5.3 and equation~(5.3.1). The Leray spectral sequence and its local proof are the input; the section-normalized lifting argument is given here.
+
+\bibitem{LangNeron1959}
+S.~Lang and A.~N\'eron, \emph{Rational points of abelian varieties over function fields}, Amer. J. Math. 81 (1959), 95--118.
+
+\bibitem{Milne1975}
+J.~S. Milne, \emph{On a conjecture of Artin and Tate}, Ann. of Math. (2) 102 (1975), no.~3, 517--533.
+
+\bibitem{Raynaud1970}
+M.~Raynaud, \emph{Faisceaux amples sur les sch\'emas en groupes et les espaces homog\`enes}, Lecture Notes in Mathematics~119, Springer-Verlag, Berlin, 1970.
+
+\bibitem{Tate1966}
+J.~Tate, \emph{On the conjectures of Birch and Swinnerton-Dyer and a geometric analog}, S\'eminaire Bourbaki, Vol.~1965/1966, Expos\'e~306, pp.~415--440.
+
+\end{thebibliography}\endgroup
+\end{document}

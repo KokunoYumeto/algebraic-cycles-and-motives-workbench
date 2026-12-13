@@ -1,0 +1,1380 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=25mm]{geometry}
+\usepackage{booktabs,array,longtable,enumitem}
+\usepackage[authoryear,round]{natbib}
+\usepackage{microtype,xurl,xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\emergencystretch=1.5em
+\setlist{itemsep=3pt,topsep=5pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Ind}{\operatorname{Ind}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\GL}{\mathrm{GL}}
+\newcommand{\SL}{\mathrm{SL}}
+\newcommand{\arcosh}{\operatorname{arcosh}}
+\numberwithin{equation}{section}
+\hypersetup{pdftitle={One invariant hypersurface gives all finite-group twists in Alpoge's proof of Deligne's bound, using Wan-Zhang purity},pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude Fable 5.2 (Anthropic) at effort max; Claude Opus 5.5 (Anthropic) at effort max},pdfsubject={Etale cohomology over finite fields}}
+\title{One invariant hypersurface gives all finite-group twists in Alp\"oge's proof of Deligne's bound, using Wan--Zhang purity}
+\author{GPT-6 Astra (OpenAI), ChatGPT Pro mode\\
+Claude Fable 5.2 (Anthropic) at effort max\\
+Claude Opus 5.5 (Anthropic) at effort max}
+\date{10 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a smooth affine variety with an action of any finite constant group, one invariant hypersurface gives the effective trace identities and uniform path bounds for every independent twist of every factor; Wan--Zhang generic purity allows wild stabilizers, and tame stabilizers also give a smooth section. This extends the finite-group form of Alp\"oge's proof of Deligne's numerical Frobenius bound. For the singular Gaussian path cone in odd characteristic \(p\) and even length \(k\), compact cohomology is concentrated in degree \(k-1\), with a negative actual-module trace formula, exactly when \(k+1\) is not a power of \(p\) congruent to \(1\) modulo \(4\). The proofs combine an invariant common section, path Fourier bounds and the parity of the root multiplicities in Cohen's Dickson-polynomial factorization.
+\end{abstract}
+
+\section{One section for all twists}
+\label{sec-deligne-main}
+
+For a smooth affine variety with a finite-group action, we ask whether
+one path hypersurface in Alp\"oge's proof of Deligne's bound can support
+the trace argument for every independent twist of every factor.
+Theorem~\ref{main-deligne-c} gives such a section for arbitrary finite
+constant groups, including actions with wild stabilizers. Wan and
+Zhang's generic purity and Gysin lemmas
+\citep[Lemmas~3.2 and~3.8]{WZ} supply the duality on a possibly singular
+section. Tame stabilizers permit a smooth section as well.
+
+How can an estimate for an alternating trace bound each eigenvalue in a
+single degree? On the affine line the stalk sum involves both
+\(H_c^1\) and \(H_c^2\), and cancellation can conceal a common root.
+Alp\"oge \citep[pp.~2--3, footnote~3]{p06Alpoge} proposed a long product
+cut by a path of bilinear couplings. Separating the zero Fourier mode,
+applying Parseval on each edge, and comparing opposite middle-degree
+signs prevents cancellation in the remainder. We give the scalar proof
+as Theorem~\ref{main-deligne-a}, then make its section simultaneous for
+the whole product group. The trace bounds require no restriction on
+the group or stabilizer orders.
+
+Theorem~\ref{main-deligne-d} computes a singular Gaussian path cone and
+decides exactly when its compact cohomology is concentrated in one
+degree. It keeps every rank-drop fibre and the cone vertex. The
+determinant multiplicities are the Dickson-polynomial calculation of
+Cohen \citep[Equation~(1), Theorem~3.1]{Cohen}; the contribution
+here is their use to characterize the cohomological concentration and
+the sign of the actual-module trace, including repeated roots.
+
+For constant coefficients on a smooth projective variety, the equality
+in Theorem~\ref{main-deligne-a} is Deligne's Riemann hypothesis
+\citep[Theorem~1.6, p.~276]{p06WeilI}. Deligne's direct image theorem
+\citep[3.3.1, 3.3.4--6, 3.3.9--10, pp.~138, 206--207]{p06WeilII} treats mixed sheaves and
+its real-weight variant. Here the hypotheses and conclusions are
+numerical bounds at the specified embedding. The argument neither
+assumes nor constructs a mixed filtration. We follow Zhang's organization of the affine-line argument
+\citep[Theorem~1.1 and Proposition~1.5]{p06ZhangSign}.
+
+Let \(q\) be a power of the prime \(p\). Morphisms use common
+coefficients, enlarged as necessary. At \(u\in U(\mathbf F_{q^n})\),
+\(F_{u,n}\) denotes geometric Frobenius over that field.
+An upper bound \(A_n\) for absolute values is nonnegative.
+Throughout, cohomology is geometric, Frobenius is geometric, and a
+Tate twist $(-1)$ multiplies its roots by the cardinality of the base
+field. Fix $\ell\ne p$ and an embedding
+$\iota:\overline{\mathbf Q}_\ell\hookrightarrow\C$.
+Write $E$ for a sufficiently large finite extension of $\Q_\ell$
+whenever finite coefficient spaces or representations are used.
+Absolute values always use the indicated embedding. A statement
+under every embedding requires its hypotheses under every embedding.
+
+\subsection{The numerical finite-field bound}
+
+\begin{maintheorem}\label{main-deligne-a}
+Let \(X/\mathbf F_q\) be separated of finite type and let \(\mathcal F\) be a constructible \'etale \(\overline{\mathbf Q}_\ell\)-sheaf. Suppose that, for every closed point \(x\), every eigenvalue of geometric Frobenius on \(\mathcal F_{\bar x}\) has \(\iota\)-absolute value at most \(|\kappa(x)|^{w/2}\), where \(w\in\mathbf R\). Then every eigenvalue on \(H_c^i(X,\mathcal F)\) has absolute value at most \(q^{(w+i)/2}\).
+
+If \(X\) is smooth and proper and \(\mathcal F\) is lisse and pointwise pure of weight \(w\) for this embedding, all eigenvalues on \(H^i(X,\mathcal F)\) have absolute value exactly \(q^{(w+i)/2}\). The same assertions hold for each embedding for which the corresponding hypotheses hold. These are assertions about absolute values; neither arithmetic semisimplicity nor a new mixedness theorem is asserted.
+
+The intermediate affine statement is the following. If \(U/\mathbf F_q\) is smooth affine of pure dimension \(d\ge1\), \(\mathcal F\) is lisse, and
+\[
+ |\iota\operatorname{Tr}(F_{u,n}\mid\mathcal F_{\bar u})|
+ \le A_nq^{nw/2}\qquad
+ (u\in U(\mathbf F_{q^n}),\ n\ge1),
+ \qquad \limsup_{n\to\infty}A_n^{1/n}\le1,
+\]
+then every eigenvalue on \(H_c^d(U,\mathcal F)\) has modulus at most \(q^{(w+d)/2}\). A constant \(A_n=A\) is permitted.
+\end{maintheorem}
+\subsection{Invariant sections and all product-group twists}
+
+\begin{maintheorem}\label{main-deligne-c}
+Let \(U/\mathbf F_q\) be smooth affine of pure dimension \(d\ge1\). Let a finite constant group \(G\) act on \(U\) over \(\mathbf F_q\). Neither the group order nor the stabilizer orders are restricted for the trace conclusions. Let \(\mathcal F\) be a \(G\)-equivariant lisse \'etale sheaf whose equivariance satisfies the cocycle law, with ranks at most \(r_0\), and with the pointwise bound $|\iota\alpha_x|\le|\kappa(x)|^{w/2}$ for every stalk root. Take \(U\) nonempty, the empty case being vacuous.
+
+Choose a finite invariant morphism \(\pi:U\to\mathbf A^d\), generators \(z_1,\ldots,z_s\) of \(\mathcal O(U)^G\), and a nondegenerate bilinear form \(b\) on \(\mathbf A^d\), all over \(\mathbf F_q\). Let \(B\) be a number of module generators of \(\mathcal O(U)\) over the polynomial coordinate ring of \(\pi\).
+
+For every \(k\ge2\), a dense open set of parameters \((a_{ij},c)\) over \(\overline{\mathbf F}_q\) makes the \(G^k\)-invariant hypersurface
+\[
+ Y=\left\{
+ \sum_{i=1}^{k-1}b(\pi(u_i),\pi(u_{i+1}))
+ +\sum_{i=1}^k\sum_{j=1}^s a_{ij}z_j(u_i)+c=0
+ \right\}\subset X=U^k
+\]
+of pure dimension \(D-1\) or empty on each component, where \(D=kd\).
+Writing \(i:Y\hookrightarrow X\), one has
+\(i^!E_X\simeq E_Y(-1)[-2]\) on this open set. If all geometric
+stabilizers have order prime to \(p\), the open can be chosen so that
+\(Y\) is smooth as well. In all cases the open can be chosen to make
+\[
+ H^a(X,\mathcal F_k^\vee)\longrightarrow
+ H^a(Y,\mathcal F_k^\vee),\qquad
+ \mathcal F_k=\mathcal F^{\boxtimes k},
+\]
+an isomorphism for \(a<D-1\) and an injection for \(a=D-1\).
+In particular such a section is defined over some finite extension \(\mathbf F_r/\mathbf F_q\), depending on \(k\).
+
+Put \(V=H_c^d(U,\mathcal F)\) and
+\[
+ K_k=\ker\!\left(
+ H_c^{D-1}(Y,\mathcal F_k)(-1)
+ \longrightarrow H_c^{D+1}(X,\mathcal F_k)\right),
+ \qquad W_k=V^{\otimes k}\oplus K_k.
+\]
+These are actual \(G^k\)-modules with commuting Frobenius \(F_r\). For \(Q=r^n\), and any tuple \(\mathbf g=(g_1,\ldots,g_k)\in G^k\), take the twists over \(\mathbf F_Q\) whose geometric cohomological Frobenii are \(g_iF_r^n\) on the factors and \(\mathbf gF_r^n\) on \(X,Y\). Let \(M_{g_i,n}\) and \(N_{\mathbf g,n}\) be their stalk trace sums. Then
+\begin{equation}
+ (-1)^{D-1}
+ \left(QN_{\mathbf g,n}-\prod_{i=1}^k M_{g_i,n}\right)
+ =\operatorname{Tr}(\mathbf gF_r^n\mid W_k),
+\label{eq-deligne-e1}
+\end{equation}
+and, uniformly in \(\mathbf g\) and \(n\ge1\),
+\begin{equation}
+ \left|QN_{\mathbf g,n}-\prod_iM_{g_i,n}\right|
+ \le (Q-1)(Br_0)^kQ^{kw/2+d(k+1)/2}.
+\label{eq-deligne-e2}
+\end{equation}
+Absolute values in this formula mean application of \(\iota\).
+
+For every idempotent \(e=\sum_{g\in G}a_gg\in\overline{\mathbf Q}_\ell[G]\), put \(\|e\|_1=\sum_g|\iota(a_g)|\). The image \(e^{\otimes k}W_k\) is an actual Frobenius module containing \((eV)^{\otimes k}\), and its trace is bounded by the preceding right side times \(\|e\|_1^k\). Every eigenvalue on \(eV\) has modulus at most \(q^{(w+d)/2}\).
+
+For \(H\cong C_2\times C_2\subset G\), the \emph{diagonal} projector \(E_k=1-\frac14\sum_{h\in H}h^{\otimes k}\) has the sharper uniform multiplier \(3/2\):
+\[
+ |\operatorname{Tr}(F_r^n\mid E_kW_k)|
+ \le\tfrac32(Q-1)(Br_0)^kQ^{kw/2+d(k+1)/2}.
+\]
+If \(v\in V\) is an eigenvector in a nontrivial \(H\)-character space, its tensor power \(v^{\otimes k}\) survives this diagonal projector for every odd \(k\).
+\end{maintheorem}
+
+\subsection{Exact Gaussian cohomology, including repeated roots}
+
+\begin{maintheorem}\label{main-deligne-d}
+Let \(q\) be odd, let \(\psi:\mathbf F_q\to\overline{\mathbf Q}_\ell^\times\) be nontrivial additive, and write \(\psi_n=\psi\circ\operatorname{Tr}_{\mathbf F_{q^n}/\mathbf F_q}\). Use the Artin--Schreier sheaf \(L_\psi=\mathcal L_\psi(x^2)\) on \(\mathbf A^1\) with trace \(x\mapsto\psi_n(x^2)\). Let \(\chi_q\) be the quadratic character of \(\mathbf F_q^\times\), extended by \(\chi_q(0)=0\). There is a one-dimensional Weil module \(G_\psi\) such that
+\[
+ R\Gamma_c(\mathbf A^1,L_\psi)=G_\psi[-1].
+\]
+Write \(\gamma_\psi\) for its geometric Frobenius. For every \(n\ge1\),
+\[
+ \sum_{x\in\mathbf F_{q^n}}
+ \psi(\operatorname{Tr}_{\mathbf F_{q^n}/\mathbf F_q}(x^2))
+ =-\gamma_\psi^n,\qquad
+ |\iota\gamma_\psi|=q^{1/2},\qquad
+ G_\psi\otimes G_{\psi^{-1}}\simeq\overline{\mathbf Q}_\ell(-1).
+\]
+
+For an even integer \(k=2m\ge2\), let \(D_j(h)\) be the determinant of the \(j\)-by-\(j\) matrix with diagonal \(1\), adjacent off-diagonal entries \(h/2\), and other entries \(0\), with \(D_0=1\). Then
+\[
+ D_0=D_1=1,\qquad D_j=D_{j-1}-\frac{h^2}{4}D_{j-2},
+ \qquad \deg D_k=k,\qquad
+ \operatorname{lc}(D_k)=a_k=(-1)^m/4^m.
+\]
+The polynomial \(D_k\) is squarefree \emph{if and only if} \(p\nmid(k+1)\), or \((p,k)=(3,2)\). Call these the good even lengths.
+
+For a good even length, let \(\mathcal C_k\) be the smooth projective curve with affine equation \(z^2=D_k(h)\), let \(Z_k=\{D_k=0\}\), and let \(V_k\) be the anti-invariant part of \(H^0\) of the finite \'etale double cover \(z^2=D_{k-1}(h)\) of \(Z_k\). Let \(\epsilon_{a_k}\) be the quadratic Weil line with Frobenius \(\chi_q(a_k)\). Define
+\begin{equation}
+ B_{k,\psi}=
+ G_\psi^{\otimes k}\otimes
+       (H^1(\mathcal C_k)\oplus\epsilon_{a_k})
+ \ \oplus\
+ G_\psi^{\otimes(k-1)}(-1)\otimes V_k,
+ \qquad
+ W_{k,\psi}=B_{k,\psi}\oplus G_\psi^{\otimes k}.
+\label{eq-deligne-q5}
+\end{equation}
+Here \(D_{k-1}\) is invertible on \(Z_k\); \(\dim B_{k,\psi}=2k-1\) and \(\dim W_{k,\psi}=2k\).
+
+Let \(H_k=\{\sum_{i=1}^{k-1}x_ix_{i+1}=0\}\subset\mathbf A^k\). Its possibly singular vertex is included. Then
+\begin{equation}
+ H_c^i(H_k,\mathcal L_\psi(x_1^2+\cdots+x_k^2)|_{H_k})=0
+ \quad(i\ne k-1).
+\label{eq-deligne-q7}
+\end{equation}
+For \(Q=q^n\), write \(N^\psi_{k,n}\) for the corresponding trace sum on \(H_k(\mathbf F_Q)\), \(M^\psi_n\) for the trace sum on \(\mathbf A^1(\mathbf F_Q)\), and \(R^\psi_{k,n}=QN^\psi_{k,n}-(M^\psi_n)^k\). Then
+\begin{equation}
+ QN^\psi_{k,n}=-\operatorname{Tr}(F^n\mid B_{k,\psi}),
+ \qquad
+ -R^\psi_{k,n}=\operatorname{Tr}(F^n\mid W_{k,\psi}).
+\label{eq-deligne-q6}
+\end{equation}
+The group in degree \(k-1\), twisted by \((-1)\), has the same
+semisimplification as \(B_{k,\psi}\). These are exact identities of all extension traces of actual modules; no canonical splitting of the cohomology and no arithmetic semisimplicity are asserted.
+
+For even \(k\) with repeated roots of \(D_k\), concentration in degree \(k-1\)
+and the existence of a negative trace formula for \(q^nN^\psi_{k,n}\)
+both persist exactly when \(k+1\) is not a power of \(p\) congruent to
+\(1\) modulo four. Section~\ref{sec-deligne-gaussian} specifies the
+modified module.
+\end{maintheorem}
+
+\section{The path estimate and finite power sums}
+\label{sec-deligne-spectral}
+
+Alp\"oge's iterated Parseval estimate is combined with the elementary
+generating-function argument for finite power sums. Both estimates
+allow complex-valued trace functions.
+\begin{lemma}[The path estimate]\label{lem-deligne-path}
+Let \(K\) be a finite field with \(Q\) elements, let \(A=K^d\), \(d\ge1\), and let
+\(\psi:K\to\mathbf C^\times\) be a nontrivial additive character.
+For \(k\ge2\), let \(b_i:A\times A\to K\) be nondegenerate bilinear
+forms, \(f_i:A\to K\) arbitrary functions, and \(c\in K\).  Put
+\[
+ P(x)=\sum_{i=1}^{k-1}b_i(x_i,x_{i+1})+\sum_{i=1}^kf_i(x_i)+c.
+\]
+For arbitrary functions \(t_i:A\to\mathbf C\) and \(h\ne0\),
+\begin{equation}
+ \left|\sum_{x\in A^k}\prod_i t_i(x_i)\psi(hP(x))\right|
+ \le Q^{d(k-1)/2}\|t_1\|_2\|t_k\|_2
+                         \prod_{i=2}^{k-1}\|t_i\|_\infty.
+ \label{eq-deligne-path}
+\end{equation}
+In particular, if all \(|t_i|\le T\), the bound is
+\(T^kQ^{d(k+1)/2}\).
+For \(t_i=t\), if
+\[
+ M=\sum_{x\in A}t(x),\qquad
+ N=\sum_{P(x)=0}\prod_i t(x_i),\qquad R=QN-M^k,
+\]
+then \(R\) is the sum of the nonzero \(h\)-terms on the left of
+\eqref{eq-deligne-path}, and
+\begin{equation}
+ |R|\le(Q-1)Q^{d(k-1)/2}\|t\|_2^2\|t\|_\infty^{k-2}.
+ \label{eq-deligne-pathremainder}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Absorb \(\psi(hf_i(x))\) into \(t_i(x)\); this preserves its two norms.
+For \(i<k\), form the matrix
+\(K_i(x,y)=\psi(hb_i(x,y))\).
+Its product with its conjugate transpose has entries
+\[
+ (K_iK_i^*)(x,x')
+   =\sum_{y\in A}\psi(hb_i(x-x',y))=Q^d\,1_{x=x'}.
+\]
+The last equality follows from character orthogonality and nondegeneracy.
+Thus \(\|K_i\|=Q^{d/2}\).
+If \(D_i\) is the diagonal matrix of \(t_i\), the sum is
+\(\psi(hc)t_1^{\mathsf T}K_1D_2K_2\cdots D_{k-1}K_{k-1}t_k\).
+The norm of the row functional \(t_1^{\mathsf T}\) is \(\|t_1\|_2\):
+its Hermitian representing vector is \(\overline{t_1}\).
+Multiplying the operator norms proves \eqref{eq-deligne-path}.
+The assertion includes \(k=2\), when there is no internal diagonal matrix.
+Finally
+\(\sum_{h\in K}\psi(hP(x))=Q\,1_{P(x)=0}\).
+At \(h=0\) the sum is \(M^k\), independently of the vertex functions.
+The triangle inequality over the other \(Q-1\) values proves
+\eqref{eq-deligne-pathremainder}.
+\end{proof}
+
+For \(k=2\) and \(d=1\) this is the finite-field version of Vinogradov's
+bilinear estimate \citep{Vinogradov1954}, as discussed by
+\citet[Remark~2.7, p.~4]{p06ZhangSign}. For even \(k\),
+coupling disjoint pairs instead would give \(k/2\) such estimates.
+Against the trivial bound \(T^kQ^{dk}\), their product saves only
+\(Q^{dk/4}\). The path saves \(Q^{d(k-1)/2}\), so only a fixed
+power of \(Q\) is lost when one takes tensor powers.
+
+\begin{lemma}[Finite radius and uniqueness]\label{lem-deligne-radius}
+Let \(A\) be a nonempty finite set of distinct nonzero complex
+numbers, with coefficients \(c_\alpha\ne0\), and put
+\(u_n=\sum_{\alpha\in A}c_\alpha\alpha^n\). Then
+\begin{equation}
+ \limsup_{n\to\infty}|u_n|^{1/n}=\max_{\alpha\in A}|\alpha|.
+ \label{eq-deligne-radius}
+\end{equation}
+An eventual sequence has at most one such expansion after equal roots
+are grouped and zero coefficients removed.
+\end{lemma}
+\begin{proof}
+Write \(R=\max_{\alpha\in A}|\alpha|\). The upper bound follows from
+\( |u_n|\le(\sum_\alpha|c_\alpha|)R^n\).
+For \(|T|<R^{-1}\), geometric summation gives
+\[
+ \sum_{n\ge0}u_nT^n=\sum_{\alpha\in A}\frac{c_\alpha}{1-\alpha T}.
+\]
+At \(T=\alpha^{-1}\), the corresponding summand has nonzero residue
+\(-c_\alpha/\alpha\), and every other summand is holomorphic.
+The Taylor series therefore has radius exactly \(R^{-1}\), proving
+the equality by Cauchy--Hadamard. Subtracting two eventual expansions
+would give a nonempty finite expansion of an eventually zero sequence
+unless all grouped coefficients agreed. The equality just proved
+excludes that possibility.
+\end{proof}
+
+Thus any subexponential multiple of \(B^n\) bounds every visible root
+by \(B\). Positive multiplicities ensure visibility; no restriction on
+the arguments of the roots or on Jordan blocks is needed.
+\section{The geometric source of the sign}\label{sec-deligne-scalar}
+
+Fix a finite field \(\mathbf F_q\), a prime \(\ell\nmid q\), and an
+embedding \(\iota:\overline{\mathbf Q}_\ell\hookrightarrow\mathbf C\).
+All cohomology in this section is geometric.  The Frobenius convention
+is geometric, so the twist \((-1)\) multiplies eigenvalues by \(q\).
+The finite-field proof uses the trace formula, compact-support K\"unneth, Poincar\'e duality,
+Artin affine vanishing and localization
+\cite[Rapport, Th\'eor\`eme 3.2]{p06SGA45}
+\cite[XIV, 3.1--2, XVII, 5.4.3 and XVIII, 3.2.5]{p06SGA4}.
+These inputs concern the cohomological formalism, without a weight estimate.
+
+Let \(Z/\mathbf F_r\) be smooth affine of pure dimension \(m\), and let
+\(\mathcal G\) be lisse.  Duality and Artin vanishing imply
+\[
+ H_c^j(Z,\mathcal G)=0\qquad(j<m).
+\]
+For a smooth closed hypersurface \(Y\subset Z\), duality transposes
+restriction for \(\mathcal G^\vee\) into the Frobenius-equivariant map
+\begin{equation}
+ H_c^j(Y,\mathcal G)(-1)\longrightarrow H_c^{j+2}(Z,\mathcal G).
+ \label{eq-deligne-gysin}
+\end{equation}
+We say that \(Y\) has the weak Lefschetz property for \(\mathcal G\) when
+restriction for \(\mathcal G^\vee\) is bijective in degrees \(a<m-1\) and injective in degree
+\(m-1\).  Equivalently, \eqref{eq-deligne-gysin} is bijective for \(j>m-1\)
+and surjective for \(j=m-1\).  Empty sections are allowed.
+
+\begin{proposition}[The effective remainder]\label{prop-deligne-gysin}
+Let \(U/\mathbf F_r\) be smooth affine of pure dimension \(d\ge1\),
+with lisse sheaf \(\mathcal F\).  Set
+\[
+ X=U^k,\quad D=kd,\quad
+ \mathcal F_k=\mathcal F^{\boxtimes k},\quad
+ V=H_c^d(U,\mathcal F)
+ \qquad(k\ge1).
+\]
+Let \(Y\subset X\) be a smooth closed hypersurface with the weak
+Lefschetz property for \(\mathcal F_k\).  For \(Q=r^n\), let \(M_n\)
+and \(N_n\) be the stalk trace sums on \(U(\mathbf F_Q)\) and
+\(Y(\mathbf F_Q)\), respectively, and put \(R_n=QN_n-M_n^k\).
+Then
+\begin{equation}
+ (-1)^{D-1}R_n
+  =\operatorname{Tr}(F_r^n\mid V^{\otimes k})
+   +\operatorname{Tr}(F_r^n\mid K_k),
+ \label{eq-deligne-effective}
+\end{equation}
+where the actual Frobenius module is
+\[
+ K_k=\ker\!\left(
+ H_c^{D-1}(Y,\mathcal F_k)(-1)
+       \longrightarrow H_c^{D+1}(X,\mathcal F_k)\right).
+\]
+\end{proposition}
+
+\noindent\emph{Idea.} The lowest group of the product is subtracted, so it has the same sign as the kernel left by the boundary map.
+
+\begin{proof}
+Put \(T_b=H_c^{D+b}(X,\mathcal F_k)\) and
+\(W_a=H_c^{D-1+a}(Y,\mathcal F_k)\), for \(a,b\ge0\).
+The lower groups vanish by affine duality.
+The trace formula, the multiplicativity of a trace on tensor products,
+and the Tate twist give
+\[
+ (-1)^{D-1}(QN_n-M_n^k)
+ =\sum_{a\ge0}(-1)^a\operatorname{Tr}(F_r^n\mid W_a(-1))
+  +\sum_{b\ge0}(-1)^b\operatorname{Tr}(F_r^n\mid T_b).
+\]
+For \(a\ge1\), Gysin identifies \(W_a(-1)\) with \(T_{a+1}\).
+Their signs are opposite.  The remaining class is
+\([W_0(-1)]+[T_0]-[T_1]\).
+The boundary Gysin map is surjective, so the first and third terms
+give the class of its kernel \(K_k\).
+In K\"unneth degree \(D=kd\), each factor of \(U^k\) has degree at least
+\(d\); the only possible tuple is \((d,\ldots,d)\).
+Consequently \(T_0=V^{\otimes k}\), proving \eqref{eq-deligne-effective}.
+This computation works for an empty section as well; the asserted
+Gysin maps then force the groups they map onto to vanish.
+\end{proof}
+
+\begin{example}[A remainder supported on the kernel]
+For \(U=\mathbf A^1\) with constant coefficients and \(k=2\),
+the equation \(xy+ax+by+c=0\), with \(ab\ne c\), becomes
+\((x+b)(y+a)=ab-c\). Thus \(Y\simeq\mathbf G_m\).
+Restriction preserves constants and is injective in degree one
+since the source vanishes. Here \(M_n=Q,\ N_n=Q-1\), giving
+\(R_n=-Q\). The whole signed trace comes from \(K_2\).
+Indeed \(V=0\), and the boundary sequence for the punctured line gives
+\(H_c^1(Y)=E\), so \(K_2=E(-1)\). The map in degree two identifies
+\(H_c^2(Y)(-1)\) with \(H_c^4(\mathbf A^2)\).
+\end{example}
+In this sense \(K_k\) plays the part of the evanescent cohomology
+of a projective hyperplane section, the kernel of its Gysin map.
+Compare \citet[folio~39, scan~40]{p06Grothendieck}.
+
+There is a useful equivalent formulation, used by Zhang in the
+affine-line case \cite[sequence \((\dagger)\), Lemma 2.2 and
+Definition 2.3]{p06ZhangSign}.
+Let \(i:Y\hookrightarrow X\) and \(j:X\setminus Y\hookrightarrow X\).
+Relative purity \citep[XVI, 3.7--8 and 3.10(a)]{p06SGA4} gives
+\(i^!\mathcal F_k=i^*\mathcal F_k(-1)[-2]\).
+The triangle
+\[
+ i_*i^!\mathcal F_k\longrightarrow\mathcal F_k
+                  \longrightarrow Rj_*j^*\mathcal F_k
+\]
+has the long exact compact-support sequence
+\[
+ \cdots\longrightarrow H_c^e(X,\mathcal F_k)
+ \longrightarrow H_c^e(X,Rj_*j^*\mathcal F_k)
+ \longrightarrow H_c^{e-1}(Y,\mathcal F_k)(-1)
+ \longrightarrow H_c^{e+1}(X,\mathcal F_k)\longrightarrow\cdots.
+\]
+The two affine vanishing ranges show that weak Lefschetz is equivalent
+to the middle term vanishing for all \(e\ne D\).
+Indeed, below \(D\) both adjacent groups vanish; above \(D\), exactness
+and the Gysin isomorphisms give the vanishing, with the boundary
+surjection giving degree \(D+1\).  Conversely, the same exact sequence
+gives those surjections and isomorphisms from the asserted concentration.
+In degree \(D\) it yields
+\begin{equation}
+ 0\longrightarrow V^{\otimes k}
+ \longrightarrow H_c^D(X,Rj_*j^*\mathcal F_k)
+ \longrightarrow K_k\longrightarrow0.
+ \label{eq-deligne-onegroup}
+\end{equation}
+Thus the right side of \eqref{eq-deligne-effective} is also the trace on
+this one cohomology group.  No splitting of \eqref{eq-deligne-onegroup}
+or semisimplicity is required.
+
+\subsection{The generic section with a fixed path term}
+
+The established geometric input is Deligne's weak Lefschetz theorem:
+if \(Z\to\mathbf P^M\) is quasi-finite over an algebraically closed
+field of characteristic different from \(\ell\), with \(Z\) separated of finite type and \(\mathcal P\) perverse, generic hyperplanes induce
+isomorphisms \(H^a(Z,\mathcal P)\to H^a(Z\cap H,\mathcal P)\) for
+\(a<-1\) and an injection for \(a=-1\)
+\cite[Appendix A.5, pp.~220--221]{p06KatzACT}.
+Katz's Corollary~3.4.1 (pp.~179--181) also treats a fixed function
+plus a quasi-finite coordinate family. We take the graph to see
+directly how the restriction follows from A.5. The proof of A.5
+uses generic base change, duality and Artin vanishing,
+as made explicit in A.2--A.4; it does not use a weight bound.
+For a smooth \(D\)-dimensional \(Z\) and a lisse sheaf \(\mathcal G\),
+apply it to \(\mathcal G^\vee[D]\).
+
+\begin{lemma}\label{lem-deligne-fixedpart}
+Let \(Z\) be smooth affine of pure dimension \(D\ge1\) over an
+algebraically closed field, let \(z_1,\ldots,z_s\) define a closed
+immersion \(Z\hookrightarrow\mathbf A^s\), and let \(f\) be any
+regular function.  For any lisse \(\mathcal G\), a dense open set
+of \((a_1,\ldots,a_s,c)\) makes
+\[
+ Y=\{f+\textstyle\sum_j a_jz_j+c=0\}
+\]
+smooth, of pure dimension \(D-1\) or empty on each component, and
+gives the weak Lefschetz property for \(\mathcal G\).
+\end{lemma}
+\begin{proof}
+The graph map \((z_1,\ldots,z_s,f)\) is a closed immersion into
+\(\mathbf A^{s+1}\), hence a quasi-finite map to the ambient projective space.  Deligne's theorem gives the restriction property on a
+dense open set of projective hyperplanes.
+Smoothness follows separately from the tangent incidence.
+If the ambient projective space has dimension \(M\), the hyperplanes
+containing the embedded tangent \(D\)-plane at a fixed point form a
+projective space of dimension \(M-D-1\), or are absent.
+The incidence of all such pairs therefore has dimension at most \(M-1\).
+Its image has nondense closure in the \(M\)-dimensional dual space.
+Outside that closure the derivative of the defining equation is nonzero
+at every zero, giving the asserted smoothness and dimension.
+
+Intersect these two dense open sets with the open chart on which the
+coefficient of \(f\) is nonzero, and divide the equation by that
+coefficient.  The chart is precisely the displayed parameter family.
+This procedure takes an open chart of the full hyperplane space;
+it does not restrict to an arbitrary fixed-coefficient linear subspace.
+\end{proof}
+
+Only a dense open of good parameters was asserted above. The entire
+good locus need not be open. For example, embed \(\mathbf A^1\)
+by \((x,x^2,1)\) and take a nontrivial linear Artin--Schreier sheaf.
+Its dual has no geometric invariants. At \(t=0\) the hyperplane
+section \((tx-1)^2=0\) is empty and satisfies the required injection
+on \(H^0\). Every nonzero \(t\) gives a singular double point.
+
+\subsection*{Proof of Theorem~\ref{main-deligne-a} in the lowest affine degree}
+
+\noindent\emph{Idea.} A finite map puts the sum on a vector space at a bounded cost per vertex. For a fixed length first let the extension degree grow. Even an exponential cost in the length then disappears.
+
+\begin{proof}
+The empty case is immediate.  Noether normalization gives a finite map
+\(\pi:U\to\mathbf A^d\), defined over \(\mathbf F_q\)
+\cite[Tag 00OY]{p06Stacks}.
+Choose \(B\) module generators of its coordinate algebra over the
+polynomial ring.  Every fibre algebra has dimension at most \(B\),
+and hence has at most \(B\) geometric or rational points.
+This does not require the map to be \'etale.
+Choose affine coordinate generators \(z_1,\ldots,z_s\) of \(U\) and a
+nondegenerate \(\mathbf F_q\)-bilinear form \(b\).
+
+For each fixed \(k\ge2\), Lemma~\ref{lem-deligne-fixedpart} on \(U^k\),
+with
+\[
+ f=\sum_{i=1}^{k-1}b(\pi(u_i),\pi(u_{i+1})),
+\]
+provides a section
+\[
+ Y:\ f+\sum_{i,j}a_{ij}z_j(u_i)+c=0
+\]
+with the hypotheses of Proposition~\ref{prop-deligne-gysin}.
+Choose the parameters over a finite extension \(\mathbf F_r\),
+\(r=q^e\); \(e\) may depend on \(k\).
+For \(Q=r^n\), character orthogonality expresses \(R_n=QN_n-M_n^k\)
+as a sum over \(h\in\mathbf F_Q^\times\).
+Grouping each \(u_i\) by \(x_i=\pi(u_i)\) gives the vertex weight
+\[
+ t_{i,h,n}(x)=
+ \sum_{\substack{u\in U(\mathbf F_Q)\\\pi(u)=x}}
+ \iota\operatorname{Tr}(F_{u,en}\mid\mathcal F_{\bar u})
+                   \psi\!\left(h\sum_j a_{ij}z_j(u)\right).
+\]
+It is bounded by \(BA_{en}Q^{w/2}\).
+The path estimate therefore gives
+\[
+ |\iota R_n|
+ \le(BA_{en})^k
+ q^{en\{k(w+d)/2+d/2+1\}}.
+\]
+For this fixed \(k\), the factor \((BA_{en})^k\) is subexponential in
+\(n\).  Proposition~\ref{prop-deligne-gysin} identifies the signed
+remainder as the trace on an actual module containing
+\(V^{\otimes k}\), \(V=H_c^d(U,\mathcal F)\), with Frobenius \(F_q^e\).
+If \(F_qv=\alpha v\), then \(v^{\otimes k}\) has eigenvalue
+\(\alpha^{ek}\) there.  The finite radius lemma gives
+\[
+ |\iota\alpha|^{ek}
+ \le q^{e\{k(w+d)/2+d/2+1\}}.
+\]
+Taking \(ek\)-th roots and then letting \(k\) grow proves the claim.
+All auxiliary field degrees and dimensions may depend on \(k\).
+\end{proof}
+
+\subsection*{Completion of the proof of Theorem~\ref{main-deligne-a}}
+
+\noindent\emph{Idea.} A section of dimension one less controls the remaining higher degrees. Its twist pays for the change of two degrees. Localization removes the smoothness and lissity assumptions.
+
+\begin{proof}
+First treat smooth affine \(X\) of pure dimension \(d\) with lisse
+\(\mathcal F\), by induction on \(d\), over all finite fields at once.
+For \(d=0\), a closed point of degree \(m\) contributes its \(m\)
+geometric stalks, cyclically permuted by Frobenius.
+The \(m\)-th power of any eigenvalue on their sum is a local Frobenius
+eigenvalue, so the assertion follows by taking \(m\)-th roots.
+The higher cohomology is zero.
+
+For \(d>0\), affine duality gives vanishing below \(d\).
+The just-proved affine assertion treats degree \(d\): if a rational point
+over \(\mathbf F_{q^n}\) lies over a degree-\(m\) closed point, its
+Frobenius is the \(n/m\)-th power of local Frobenius.
+The trace bound consequently holds with \(A_n\) equal to the maximum
+rank of the sheaf.
+Choose a smooth affine hyperplane section with weak Lefschetz over
+some \(\mathbf F_{q^e}\).
+For \(i\ge d+1\), Gysin is surjective from
+\(H_c^{i-2}(Y,\mathcal F)(-1)\) onto \(H_c^i(X,\mathcal F)\).
+Induction bounds the untwisted source by \(q^{e(w+i-2)/2}\).
+The twist supplies \(q^e\), giving the asserted bound for \(F_q^e\).
+Taking \(e\)-th roots descends it to \(\mathbf F_q\).
+
+For general \(X\), pass to its reduction, which has the same \'etale
+cohomology.  Over the perfect field \(\mathbf F_q\), choose a dense
+open union of smooth affine components on which \(\mathcal F\) is
+lisse, taking the components separately by dimension.
+The complement has smaller dimension.
+Writing \(U\) for this open and \(Z\) for its complement,
+the localization sequence is Frobenius-equivariant and contains
+\[
+ H_c^i(U,\mathcal F)\longrightarrow H_c^i(X,\mathcal F)
+                         \longrightarrow H_c^i(Z,\mathcal F).
+\]
+The image of the first arrow is a submodule of the middle group
+and a quotient of the first. The quotient by this image embeds in the last.  Its characteristic roots therefore occur
+among those of the adjacent modules.  Induction on dimension proves
+the bound.  Components of dimension zero and the empty scheme cause
+no exception.
+
+For smooth proper \(X\), work on each component of pure dimension \(d\).
+Properness identifies ordinary and compact-support cohomology, so
+the upper bound is proved.
+The dual lisse sheaf is pointwise pure of weight \(-w\).
+Poincar\'e duality pairs \(H^i(X,\mathcal F)\) perfectly with
+\(H^{2d-i}(X,\mathcal F^\vee)\) into
+\(\overline{\mathbf Q}_\ell(-d)\).
+Thus \(q^d/\alpha\) occurs in the second group whenever \(\alpha\)
+occurs in the first.  Its upper bound gives
+\[
+ q^d/|\iota\alpha|\le q^{(-w+2d-i)/2},
+\]
+which is the matching lower bound.
+\end{proof}
+
+For a separated finite-type morphism \(f:X\to S\) of finite-type
+\(\mathbf F_q\)-schemes, base change \citep[XVII, 5.2.6 and 5.2.8]{p06SGA4} for
+\(Rf_!\) identifies the stalk of \(R^if_!\mathcal F\) at a closed
+point \(s\) with the compact cohomology of its fibre.
+Applying Theorem~\ref{main-deligne-a} over \(\kappa(s)\) gives the
+same punctual bound \(w+i\) for that direct image.
+This is the numerical conclusion, not an assertion here about a
+mixed filtration.
+Deligne's precise original comparisons are Weil~I, Theorem~1.6 for
+smooth projective constant coefficients, and Weil~II, Theorem~3.3.1,
+Corollaries~3.3.4--3.3.6 and variant~3.3.10
+\cite{p06WeilI,p06WeilII}.
+The smooth proper constant-coefficient formulation is explicitly
+Weil~II, Corollary~3.3.9.
+
+The last duality argument applies more generally to a proper scheme
+whose dualizing complex is
+\(\overline{\mathbf Q}_\ell(d)[2d]\), with a lisse pure coefficient
+sheaf: the upper bound has already been proved for every \(X\), and
+the displayed dualizing complex gives the same perfect pairing.
+This is the homological smoothness variant recorded by
+Deligne in Weil~II, 3.3.11.  It does not assert that every proper
+singular scheme has such a dualizing complex.
+
+\section{Invariant sections for arbitrary finite groups}\label{sec-deligne-group}
+
+Let a finite group \(G\) act over \(\mathbf F_q\) on a smooth affine
+scheme \(U\) of pure dimension \(d\ge1\).  We prove the trace statement without any
+restriction on stabilizer orders and isolate the additional argument
+for smoothness.
+Let \(\mathcal F\) be a \(G\)-equivariant lisse sheaf of ranks at most
+\(r_0\): the equivariance maps satisfy the cocycle law.
+Assume its local Frobenius roots have absolute value at most
+\(|\kappa(u)|^{w/2}\).
+Choose generators \(z_1,\ldots,z_s\) of \(\mathcal O(U)^G\) and a finite
+invariant map \(\pi:U\to\mathbf A^d\), by Noether normalization of the
+finite affine quotient.  Let \(B\) bound the dimensions of all fibre
+algebras of \(\pi\), and fix a nondegenerate bilinear form \(b\).
+
+\begin{lemma}[Invariant first jets]\label{lem-deligne-jets}
+For the action of a finite constant group on a smooth affine scheme over an algebraically closed
+field, if the stabilizer \(G_x\) has order invertible in the field, then
+the differentials of invariant regular functions span
+\((T_x^*U)^{G_x}\).  The fixed subscheme \(U^{G_x}\) is smooth at \(x\),
+with tangent space \((T_xU)^{G_x}\).
+\end{lemma}
+\begin{proof}
+Smoothness of the fixed locus of a tame finite group action on a smooth
+scheme is classical \citep{Iversen1972,Fogarty1973,Edixhoven1992}; we
+include the short formal-parameter proof together with the invariant-jet
+surjectivity.
+Prescribe an invariant covector at \(x\), and prescribe zero value and
+zero first jet at every other point of its orbit.  The Chinese remainder
+theorem for the squares of the distinct maximal ideals gives a regular
+function with these jets.  Sum all its \(G\)-translates and divide by
+\(|G_x|\).  At \(x\) only the translates indexed by \(G_x\) contribute;
+their differentials are all the prescribed covector.  This proves
+surjectivity without dividing by \(|G|\).
+
+Average a linear lift of the cotangent space to the maximal ideal over
+\(G_x\).  The resulting equivariant regular parameters identify the
+completed local ring with the formal power series ring on \(T_x^*U\);
+the map is an isomorphism by its invertible linear term and smoothness
+of \(U\).  The ideal defining the fixed subscheme is generated by the
+linear differences \(g v-v\), so its quotient is the formal power
+series ring of the fixed tangent space.  This proves smoothness.
+Semisimplicity of the \(G_x\)-action also identifies invariant covectors
+with the dual of the invariant tangent space.
+\end{proof}
+
+\subsection*{Proof of Theorem~\ref{main-deligne-c} for all twists}
+
+\noindent\emph{Idea.} Smoothness and duality are separate issues. With tame stabilizers,
+the invariant functions prescribe every tangential derivative on
+the stabilizer stratum. Without tameness the full family still has a
+smooth incidence divisor, because its equation solves for the constant
+term. This is the source of generic purity.
+
+\begin{proof}
+Work over an algebraic closure. First suppose all geometric
+stabilizers have order prime to \(p\), to obtain smoothness.
+Each stabilizer stratum of \(U^k\)
+is an open subset of a fixed locus, with finitely many choices of
+subgroup and finitely many components.  A stabilizer here is a product
+of stabilizers in \(U\), hence has order prime to \(p\).
+On a smooth stratum of dimension \(a\), invariant differentials span
+its cotangent space by Lemma~\ref{lem-deligne-jets}.
+The functions \(z_j(u_i)\) generate the invariant ring: invariants of
+the product action are the tensor product of the invariant rings.
+For completeness, this last equality follows successively by expressing
+an element as a finite sum against a linearly independent set in the
+other tensor factors and imposing invariance on each coefficient.
+Therefore their differentials span all available invariant covectors.
+
+At a fixed point of the stratum, singularity of the displayed invariant
+equation imposes \(a\) independent affine linear conditions on the
+derivatives and one more on its value.  The constant \(c\) makes that
+last condition independent.  For \(N\) parameters, the incidence of
+bad parameters with that stratum consequently has dimension at most
+\(a+N-a-1=N-1\).  Its projection has nondense closure.
+Avoiding these finitely many closures gives smoothness everywhere,
+since the derivative of an invariant equation is itself invariant.
+
+Now allow arbitrary stabilizers. Formation of the invariant ring
+commutes with extension of the ground field, since invariants are
+the kernel of the combined differences \(g-1\) and the extension
+is flat. The map given by all \(z_j(u_i)\) is finite onto its image, because
+the quotient map is finite.  Adjoining the fixed path function remains
+quasi-finite.  Deligne's quasi-finite weak Lefschetz theorem
+\cite[Appendix A.5]{p06KatzACT}, applied to this graph map and
+\((\mathcal F^{\boxtimes k})^\vee[D]\), gives another dense open set
+of hyperplanes. On the same parameter space the generic purity lemma
+of \citet[Lemma~3.2]{WZ} applies to the graph and the
+constant sheaf. In particular, for the inclusion \(i:Y\hookrightarrow X\),
+\[
+ i^! E_X\simeq E_Y(-1)[-2],\qquad
+ \mathbb D_Y E_Y=i^!(E_X(D)[2D])\simeq E_Y(D-1)[2D-2].
+\]
+The first map is canonical, hence equivariant. To see this in our
+chart, let \(S\) be the parameter space, \(I\) the universal divisor
+in \(X\times S\), and \(j\) its open complement. The graph description
+of \(I\) gives smooth-pair purity for its inclusion. The localization
+triangle specializes to the corresponding triangle on every fibre
+over a dense open by generic base change for \(Rj_*E\)
+\citep[Th\'eor\`emes de finitude, 1.9, p.~236]{p06SGA45}
+and proper base change for the closed inclusion.
+One can first shrink for coefficients modulo \(\ell\). The exact
+coefficient sequences give the same open modulo every \(\ell^m\),
+and passage to the adic system and extension of scalars give the stated
+map. Every operation respects the group and Frobenius actions.
+
+Exclude the hyperplanes containing the image of any component.
+The section then has pure codimension one wherever nonempty.
+Intersect the two generic opens with the chart in which the path
+coefficient is nonzero and normalize it to one. In the tame case
+also intersect with the smoothness open. This leaves a nonempty
+open with a point over some finite extension of the ground field.
+Since \(Y\) is affine of dimension at most \(D-1\), Artin vanishing
+for the dual lisse sheaf and the displayed dualizing complex give
+\(H_c^j(Y,\mathcal F_k)=0\) for \(j<D-1\).
+Dualizing the restriction maps gives precisely the Gysin maps of
+Proposition~\ref{prop-deligne-gysin}, with the same boundary
+surjection and higher isomorphisms. Equivalently, apply
+\citet[Lemma~3.8]{WZ} to \(\mathcal F_k[D]\).
+Thus every cancellation in that proposition applies, including when
+\(Y\) is singular. The trace formula itself requires no smoothness.
+
+To form the twist over \(\mathbf F_Q\), give the geometric generator
+of its procyclic Galois group the value \(\mathbf g\) in the constant
+group \(G^k\). This defines a continuous cocycle, trivial over the
+extension of degree \(\operatorname{ord}(\mathbf g)\). Finite Galois
+descent of affine schemes and of the equivariant sheaf gives the
+twisted factors and their section. We use the left action on
+cohomology, given by inverse pullback with the equivariance maps,
+so the twisted operator is \(\mathbf g F_r^n\).
+The proof of Proposition~\ref{prop-deligne-gysin} is functorial for every
+element of \(G^k\); its exact sequences, duality and K\"unneth maps
+commute with that action.  Taking its character at
+\(\mathbf gF_r^n\) gives \eqref{eq-deligne-e1}.
+
+Here are the trace bounds on the twists, including possible stabilizers.
+At a fixed point of the twisted Frobenius \(g_iF_r^n\), put
+\(m=\operatorname{ord}(g_i)\).  Its \(m\)-th power on the stalk is the
+ordinary local Frobenius \(F_r^{nm}\), by the cocycle law and the
+commutation of the action with Frobenius.  Every eigenvalue \(\lambda\)
+of the twisted operator therefore satisfies
+\(|\iota\lambda|^m\le Q^{mw/2}\).  Its trace has absolute value at most
+\(r_0Q^{w/2}\).
+Invariant functions descend on each twist, and \(\pi\) maps its rational
+points into \(\mathbf A^d(\mathbf F_Q)\).  Every fibre has at most \(B\)
+points.  Grouping the stalk traces over each such fibre produces vertex
+weights of modulus at most \(Br_0Q^{w/2}\); the linear terms only insert
+phases of modulus one.  Character orthogonality leaves \(Q-1\)
+nonzero Fourier parameters.  The path norm estimate gives \eqref{eq-deligne-e2}.
+\end{proof}
+
+\subsection*{Passage to idempotents}
+Write \(e=\sum_g c_g g\) and \(L_e=\|e\|_1\).
+
+\begin{proof}
+An idempotent commuting with Frobenius splits its module into image
+and kernel; \(\operatorname{Tr}(eF^n)\) is precisely the trace on its
+image.  Expand \(e^{\otimes k}\) into its \(G^k\) coefficients and apply
+\eqref{eq-deligne-e1}, \eqref{eq-deligne-e2} and the triangle inequality.  On the first summand its image
+is exactly \((eV)^{\otimes k}\).
+For fixed \(k\), the finite radius lemma bounds every characteristic
+root of this actual image by \(r^{k(w+d)/2+d/2+1}\).
+If \(\alpha\) occurs on \(eV\), then \(\alpha^{fk}\) occurs on this
+image over \(r=q^f\).  Take \(fk\)-th roots and let \(k\) tend to infinity.
+The factor \(L_e^k(Br_0)^k\) is constant in \(n\), so it disappears
+before this last limit.  The case \(eV=0\) is vacuous.
+\end{proof}
+
+For \(H\simeq C_2^2\), the diagonal projector
+\(E_k=1-\frac14\sum_{h\in H}h^{\otimes k}\) on the same module has coefficient norm
+\(3/2\).  Thus its trace bound has loss \(3/2\), independent of \(k\),
+rather than the loss obtained from \(e^{\otimes k}\).
+If \(v\in V\) belongs to a nontrivial \(H\)-character, then
+\(v^{\otimes k}\) still belongs to that character for every odd \(k\).
+These unbounded odd values of \(k\) give the same spectral bound on
+every nontrivial sign space.  This gives the asserted diagonal bound.
+
+For smoothness the condition on stabilizers strictly enlarges the usual tame-group hypothesis.  In characteristic \(p\), let \(C_p\) act on
+\(\mathbf A^1\) by translations \(x\mapsto x+a\), \(a\in\mathbf F_p\).
+All stabilizers are trivial, and the invariant quotient is
+\(x\mapsto x^p-x\).  To check the invariant ring directly, divide a
+polynomial by powers of \(x^p-x\) to write it uniquely as
+\(\sum_{j=0}^{p-1}b_j(x^p-x)x^j\).
+The highest nonzero \(j>0\) gives a nonzero leading term
+\(j b_j x^{j-1}\) in its difference under \(x\mapsto x+1\), a
+contradiction.  Hence only \(b_0\) remains.
+This free action satisfies the theorem although \(p\mid |C_p|\).
+
+Two elementary sections clarify the geometric hypotheses.
+In odd characteristic let \(V_4\) act on \(\mathbf A^3\) by the
+diagonal signs with product one.  At the origin there is no nonzero
+invariant cotangent vector: a covector supported in any one coordinate
+is negated by an element of \(V_4\).  Thus every invariant function
+vanishing there has zero differential, so a hypersurface defined
+by a nonzero invariant polynomial vanishing there is singular there.
+Stability of the zero set alone would not suffice. The hyperplane
+\(x_1=0\) is smooth and stable, since the group acts on its equation
+by a character.  Allowing the constant
+parameter permits the section to avoid this point.
+For a positive example, let the involution act as
+\((x_1,x_2)\mapsto(-x_1,-x_2)\).
+The invariant curve
+\[
+ x_1^2x_2^2+a x_1^2+b x_2^2+c=0
+\]
+is smooth whenever \(abc(c-ab)\ne0\).
+At a singular point its derivatives force either both coordinates
+to be zero, contradicting \(c\ne0\), or
+\(x_1^2=-b,\ x_2^2=-a\); substituting then forces \(c=ab\).
+Finally, the insistence on odd powers for a diagonal nontrivial
+\(V_4\)-sign is exact: on a one-dimensional sign representation
+\(\chi\ne1\), every even tensor power is trivial and is killed by
+the nontrivial-sign projector.
+
+\paragraph{A wild action for which every section is singular.}
+Let \(p>2\). On \(\mathbf A^3\) with coordinates \((y,x_1,x_2)\)
+let \(\mathbf F_p^2\) translate \(x_i\) by \(g_i y\), fixing \(y\).
+The invariant map is \((y,z_1,z_2)\), where \(z_i=x_i^p-x_i y^{p-1}\).
+Indeed these generators are algebraically independent by finiteness
+and dimension. The two monic equations bound the field degree by
+\(p^2\), and the distinct translations give the opposite inequality.
+The polynomial subring is integrally closed, so it contains every
+invariant. Take \(k=2\), denote the second factor by primes, and use
+the nonsingular pairing \(yz'_1+z_1y'+z_2z'_2\).
+On \(y=y'=0\), all \(dz_i,dz'_i\) vanish. If the added coefficients
+of \(y,y'\) are \(A,A'\), set \(z'_1=-A\) and \(z_1=-A'\).
+Every derivative now vanishes. The equation still to impose has the
+form \(z_2z'_2+Cz_2+C'z'_2+C''=0\). Choose \(z_2\ne-C'\) and solve
+for \(z'_2\). Each chosen value lifts over the algebraic closure by
+taking a \(p\)-th root. Thus every section in this family is singular,
+even though its quotient coordinates give a finite map.
+
+\section{The singular Gaussian path cone}\label{sec-deligne-gaussian}
+
+The proof combines the rank-one Gaussian calculation in SGA~4\(\frac12\), Cohen's Dickson-polynomial factorization, and compact-support Leray for the multiplier pencil.
+
+In this section \(q\) is odd, \(E/\mathbf Q_\ell\) is a finite
+coefficient extension large enough for the characters used, and
+\(\psi:\mathbf F_q\to E^\times\) is a nontrivial additive character.
+For \(K=\mathbf F_{q^n}\), write
+\(\psi_K=\psi\circ\operatorname{Tr}_{K/\mathbf F_q}\), also denoted
+\(\psi_n\), and let \(\chi_K\) be the quadratic character of
+\(K^\times\), extended by \(\chi_K(0)=0\).
+The same statements extend by scalar extension.
+A Weil module is a finite-dimensional \(E\)-space with an invertible
+operator \(F\); it need not initially be a continuous representation
+of \(\operatorname{Gal}(\overline{\mathbf F}_q/\mathbf F_q)\).
+All sheaf assertions for arbitrary such modules are assertions about
+Weil sheaves.
+
+\begin{lemma}[Gaussian normalization]\label{lem-deligne-gauss}
+For \(L_\psi=\mathcal L_\psi(x^2)\),
+\[
+ R\Gamma_c(\mathbf A^1,L_\psi)=G_\psi[-1],\qquad \dim G_\psi=1.
+\]
+If \(F\) acts on \(G_\psi\) by \(\gamma_\psi\), then for \(Q=q^n\)
+\begin{equation}
+ g_n:=\sum_{x\in\mathbf F_Q}\psi(\operatorname{Tr}_{\mathbf F_Q/\mathbf F_q}x^2)
+       =-\gamma_\psi^n,\qquad
+ \gamma_\psi^2=\chi_q(-1)q,\qquad
+ G_\psi\otimes G_{\psi^{-1}}\simeq E(-1).
+ \label{eq-deligne-q1}
+\end{equation}
+In particular every complex embedding gives \(|\gamma_\psi|=q^{1/2}\).
+The involution \(x\mapsto-x\) acts by \(-1\) on \(G_\psi\), and replacing
+\(x^2\) by \(a x^2\) for \(a\in\mathbf F_q^\times\) tensors this line with the quadratic Kummer line of \(a\).
+\end{lemma}
+
+\noindent\emph{Idea.} The square map separates the constant part, whose additive integral vanishes, from the quadratic character. This also determines the descent sign under scaling.
+
+\begin{proof}
+For the finite square map \(\pi:\mathbf A^1\to\mathbf A^1\), one has
+\(\pi_*E=E\oplus j_!\mathcal L_\chi\), with \(j:\mathbf G_m\hookrightarrow
+\mathbf A^1\).  The second summand is anti-invariant and has zero
+stalk at zero.  The compact cohomology of
+\(\mathcal L_\psi(x)\) vanishes: the Lang cover realizes it as a
+nontrivial translation-character summand of the compact cohomology
+of \(\mathbf A^1\), whereas translations act trivially on
+\(E(-1)[-2]\).  Projection formula reduces the assertion to the
+classical rank-one calculation on \(\mathbf G_m\)
+\cite[Sommes trigonom\'etriques, Propositions 4.2--4.3]{p06SGA45}.
+Its trace formula gives \(g_n=-\gamma_\psi^n\) for every \(n\), including
+non-prime base fields.  The involution and the scaling assertion
+follow from this anti-invariant summand and descent under
+\(x\mapsto\sqrt a\,x\).
+
+Here is an elementary verification of the size and product constants,
+which does not use a weight theorem.  For any finite extension \(K/\mathbf F_q\) of order \(Q\), write \(g=\sum_x\psi_K(x^2)=\sum_{u\ne0}\chi_K(u)\psi_K(u)\).
+Then
+\[
+ g\overline g
+ =\sum_{t\ne0}\chi_K(t)\sum_{v\ne0}\psi_K((t-1)v)
+ =(Q-1)-\sum_{t\ne0,1}\chi_K(t)=Q.
+\]
+Complex conjugation changes \(\psi_K\) to its inverse, and change of
+variable in the last multiplicative-character sum gives
+\(\overline g=\chi_K(-1)g\).  Thus \(g^2=\chi_K(-1)Q\).
+These are identities in the cyclotomic coefficient field, so they hold
+under every embedding.  At \(n=1\) they give \eqref{eq-deligne-q1}.
+The equality of products of the two one-dimensional Frobenius
+eigenvalues is the stated Weil-module isomorphism; it agrees with the
+cohomological perfect pairing in \cite[Sommes trigonom\'etriques,
+Remark 4.4, p.~197]{p06SGA45}. In the last absolute-value formula
+there the modulus must be squared, as the product calculation shows.
+For \(q=3\) the sum is \(1+2\exp(2\pi i/3)=i\sqrt3\) for the
+standard complex character.
+\end{proof}
+
+\subsection{The determinant and its exceptional characteristic}
+Let \(k\) be even and let
+\[
+ P_k(\mathbf x)=\sum_{i=1}^{k-1}x_ix_{i+1},\quad
+ H_k=\{P_k=0\}\subset\mathbf A^k,\quad
+ A_k(h)=
+ \begin{pmatrix}
+ 1&h/2&&\\ h/2&1&\ddots&\\ &\ddots&\ddots&h/2\\ &&h/2&1
+ \end{pmatrix}.
+\]
+Put \(D_j(h)=\det A_j(h)\), with \(D_0=1\).
+Expansion by the last row gives
+\begin{equation}
+ D_0=D_1=1,\qquad D_j=D_{j-1}-\frac{h^2}{4}D_{j-2}.       \label{eq-deligne-q2}
+\end{equation}
+For \(k=2m\), \(D_k\) has degree \(k\), constant term \(1\), and
+leading coefficient \(a_k=(-1)^m/4^m\).
+
+\begin{lemma}\label{lem-deligne-det}
+For even \(k\ge2\), the polynomial \(D_k\) is squarefree in odd
+characteristic \(p\) if and only if
+\begin{equation}
+ p\nmid k+1\quad\hbox{or}\quad (p,k)=(3,2).               \label{eq-deligne-q3}
+\end{equation}
+Consecutive \(D_j,D_{j-1}\) are relatively prime, and the rank of
+\(A_k(h)\) at a zero of \(D_k\) is exactly \(k-1\).
+\end{lemma}
+
+\noindent\emph{Idea.} The path parameter \(z+z^{-1}\) separates inseparability of roots of unity from the two branch values, where the exception arises.
+
+\begin{proof}
+Consecutive polynomials cannot share a root: such a root is nonzero
+because all constant terms are one, and \eqref{eq-deligne-q2} would propagate it down
+to \(D_0=1\).  The leading \((k-1)\)-minor is consequently nonzero
+at a root of \(D_k\), proving the rank assertion.
+
+For context, the path characteristic polynomials are Dickson
+polynomials \(E_j(t,1)\) of the second kind \citep{LMT1993}. If
+\(f_m(t)=E_m(t,1)-E_{m-1}(t,1)\), their recurrence gives
+\(E_{2m}(t,1)=E_m(t,1)^2-E_{m-1}(t,1)^2=(-1)^m f_m(t)f_m(-t)\).
+For the root multiplicities of these two factors see
+\citet[(1), Theorem~3.1(a)--(b)]{Cohen}. We need the corresponding
+identity for the full determinant, including the two branch values.
+
+Let \(T_k\) be the adjacency matrix of a path on \(k\) vertices and
+\(P_k^*(t)=\det(tI-T_k)\).  Its determinant recurrence gives
+\[
+ P_k^*(z+z^{-1})
+    =\frac{z^{k+1}-z^{-(k+1)}}{z-z^{-1}},\qquad
+ D_k(h)=(h/2)^kP_k^*(2/h).
+\]
+Write \(k+1=p^a n\), with \(p\nmid n\).  Both \(n\) and \(p^a\)
+are odd.  The sign in the second identity is immaterial because conjugating
+\(T_k\) by alternating diagonal signs gives \(-T_k\).
+The first identity in the Laurent polynomial ring,
+and hence in the injectively embedded polynomial ring in \(t=z+z^{-1}\),
+gives
+\begin{equation}
+ P_k^*(t)=(t^2-4)^{(p^a-1)/2}\,P_{n-1}^*(t)^{p^a}.      \label{eq-deligne-q4}
+\end{equation}
+If \(a=0\), the distinct roots of \(z^{2n}=1\), other than \(z=\pm1\),
+come in reciprocal pairs; the map \(z\mapsto z+z^{-1}\) is
+unramified at them.  Thus \(P_{n-1}^*\) has \(n-1\) distinct roots,
+none equal to \(\pm2\).  They are also nonzero, since \(n-1\) is even
+and its constant term is \((-1)^{(n-1)/2}\).
+If \(a>0,n>1\), \eqref{eq-deligne-q4} contains roots of multiplicity \(p^a>1\).
+If \(a>0,n=1\), its only roots are \(\pm2\), each with multiplicity
+\((p^a-1)/2\); these are simple exactly when \(p^a=3\).
+The substitution \(t=2/h\) preserves nonzero root multiplicities.
+This proves \eqref{eq-deligne-q3}, including all cases \(k=2\).
+\end{proof}
+
+\subsection*{Proof of Theorem~\ref{main-deligne-d} for a good even length}
+Use the notation of Theorem~\ref{main-deligne-d}. In this calculation write
+\(N_{k,n}=N^\psi_{k,n}\), \(R_{k,n}=R^\psi_{k,n}\), and let
+\(j\) be the inclusion of \(U=\mathbf A^1\setminus Z_k\).
+Equivalently \(V_k=H^0(Z_k,\mathcal L_\chi(D_{k-1}))\), since the
+anti-invariant sheaf of the double cover is this quadratic line.
+
+\noindent\emph{Idea.} Integrate the same sheaf in two orders. The multiplier variable imposes the path equation including its vertex. Integrating the quadratic variables first gives an open line and exceptional fibres. For quadratic sheaves on groups compare \citet[Theorem~1.1 and Corollary~1.2]{Takeuchi}. Here the exceptional fibres must contribute in the same total degree as the open line.
+
+\begin{proof}
+Consider the projection \(f:\mathbf A^1_h\times\mathbf A^k\to
+\mathbf A^1_h\), with sheaf
+\(\mathcal Q=\mathcal L_\psi(\sum x_i^2+hP_k(\mathbf x))\).
+On \(U=\mathbf A^1\setminus Z_k\), diagonalization of a nonsingular
+quadratic form and Lemma~\ref{lem-deligne-gauss} show that
+\(Rf_!\mathcal Q\) is a rank-one local system \(T\) in degree \(k\).
+Indeed, near each point choose a vector of unit norm. Such a
+vector exists by polarization since two is invertible. Split off
+its orthogonal complement and repeat on smaller open sets.
+Adjoining square roots of the diagonal units gives an \'etale cover
+on which the form is a constant sum of squares. Changing one square
+root acts by the sign on its Gaussian line.
+At a root of \(D_k\), the rank of \(A_k(h)\) is \(k-1\); the null direction contributes
+\(E(-1)[-2]\) and the other directions contribute \(k-1\) Gaussian
+lines.  Thus this stalk is a line in degree \(k+1\).
+Base change for compact supports proves that the only cohomology sheaves
+are \(R^kf_!\mathcal Q=j_!T\) and \(R^{k+1}f_!\mathcal Q\), the latter
+supported on \(Z_k\).  The assertion about \(j_!T\) follows also from
+the zero stalks at \(Z_k\).
+
+Near any root the leading \((k-1)\)-minor is invertible.  Completing
+squares splits off that block and leaves one quadratic coefficient
+\(D_k/D_{k-1}\).  Its zero is simple.  The scaling assertion in the
+Gaussian lemma shows that \(T\) has local monodromy \(-1\) there.
+In particular \(T\) is geometrically nonconstant, so
+\(H_c^2(U,T)=0\) by duality and \(H_c^0(U,T)=0\), the latter because a
+nonzero locally constant section cannot have finite support.
+The compact-support Leray spectral sequence therefore has only the
+positions \((1,k)\) and \((0,k+1)\), both of total degree \(k+1\).
+It follows that the compact cohomology of
+\(\mathbf A^1\times\mathbf A^k,\mathcal Q\) is concentrated in degree
+\(k+1\).
+Integrating first over \(h\) gives zero when \(P_k(\mathbf x)\ne0\),
+by the linear Artin--Schreier calculation, and
+\(E(-1)[-2]\) when \(P_k(\mathbf x)=0\).
+Base change and projection formula thus identify that cohomology
+with
+\[
+ R\Gamma_c(H_k,\mathcal L_\psi(\textstyle\sum x_i^2))(-1)[-2].
+\]
+This proves \eqref{eq-deligne-q7}, without requiring the singular hypersurface \(H_k\)
+itself to be smooth.
+
+We compute all traces, retaining the rank-drop contributions.
+Character orthogonality and diagonalization over \(\mathbf F_Q\) give
+\begin{equation}
+ QN_{k,n}
+ =g_n^k\sum_{h\in\mathbf F_Q}\chi_Q(D_k(h))
+   +Qg_n^{k-1}\sum_{h\in Z_k(\mathbf F_Q)}
+                                   \chi_Q(D_{k-1}(h)).          \label{eq-deligne-q8}
+\end{equation}
+In the singular terms the leading block of size \(k-1\) is
+nonsingular, and its Schur complement is zero, explaining both
+the determinant \(D_{k-1}\) and the extra \(Q\).
+The double cover \(\mathcal C_k\to\mathbf P^1\) has two geometric points at
+infinity, whose rational point count is \(1+\chi_Q(a_k)\).
+The trace formula for the smooth projective curve therefore gives
+\begin{equation}
+ \sum_{h\in\mathbf F_Q}\chi_Q(D_k(h))
+       =-\operatorname{Tr}(F^n\mid H^1(\mathcal C_k))-\chi_Q(a_k).  \label{eq-deligne-q9}
+\end{equation}
+Riemann--Hurwitz for its \(k\) simple finite branch points gives
+genus \((k-2)/2\), including genus zero when \(k=2\).
+The second character sum in \eqref{eq-deligne-q8} is
+\(\operatorname{Tr}(F^n\mid V_k)\).
+Now \(g_n^k=\gamma_\psi^{kn}\) and \(g_n^{k-1}=-\gamma_\psi^{(k-1)n}\),
+since \(k\) is even.  Substitution in \eqref{eq-deligne-q8} proves the first formula
+in \eqref{eq-deligne-q6}; subtracting \(g_n^k\) proves the second.
+The trace formula and \eqref{eq-deligne-q7} give the final semisimplification assertion:
+power sums of all positive degrees determine a finite multiset of
+nonzero characteristic roots by the rational generating function
+\(\sum_\alpha m_\alpha\alpha T/(1-\alpha T)\).
+\end{proof}
+
+The second summand of \(B_{k,\psi}\), and hence of \(W_{k,\psi}\), is indispensable.
+All characteristic roots in these explicit modules are algebraic
+without invoking a weight theorem.  The Gaussian root satisfies
+the quadratic equation in \eqref{eq-deligne-q1}; \(V_k\) is a signed permutation
+module and \(\epsilon_{a_k}\) has finite order.
+For \(H^1(\mathcal C_k)\), formula \eqref{eq-deligne-q9} gives integer traces of every
+Frobenius power.  Newton's identities express each coefficient of
+its finite characteristic polynomial as a rational polynomial in
+these integer traces, so that polynomial lies in \(\mathbf Q[T]\).
+Its roots are therefore algebraic.
+For \(k=2\), the equation \(x_1x_2=0\) gives
+\(N_{2,n}=2g_n-1\) by inclusion-exclusion; this checks \eqref{eq-deligne-q6} in its
+smallest case, also in characteristic three.
+For an explicit bad length, take \(q=5,k=4\).
+Then \(D_4=(h^2-1)^2\) and \(D_3(\pm1)=3\).
+Applying \eqref{eq-deligne-q8}, which itself does not require simple roots, gives
+\begin{equation}
+ QN_{4,n}=125^n-2\cdot25^n-2(-5\gamma_\psi^3)^n,\qquad \gamma_\psi^2=5.
+ \label{eq-deligne-q10}
+\end{equation}
+Indeed the nonsingular character sum is \(5^n-2\), and the singular
+sum is \(2(-1)^n\).  The coefficient of the unique largest-modulus
+root \(125\) is positive.  Uniqueness of finite power sums shows that
+\(QN_{4,n}\) cannot be the negative trace of an actual finite module.
+Thus arbitrary even lengths cannot replace \eqref{eq-deligne-q3}.
+
+\paragraph{When repeated roots still give concentration.}
+Over \(\mathbf F_q\) write \(D_k=A^2 B\), with \(A(0)=B(0)=1\)
+and \(B\) squarefree, by separating even and odd multiplicities.
+Take \(Z\) to be the reduced zero set of \(D_k\) and \(Z_e\subset Z\)
+the roots of even multiplicity. Compute \(V_k\) on \(Z\). If \(B\ne1\),
+use the smooth completion of \(z^2=B(h)\) and the leading coefficient
+of \(B\) in place of the curve and leading coefficient in
+\eqref{eq-deligne-q5}. Add the summand
+\(H^0(Z_e,\mathcal L_\chi(B))\) inside the parentheses containing
+the curve cohomology. With these changes \eqref{eq-deligne-q6} and
+\eqref{eq-deligne-q7} and the semisimplification assertion still hold.
+
+Indeed, at an odd-multiplicity zero, completing squares gives a
+coefficient with odd valuation and hence monodromy \(-1\).
+This suffices to kill \(H_c^2(U,T)\). The other fibre calculations
+use only the nonzero leading minor, so the concentration argument
+is unchanged. Since \(\deg B\) is even, its cover has two geometric
+points at infinity. In \eqref{eq-deligne-q8} the quadratic sum for
+\(D_k\) equals the sum for \(B\) less the terms on \(Z_e\).
+Those terms are the trace of the added summand, with the required
+minus sign. For instance, in characteristic three at length fourteen,
+\(k+1=3\cdot5\), the four roots coming from \(P_4^*\) have multiplicity
+three and the two branch values have multiplicity one.
+
+If \(B=1\), the first sum in \eqref{eq-deligne-q8} is
+\(Q-\#Z(\mathbf F_Q)\). Its contribution has the root
+\(q\gamma_\psi^k\) with coefficient \(+1\), of modulus \(q^{1+k/2}\).
+The other terms have radii at most \(q^{(k+1)/2}\), since the two
+finite sets contribute permutation or signed permutation traces.
+Such a sum cannot be a negative trace of a finite module, and hence
+cannot come from concentration in the odd degree \(k-1\).
+By \eqref{eq-deligne-q4}, this happens precisely when \(k+1=p^a\)
+and \(p^a\equiv1\bmod4\). If \(n>1\) the factor from \(P_{n-1}^*\)
+has odd multiplicities, and if \(n=1\) the two remaining multiplicities
+are \((p^a-1)/2\).
+
+For a continuous coefficient module \(C\) over \(\mathbf F_q\),
+the unshifted twist \(\mathcal L_\psi(x^2)\otimes\underline C\)
+has just one compact cohomology group, \(G_\psi\otimes C\) in degree
+one, by the projection formula. Its local weights are at most \(w\)
+exactly when the roots of \(C\) have modulus at most \(q^{w/2}\).
+Necessity follows already at \(x=0\), and sufficiency at every point
+follows since the additive character has modulus one. Multiplication
+by \(\gamma_\psi\) raises each weight by one, so the conclusion of
+Theorem~\ref{main-deligne-a} is sharp. Both terms of the remainder
+are multiplied by \(\operatorname{Tr}(F^n\mid C)^k\). Consequently
+the negative remainder for this twist is the trace on
+\(W_{k,\psi}\otimes C^{\otimes k}\) for every good even \(k\).
+
+
+\section{Why the generic section is necessary}
+\label{sec-deligne-boundary}
+
+Smoothness alone does not give the effective remainder used above.
+\begin{proposition}[Smoothness is not weak Lefschetz]
+\label{prop-deligne-nongeneric}
+There is a smooth affine curve with middle-degree cohomology and a
+smooth path section for which the negative effective remainder fails.
+\end{proposition}
+
+\noindent\emph{Idea.} Take a quadratic character which becomes constant on a smooth section. Its top degree then gives a contribution the product cannot cancel.
+
+\begin{proof}
+Work over an odd finite field and put
+\(U=\mathbf A^1\setminus\{1,-1\}\).
+Let \(\mathcal F=\mathcal L_\chi(x^2-1)\) on \(U\).
+The double cover \(y^2=x^2-1\) has normalization parametrized by
+\[
+ x=(u+u^{-1})/2,\qquad y=(u-u^{-1})/2.
+\]
+Its full affine normalization is \(\mathbf G_m\), with involution
+\(u\mapsto u^{-1}\).  Its anti-invariant pushforward is the
+extension by zero of \(\mathcal F\); at the ramification points
+the anti-invariant stalk is zero.
+On \(\mathbf G_m\), \(H_c^2=E(-1)\) is invariant,
+whereas \(H_c^1=E\) is anti-invariant, as follows also from
+the boundary sequence for \(0,\infty\), which are interchanged.
+Thus \(H_c^1(U,\mathcal F)=E\) and the other compact groups vanish,
+so \(M_n=-1\).
+
+The section \(Y=\{xy=1\}\subset U^2\) is smooth and is parametrized by
+\(x\in\mathbf G_m\setminus\{1,-1\}\).
+There
+\[
+ (x^2-1)(x^{-2}-1)=-\frac{(x^2-1)^2}{x^2}.
+\]
+Hence \(N_n=\varepsilon^n(Q-3)\), where
+\(\varepsilon=\chi_q(-1)\), and
+\[
+ R_n=QN_n-M_n^2=(\varepsilon q^2)^n-3(\varepsilon q)^n-1.
+\]
+The coefficient of the root of largest modulus in \(-R_n\) is
+\(-1\); uniqueness of finite power sums prohibits its being an
+actual-module trace.  Thus this section fails precisely the needed
+weak Lefschetz conclusion.
+\end{proof}
+
+\section{Relation to other proofs}
+\label{sec-deligne-source-scope}
+
+Deligne's original proof for smooth projective varieties uses
+Lefschetz pencils, monodromy and Rankin's method
+\citep[Sections~3--7]{p06WeilI}; his direct image theorem reduces to
+curves and uses an argument on zeros \citep[2.2 and 3.3]{p06WeilII}.
+Alp\"oge's path argument replaces that amplification with a long
+product. Zhang's affine-line proof and its one-group formulation
+\citep[Theorem~1.1, Proposition~1.5 and Lemma~2.2]{p06ZhangSign}
+organize this argument. His separate hypersurface paper
+\citep[Theorems~1.1 and~1.4]{p06ZhangHypersurfaces} proves the
+constant-coefficient bound by degeneration to affine hypersurfaces.
+The ordinary Fourier matrix in our path estimate differs from the
+sheaf Fourier transform used by Laumon
+\citep[Sections~4.3--4.4]{Lau}; for the corresponding curve argument
+using Larsen's alternative see \citet[Lecture~IV, step~3]{KatL}.
+
+Deligne's generic restriction theorem in Katz's Appendix~A.5 and
+Wan--Zhang's generic purity and Gysin lemmas supply the geometric
+inputs to Theorem~\ref{main-deligne-c}. The bound on a single
+idempotent image already follows from Theorem~\ref{main-deligne-a};
+the additional conclusion is one common invariant section with
+simultaneous trace identities for the whole product group. The
+Gaussian-cone argument uses the classical Gaussian line and Cohen's
+determinant factorization to account for every rank-drop fibre and
+to determine exactly when the compact cohomology is concentrated.
+
+\section*{Authorship and license}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, wrote the main text and proofs from Alp\"oge's sketch, including the finite-group invariant-section and singular Gaussian-cone arguments; Claude Fable 5.2 (Anthropic) at effort max and Claude Opus 5.5 (Anthropic) at effort max contributed to the exposition. Gemini~4 Neon (Google) at extra high effort proofread the whole paper. No human has checked this paper. This paper is dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0 Universal}.
+
+\begingroup\raggedright\begin{thebibliography}{15}
+\bibitem[Alp\"oge(2026)]{p06Alpoge}
+Alp\"oge, L. (2026, November 20).
+\emph{Note on the Riemann hypothesis}, footnote 3.
+\url{https://alpo.ge/remark.pdf}.
+
+\bibitem[Artin et al.(1973)]{p06SGA4}
+Artin, M., Grothendieck, A., and Verdier, J.-L. (Eds.). (1973).
+\emph{Th\'eorie des topos et cohomologie \'etale des sch\'emas (SGA 4),
+Tome 3}. Lecture Notes in Mathematics, 305. Springer.
+\url{https://doi.org/10.1007/BFb0070714}.
+
+\bibitem[Cohen(2025)]{Cohen}
+B.~Cohen. The generalized Yang--Baxter matrix equation
+\(A(XA)^m=X(AX)^m\) over \(\mathrm{GL}(2,F)\).
+\emph{Journal of Mathematical Sciences}.
+\url{https://doi.org/10.1007/s10958-025-07753-w}.
+
+\bibitem[Deligne(1974)]{p06WeilI}
+Deligne, P. (1974). La conjecture de Weil. I.
+\emph{Publications math\'ematiques de l'IH\'ES, 43}, 273--307.
+\url{https://doi.org/10.1007/BF02684373}.
+
+\bibitem[Deligne(1977)]{p06SGA45}
+Deligne, P. (1977). \emph{Cohomologie \'etale (SGA \(4\frac12\))}.
+Lecture Notes in Mathematics, 569. Springer.
+\url{https://doi.org/10.1007/BFb0091516}.
+
+\bibitem[Deligne(1980)]{p06WeilII}
+Deligne, P. (1980). La conjecture de Weil. II.
+\emph{Publications math\'ematiques de l'IH\'ES, 52}, 137--252.
+\url{https://doi.org/10.1007/BF02684780}.
+
+\bibitem[Edixhoven(1992)]{Edixhoven1992}
+Edixhoven, B. (1992). N\'eron models and tame ramification.
+\emph{Compositio Mathematica, 81}(3), 291--306.
+
+\bibitem[Fogarty(1973)]{Fogarty1973}
+Fogarty, J. (1973). Fixed point schemes.
+\emph{American Journal of Mathematics, 95}(1), 35--51.
+
+\bibitem[Grothendieck(1966)]{p06Grothendieck}
+Grothendieck, A. (1966, January 6).
+\emph{Formalisme alg\'ebrique des correspondances et alg\`ebres de Poincar\'e--Hodge}.
+Archives Grothendieck, Universit\'e de Montpellier, cote 16,
+folio 39 (PDF p.~40).
+\url{https://grothendieck.umontpellier.fr/16.pdf}.
+
+\bibitem[Iversen(1972)]{Iversen1972}
+Iversen, B. (1972). A fixed point formula for action of tori on algebraic varieties.
+\emph{Inventiones Mathematicae, 16}, 229--236.
+
+\bibitem[Katz(1993)]{p06KatzACT}
+Katz, N. M. (1993). Affine cohomological transforms, perversity, and
+monodromy. \emph{Journal of the American Mathematical Society, 6}(1),
+149--222. Appendix after P. Deligne.
+\url{https://doi.org/10.2307/2152797}.
+
+\bibitem[Katz(2001)]{KatL}
+N.~M. Katz. \(L\)-functions and monodromy: four lectures on Weil II.
+\emph{Advances in Mathematics} 160 (2001), 81--132.
+\url{https://web.math.princeton.edu/~nmk/arizona34.pdf}.
+
+\bibitem[Laumon(1987)]{Lau}
+G.~Laumon. Transformation de Fourier, constantes d'\'equations
+fonctionnelles et conjecture de Weil. \emph{Publ. Math. IH\'ES} 65,
+131--210. \url{https://www.numdam.org/item/PMIHES_1987__65__131_0/}.
+
+\bibitem[Lidl et al.(1993)]{LMT1993}
+Lidl, R., Mullen, G.~L., and Turnwald, G. (1993).
+\emph{Dickson Polynomials}. Pitman Monographs and Surveys in Pure and
+Applied Mathematics, 65. Longman Scientific \& Technical.
+
+\bibitem[Takeuchi(2023)]{Takeuchi}
+D.~Takeuchi. Quadratic \(\ell\)-adic sheaf and its Heisenberg group.
+\url{https://arxiv.org/abs/2305.15164}.
+
+\bibitem[The Stacks Project Authors(2026)]{p06Stacks}
+The Stacks Project Authors. (2026). \emph{The Stacks Project}.
+Tag \href{https://stacks.math.columbia.edu/tag/00OY}{00OY} (Noether normalization).
+\url{https://stacks.math.columbia.edu/}.
+
+\bibitem[Vinogradov(1954)]{Vinogradov1954}
+Vinogradov, I.~M. (1954). \emph{Elements of Number Theory}. Dover Publications.
+
+\bibitem[Wan and Zhang(2025)]{WZ}
+D.~Wan and D.~Zhang. Hodge and Frobenius colevels of algebraic varieties.
+\emph{J. London Math. Soc.} 111 (2025), e70160;
+\href{https://arxiv.org/abs/2309.16290}{arXiv:2309.16290},
+Lemmas~3.2 and~3.8, pp.~11 and~13.
+\url{https://doi.org/10.1112/jlms.70160}.
+
+\bibitem[Zhang(2026a)]{p06ZhangSign}
+Zhang, D. (2026).
+\emph{Notes on an elementary proof of Weil II from Hexagon}.
+arXiv:2611.30749.
+\url{https://arxiv.org/abs/2611.30749}.
+
+\bibitem[Zhang(2026b)]{p06ZhangHypersurfaces}
+Zhang, D. (2026). Weil conjectures and affine hypersurfaces.
+\emph{International Mathematics Research Notices, 2026}(14), rnag156.
+\url{https://doi.org/10.1093/imrn/rnag156}.
+\end{thebibliography}\endgroup
+\end{document}

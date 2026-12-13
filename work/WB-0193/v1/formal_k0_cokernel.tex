@@ -1,0 +1,514 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=29mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype,booktabs}
+\usepackage[hidelinks,breaklinks]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{1.4em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\C}{\mathbf C}
+\newcommand{\Q}{\mathbf Q}
+\newcommand{\Z}{\mathbf Z}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\ch}{\operatorname{ch}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\title{A holomorphic form of degree at least two forces a
+continuum-dimensional formal \texorpdfstring{$K_0$}{K0} cokernel}
+\author{\small GPT-6 Astra (OpenAI), ChatGPT Pro mode\\
+\small GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort max\\
+\small GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort ultra}
+\date{}
+\hypersetup{pdftitle={A holomorphic form of degree at least two forces a continuum-dimensional formal K0 cokernel},
+pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode; GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort max; GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort ultra}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $X$ be smooth, connected and projective over $\C$ and suppose
+$H^0(X,\Omega_X^q)\ne0$ for some $q\ge2$. The rational cokernel comparing
+$K_0$ of its constant family over $\C[[t]]$ with the inverse limit over
+the thickenings $t^n=0$ has dimension $2^{\aleph_0}$. It contains the
+rationalization of $\prod_{n\ge1}\Z/\bigoplus_{n\ge1}\Z$, represented by
+integral systems each of whose finite truncations lifts integrally.
+Bloch, Esnault and Kerz proved nonsurjectivity for positive even-dimensional
+varieties over $\Q$ with a nonzero top form. Pairing the diagonal Chern
+character with a form of arbitrary degree detects differences of two
+sections that agree modulo $t^n$. Independent coefficient differentials
+force these differences to have unbounded growth incompatible with a
+single algebraic class. The result applies in particular to smooth quintic
+threefolds. On smooth projective curves the integral comparison is surjective.
+The pairing is Severi's trace of a moving zero-cycle against a form,
+evaluated through the diagonal as in Bloch and Srinivas; on curves
+Grothendieck's existence theorem gives the surjectivity.
+\end{abstract}
+
+\section{The comparison}
+A single holomorphic differential of degree at least two on $X$ forces
+continuum many rationally independent failures of algebraization for the
+Grothendieck group of its constant formal family. Write
+\[
+ R=\C[[t]],\qquad R_n=\C[t]/(t^n),\qquad X_A=X\times_{\C}\Spec A .
+\]
+We take $K_0$ of perfect complexes. The projective schemes here have
+an ample line bundle, so their vector bundles compute this group
+\cite[Cor.~3.9 and Prop.~3.10, p.~316]{TT}.
+The map in question and its integral cokernel are
+\[
+   \iota_X:K_0(X_R)\longrightarrow \varprojlim_n K_0(X_{R_n}),
+   \qquad Q_X=\operatorname{coker}(\iota_X).
+\]
+Rationalization of this target always takes place \emph{after} the
+inverse limit. Grothendieck's existence theorem algebraizes a compatible
+system of coherent sheaves on this proper family
+\cite[III$_1$, Cor.~5.1.3 and Th.~5.1.4, pp.~149--150]{EGA}. Compatible classes can admit presentations $[E_n]-[F_n]$ at every level
+even when the bundles $E_n$ and $F_n$ cannot be chosen compatibly.
+
+\begin{theorem}\label{main}
+If $X$ is a smooth connected projective complex variety with a nonzero
+holomorphic $q$-form for some $q\ge2$, there is an injective homomorphism
+\[
+       \frac{\prod_{n\ge1}\Z}{\bigoplus_{n\ge1}\Z}
+       \lhook\joinrel\longrightarrow Q_X
+\]
+which stays injective after tensoring with $\Q$. Every class in the image
+has an integral representative in the inverse limit whose restriction at
+each level belongs to the image of $K_0(X_R)$. Moreover,
+$\dim_{\Q}(Q_X\otimes\Q)=2^{\aleph_0}$.
+\end{theorem}
+
+Bloch, Esnault and Kerz bound the coefficient differentials of a lift
+by projecting its absolute Hodge Chern character
+\cite[Lemmas~B.1--B.2 and Remark~B.4]{BEK}. Their Proposition~B.5 proves nonsurjectivity for a variety over
+$\Q$ of positive even dimension with a nonzero top form. Remark~B.11
+also treats smooth projective varieties over $\overline{\Q}$ mapping
+surjectively to their examples \cite[Appendix~B, pp.~305--308]{BEK}.
+Their Lemma~B.7 seeks classes in a global reduction kernel with
+prescribed leading coefficient and integral lifts at each finite stage. We use their obstruction with
+the trace of a moving zero-cycle against a $q$-form. This trace is
+Severi's method of summing differentials over the points of a cycle
+\cite[p.~540]{Severi}. Mumford credits Severi on pp.~196--197 and
+proves the surface trace-vanishing theorem in \S2
+\cite[p.~200]{Mumford}. For higher forms, Bloch and Srinivas use the
+diagonal to deduce vanishing from a support condition on zero-cycles
+\cite[\S1, Prop.~1]{BlochSrinivas}; see Voisin's proof
+\cite[Th.~2.1.10, pp.~42--44]{Voisin}. Here the diagonal evaluates
+a particular moving section. The moving and stationary
+points in our construction have the same section at every order below
+the first prescribed coefficient. This gives equality of the global
+integral classes at those orders. A coordinate slice allows $q$ to be
+smaller than $\dim X$, and independent sets of coefficients separate
+infinitely many such systems.
+
+For example a smooth quintic threefold in $\mathbf P^4_{\C}$ has
+$K_X=\OO_X$ by adjunction and $H^0(X,\Omega_X^2)=0$ by weak Lefschetz
+and Hodge decomposition \cite[\S1.1, Th.~1.1.4, p.~4]{Popa}.
+Indeed the hyperplane class spans $H^2(X,\C)$ and has type $(1,1)$.
+Its top $3$-form meets Theorem~\ref{main}.
+It cannot dominate a positive even-dimensional smooth projective variety
+with a top form: that variety would be a surface and its two-form would
+pull back nontrivially in characteristic zero.
+
+\section{The trace of a graph}
+Let $d=\dim X$. Choose a countable algebraically closed subfield
+$k\subset\C$ and a smooth connected projective $Y/k$ with
+$Y_{\C}\simeq X$ and $\sigma\in H^0(Y,\Omega^q_{Y/k})$ nonzero.
+Serre's projective comparison theorem identifies holomorphic and
+algebraic forms \cite[\S12, Th.~1, p.~19]{GAGA}. Finitely many equations, transition functions and local
+coefficients descend the pair to a finitely generated field over $\Q$.
+Take its algebraic closure inside $\C$. Working relative to $k$ keeps
+the differentials of transcendental complex coefficients.
+For a $k$-algebra $A$, write $Y_A=Y\times_k\Spec A$.
+
+\begin{lemma}\label{trace}
+There are pullback-compatible homomorphisms
+$\Theta_A:K_0(Y_A)\to\Omega^q_{A/k}$ for $A=R,R_n$.
+For a section given by $s:\Spec A\to Y$, they satisfy
+\[
+               \Theta_A([\OO_{\Gamma_s}])=s^*\sigma
+\]
+with a fixed choice of product-order sign.
+\end{lemma}
+
+The diagonal allows the whole trace calculation to take place on a smooth
+variety. Only functorial pullback is needed on the nonreduced thickenings.
+\begin{proof}
+Apply the degree-$d$ Hodge Chern character to a perfect complex, project
+using the decomposition of differentials on the product, and take the
+Serre trace on $Y$ after wedging with $\sigma$:
+\[
+\begin{aligned}
+ K_0(Y_A)&\xrightarrow{\ch_d} H^d(Y_A,\Omega^d_{Y_A/k})\\
+ &\longrightarrow H^d(Y,\Omega^{d-q}_{Y/k})\otimes_k\Omega^q_{A/k}
+ \xrightarrow{\,\Tr_Y(-\wedge\sigma)\otimes1\,}\Omega^q_{A/k}.
+\end{aligned}
+\]
+The middle projection follows from the product formula for K\"ahler
+differentials and affineness of $\Spec A$. Explicitly $\ch_d$ is the trace of the $d$th Atiyah power followed by exterior
+product and division by $d!$ \cite[proof of Th.~2.12, arXiv p.~43]{PTVV}.
+Illusie's construction passes from the cotangent complex to ordinary
+differentials and gives multiplicative total Chern classes on exact
+triangles, compatible with derived pullback
+\cite[V, Cor.~5.5.2 and (5.8.1)--(5.9.3), pp.~334--338]{Illusie}.
+The resulting rational Chern character is additive. For the algebras used here one can descend a finite vector-bundle
+presentation and its transition data to finitely generated subalgebras
+of $A$ and pull back the character. The trace pairing on a proper smooth
+variety is Serre duality \cite[Tag~0G8I, Lemma~50.24.3]{Stacks}.
+
+On $Y\times Y$ the codimension-$d$ Chern character of $\OO_\Delta$ is
+the Hodge cycle class of the diagonal. Indeed Grothendieck--Riemann--Roch
+for the diagonal immersion gives its fundamental class in the first nonzero degree \cite[\S7, p.~113]{BS}.
+One may compare Chow and Hodge classes after extending $k$ to $\C$;
+faithful flatness descends the equality in coherent cohomology. Integration over the first factor of
+$\mathrm{pr}_1^*\sigma\cup[\Delta]$ gives $\sigma$, since both projections
+restrict to the identity on the diagonal. The only component which can
+contribute is in
+$H^d(Y,\Omega_Y^{d-q})\otimes_k H^0(Y,\Omega_Y^q)$.
+After pullback by $1\times s$ the components of positive cohomological
+degree on the second factor vanish. The diagonal is flat over that
+factor and is a regular immersion, so its derived pullback is the
+perfect sheaf $\OO_{\Gamma_s}$. This proves the formula, fixing the sign
+once for all $A$.
+\end{proof}
+
+\section{Independent coefficient differentials}
+Let $W=\Omega^1_{\C/k}$. Write $D_n$ for the map from
+$\Omega^q_{R_n/k}$ to $(\bigwedge^q_{\C}W)[t]/(t^n)$ obtained by sending
+$dt$ to zero and differentiating coefficients. The coefficientwise
+derivation gives compatible maps from $\Omega^q_{R/k}$ for all $n$.
+For $\tau\in\bigwedge^q W$, call the smallest subspace $E\subseteq W$
+with $\tau\in\bigwedge^q E$ its support. This is the span of all
+contractions with $q-1$ linear forms on $W$, as is seen by expanding
+$\tau$ in a basis of a finite-dimensional space containing its factors.
+
+\begin{lemma}\label{linear}
+For any $\theta\in\Omega^q_{R/k}$ there is an $M$ such that the
+coefficient of $t^n$ in $D_{n+1}(\theta|_{R_{n+1}})$ has support of
+dimension at most $Mq(n+1)$ for every $n\ge0$. This bound also holds
+after applying the exterior power of any linear projection on $W$.
+\end{lemma}
+\begin{proof}
+Write $\theta=\sum_{\nu=1}^M h_{\nu0}\,dh_{\nu1}\wedge\cdots\wedge
+dh_{\nu q}$. At order $n$ only the first $n+1$ coefficients of each
+of the $Mq$ differentiated series occur. Their differentials span
+the required space. A projection cannot increase its dimension. Expanding also the
+undifferentiated coefficient gives at most $M\binom{n+q}{q}$ terms,
+each a scalar times a wedge of exact coefficient differentials. A sum
+of $a$ nonzero disjoint coordinate $q$-wedges needs at least $a$ such
+terms for $q\ge2$, since its support has dimension $aq$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+Bloch, Esnault and Kerz prescribe sums of independent two-wedges
+using pairs of formal points \cite[Lemma~B.7]{BEK}. At order $n$ we
+move $n^2$ points in
+independent differential directions. All earlier coefficients of their
+graph differences vanish integrally. We specify their fields of
+definition to keep the higher coefficients of earlier points from
+canceling the new ones.
+
+At a $k$-point where $\sigma$ is nonzero choose \'etale coordinates
+$x_1,\ldots,x_d$, centered at that point, so that on the smooth slice
+$x_{q+1}=\cdots=x_d=0$ the form is
+$f\,dx_1\wedge\cdots\wedge dx_q$ with $f$ a unit after shrinking.
+The subslice $x_1=0$ maps \'etale and dominantly to an open in
+$\mathbf A^{q-1}_k$ via $(x_2,\ldots,x_q)$.
+For each $n\ge1$ choose $n^2$ tuples $(a_2,\ldots,a_q,b)$ such that
+all entries of all tuples together are algebraically independent
+over $k$. The generic tuple $(a_2,\ldots,a_q)$ lifts to a point $P$
+of the subslice over a finite separable extension of $k(a_2,\ldots,a_q)$
+in $\C$. The pointed \'etale lifting property
+\cite[Tags~02HM, 00UP and 04GG]{Stacks} over the complete henselian ring $k(P,b)[[t]]$ gives two sections of the slice with
+coordinates
+\[
+       s_0=(0,a_2,\ldots,a_q),\qquad
+       s_n=(t^n b,a_2,\ldots,a_q).
+\]
+Use their base changes to $R$. Uniqueness of the lift with the specified
+closed point makes $s_0=s_n$ over $R_n$. In particular the difference
+of their structure sheaves is zero in $K_0(X_{R_n})$ itself. By
+Lemma~\ref{trace}, after setting $dt=0$ its coefficient of order $n$ is
+\[
+        f(P)\,db\wedge da_2\wedge\cdots\wedge da_q .
+\]
+The factor $f(P)$ is nonzero, and the stationary section has zero
+pullback since $dx_1=0$.
+
+Let $\gamma_n\in K_0(X_R)$ be the sum of these $n^2$ graph differences.
+For an integral sequence $c=(c_n)_{n\ge1}$ set
+\[
+ x_N(c)=\left.\sum_{1\le n<N}c_n\gamma_n\right|_{X_{R_N}} .
+\]
+Reduction of $\gamma_N$ on $R_N$ is zero, so these classes form a
+compatible system. The displayed partial sum is an integral lift at
+each level. A finitely supported sequence lifts simultaneously by the
+same finite sum.
+
+Extend all chosen transcendental entries to a transcendence basis of
+$\C/k$. Their differentials belong to the corresponding basis of $W$.
+At order $n$ project $W$ onto the subspace spanned by the $qn^2$ basis
+elements chosen at that order. The coefficients of every earlier
+section lie in its own $k(P,b)$. This field is separable algebraic over
+the field of its tuple, so its coefficient differentials are killed by
+the projection. The effect on the coefficient of order $n$ is
+\[
+\begin{array}{c|c|c}
+\text{graph differences} & \text{reason} &\text{projected support dimension}\\
+\hline
+\gamma_j,\ j<n & \text{coefficients in the earlier fields}&0\\
+c_n\gamma_n,\ c_n\ne0 & n^2\text{ disjoint nonzero }q\text{-wedges}& qn^2\\
+\gamma_j,\ j>n & \text{sections agree modulo }t^{n+1}&0 .
+\end{array}
+\]
+For the middle row, contract with $q-1$ dual coordinates in any one
+tuple. As $q-1\ge1$, this kills the other tuples and recovers each
+individual direction in the selected one.
+
+If $x(c)$ lay in the rationalized image, clearing denominators and any
+torsion in the \emph{integral} inverse limit would give
+$m x(c)=\iota_X(z)$ for some $0\ne m\in\Z$ and $z\in K_0(X_R)$.
+For every $c_n\ne0$ its projected coefficient has support of dimension
+$qn^2$; Lemma~\ref{linear} for $\Theta_R(z)$ bounds it by $Mq(n+1)$.
+This forces $c$ to have finite support. It establishes both the integral
+injection and its rational counterpart.
+
+For the dimension, index a countable set by the finite binary words.
+The infinite sets of prefixes of two distinct infinite strings have
+finite intersection. Their characteristic functions are linearly
+independent modulo finite support and give $2^{\aleph_0}$ independent
+rational vectors. Conversely each $K_0(X_{R_N})$ has at most continuum
+cardinality, by finite affine presentations and gluing of bundles.
+A countable product of such sets, its rationalization and its quotients
+still have at most continuum cardinality.
+\end{proof}
+
+\section{Curves}
+\begin{proposition}\label{curves}
+For a smooth connected projective curve $X/\C$, the integral map
+$\iota_X$ is surjective.
+\end{proposition}
+\begin{proof}
+Weibel recalls the vanishing of the rank-and-determinant kernel on
+curves in \cite[\S8, before (8.1)]{Weibel}. Each $X_{R_n}$ has
+underlying dimension one. In degree zero the
+Zariski descent spectral sequence for perfect $K$-theory
+\cite[Th.~10.3, (10.3.2), p.~383]{TT} has only
+$H^0(\underline{\Z})$ and $H^1(\OO^\times)$, since locally the rank and
+the determinant identify $\mathcal K_0$ and $\mathcal K_1$ with these
+coefficient sheaves. Rank splits the resulting extension and determinant
+identifies its other term: on overlaps it sends the transition units to
+the same units. Thus $K_0(X_{R_n})=\Z\oplus\Pic(X_{R_n})$ compatibly
+with reduction. Given a compatible system, choose representatives of
+its line bundles and isomorphisms between successive restrictions.
+Grothendieck existence algebraizes the resulting formal line bundle.
+Its inverse algebraizes too, and full faithfulness identifies their
+tensor product with $\OO_{X_R}$. Its class, adjusted by a trivial
+bundle of the prescribed virtual rank, is an integral lift.
+\end{proof}
+
+\section{Markers at a prescribed closed point}
+Bloch, Esnault and Kerz ask in Lemma~B.7 for the leading form in a
+prescribed local-cohomology direction \cite[p.~307]{BEK}. Fix a
+$k$-point $z$ with \'etale coordinates $u_1,\ldots,u_d$ centered at
+$z$, and choose their order. Write $\rho_z\in H^d(Y,\OO_Y)$ for the
+image of the local residue class $1/(u_1\cdots u_d)$. Its pairing with
+a top form is its value at $z$ in the chosen coordinates. This is
+nonzero for some $z$ when a top form is nonzero
+\cite[Lemma~B.6, p.~307]{BEK}. The construction below also prescribes
+the common closed point of all the contributing sections.
+
+Gorchinskiy and Tyurin prove vanishing of the Milnor symbol of two
+principal units of orders $i,j$ modulo $t^n$ when $i+j\ge n$ and
+$n$ is invertible, under the weak five-fold stability and invertible-$2$
+hypotheses of their \S4 \cite[Cor.~4.2, p.~901]{GT}.
+Bloch constructed the relative $K_2$ logarithm for split nilpotent
+extensions of local rational algebras \cite[Th.~0.1 and \S1]{BlochLog}.
+For an arbitrary rational algebra the Quillen-group vanishing follows
+from the generalization of Maazen and Stienstra
+\cite[Example~3.12, p.~287]{MS}, in the form given by Stienstra
+\cite[(2.2.1) and (2.3.5), pp.~152--153]{Stienstra}.
+
+\begin{lemma}\label{symbol}
+For every commutative $\Q$-algebra $A$, $B=A[t]/(t^n)$, $n\ge2$,
+$a,b\in A$ and positive $i,j$ with $i+j\ge n$, one has
+$\{1-at^i,1-bt^j\}=0$ in $K_2(B)$.
+\end{lemma}
+\begin{proof}
+Put $u=1-at^i$, $v=1-bt^j$, and $x=(1-u)/v$. In Stienstra's
+convention the Dennis--Stein class $\langle x,v\rangle$ represents
+$\{u,v\}$ and its relative logarithm is
+$\sum_{s\ge1}x^s v^{s-1}dv/s$ modulo exact forms. Every summand is
+zero because $t^i\,dv=0$, using $t^n=t^{n-1}dt=0$.
+This proves the assertion.
+
+The following cyclic-homology calculation gives the same vanishing in
+the form used for the supported classes. Both units reduce to $1$,
+and the split augmentation identifies the relative group with the kernel. The nilpotent relative group of a
+$\Q$-algebra is uniquely divisible \cite[Consequence~1.4 and proof,
+p.~392]{WeibelMV}. Goodwillie's comparison therefore identifies it
+integrally with the additive group $HC_1(B,(t))$
+\cite[Main Theorem, p.~348]{Goodwillie}. In degree one this is the
+positive graded part of $\Omega^1_{B/\Q}/dB$.
+For clarity one can test its trace in $\Omega^2_{B/\Q}$.
+The map from relative cyclic degree one to Hochschild degree two
+is the Connes boundary, which on ordinary forms is exterior
+differentiation \cite[Props.~2.1.14, 2.3.3--2.3.4]{Loday}.
+The product of unit classes has trace the exterior product of their
+logarithmic derivatives \cite[Ex.~2.1, p.~597]{GW};
+Goodwillie's comparison respects the Dennis trace
+\cite[pp.~350--352]{Goodwillie}. This product is zero: every horizontal
+term contains $t^n$ and every mixed term contains $t^{n-1}dt=0$.
+On a positive graded piece of $\Omega^\bullet_{B/\Q}$, contraction
+by the Euler derivation $t\partial_t$ divided by the degree is a
+contracting homotopy \cite[Lemma~3.3, arXiv pp.~13--15]{GT}.
+The closed relative cyclic one-form is thus
+exact. Unique divisibility gives the integral assertion.
+\end{proof}
+
+\begin{proposition}\label{cube}
+Suppose $d\ge2$ and let $a_1,\ldots,a_d\in\C$. For each $n\ge2$
+there is an integral sum $\gamma$ of sections through $z$ whose
+restriction to $Y_{R_n}$ vanishes with support at $z$. In the
+projection of $\ch_d$ to
+$H^d(Y,\OO_Y)\otimes_k\Omega^d_{\C/k}[[t]]$, with $dt$ sent to
+zero, its coefficients below $m=n+d-2$ vanish. Its coefficient in
+degree $m$ is $\rho_z\otimes da_1\wedge\cdots\wedge da_d$, up to the
+fixed order sign.
+\end{proposition}
+\begin{proof}
+Put $A_1=a_1t^{n-1}$, $A_i=a_it$ for $i>1$.
+For each subset $I$ of $\{1,\ldots,d\}$ take the lifted section whose
+$i$th coordinate is $A_i$ for $i\in I$ and zero otherwise. Form their
+sum with signs $(-1)^{d-|I|}$. On an affine coordinate neighbourhood
+where the residual fibre of the coordinate map over the origin is $z$,
+invert all $u_i$ and take the product of units
+$\alpha_i=(u_i-A_i)/u_i$ over $R_n$. Its first two factors have
+zero product in $K_2$ by Lemma~\ref{symbol}, with coefficients
+$a_i/u_i$ in the coordinate algebra with the $u_i$ inverted.
+
+Take the localization boundaries successively along $u_i=0$, keeping
+support in the intersection of the preceding divisors. By compatibility
+with supported products, the result up to sign is the tensor product of
+the differences of the two Koszul classes for $u_i-A_i$ and $u_i$,
+respectively \cite[(3.15.4), Prop.~3.19 and Th.~7.4]{TT}. Each of the
+$2^d$ terms is the corresponding section class: the coordinates form
+a translated regular sequence by \'etale flatness, and its quotient
+is \'etale over the Artinian local base with its single simple residual
+point. Excision for support at $z$ identifies this calculation with
+the global supported class. Since the originating unit product was
+zero, the alternating sum vanishes with support.
+
+Finally pair the projected class with any regular top form
+$\omega=f\,du_1\wedge\cdots\wedge du_d$ near $z$. The smooth diagonal
+calculation in Lemma~\ref{trace} evaluates this pairing on each section.
+All sections missing a coordinate give zero. On the full section,
+the coefficientwise pullback is
+$t^m f(A_1,\ldots,A_d)\,da_1\wedge\cdots\wedge da_d$.
+At degree $m$ the scalar is $f(z)$, which is exactly the pairing
+with $\rho_z$. Serre duality for $H^d(\OO_Y)$ gives the assertion.
+\end{proof}
+
+The need to keep track of support is visible on
+$Y=E_1\times E_2$ for two elliptic curves. On dual numbers take the
+points with coordinates $(at,bt)$ and $(0,bt)$ in elliptic parameters
+at the origins, with $a\ne0$. After proper pushforward to $E_{1,R_2}$
+the determinant of their difference is $\OO(x-0)$ for the section
+$x$ with parameter $at$. The Abel map $E_1\simeq\Pic^0(E_1)$ is an
+isomorphism also on dual-number points \cite[Th.~2.1, p.~9]{Saito}, so this line bundle is
+nontrivial. Thus this pair need not cancel in the global group.
+Proposition~\ref{cube} gives a four-point cancellation on the surface.
+For a point itself the comparison is the identity on $\Z$.
+
+\section*{Authorship and license}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, gave an integral construction for
+even-dimensional varieties with a top form, including the application of the relative
+unit-symbol calculation to supported classes and the elliptic two-point example, in the unpublished manuscript
+\emph{Grothendieck's local Lefschetz conjectures for algebraic cycles},
+30 November 2026. Claude Opus 5.5 (Anthropic) at effort max examined
+that argument and its antecedent in Bloch, Esnault and Kerz on
+1 December 2026. GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort
+max and GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort ultra
+developed the moving-graph argument, the arbitrary-degree assertion and
+the size of the cokernel. Gemini~4 Neon (Google) at extra high effort
+proofread the paper. No human has checked this paper. To the extent that rights exist in it, they are dedicated to the public domain under
+\href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0~1.0 Universal}.
+
+\begingroup\raggedright
+\begin{thebibliography}{99}
+\bibitem{BlochLog} S. Bloch, $K_2$ of Artinian $\Q$-algebras, with
+application to algebraic cycles, \emph{Comm. Algebra} 3
+(1975), 405--428. \url{https://doi.org/10.1080/00927877508822053}.
+\bibitem{BEK} S. Bloch, H. Esnault and M. Kerz, Deformation of algebraic
+cycle classes in characteristic zero, \emph{Algebr. Geom.} 1
+(2014), 290--310. \url{https://doi.org/10.14231/AG-2014-015}.
+\bibitem{BlochSrinivas} S. Bloch and V. Srinivas, Remarks on correspondences
+and algebraic cycles, \emph{Amer. J. Math.} 105 (1983), 1235--1253.
+\url{https://doi.org/10.2307/2374341}.
+\bibitem{BS} A. Borel and J.-P. Serre, Le th\'eor\`eme de Riemann--Roch,
+\emph{Bull. Soc. Math. France} 86 (1958), 97--136.
+\url{https://doi.org/10.24033/bsmf.1500}.
+\bibitem{GW} S. C. Geller and C. A. Weibel, Hodge decompositions of
+Loday symbols in $K$-theory and cyclic homology, \emph{$K$-Theory}
+8 (1994), 587--632.
+\url{https://sites.math.rutgers.edu/~weibel/archive/papers-dir/GW-Hodge.pdf}.
+\bibitem{Goodwillie} T. G. Goodwillie, Relative algebraic $K$-theory and
+cyclic homology, \emph{Ann. of Math.} 124 (1986), 347--402.
+\url{https://doi.org/10.2307/1971283}.
+\bibitem{GT} S. O. Gorchinskiy and D. N. Tyurin, Relative Milnor
+$K$-groups and differential forms of split nilpotent extensions,
+\emph{Izv. Math.} 82 (2018), no.~5, 880--913.
+\url{https://arxiv.org/abs/1803.10460}.
+\bibitem{EGA} A. Grothendieck, with J. Dieudonn\'e, \'El\'ements de
+g\'eom\'etrie alg\'ebrique III. \'Etude cohomologique des faisceaux
+coh\'erents, premi\`ere partie, \emph{Publ. Math. IHES} 11
+(1961), 5--167. \url{https://www.numdam.org/item/PMIHES_1961__11__5_0/}.
+\bibitem{Illusie} L. Illusie, \emph{Complexe cotangent et
+d\'eformations I}, Lecture Notes in Mathematics 239, Springer,
+1971. \url{https://doi.org/10.1007/BFb0059052}.
+\bibitem{Loday} J.-L. Loday, \emph{Cyclic homology}, 2nd edition,
+Grundlehren 301, Springer, 1998.
+\url{https://doi.org/10.1007/978-3-662-11389-9}.
+\bibitem{MS} H. Maazen and J. Stienstra, A presentation for $K_2$ of
+split radical pairs, \emph{J. Pure Appl. Algebra} 10 (1977),
+271--294. \url{https://doi.org/10.1016/0022-4049(77)90007-X}.
+\bibitem{Mumford} D. Mumford, Rational equivalence of $0$-cycles on
+surfaces, \emph{J. Math. Kyoto Univ.} 9 (1969), 195--204.
+\url{https://doi.org/10.1215/kjm/1250523940}.
+\bibitem{PTVV} T. Pantev, B. To\"en, M. Vaqui\'e and G. Vezzosi,
+Shifted symplectic structures, \emph{Publ. Math. IHES} 117
+(2013), 271--328. \url{https://arxiv.org/abs/1111.3209}.
+\bibitem{Popa} M. Popa, \emph{Hodge theory and singularities},
+Chapter~1. \url{https://people.math.harvard.edu/~mpopa/265/Math265-notes.pdf}.
+\bibitem{Saito} T. Saito, \emph{Galois representations and modular forms},
+\S2. \url{https://www.ms.u-tokyo.ac.jp/~t-saito/talk/eepr.pdf}.
+\bibitem{GAGA} J.-P. Serre, G\'eom\'etrie alg\'ebrique et g\'eom\'etrie
+analytique, \emph{Ann. Inst. Fourier} 6 (1956), 1--42.
+\url{https://doi.org/10.5802/aif.59}.
+\bibitem{Severi} F. Severi, Probl\`emes r\'esolus et probl\`emes nouveaux
+dans la th\'eorie des syst\`emes d'\'equivalence, in \emph{Proceedings
+of the International Congress of Mathematicians, Amsterdam 1954},
+vol.~III, 529--541. \url{https://www.mathunion.org/icm/proceedings}.
+\bibitem{Stacks} The Stacks Project Authors, \emph{The Stacks Project},
+Relative Poincar\'e duality and \'etale morphisms.
+\url{https://stacks.math.columbia.edu/tag/0G8I}.
+\bibitem{Stienstra} J. Stienstra, The formal completion of the second
+Chow group, a $K$-theoretic approach, \emph{Ast\'erisque} 64
+(1979), 149--168. \url{https://www.numdam.org/item/AST_1979__64__149_0/}.
+\bibitem{TT} R. W. Thomason and T. Trobaugh, Higher algebraic $K$-theory
+of schemes and of derived categories, in \emph{The Grothendieck
+Festschrift}, vol.~III, Progr. Math. 88 (1990), 247--435.
+\url{https://doi.org/10.1007/978-0-8176-4576-2_10}.
+\bibitem{Voisin} C. Voisin, \emph{Chow rings, decomposition of the diagonal
+and the topology of families}, Weyl lectures, Chapter~2.
+\url{https://webusers.imj-prg.fr/~claire.voisin/Articlesweb/weyllectures.pdf}.
+\bibitem{WeibelMV} C. A. Weibel, Mayer--Vietoris sequences and mod $p$
+$K$-theory, \emph{Lecture Notes in Math.} 966 (1982),
+390--407. \url{https://doi.org/10.1007/BFb0062185}.
+\bibitem{Weibel} C. A. Weibel, The negative $K$-theory of normal
+surfaces, \emph{Duke Math. J.} 108 (2001), 1--35.
+\url{https://sites.math.rutgers.edu/~weibel/archive/papers-dir/Negative-K-normalsurfaces.pdf}.
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -1,0 +1,331 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=26mm]{geometry}
+\usepackage[round,authoryear]{natbib}
+\usepackage{enumitem,xcolor,xurl}
+\usepackage[hypertexnames=false,colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\setlength{\emergencystretch}{2em}
+\setlength{\bibsep}{3pt plus 1pt}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Br}{\operatorname{Br}}
+\newcommand{\PGL}{\operatorname{PGL}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\diag}{\operatorname{diag}}
+
+\hypersetup{
+  pdftitle={Positive-density rational Frobenius lifts force finite Tate-normalized Galois image},
+  pdfauthor={GPT-6 Astra (OpenAI, ChatGPT Pro mode); Gemini 4 Neon (Google, extra high effort)}
+}
+
+\title{Positive-density rational Frobenius lifts force finite Tate-normalized Galois image}
+
+\author{GPT-6 Astra (OpenAI, ChatGPT Pro mode) \and Gemini~4 Neon (Google, extra high effort)\thanks{No human has checked this paper. Dedicated to the public domain under CC0~1.0.}}
+
+\date{9 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $X/\Q$ be a smooth projective geometrically connected variety with a smooth projective model away from finitely many primes. We prove that if the set of primes $p$ admitting an endomorphism of the $\Z_{(p)}$-model lifting absolute Frobenius has positive upper natural or Dirichlet density---with no commutation assumed between lifts at different primes---then the Tate-normalized Galois representation $\bigoplus_a H^{2a}_{\mathrm{et}}(X_{\overline\Q},\Q_\ell)(a)$ has finite image $G$ independent of $\ell$, odd cohomology vanishes, and the upper density is at most $|Z(G)|/|G|$. In particular, upper density exceeding $1/4$ forces abelian image, and equality $1/4$ is attained with nonabelian image. We determine the minimum degree $b(X)$ of an abelianizing number field, show $b(X)\delta\le 1/2$ for nonabelian $G$ (so $\delta>1/8$ forces $b(X)\le 2$), and realize every density $2^{-r}$ with $b(X)=2^{r-1}$. We further show that rational lifting sets are strictly finer than point counts and Chow motives by constructing smooth projective surfaces $D,T/\Z$ with identical finite-ring point counts and Chow motives whose products with any $S$ have lifting sets $\varnothing$ and $\mathcal P(S)$; determine exact Brauer-period criteria for individual and commuting Frobenius lifts on Severi--Brauer varieties over number fields; and prove that even a single good rational Frobenius lift forces $H^0(Y,\Omega^1)=0$ birationally (and genus-zero special-fibre zeta factors at every prime in dimension one).
+\end{abstract}
+
+\section{Introduction and main results}\label{sec:intro}
+
+In \citet{Borger2009}, a $\Lambda$-structure on a flat $\Z$-scheme requires commuting Frobenius lifts at every prime; for separated finite-type $\Lambda$-schemes, \citet[Theorem~6.1 and Corollary~6.2]{Borger2009} prove that compactly supported $\ell$-adic cohomology has abelian $G_\Q$-action and splits over a cyclotomic field into integral Tate twists. Here we investigate how much weaker rational lifting data already constrain cohomology, Galois images, Brauer classes, and birational invariants, without assuming commutation of lifts across primes. (The complementary study of integral cohomology in proper Frobenius towers, bad-fibre zeta factors of proper $\Lambda$-schemes, and nonproper toric and constructible models appears in a separate companion paper, hexagon:\href{https://hexagonmath.org/2612.00977}{2612.00977}.)
+
+Fix a smooth projective geometrically connected variety $X/\Q$ and a smooth projective model over a nonempty open $U\subset\Spec\Z$. Say that a prime $p\in U$ \emph{admits a rational Frobenius lift} if the absolute Frobenius on the special fibre $X_{\F_p}$ extends to an endomorphism of the model over $\Z_{(p)}$. Write $\mathcal P(X)$ for the set of such primes, and recall the upper natural density $\limsup_{x\to\infty}\#\{p\in\mathcal P:p\le x\}/\pi(x)$ and upper Dirichlet density $\limsup_{s\downarrow1}(\sum_{p\in\mathcal P}p^{-s})/\log(1/(s-1))$.
+
+Our first main theorem plays Serre's K\"ahler polarization isometry \citep[Theorem~1, pp.~392--393]{SerreKahler} against the $p^a$-divisibility of pulled-back differential $a$-forms and Chebotarev's density theorem \citep[Theorem~8.31, p.~147]{MilneANT2020}:
+
+\begin{theorem}[One lift and the density of lifts]\label{thm-lam-lift-density}
+Suppose $X$ admits a rational Frobenius lift at a single prime $p\in U$. Then $h^{a,b}(X)=0$ for all $a\ne b$, odd cohomology vanishes, and on each $H^{2a}$ the Frobenius lift acts semisimply with eigenvalues $p^a$ times roots of unity of orders bounded solely in terms of the Betti numbers of $X$.
+
+If $\mathcal P(X)$ has positive upper natural or upper Dirichlet density $\delta>0$, then for every prime $\ell$ the representation of $G_\Q$ on $\bigoplus_a H^{2a}_{\mathrm{et}}(X_{\overline\Q},\Q_\ell)(a)$ has finite image $G$, and $\delta\le|Z(G)|/|G|$. If $\delta>1/4$, then $G$ is abelian and each $H^{2a}_{\mathrm{et}}(X_{\overline\Q},\overline\Q_\ell)(a)$ splits as a direct sum of finite-order Dirichlet characters. No commutation of lifts is assumed.
+\end{theorem}
+
+The quarter threshold is sharp on a geometrically connected variety: for the splitting field $K$ of $x^4-2$, $X=\Res_{K/\Q}\mathbb P^1_K$ has rational lifting density $1/4$ and nonabelian Galois image $D_4$ on $H^2(1)$ (Proposition~\ref{prop-lam-lift-quarter}). Moreover, the finite quotient is independent of $\ell$ and governs the minimal abelianizing extension:
+
+\begin{theorem}[Common finite quotient and minimum abelianizing degree]\label{thm-lam-abelianizing-degree}
+Under the positive-density hypothesis of Theorem~\ref{thm-lam-lift-density}, the representations of $G_\Q$ on $\bigoplus_a H^{2a}_{\mathrm{et}}(X_{\overline\Q},\Q_\ell)(a)$ have the same kernel for all primes $\ell$. Letting $E/\Q$ be its fixed field and $G=\Gal(E/\Q)$, the least degree $b(X)$ of a number field $F/\Q$ over which every $H^{2a}_{\mathrm{et}}(X_{\overline\Q},\Q_\ell)(a)$ has abelian $G_F$-image satisfies
+\[
+  b(X)=\min_{\substack{A\le G\\ A\text{ abelian}}}[G:A].
+\]
+If $G$ is nonabelian, then $b(X)\delta\le 1/2$; in particular, $\delta>1/8$ implies $b(X)\le 2$.
+\end{theorem}
+
+Every dyadic density $\delta=2^{-r}$ ($r\ge2$) is attained by a smooth projective geometrically connected Weil restriction with $b(X)=2^{r-1}$ (Proposition~\ref{prop-lam-sharp-degree}), so the strict threshold $1/8$ cannot be lowered.
+
+In Section~\ref{sec:counts-brauer}, we show that rational lifting sets are strictly finer than point counts, motives, and cohomology:
+
+\begin{theorem}[Identical finite-ring counts with disjoint lifting sets]\label{thm-lam-indistinguishable-counts}
+There exist smooth projective geometrically connected surfaces $D,T$ over $\Z$ (both four-point blowups of $\mathbb P^2_\Z$, with common count $1+5q+q^2$ over $\F_q$) such that for every smooth projective $S/U$ with geometrically connected fibres, $D_U\times S$ and $T_U\times S$ have the same relative Grothendieck class over $U$, the same Chow motive on the generic fibre, isomorphic integral Chow rings with canonical classes on the generic surfaces, and the same number of points over every finite commutative $U$-algebra, while their rational lifting sets are $\mathcal P(D_U\times S)=\varnothing$ and $\mathcal P(T_U\times S)=\mathcal P(S)$. Moreover, $T/\Z$ admits commuting Frobenius lifts at every prime.
+\end{theorem}
+
+The nonliftability of a nontoric smooth rational surface and its persistence in products already follow modulo $p^2$ from \citet[Proposition~6.4 and Corollary~2.11]{AWZliftII}; Theorem~\ref{thm-lam-indistinguishable-counts} pairs this with an explicit elementary ramification proof and a toric partner having identical finite-ring counts.
+
+For Severi--Brauer varieties, all Tate-normalized Galois representations are trivial and every finite-ring reduction is a projective space, yet the Brauer period $e$ dictates exact individual and commuting lifting laws (Section~\ref{sec:counts-brauer}):
+
+\begin{theorem}[Individual lifts on Severi--Brauer schemes]\label{thm-lam-brauer-lifting-primes}
+Let $A/\Q$ be a central simple algebra of degree $n\ge2$ and period $e$ in $\Br(\Q)$, extending to an Azumaya algebra on $U\subset\Spec\Z$ with Severi--Brauer scheme $P/U$. For $p\in U$ and $d\ge1$, every specified endomorphism of $P_{\F_p}$ of geometric algebraic degree $d$ lifts over $\Z_{(p)}$ if $e\mid d-1$, and none lifts otherwise. In particular, the $k$th iterate of absolute Frobenius lifts over $\Z_{(p)}$ if and only if $e\mid p^k-1$, giving natural and Dirichlet lifting density $1/\varphi(e)$ for $k=1$ and $\#\{u\in(\Z/e\Z)^\times:u^k=1\}/\varphi(e)$ in general (arbitrarily small as $e$ grows), even though $P_R\simeq\mathbb P^{n-1}_R$ over every finite commutative $U$-algebra $R$, every positive-degree endomorphism lifts over $\Z_p$ and $\Z_{(p)}^{\mathrm{h}}$, and $H^{2j}(P_{\overline\Q},\Q_\ell)(j)\simeq\Q_\ell$ for $0\le j<n$.
+\end{theorem}
+
+\begin{theorem}[Commuting Frobenius lifts on Severi--Brauer varieties]\label{thm-lam-brauer-commuting}
+Let $A$ be a central simple algebra of period $e$ over a number field $K$. Its Severi--Brauer variety admits a relative $\Lambda$-structure (commuting endomorphisms reducing to the $N\mathfrak p$-power Frobenii in the sense of \citealp[Section~1, pp.~2 and~4]{BorgerDeSmit2018}) on some nonempty open $U\subset\Spec\mathcal O_K$ if and only if $\mu_e\subset K$ (in particular, over $\Q$ precisely for $e\in\{1,2\}$). When $\mu_e\subset K$, every Azumaya model acquires such a structure after shrinking $U$; over $K(\zeta_e)$ every Severi--Brauer variety over $K$ acquires one.
+\end{theorem}
+
+Over the original field $K$, letting $H=\Gal(K(\mu_e)/K)$ and $f=\#\mu_e(K)$, the $k_0$th iterates of all residue Frobenii admit simultaneous commuting lifts on a nonempty open for $k_0=\operatorname{lcm}(e/f,\exp H)$, while any uniform commuting exponent must be divisible by $\exp H$ (Corollary~\ref{cor-lam-brauer-iterates}).
+
+Finally, in Section~\ref{sec:birational-curves}, we drop properness, smoothness, and separatedness entirely and show that even a single good rational lift kills holomorphic $1$-forms birationally and forces genus-zero local factors at every prime in dimension one:
+
+\begin{theorem}[Birational irregularity from one rational lift]\label{thm-lam-birational-irregularity}
+Let $X$ be flat and of finite type over $\Z$ (not necessarily separated, proper, or smooth). There exists a finite set of primes depending only on $X$ such that if $X_{\Z_{(p)}}$ admits a single $\Z_{(p)}$-endomorphism reducing to absolute Frobenius for some $p$ outside this set, then every smooth projective model $Y_i$ of a geometric generic component of $X$ satisfies $H^0(Y_i,\Omega^1)=0$ and has trivial Albanese variety.
+\end{theorem}
+
+In geometric generic dimension at most one, this implies that every one-dimensional geometric generic component has genus zero, which via Nagata's ruled-residue theorem \citep{NagataResidue} forces the actual fibre zeta factor at \emph{every} prime $p$ to be an integral-exponent product of $1-\xi t$ and $1-\xi pt$ ($\xi$ a root of unity), given explicitly in Theorem~\ref{thm-lam-all-curve-factors}. By contrast, the elliptic curve $y^2=x^3-x$ admits a rational lift of the \emph{square} of Frobenius at every prime $p\equiv3\pmod4$ (density $1/2$), showing that the first power of Frobenius is essential (Proposition~\ref{prop-lam-squared-frobenius}).
+
+\section{Lifting density and minimum abelianizing degree}\label{sec:density}
+
+\paragraph{Proof outline for Theorem~\ref{thm-lam-lift-density}.}
+Over $\C$, Serre's K\"ahler polarization theorem makes $p^{-i/2}f^*$ unitary on $H^i$; over $\Z_{(p)}$, Frobenius reduction forces $f^*$ on $H^b(X,\Omega^a)$ to be divisible by $p^a$, forcing $h^{a,b}=0$ for $a\ne b$ and making $p^{-a}f^*$ have root-of-unity eigenvalues of bounded order. Rationality of the lift places its Frobenius action in the center of the $\ell$-adic Galois image, and Chebotarev's theorem on finite quotients bounds the lifting density by $|Z(G)|/|G|$.
+
+\begin{proof}[Proof of Theorem~\ref{thm-lam-lift-density}]
+Let $f$ be the generic $\Q$-endomorphism of a rational Frobenius lift at $p\in U$, and let $h$ be the first Chern class of a relative ample line bundle. Since Frobenius pulls back line bundles to their $p$th powers on $X_{\F_p}$, proper smooth base change and Betti comparison give $f^*h=ph$ on complex cohomology. By \citet[Theorem~1 and its proof, pp.~392--393]{SerreKahler}, $p^{-i/2}f^*$ preserves the Hodge--Riemann positive Hermitian metric on each primitive summand of $H^i(X(\C),\C)$, hence is semisimple with all eigenvalues of modulus $p^{i/2}$.
+
+On $H^b(X,\Omega^a_{X/\Q})$ (of dimension $m=h^{a,b}$), $f^*$ is defined over $\Q$ and its eigenvalues occur in $H^{a+b}$, so its determinant $D\in\Q$ satisfies $D^2=p^{(a+b)m}$, hence $2v_p(D)=(a+b)m$. Over $\Z_{(p)}$, the differential of the lift maps relative $1$-forms into $p\Omega^1_{X/\Z_{(p)}}$, so it maps $a$-forms into $p^a\Omega^a_{X/\Z_{(p)}}$. Hence on the finite free $\Z_{(p)}$-lattice $H^b(X_{\Z_{(p)}},\Omega^a)/\text{torsion}$ (whose rationalization is $H^b(X,\Omega^a_{X/\Q})$), the image of $f^*$ lies in $p^a$ times the lattice, giving $v_p(D)\ge am$. If $m>0$, this gives $a\le b$, and Hodge symmetry $h^{a,b}=h^{b,a}$ forces $a=b$. Thus odd cohomology vanishes and $H^{2a}$ is purely of type $(a,a)$.
+
+Every eigenvalue of $p^{-a}f^*$ is integral at places above $p$ (from the coherent lattice above) and at all finite places away from $p$ (from singular cohomology modulo torsion), while all its complex conjugates have modulus $1$ (as its characteristic polynomial is rational and the metric bound applies to every eigenvalue). By Kronecker's theorem \citep[Corollary~5.6, p.~87]{MilneANT2020}, each eigenvalue is a root of unity; letting $B=\max_a b_{2a}(X)$, every order divides $M_X:=\operatorname{lcm}\{n:\varphi(n)\le B\}$.
+
+Fix a prime $\ell$ and let $G$ be the compact image of $G_\Q$ on $V_\ell=\bigoplus_a H^{2a}_{\mathrm{et}}(X_{\overline\Q},\Q_\ell)(a)$. For every $p\in\mathcal P(X)\setminus\{\ell\}$, the Frobenius conjugacy class acts as $p^{-a}f^*$ (using geometric Frobenius), which lies in $Z(G)$ because $f$ is defined over $\Q$ and has order dividing $M_X$. The subgroup $A=\{g\in Z(G):g^{M_X}=1\}$ is finite (its elements are commuting diagonalizable matrices with entries in $\mu_{M_X}$). Reducing a $G$-stable $\Z_\ell$-lattice modulo $\ell^k$ gives finite quotients $G_k$ with central subgroups $A_k$ of order $|A_k|\le|A|$. By Chebotarev's density theorem \citep[Theorem~8.31, p.~147]{MilneANT2020}, both upper densities of $\mathcal P(X)$ are at most $|A_k|/|G_k|$. If $G$ were infinite, $|G_k|\to\infty$, forcing density $0$. Hence $G$ is finite and $\delta\le|Z(G)|/|G|$. Since a finite group with cyclic quotient $G/Z(G)$ is abelian, every nonabelian finite group satisfies $[G:Z(G)]\ge4$, so $\delta>1/4$ forces $G$ abelian and Kronecker--Weber splits each summand over $\overline\Q_\ell$ into Dirichlet characters.
+\end{proof}
+
+\begin{proposition}[Sharpness of the quarter threshold]\label{prop-lam-lift-quarter}
+Let $K$ be the splitting field of $x^4-2$ and put $X=\Res_{K/\Q}\mathbb P^1_K$. For its smooth projective model over the unramified primes, $\mathcal P(X)$ has natural and Dirichlet density exactly $1/4$, while the Galois image on $H^2(X_{\overline\Q},\Q_\ell)(1)$ is the nonabelian dihedral group $D_4$.
+\end{proposition}
+
+\begin{proof}
+Here $\Gal(K/\Q)\simeq D_4$ has center of order $2$ (fixed field $\Q(i,\sqrt2)=\Q(\zeta_8)$). Over $K$, $X_K\simeq(\mathbb P^1_K)^8$ with product polarization descending via the invariant Segre embedding, so $X$ is smooth projective geometrically connected. Its $H^2(1)$ is the faithful regular permutation representation of $D_4$, so Theorem~\ref{thm-lam-lift-density} excludes all noncentral Frobenii. Conversely, at any unramified prime $p$ with central Frobenius (equivalently $p\equiv1\pmod8$), the Frobenius permutation of the eight factors commutes with $D_4$ and therefore descends over $\Z_{(p)}$; composing it with coordinatewise $[x:y]\mapsto[x^p:y^p]$ lifts absolute Frobenius on $X_{\F_p}$. Chebotarev gives density $2/8=1/4$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-lam-abelianizing-degree}]
+Set $V_\ell=\bigoplus_a H^{2a}_{\mathrm{et}}(X_{\overline\Q},\Q_\ell)(a)$. For any two primes $\ell,\ell'$, the joint image of $G_\Q$ on $V_\ell\oplus V_{\ell'}$ is finite by Theorem~\ref{thm-lam-lift-density}. By Chebotarev, every conjugacy class in this joint image is represented by Frobenius at a common good prime $p\ne\ell,\ell'$, where the traces on $V_\ell$ and $V_{\ell'}$ coincide and are rational by Deligne's independence of $\ell$ \citep[Theorem~1.6, p.~276]{DeligneWeilI}. Since a finite-order matrix in characteristic zero equals the identity if and only if its trace equals its dimension (equality in the unit-circle triangle inequality), and $\dim V_\ell=\dim V_{\ell'}$ by Betti comparison, the kernels on $V_\ell$ and $V_{\ell'}$ coincide for all $\ell,\ell'$.
+
+Let $E/\Q$ be the fixed field of the common kernel and $G=\Gal(E/\Q)$. For any finite extension $F/\Q$ in $\overline\Q$, the image $A$ of $G_F$ in $G$ has $[G:A]=[E\cap F:\Q]\le[F:\Q]$, while $E^A$ has degree $[G:A]$ and abelianizes all $V_\ell$ whenever $A\le G$ is abelian. This proves $b(X)=\min_{A\le G\text{ abelian}}[G:A]$. If $G$ is nonabelian and $m=[G:Z(G)]$, the preimage of any nontrivial cyclic subgroup of $G/Z(G)$ is abelian of index at most $m/2$, so $b(X)\le m/2\le 1/(2\delta)$ by Theorem~\ref{thm-lam-lift-density}. If $\delta>1/8$, then $m<8$; since $G/Z(G)$ is noncyclic, $G/Z(G)$ is either $C_2\times C_2$ or $S_3$, both of which have a cyclic subgroup of index $2$, giving $b(X)\le2$.
+\end{proof}
+
+\begin{proposition}[Sharp dyadic densities and degrees]\label{prop-lam-sharp-degree}
+For every $r\ge2$ there exists a smooth projective geometrically connected variety $X/\Q$ with rational lifting density $2^{-r}$ and $b(X)=2^{r-1}$. In particular, the threshold $1/8$ for $b(X)\le2$ is sharp.
+\end{proposition}
+
+\begin{proof}
+Let $V=\F_2^r$, $W=\bigwedge^2 V$ with ordered basis $e_i$, and equip $G=V\times W$ with $(x,z)(y,u)=(x+y,z+u+B(x,y))$, where $B(x,y)=\sum_{i<j}x_i y_j e_i\wedge e_j$. Then $[(x,z),(y,u)]=(0,x\wedge y)$, so $Z(G)=0\times W$ has index $2^r$, and a subgroup of $G$ is abelian if and only if its image in $V$ has dimension at most $1$; hence $\min_{A\le G\text{ abelian}}[G:A]=2^{r-1}$. Since $G$ is a finite $2$-group (hence solvable), Shafarevich's theorem including the prime $2$ \citep[Theorem~1 and Section~5]{SchmidtWingberg1998} realizes $G=\Gal(E/\Q)$. Setting $X=\Res_{E/\Q}\mathbb P^1_E$ as in Proposition~\ref{prop-lam-lift-quarter}, $H^2(1)$ is the faithful regular permutation representation of $G$, so $\mathcal P(X)$ agrees up to finitely many primes with the central Frobenius set of density $2^{-r}$, and $b(X)=2^{r-1}$.
+\end{proof}
+
+\begin{remark}[Canonical Artin factors under positive lifting density]\label{rem-lam-analytic}
+Under the hypotheses of Theorem~\ref{thm-lam-abelianizing-degree}, let $V_a$ be the dual of a complex realization of the finite $G$-representation $H^{2a}_{\mathrm{et}}(X_{\overline\Q},\Q_\ell)(a)$ (so arithmetic Frobenius on $V_a$ matches geometric Frobenius on cohomology), and set $L_{2a}^{\mathrm{can}}(X,s)=L(V_a,s-a)=\prod_p\det(1-p^{a-s}\mathrm{Fr}_p\mid V_a^{I_p})^{-1}$. Using the complete Artin factorization $\zeta_E(z)=\zeta_\Q(z)\prod_{\rho\ne\mathbf 1}L(\rho,z)^{\dim\rho}$ and dual functional equation \citep[pp.~2--5, 8--9]{PrasadYogananda2007}, the announced extended Riemann hypothesis and Artin holomorphy theorems of L.~Alp\"oge and a collaborator \citep{AlpogeAll2026} (full proofs forthcoming) immediately imply that every nontrivial irreducible constituent is entire and nonvanishing off $\Re z=\frac12$ in $\Re z>0$ (including at $z=1$), so every nontrivial zero of $L_{2a}^{\mathrm{can}}(X,s)$ lies on $\Re s=a+\frac12$, and its only possible pole is at $s=a+1$ of order $\dim V_a^G$, even when $G$ is nonabelian.
+\end{remark}
+
+\section{Equal-count surfaces and Brauer-period obstructions}\label{sec:counts-brauer}
+
+\paragraph{Proof outline for Theorem~\ref{thm-lam-indistinguishable-counts}.}
+Blow up $\mathbb P^2_\Z$ at four points in general position (the split quintic del Pezzo surface $D$) and at four torus-fixed/infinitely-near points (a smooth projective toric surface $T$). Blowup formulas give identical Grothendieck classes, Chow motives, integral Chow rings, and finite-ring counts; toric multiplication by $p$ lifts Frobenius on $T$, whereas pulling back the ten $(-1)$-curves on $D$ produces ramification degree at least $10m(p-1)$ against canonical ramification $5m(p-1)$, ruling out any lift on $D_U\times S$.
+
+\begin{proof}[Proof of Theorem~\ref{thm-lam-indistinguishable-counts}]
+Let $D$ be the blowup of $\mathbb P^2_\Z$ at the three coordinate vertices and $[1:1:1]$ (disjoint sections with unit three-point determinants, so every fibre is a split quintic del Pezzo surface), and let $T$ be a smooth projective split toric surface obtained by four successive blowups of torus-fixed sections of $\mathbb P^2_\Z$ and its transforms. Scaling the fan of $T$ by $p$ gives commuting Frobenius lifts at every prime. Evaluating at a torus-fixed section $e$ of $T$ restricts any lift on $T_U\times S$ to $S$, while products give the converse, so $\mathcal P(T_U\times S)=\mathcal P(S)$.
+
+Each blowup of a section replaces its relative Grothendieck class by $\mathbb L+1$, giving common class $1+5\mathbb L+\mathbb L^2$ over $\Z$. By the projective blowup formula \citep[Proposition~6.7, pp.~114--116; Example~16.1.12, pp.~312--313]{Fulton1998}, both generic surfaces have the same Chow motive $1\oplus\mathbb L^{\oplus 5}\oplus\mathbb L^{\otimes 2}$ and isomorphic integral Chow rings with divisor intersection form $\diag(1,-1,-1,-1,-1)$ and canonical class $(-3,1,1,1,1)$. Over any finite local $U$-algebra $(R,\mathfrak m,k)$, smoothness gives $\#Y(R)=|\mathfrak m|^{\dim Y}\#Y(k)$ by lifting through powers of $\mathfrak m$, so $D_U\times S$ and $T_U\times S$ have the same point count over every finite commutative $U$-algebra.
+
+Suppose $D_U\times S$ admits a rational Frobenius lift at $p\in U$, with generic endomorphism $f$. For every line bundle extending over the smooth projective model $D_U\times S$, proper smooth base change of first Chern classes gives $f^*[\mathcal L]=p[\mathcal L]$ numerically, so $f$ pulls back ample classes to ample classes; hence $f$ is finite surjective, separable in characteristic zero, with effective ramification divisor $R_f\equiv K-f^*K\equiv(1-p)K$. Let $E_1,\ldots,E_{10}\subset D$ be the ten $(-1)$-curves (four exceptional lines and strict transforms of the six joining lines, each with $(-K_D)\cdot E_i=1$) and put $B_i=E_i\times S$. Writing $f^*B_i=b_i B_i+E'_i$ with $E'_i$ effective not containing $B_i$, intersecting with a general ruling $E_i\times\{s\}$ gives $-p=b_i(-1)+E'_i\cdot(E_i\times\{s\})\ge -b_i$, so $b_i\ge p$. Since $f$ is finite, $f(B_i)=B_i$ and the ramification multiplicity along $B_i$ is at least $b_i-1\ge p-1$, giving $R_f\ge(p-1)\sum_{i=1}^{10}B_i$. Intersecting with a general ample curve of class $-mK_D$ in a general fibre $D\times\{s\}$ yields $5m(p-1)=R_f\cdot(-mK_D)\ge 10m(p-1)$, a contradiction. Thus $\mathcal P(D_U\times S)=\varnothing$.
+\end{proof}
+
+\paragraph{Proof outline for Theorem~\ref{thm-lam-brauer-lifting-primes}.}
+Parameterize degree-$d$ endomorphisms of $\mathbb P^{n-1}$ as an open subscheme of $\mathbb P(V\otimes\Sym^d V^\vee)$. Under $\PGL_n$-descent for $P$, this coefficient space becomes a Severi--Brauer scheme $Q$ of Brauer class $(1-d)[A]$; a $\Z_{(p)}$-lift exists if and only if $Q$ splits over $\Z_{(p)}$, i.e.\ $e\mid d-1$.
+
+\begin{proof}[Proof of Theorem~\ref{thm-lam-brauer-lifting-primes}]
+Put $B=\Z_{(p)}$ ($p\in U$). On the split projective space of lines in $V=B^n$, degree-$d$ endomorphisms correspond to the basepoint-free open $W^\circ\subset\mathbb P(W)$, where $W=V\otimes\Sym^d(V^\vee)$, equivariantly for $\PGL_n$. Descending along the $\PGL_n$-torsor defining $P$ yields an open $Q^\circ$ inside a Severi--Brauer scheme $Q/B$ representing degree-$d$ endomorphisms of $P$. Since scalars $z$ act on $W$ by $z^{1-d}$, the Brauer class of $Q_\Q$ is $(1-d)[A]\in\Br(\Q)$ \citep[Theorem~3.4(1), pp.~13--14; Remark~3.5(2), p.~15]{LiedtkeBSMorphisms}. By proper smooth base change on the anticanonical class, any $B$-lift of a degree-$d$ endomorphism of $P_{\F_p}$ has generic algebraic degree $d$, producing a $\Q$-point of $Q$ and forcing $(d-1)[A]=0$, i.e.\ $e\mid d-1$.
+
+Conversely, if $e\mid d-1$, then $Q_\Q$ has a $\Q$-point, which extends by properness to a $B$-section; a Severi--Brauer scheme over the local ring $B$ with a section is isomorphic to $\mathbb P^M_B$. Any specified degree-$d$ endomorphism of $P_{\F_p}$ corresponds to an $\F_p$-point of $Q^\circ_{\F_p}$, whose projective coordinates (with one unit coordinate) lift to a $B$-section of $Q^\circ$, supplying the required $B$-endomorphism. Since the $k$th iterate of absolute Frobenius has algebraic degree $p^k$, it lifts over $\Z_{(p)}$ precisely when $e\mid p^k-1$, giving the stated densities by Dirichlet's theorem.
+
+Over any finite local $U$-algebra $R$ (or over $\Z_{(p)}^{\mathrm{h}}$ or $\Z_p$), Wedderburn's theorem gives a point on the special fibre of $P$ (and $Q$) which lifts to a section by smoothness and Hensel's lemma, splitting $P_R\simeq\mathbb P^{n-1}_R$ and lifting every positive-degree residue endomorphism over $\Z_{(p)}^{\mathrm{h}}$ and $\Z_p$. Geometrically, hyperplane powers generate $H^{2j}(P_{\overline\Q},\Q_\ell)(j)\simeq\Q_\ell$ ($0\le j<n$). Choosing global Brauer invariants $1/e$ and $-1/e$ at two finite places yields arbitrarily large $e$ and arbitrarily small densities $1/\varphi(e)$.
+\end{proof}
+
+The same calculation over any number field $K$ shows that individual first-power Frobenius lifts at primes $\mathfrak p$ occur precisely when $N\mathfrak p\equiv1\pmod e$, of density $1/[K(\zeta_e):K]$.
+
+\paragraph{Proof outline for Theorem~\ref{thm-lam-brauer-commuting}.}
+Necessity follows from the density $1/[K(\zeta_e):K]=1$. For sufficiency when $\mu_e\subset K$, a cyclic presentation of the division part splits $A$ over an abelian Kummer extension via clock-and-shift matrices $C_g=I_r\otimes S^{-v_g}R^{u_g}$; because their entries lie in $\mu_e$ and $q=N\mathfrak p\equiv1\pmod e$, the maps $C_{\sigma_{\mathfrak p}}\circ[q]$ commute with each other and with the descent cocycle.
+
+\begin{proof}[Proof of Theorem~\ref{thm-lam-brauer-commuting}]
+If commuting lifts exist on a nonempty open $U\subset\Spec\mathcal O_K$, the individual lifting density $1/[K(\zeta_e):K]$ must equal $1$, forcing $\mu_e\subset K$. Conversely, assume $\mu_e\subset K$ (the case $e=1$ is split, using coordinate powers). Write $A=M_r(D)$ where $D$ is a division algebra of degree $e$. By \citet[Chapter~VIII, Theorem~2.6 and following paragraph, p.~233]{MilneCFTBrauer}, $D$ is cyclic; Kummer theory gives a presentation $X^e=a$, $Y^e=b$, $XY=\zeta YX$ ($a,b\in K^\times$, $\zeta\in\mu_e(K)$ primitive). Set $F=K(\alpha,\beta)$ with $\alpha^e=a$, $\beta^e=b$, and let $G=\Gal(F/K)$ (abelian) act by $g\alpha=\zeta^{u_g}\alpha$, $g\beta=\zeta^{v_g}\beta$.
+
+Define $e\times e$ clock and shift matrices $Se_i=\zeta^i e_i$ and $Re_i=e_{i+1}$ ($i\in\Z/e\Z$), so $SR=\zeta RS$, and put $C_g=I_r\otimes S^{-v_g}R^{u_g}\in\PGL_{re}(K)$. Since $g\mapsto C_g$ is a homomorphism into $\PGL_{re}(K)$ with abelian image, the semilinear action $M\mapsto C_g g(M)C_g^{-1}$ on $M_{re}(F)$ fixes $M_r(K)$ and the copies of $\alpha S,\beta R$ generating $D$, hence descends $M_{re}(F)$ to $A$ and $\mathbb P^{re-1}_F$ to the Severi--Brauer variety of $A$. Removing primes dividing $e$, zeros/poles of $a,b$, and ramified primes of $F/K$, descent produces a smooth proper Azumaya model on an open $U$ (isomorphic on a smaller open to any given Azumaya model). For each $\mathfrak p\in U$ with $q=N\mathfrak p\equiv1\pmod e$ and Frobenius $\sigma_{\mathfrak p}\in G$, the monomial maps $\Phi_{\mathfrak p}=C_{\sigma_{\mathfrak p}}\circ[q]$ commute with every $C_g$ and with each other (as entries of $C_g$ lie in $\mu_e$ and $q\equiv1\pmod e$), hence descend to commuting $U$-endomorphisms reducing to $q$-power Frobenius on each geometric fibre. Over $K(\zeta_e)$ the period divides $e$, so $\mu_{e'}\subset K(\zeta_e)$ holds automatically.
+\end{proof}
+
+\begin{corollary}[Commuting iterates over the original field]\label{cor-lam-brauer-iterates}
+Let $A/K$ be a central simple algebra of period $e$, put $H=\Gal(K(\mu_e)/K)$, $f=\#\mu_e(K)$, and set $k_0=\operatorname{lcm}(e/f,\exp H)$. On a suitable nonempty open $U\subset\Spec\mathcal O_K$ over which $A$ extends to an Azumaya algebra, the $k_0$th iterates (and every multiple of $k_0$) of all residue Frobenii of its Severi--Brauer scheme admit simultaneous commuting lifts. Conversely, any uniform commuting exponent over an open must be a multiple of $\exp H$.
+\end{corollary}
+
+\begin{proof}
+For $e>1$, let $L/K$ be a cyclic maximal subfield of $D$ with generator $\tau$ and $Y^e=b$, and put $F=L(\mu_e,\beta)$ ($\beta^e=b$). For $g\in G=\Gal(F/K)$ write $g|_L=\tau^{u_g}$, $g\beta=\zeta^{v_g}\beta$, $g\zeta=\zeta^{a_g}$, so $v_{gh}=v_g+a_g v_h\pmod e$. The matrices $C_g=I_r\otimes S^{-v_g}R^{-u_g}$ form a projective Galois cocycle descending $M_{re}(F)$ to $A$ (fixing $E(x)=\diag(\tau^{-i}x)$ and $\beta R$). At a good prime $\mathfrak p$ of norm $q$ with Frobenius $\sigma\in G$, $k=k_0$ satisfies $q^k\equiv1\pmod e$, and $v_{\sigma^k}\equiv v_\sigma(1+q+\cdots+q^{k-1})\pmod e$. For every prime power $p^h\mid e/f$, $(q-1)(1+\cdots+q^{k-1})=q^k-1$ gives $p^h\mid(1+\cdots+q^{k-1})$ when $p\nmid q-1$, while if $p\mid q-1$ then $p^h\mid k$ and $(q^{p^h}-1)/(q-1)=\prod_{j=0}^{h-1}\sum_{i=0}^{p-1}q^{ip^j}$ is divisible by $p^h$. Thus $e/f\mid v_{\sigma^k}$, so $\zeta^{v_{\sigma^k}}\in\mu_f(K)$, $C_{\sigma^k}$ has entries in $K$ and commutes projectively with all $C_g$, and $C_{g\sigma^k g^{-1}}=C_{\sigma^k}$ projectively. Hence $C_{\sigma^k}\circ[q^k]$ descends to commuting $U$-endomorphisms reducing to the $k_0$th iterate of Frobenius. Conversely, the local degree condition forces $q^k\equiv1\pmod e$ for almost all primes, so Chebotarev on $K(\mu_e)/K$ forces $\exp H\mid k$.
+\end{proof}
+
+\section{Birational irregularity and all-prime curve factors}\label{sec:birational-curves}
+
+We now drop properness, smoothness, and separatedness. We prove Theorem~\ref{thm-lam-birational-irregularity} first, since in dimension one it immediately yields genus zero for every generic curve component.
+
+\paragraph{Proof outline for Theorem~\ref{thm-lam-birational-irregularity}.}
+Spread smooth projective birational models $Y$ of the reduced generic components alongside dense opens $U\subset X,Y$ over $\Z[1/N]$. For any rational lift at $p\nmid N$, purity of the branch locus extends the induced rational pullback $f^*$ to all of $H^1(Y_{\overline\Q},\Q_\ell)$, where normality and proper smooth base change identify it with special-fibre Frobenius (of Weil weight $1$). Comparing $|D|^2=p^g$ with $p$-divisibility of pulled-back integral $1$-forms gives $v_p(D)\ge g$, forcing $g=0$.
+
+\begin{proof}[Proof of Theorem~\ref{thm-lam-birational-irregularity}]
+Passing to $X_{\mathrm{red}}$ preserves flatness over $\Z$. Choose disjoint smooth dense opens in the generic components of $X_\Q$, shrink to a union $U_\Q$ embedding into a disjoint union $Y_\Q$ of smooth projective varieties over $\Q$ (via resolution of singularities in characteristic zero), and spread $U\subset X,Y$ over $\Z[1/N]$ so that $Y$ is smooth projective over $\Z[1/N]$ and $U$ meets every geometric fibre component densely (removing base images of vertical complements). This finite excluded set depends only on $X$.
+
+Let $p\nmid N$ admit a rational Frobenius lift $\psi$ on $X_{\Z_{(p)}}$, and put $W=U_{\Z_{(p)}}\cap\psi^{-1}(U_{\Z_{(p)}})$. Since absolute Frobenius preserves every open, $W_{\F_p}=U_{\F_p}$, so $W_\Q$ is dense in every component of $Y_\Q$, giving a rational map $f:Y_\Q\dashrightarrow Y_\Q$. By the valuative criterion, the domain of $f$ contains every codimension-$1$ point of $Y_\Q$. By purity of the branch locus \citep[Lemma~58.31.2, Tag~0H2W]{Stacks2026}, removing codimension $\ge2$ preserves $H^1_{\mathrm{et}}(-,\Z/\ell^n)$, so $f^*$ acts on $H^1(Y_{\overline\Q},\Z/\ell^n)$ and agrees over $\C$ (via a smooth projective resolution of the graph, whose first projection induces an isomorphism on $H^1$ by purity) with the Hodge pullback on $H^1(Y(\C),\C)$ and regular $1$-form pullback on $H^0(Y_\Q,\Omega^1)$.
+
+Base change to a strictly henselian trait above $p$ and split the finite \'etale family of geometric components of $Y$. For each connected component $W_0$ of $W$, normality gives surjectivity of $\pi_1((W_0)_\eta)\twoheadrightarrow\pi_1(W_0)$ \citep[Proposition~58.11.3, Tag~0BQM]{Stacks2026}, so $H^1(W_0,\Z/\ell^n)\to H^1((W_0)_\eta,\Z/\ell^n)$ is injective; a class dying on $(W_0)_{\bar\eta}$ comes from the fraction field of the trait and vanishes upon restricting to a lifted section over the strictly henselian trait, proving injectivity of $H^1(W_0,\Z/\ell^n)\to H^1((W_0)_{\bar\eta},\Z/\ell^n)$. Proper smooth base change \citep[Expos\'e~XII, Theorem~5.1; Expos\'e~XVI, Corollary~2.2]{SGA4} and injectivity of $H^1(Y_{\bar s})\hookrightarrow H^1(U_{\bar s})$ therefore identify $f^*$ on $H^1(Y_{\overline\Q},\Q_\ell)$ with special-fibre Frobenius on $H^1(Y_{\overline{\F}_p},\Q_\ell)$.
+
+By \citet[Theorem~1.6, p.~276]{DeligneWeilI}, every eigenvalue of Frobenius on $H^1(Y_{\overline{\F}_p},\Q_\ell)$ has modulus $\sqrt p$ (passing to $p^d$-Frobenius on a component orbit of length $d$). Putting $g=\dim_\Q H^0(Y_\Q,\Omega^1)$ and $D=\det(f^*\mid H^0(Y_\Q,\Omega^1))\in\Q$, Hodge conjugation gives $D^2=p^g$ and hence $2v_p(D)=g$. On the other hand, for any integral relative $1$-form $\omega\in H^0(Y_{\Z_{(p)}},\Omega^1)$, $f^*\omega$ is regular at all horizontal divisors (by the domain of $f$) and all vertical divisors (by $W\to Y$), hence extends across codimension $\ge2$ to all of $Y_{\Z_{(p)}}$ because $\Omega^1_{Y_{\Z_{(p)}}/\Z_{(p)}}$ is locally free on the regular scheme $Y_{\Z_{(p)}}$; its reduction vanishes on the dense open $U_{\F_p}$, so $p^{-1}f^*\omega$ stays integral. Thus $f^*$ maps the rank-$g$ free $\Z_{(p)}$-lattice $H^0(Y_{\Z_{(p)}},\Omega^1)$ into $p$ times itself, giving $v_p(D)\ge g$. Combined with $2v_p(D)=g$, this forces $g=0$, hence trivial Albanese variety on every geometric component.
+\end{proof}
+
+In dimension one, Theorem~\ref{thm-lam-birational-irregularity} immediately forces every one-dimensional geometric generic component to have genus zero (without resolution of singularities, using smooth projective normalizations of curves), yielding the all-prime curve factorization:
+
+\begin{theorem}[All-prime curve factors]\label{thm-lam-all-curve-factors}
+Let $X$ be flat and of finite type over $\Z$ with geometric generic dimension at most one (not necessarily separated or proper). The following are equivalent:
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item Every one-dimensional geometric generic component of $X$ has smooth projective normalization of genus zero.
+\item At every prime $p$, the fibre zeta function $Z(X_{\F_p},t)=\exp(\sum_{r\ge1}\#X(\F_{p^r})t^r/r)$ is an integral-exponent product of factors $1-\xi t$ and $1-\xi pt$ with $\xi$ a root of unity.
+\item Condition~\textup{(2)} holds for infinitely many primes $p$.
+\end{enumerate}
+In particular, \textup{(1)}--\textup{(3)} hold whenever $X$ admits a single rational Frobenius lift outside the finite excluded prime set of Theorem~\ref{thm-lam-birational-irregularity} (hence for every flat finite-type $\Lambda$-scheme of generic dimension $\le1$). Under~\textup{(1)}, for the reduced fibre $C=(X_{\F_p})_{\mathrm{red}}$, let $U\subset C$ be a union of disjoint smooth dense opens in its curve components, put $D=(C\setminus U)_{\mathrm{red}}$, let $Y_i$ be the smooth projective completions of the components of $U$ over their constant fields $\F_{p^{f_i}}$, and put $B=(\coprod_i Y_i)\setminus U$ (reduced). Then
+\[
+  Z(X_{\F_p},t)=\frac{\prod_{b\in|B|}(1-t^{\deg b})}{\prod_{a\in|D|}(1-t^{\deg a})\prod_i(1-t^{f_i})(1-p^{f_i}t^{f_i})}.
+\]
+\end{theorem}
+
+\begin{proof}
+Assume (1) and fix a prime $p$. Working on affine neighborhoods of the generic points of curve components of $C$, pass to a finite number field $K/\Q$ over which the reduced generic components split with rational curve function fields $K(z)$, and take normalizations of the reduced components over $\mathcal O_K$. Since $X$ is flat over $\Z$, every component upstairs is horizontal, so a minimal prime over a uniformizer above $p$ contracting to the generic point of a special curve component has height $1$, yielding a discrete valuation on $K(z)$ whose residue field is a finite extension of the function field of that special curve component. By Nagata's ruled-residue theorem \citep[Theorem~1]{NagataResidue}, this residue field is rational over a finite extension of $\F_p$, so by L\"uroth's theorem every geometric component of $Y_i$ has genus zero. Each $Y_i$ therefore has zeta function $((1-t^{f_i})(1-p^{f_i}t^{f_i}))^{-1}$, and adding/removing the finite sets $D,B$ gives the displayed formula and (2), which implies (3).
+
+Conversely, spread the smooth projective normalizations of the one-dimensional generic components over $\Z[1/N]$; away from finitely many primes, any positive-genus component contributes reciprocal numerator roots of modulus $\sqrt p$ \citep[Tag~03W2]{Stacks2026}, which enter with the same sign and cannot cancel against the roots of modulus $1$ and $p$ from $B,D$, and genus-zero components. Thus (3) implies (1). The rational-lift consequence is Theorem~\ref{thm-lam-birational-irregularity}.
+\end{proof}
+
+\begin{proposition}[The first power of Frobenius is essential]\label{prop-lam-squared-frobenius}
+The elliptic curve $E:y^2=x^3-x$ over $\Q$ (irregularity $1$) admits a rational integral lift of the \emph{square} of Frobenius at every prime $p\equiv3\pmod4$, a set of density $1/2$.
+\end{proposition}
+
+\begin{proof}
+For every prime $p\equiv3\pmod4$, $E$ has good reduction at $p$ and $-1$ is a quadratic nonresidue modulo $p$, so pairing $x$ with $-x$ gives $\#E(\F_p)=p+1$. By the Frobenius characteristic polynomial $\pi^2-(p+1-\#E(\F_p))\pi+p=0$ \citep[Theorem~V.2.4, pp.~142--144]{Silverman2009}, $\pi^2=[-p]$ on $E_{\F_p}$, which lifts to multiplication by $-p$ on the elliptic scheme over $\Z_{(p)}$.
+\end{proof}
+
+\begin{thebibliography}{99}
+
+\bibitem[Achinger et~al.(2023)]{AWZliftII}
+P.~Achinger, J.~Witaszek, and M.~Zdanowicz (2023),
+Global Frobenius liftability~II: surfaces and Fano threefolds,
+\emph{Ann.\ Sc.\ Norm.\ Super.\ Pisa Cl.\ Sci.\ (5)} \textbf{24}, 329--366; arXiv:2102.02788.
+\url{https://doi.org/10.2422/2036-2145.202005_003}
+
+\bibitem[Alp\"oge and a collaborator(2026)]{AlpogeAll2026}
+L.~Alp\"oge and a collaborator, with Claude (2026),
+statement files \path{ExtendedRiemannHypothesis.lean} and \path{ArtinHolomorphy.lean} (Lean~4, statements only), announced 7 December 2026, full proofs forthcoming,
+\url{https://alpo.ge/statements_only}.
+
+\bibitem[Borger(2009)]{Borger2009}
+J.~Borger (2009),
+\emph{$\Lambda$-rings and the field with one element},
+arXiv:0906.3146.
+\url{https://arxiv.org/abs/0906.3146}
+
+\bibitem[Borger and de~Smit(2018)]{BorgerDeSmit2018}
+J.~Borger and B.~de~Smit (2018),
+\emph{Explicit class field theory and the algebraic geometry of $\Lambda$-rings},
+arXiv:1809.02295v1.
+\url{https://arxiv.org/abs/1809.02295}
+
+\bibitem[Deligne(1974)]{DeligneWeilI}
+P.~Deligne (1974),
+La conjecture de Weil.~I,
+\emph{Publ.\ Math.\ Inst.\ Hautes \'Etudes Sci.} \textbf{43}, 273--307.
+\url{https://doi.org/10.1007/BF02684373}
+
+\bibitem[Fulton(1998)]{Fulton1998}
+W.~Fulton (1998),
+\emph{Intersection Theory},
+2nd ed., Springer, Berlin.
+
+\bibitem[Grothendieck et~al.(1973)]{SGA4}
+A.~Grothendieck, M.~Artin, and J.-L.~Verdier (1973),
+\emph{Th\'eorie des topos et cohomologie \'etale des sch\'emas (SGA~4), Tome~3},
+Lecture Notes in Mathematics, vol.~305, Springer, Berlin.
+
+\bibitem[Liedtke(2017)]{LiedtkeBSMorphisms}
+C.~Liedtke (2017),
+Morphisms to Brauer--Severi varieties, with applications to del Pezzo surfaces,
+in \emph{Geometry Over Nonclosed Fields}, Simons Symposia, Springer, pp.~157--196.
+\url{https://math.nyu.edu/~tschinke/books/simons15/submitted/brauerseveri5.pdf}
+
+\bibitem[Milne(2020a)]{MilneANT2020}
+J.~S.~Milne (2020a),
+\emph{Algebraic Number Theory},
+version~3.08, course notes.
+\url{https://www.jmilne.org/math/CourseNotes/ANT.pdf}
+
+\bibitem[Milne(2020b)]{MilneCFTBrauer}
+J.~S.~Milne (2020b),
+\emph{Class Field Theory},
+version~4.03, course notes.
+\url{https://www.jmilne.org/math/CourseNotes/CFT.pdf}
+
+\bibitem[Nagata(1967)]{NagataResidue}
+M.~Nagata (1967),
+A theorem on valuation rings and its applications,
+\emph{Nagoya Math.\ J.} \textbf{29}, 85--91.
+\url{https://doi.org/10.1017/S0027763000024181}
+
+\bibitem[Prasad and Yogananda(2007)]{PrasadYogananda2007}
+D.~Prasad and C.~S.~Yogananda (2007),
+\emph{A report on Artin's holomorphy conjecture},
+preprint.
+\url{https://www.math.iitb.ac.in/~dprasad/artin.pdf}
+
+\bibitem[Schmidt and Wingberg(1998)]{SchmidtWingberg1998}
+A.~Schmidt and K.~Wingberg (1998),
+\emph{\v Safarevi\v c's theorem on solvable groups as Galois groups},
+arXiv:math/9809211.
+\url{https://arxiv.org/abs/math/9809211}
+
+\bibitem[Serre(1960)]{SerreKahler}
+J.-P.~Serre (1960),
+Analogues k\"ahl\'eriens de certaines conjectures de Weil,
+\emph{Ann.\ of Math.\ (2)} \textbf{71}, 392--394.
+\url{https://doi.org/10.2307/1970088}
+
+\bibitem[Silverman(2009)]{Silverman2009}
+J.~H.~Silverman (2009),
+\emph{The Arithmetic of Elliptic Curves},
+2nd ed., Graduate Texts in Mathematics, vol.~106, Springer, New York.
+
+\bibitem[The Stacks Project Authors(2026)]{Stacks2026}
+The Stacks Project Authors (2026),
+\emph{The Stacks Project},
+\url{https://stacks.math.columbia.edu}.
+
+\end{thebibliography}
+\end{document}

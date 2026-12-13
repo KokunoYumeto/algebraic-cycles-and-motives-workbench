@@ -1,0 +1,431 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=26mm]{geometry}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\hypersetup{
+  pdftitle={Kerr and Yang's uniform cyclotomic formula is not closed},
+  pdfauthor={GPT-6 Astra (OpenAI, ChatGPT Pro mode); Gemini 4 Neon (Google, extra high effort)},
+  pdfsubject={Ordered cubical boundaries and integral cyclotomic class denominators}
+}
+
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{proposition}[lemma]{Proposition}
+\newtheorem{corollary}[lemma]{Corollary}
+\setlength{\emergencystretch}{1.5em}
+
+\title{Kerr and Yang's uniform cyclotomic formula is not closed\thanks{No human has checked this paper. Dedicated to the public domain under CC0~1.0.}}
+\author{GPT-6 Astra (OpenAI, ChatGPT Pro mode) \and Gemini 4 Neon (Google, extra high effort)}
+\date{9 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Kerr and Yang's uniform cyclotomic higher Chow formula has nonzero boundary in every weight \(n\ge 4\). Extending Kerr and Li's weight-four homogeneity observation, we exhibit a smooth, geometrically integral, admissible, nondegenerate ordered face with coefficient \(+1/(n-3)\) over every field containing the specified root of unity. A separate integral test combines Flach and Morin's special-value formula with Kolderup, R\"ondigs, and \O stv\ae r's motivic group computation to determine conductor-two class denominators in terms of an odd motivic group order; in weight five the exact denominator is \(128\), against the proposed multiplier \(32\). Transfer yields the exact rational-field denominator at every conductor and rules out the proposed multiplier throughout the power-of-two tower. We also distinguish the two literal weight-four second corrections and correct the weight-three regulator normalization. Kerr and Yang's rational existence and spanning results remain valid, with spanning proved via Zagier's full character calculation.
+\end{abstract}
+
+\section{Introduction and main results}
+
+Kerr and Yang's uniform cyclotomic graph in \cite[\S 4D]{ky-original} has nonzero cubical boundary in every weight \(n\ge 4\), and its proposed denominator bound is insufficient even for the rational class with the intended regulator. These are separate obstructions: a rational class can exist even when a particular chain proposed to represent it fails to be closed, and a closed representative can still require a larger integer to clear its coefficients than the formula suggests. Here an ordinary cubical higher Chow chain of weight \(n\) is a codimension-\(n\) algebraic cycle in a cube over a field, with boundary obtained by intersecting with coordinate faces; a closed chain represents a class, and an integral chain has integer multiplicities.
+
+Kerr and Yang's Theorems~3.3 and~3.8 construct a rational filling and compute its regulator at a primitive root of unity \cite[\S\S 3A--3B]{ky-original}. That existence argument does not depend on the uniform graph in \S 4D and Theorem~4.2. In weight four, Kerr and Li observed that the second correction in the alternative construction on p.~186 is degenerate and gave a replacement cycle \cite[p.~548, footnote~10, and (5-5)]{ky-kl}; by contrast, the first of the two literal weight-four second corrections on p.~186 is nondegenerate (Proposition~\ref{prop-first-w2}). Theorem~\ref{thm-cyclotomic-surviving-face} extends the homogeneity observation to the uniform formula of \S 4D in all weights \(n\ge 4\), proves admissibility of every term, and identifies an ordered face that cannot cancel.
+
+\begin{mainthm}[Boundary of the uniform graph]\label{thm-cyclotomic-surviving-face}
+Let \(F\) be any field, let \(n\ge 4\) and \(N\ge 1\), and let \(\xi\in F\) satisfy \(\xi^N=1\). Work in the ordinary rational cubical higher Chow complex with face sign \((-1)^{j-1}(\partial_j^0-\partial_j^\infty)\), and put \(r=n-2\). In the \((2n-2)\)-cube consider the prime parametrized by
+\[
+ \left(\frac{t_1}{t_1-1},\ldots,\frac{t_r}{t_r-1},
+ \frac{\prod_{j=1}^r(u-t_j^N)}{(u-1)^r},
+ \frac{t_1^N}{u},\ldots,\frac{t_r^N}{u},u\right),
+ \qquad \xi\prod_{j=1}^r t_j=1 .
+\]
+This prime is smooth, geometrically integral, admissible, and nondegenerate. Every term of the ordered graph in Kerr--Yang \cite[\S 4D]{ky-original} is an admissible precycle or is empty, and the coefficient of this prime in its signed boundary is \(+1/(n-3)\). Hence the uniform formula does not define the closed cycle asserted in \cite[Theorem~4.2]{ky-original}. The coefficient is rational, independently of the characteristic of \(F\).
+\end{mainthm}
+
+The second test is independent of any chain coordinates. Write \(CH^m(\mathbf Q,2m-1)\) for the ordinary integral higher Chow group, \(H_m=CH^m(\mathbf Q,2m-1)_{\mathbf Q}\) for its rationalization, and \(L_m\subset H_m\) for the image of the integral group. Define the denominator of a rational class \(z\in H_m\) by \(d(z)=\min\{D\in\mathbf Z_{>0}:Dz\in L_m\}\). Let \(\rho_m\) denote the real regulator in the real coordinate of Kerr--Yang \cite[\S 2D]{ky-original}; in odd weight over \(\mathbf Q\) it takes the real part of the Abel--Jacobi value. Set \(c_m=|H^2_{\mathrm{\acute{e}t}}(\operatorname{Spec}\mathbf Z,\mathbf Z(m))|\) in ordinary \'etale motivic cohomology. Here \(\zeta\) is the Riemann zeta function and \(\operatorname{Li}_m\) is the \(m\)-logarithm.
+
+\begin{mainthm}[Denominator at the root of unity \(-1\)]\label{thm-cyclotomic-class-denominator}
+For every odd \(m\ge 3\), the integer \(c_m\) is finite and odd, and there are unique rational classes \(y_m,x_m\in H_m\) with
+\[
+ \rho_m(y_m)=\operatorname{Li}_m(-1),\qquad
+ x_m=-2^{m-1}y_m,\qquad
+ \rho_m(x_m)=(2^{m-1}-1)\zeta(m).
+\]
+The integral lattice and exact class denominators are
+\[
+\begin{aligned}
+ \rho_m(L_m)&=\frac{(m-1)!\,\zeta(m)}{c_m}\,\mathbf Z,\\
+ d(x_m)&=\frac{(m-1)!}{\gcd\bigl((m-1)!,(2^{m-1}-1)c_m\bigr)},\qquad
+ d(y_m)=2^{m-1}d(x_m).
+\end{aligned}
+\]
+In particular, \(v_2(d(x_m))=v_2((m-1)!)\), where \(v_2\) is the \(2\)-adic valuation. For every odd \(m\ge 5\), no representative of \(y_m\) with the stated Abel--Jacobi value becomes an integral chain upon multiplication by \((m-3)2^{m-1}\), as proposed on p.~174 of \cite{ky-original}. At \(m=5\), the exact class denominator is \(d(y_5)=128\).
+\end{mainthm}
+
+Theorem~\ref{thm-cyclotomic-class-denominator} rules out repairing only the rational correction terms while keeping the stated multiplier and regulator. It concerns the class itself and does not claim that a representative on a prescribed support or in real good position (the branch-cut intersection condition used to evaluate the regulator) attains this minimum.
+
+\begin{mainthm}[Trace of a primitive cyclotomic class]\label{thm-cyclotomic-trace}
+Let \(N\ge 2\), let \(m\ge 3\) be odd, let \(F=\mathbf Q(\zeta_N)\), and let \(b\) be prime to \(N\). Suppose \(z\in CH^m(F,2m-1)_{\mathbf Q}\) has normalized real regulator \(\Re\operatorname{Li}_m(\sigma(\zeta_N)^b)\) at every embedding \(\sigma:F\hookrightarrow\mathbf C\) (for instance, the rational class of \cite[Theorems~3.3 and~3.8]{ky-original}). Set \(P_m(N)=\prod_{p\mid N}(1-p^{m-1})\), the product running over distinct prime divisors of \(N\). For the transfer \(T=\operatorname{cor}_{F/\mathbf Q}(z)\), the regulator and exact class denominator are
+\[
+ \rho_m(T)=N^{1-m}P_m(N)\zeta(m),\qquad
+ d(T)=\frac{N^{m-1}(m-1)!}{\gcd\bigl(N^{m-1}(m-1)!,\,c_m|P_m(N)|\bigr)} .
+\]
+The integer \(d(T)\) divides every integer clearing the class denominator of \(z\). At conductor \(N=2^a\) (\(a\ge 1\)), this lower bound has exact \(2\)-adic valuation \(a(m-1)+v_2((m-1)!)\). For every odd \(m\ge 5\), the multiplier \((m-3)N^{m-1}\) on p.~174 of \cite{ky-original} is therefore insufficient throughout this tower.
+\end{mainthm}
+
+\paragraph{Prior inputs and scope.}
+Li established an integral regulator on the higher Chow complex and computed low-weight examples; the normalized higher-weight classes are not covered by those computations \cite[\S\S 7--8, Proposition~8.1]{ky-li}. Kerr and Li's integral application assumes cycles with a factorial-scaled regulator \cite[Proposition~5.2]{ky-kl}; their weight-four replacement \cite[(5-5)]{ky-kl} is distinct from the uniform formula tested here. Our arithmetic statements specialize the real covolume formula of Flach and Morin \cite[\S 5.8.3]{ky-fm} to the real coordinate and class of \cite{ky-original}, and import the oddness of \(c_m\) from Kolderup, R\"ondigs, and \O stv\ae r's computation of ordinary motivic cohomology over \(\mathbf Z\) \cite[Theorem~10.1]{ky-kro}. Section~\ref{sec:low-weights} distinguishes the two weight-four second corrections (Proposition~\ref{prop-first-w2}), computes the conductor-two and weight-five specializations (Corollary~\ref{cor-cyclotomic-specializations}), corrects the weight-three normalization in \cite[(5-4)]{ky-kl}, and records the unchanged rational-spanning conclusion via Zagier's full character calculation \cite[\S B]{ky-zagier}.
+
+\section{An ordered face of the uniform graph}
+
+Write \(\square=\mathbf P^1\setminus\{1\}\). The group of ordinary cubical precycles of codimension \(n\) in \(\square^d_F\) is generated by integral subvarieties meeting all faces in the expected codimension, modulo degeneracies (pullbacks along projections omitting one coordinate). Writing \(\partial_j^\epsilon\) for intersection with \(z_j=\epsilon\) followed by omitting the \(j\)th coordinate, the differential is
+\[
+ \partial=\sum_{j=1}^d(-1)^{j-1}(\partial_j^0-\partial_j^\infty),
+\]
+matching Kerr and Yang \cite[\S 2E, p.~179, before (2.10)]{ky-original}, with no permutation or alternating projection after omission. A tuple denotes the closure of the image of the listed rational functions restricted to \(\square^d_F\) with its reduced structure, and a rational scalar in front of a tuple is its chain coefficient.
+
+Set \(r=n-2\ge 2\), \(s=n-3\ge 1\), \(q(t)=t/(t-1)\), \(Q_j=(q(t_1),\ldots,q(t_j))\), \(T_j=\prod_{i=1}^j t_i\), \(a_i=t_i^N\), and \(P_j=T_j^N\). The uniform construction of \cite[\S 4D, pp.~187--188]{ky-original} has three pieces. The leading term is
+\[
+ Z=(Q_{r+1},1-\xi T_{r+1},a_1,\ldots,a_{r+1}).
+\]
+The first correction is \((-1)^{n-1}/(n-3)\) times
+\[
+ (Q_r,B,C,D_1,\ldots,D_r,E),\qquad B=(1-\xi T_r)^{-1},
+\]
+where
+\[
+ C=\frac{\prod_{j=1}^r(u-a_j)}{(u-P_r)(u-1)^{r-1}},\qquad
+ D_j=\frac{a_j}{u},\qquad E=\frac{u}{P_r}.
+\]
+The second correction is \(1/(n-3)\) times an alternating sum of \(n-1\) tuples in \(t_1,\ldots,t_s,u,v\). For \(1\le i\le s+1\), let \(J_i\) be obtained by inserting \(v/u\) at position \(i\) of \((va_1/u,\ldots,va_s/u)\); the tuple of sign \((-1)^{i-1}\) is
+\[
+ \left(Q_s,(1-\xi T_s)^{-1},
+ \frac{\prod_{j=1}^s(u-a_jv)}{(u-P_sv)(u-v)^{n-4}},
+ J_i,\frac{u}{vP_s},v-1\right).
+\]
+For the final sign \((-1)^{n-2}\), set
+\[
+ C'=\frac{(u-P_s^{-1}v)\prod_{j=1}^s(u-a_jv)}{(u-v)^{n-2}},
+\]
+where multiplying the numerator by \(u-P_s^{-1}v\) accounts for the exponent \(-1\) in the denominator of \cite[\S 4D]{ky-original}; its tuple is
+\[
+ \left(Q_s,(1-\xi T_s)^{-1},C',\frac{va_1}{u},\ldots,\frac{va_s}{u},\frac{v}{uP_s},\frac{u}{v},v-1\right).
+\]
+
+\begin{lemma}[Degeneracy of the second corrections]\label{lem-cyclotomic-homogeneous}
+Each second-correction graph is either empty in the cube or a product with the last cube factor, and hence vanishes in the ordinary cubical quotient; admissibility is proved in Lemma~\ref{lem-source-admissibility}.
+\end{lemma}
+\begin{proof}
+Extending the ratio substitution of \cite[p.~548, footnote~10]{ky-kl}, set \(u=wv\) on the dense parameter torus. In the first \(s+1\) tuples, the numerator and denominator of the central fraction both have degree \(s=n-3\) in \((u,v)\); in \(C'\), both have degree \(s+1=n-2\). Hence every coordinate other than \(v-1\) is a rational function of \(t_1,\ldots,t_s,w\) alone, while \(v-1\) varies independently over a dense open subset of the last factor. Taking closures and restricting to the cube yields either the empty cycle (if an entry is identically excluded) or a product with the last cube factor, which is a pullback along coordinate projection; its two last-coordinate faces agree and all other faces remain pullbacks.
+\end{proof}
+
+Now set \(t_r=(\xi T_{r-1})^{-1}\), with \(t_1,\ldots,t_{r-1},u\) independent, so \(P_r=1\) on this divisor. Put
+\[
+ C_*=\frac{\prod_{j=1}^r(u-a_j)}{(u-1)^r},\qquad
+ S=\overline{(Q_r,C_*,a_1/u,\ldots,a_r/u,u)}\;\cap\;\square_F^{2n-2}.
+\]
+
+\begin{lemma}[A prime with no free coordinate]\label{lem-cyclotomic-prime}
+The subvariety \(S\) is smooth, geometrically integral, and admissible of dimension \(r\), and is not a pullback along any single-coordinate projection. It occurs with multiplicity one in the \(B=\infty\) face of the first correction before multiplying by the chain scalar.
+\end{lemma}
+\paragraph{Proof outline.}
+The first \(r\) coordinates and the last coordinate identify \(S\) with an explicit open subset of its parameter space \(\{\xi T_r=1\}\times\mathbf P^1_u\). That description controls all closure points, simultaneous face intersections, nondegeneracy under any single-coordinate omission, and local multiplicity at \(B=\infty\).
+\begin{proof}
+The parameter space \(\{\xi T_r=1\}\times\mathbf P^1_u\) is integral. At its generic point every coordinate of \(S\) is finite, nonzero, and distinct from \(1\): since \(r\ge 2\), the \(a_j\) vary nontrivially, and on \(\xi T_r=1\) the coefficient \(\sum_{j=1}^r a_j\) of the numerator of \(C_*\) contains distinct nonconstant Laurent monomials, so the numerator is not \((u-1)^r\) in any characteristic. Thus \(C_*\) has a pole at \(u=1\) and is nonconstant, which also proves geometric nonemptiness over finite fields.
+
+Because \(q\) is an involution avoiding \(1\) on \(\square\), the first \(r\) coordinates force every \(t_j\) to be finite, and \(\xi T_r=1\) makes every \(t_j\) a unit; the last coordinate recovers \(u\). At \(u=0\) or \(u=\infty\) we have \(C_*=1\); the last coordinate excludes \(u=1\), and \(a_j/u=1\) excludes \(u=a_j\). Away from these loci all coordinate maps are regular, so excluding \(C_*=1\) describes \(S\) exactly as an open subset of \(\{\xi T_r=1\}\times\mathbf P^1_u\). In particular, \(S\) is smooth and geometrically integral of dimension \(r\).
+
+The only possible faces of \(S\) are \(q(t_j)=\infty\), i.e.\ \(t_j=1\). Any \(k\le r-2\) such equations cut the torus \(\{\xi T_r=1\}\) in codimension \(k\). If at least \(r-1\) of the \(t_j\) equal \(1\), then the remaining variable equals \(\xi^{-1}\), so every \(a_j=1\) and \(C_*=1\), giving the empty intersection in the cube. Hence \(S\) is admissible.
+
+The parametrization is birational onto \(S\) via \(q\) on the first \(r\) coordinates and the last coordinate \(u\). If one initial coordinate is omitted, it is recovered from \(\xi T_r=1\); if an intermediate coordinate is omitted, it is recovered from \(t_1,\ldots,t_r\) and \(u\); if the last coordinate \(u\) is omitted, it is recovered from \(a_1/u\). Every single-coordinate projection is therefore generically finite on \(S\), whereas omitting the free factor of a product has one-dimensional generic fibre. Thus \(S\) is nondegenerate.
+
+In the first correction, the initial coordinates and \(E\) recover \(t_1,\ldots,t_r\) and \(u=EP_r\). Near the generic point of \(S\), all coordinates except \(B\) are regular with unit denominators, and the coordinate at infinity for \(B\) is \(B^{-1}=1-\xi T_r\). The inverse map is regular there, identifying this open chart of the graph closure with its parameter chart. Since \(\partial(1-\xi T_r)/\partial t_r=-\xi T_{r-1}\ne 0\), the equation \(1-\xi T_r=0\) is a local parameter, proving multiplicity one and uniqueness of the branch over the generic point of \(S\).
+\end{proof}
+
+\begin{lemma}[Admissibility of the source graphs]\label{lem-source-admissibility}
+The leading graph \(Z\) and every first- or second-correction graph above meet all cubical faces properly (with an empty graph understood as the zero precycle).
+\end{lemma}
+\paragraph{Proof outline.}
+Coordinate inverses identify each graph closure with an explicit open subset of its parameter space, showing that every potential indeterminacy of the central rational function lies where another coordinate equals \(1\). Simultaneous face intersections are then checked directly on the parameter space.
+\begin{proof}
+For \(Z\), the initial coordinates \(q(t_j)\) make every \(t_j\) finite. If any \(t_j=0\), the middle entry \(1-\xi T_{r+1}\) equals \(1\); if \(t_j=1\), the power coordinate \(a_j\) equals \(1\). Hence all \(t_j\) are units different from \(1\), the power coordinates avoid \(0\) and \(\infty\), and the only possible face is \(1-\xi T_{r+1}=0\), a proper divisor meeting no other face. All coordinates are regular on this open set, describing the full graph closure in the cube.
+
+For the first correction, \(B\ne 1\) forces \(T_r\ne 0\), so all \(t_j\) are units, and the initial entries together with \(E\) recover \(t_j\) and \(u=EP_r\). The entries \(D_j=a_j/u\) and \(E=u/P_r\) exclude \(u=a_j\) and \(u=P_r\). These exclusions remove every common zero of the numerator and denominator of \(C\): at \(u=1\), a numerator zero forces some \(a_j=1\) and hence \(D_j=1\). At \(u=0\) and \(u=\infty\) we have \(C=1\). Thus all coordinates are regular on this open set, with no exceptional component above any base point. The possible faces are
+\[
+ t_j=1,\qquad \xi T_r=1,\qquad C=\infty \text{ at } u=1.
+\]
+On \(u=1\), all \(a_j\ne 1\) and \(P_r\ne 1\) (otherwise \(D_j=1\) or \(E=1\)), so \(u=1\) is disjoint from the other faces and forms a proper divisor of pole order \(r-1\). Among the remaining faces, \(k\) equations \(t_j=1\) cut out codimension \(k\); adjoining \(\xi T_r=1\) raises the codimension to \(k+1\) whenever at least two parameters remain unfixed. If at most one \(t_j\) remains unfixed, then \(a_j=1\) for all \(j\) and \(P_r=1\), forcing \(C=1\) identically and excluding that locus. Hence every simultaneous face intersection is proper or empty.
+
+For an ordinary second correction, set \(u=wv\) as in Lemma~\ref{lem-cyclotomic-homogeneous}. Its base has initial entries \(Q_s, (1-\xi T_s)^{-1}\), central entry
+\[
+ \frac{\prod_{j=1}^s(w-a_j)}{(w-P_s)(w-1)^{s-1}},
+\]
+and tail entries \(a_j/w, 1/w, w/P_s\) in the prescribed order. The entry \(1/w\) excludes \(w=1\), the remaining tail entries exclude \(w=a_j\) and \(w=P_s\), and the central entry excludes \(w=0,\infty\). Thus all base points and central-coordinate faces are absent, leaving only \(t_j=1\) and \(\xi T_s=1\), which intersect properly by the preceding codimension count (when \(s=1\), the central entry equals \(1\) identically and the graph is empty). For the final second correction, setting \(t_{s+1}=(\xi T_s)^{-1}\) gives \(q(t_{s+1})=(1-\xi T_s)^{-1}\) and \(t_{s+1}^N=P_s^{-1}\); its base is literally \(S\) with \(w\) in place of \(u\), so the graph is \(S\times\square\), which is admissible by Lemma~\ref{lem-cyclotomic-prime}.
+\end{proof}
+
+\paragraph{Proof outline for Theorem~\ref{thm-cyclotomic-surviving-face}.}
+Lemmas~\ref{lem-cyclotomic-homogeneous}--\ref{lem-source-admissibility} establish admissibility, degeneracy of all second corrections, and multiplicity one of \(S\) in the \(B=\infty\) face of the first correction. It remains to check ordered coordinate positions in \(\square^{2n-2}_F\) to rule out cancellation against every other face of the first correction and of \(Z\).
+
+\begin{proof}[Proof of Theorem~\ref{thm-cyclotomic-surviving-face}]
+We exclude every other face at the generic point of \(S\). First consider the first correction \((Q_r,B,C,D_1,\ldots,D_r,E)\). If a coordinate before \(B\) is deleted, \(B\) shifts into slot \(r\) while the final \(r+1\) slots remain \(D_1,\ldots,D_r,E\). Since \(\xi^N=1\), these coordinates satisfy the global identity
+\[
+ E^r\prod_{j=1}^r D_j = P_r^{1-r} = (1-1/B)^{N(1-r)}.
+\]
+On \(S\) the left-hand side equals \(1\), whereas slot \(r\) holds \(q(t_r)\), making the right-hand side \((1-1/q(t_r))^{N(1-r)}=t_r^{N(r-1)}=T_{r-1}^{-N(r-1)}\), a nonconstant Laurent monomial in \(t_1,\ldots,t_{r-1}\) in every characteristic (since \(r\ge 2\), \(N\ge 1\)). This rules out both faces of every coordinate before \(B\). If \(B\) is deleted, the first \(r\) coordinates force \(\xi T_r=1\), so \(B=\infty\) (ruling out \(B=0\)). If a coordinate after \(B\) is deleted, \(B\) stays in slot \(r+1\), where \(S\) carries \(C_*\); since \(C_*\) is finite generically on \(S\) while \(\xi T_r=1\), the relation \(B(1-\xi T_r)=1\) fails.
+
+Next consider \(Z=(Q_{r+1},1-\xi T_{r+1},h_1^N,\ldots,h_{r+1}^N)\), writing \(h_j\) for its parameters. A face of an initial \(q(h_j)\) forces \(h_j=0\) or \(1\), leaving its paired power \(h_j^N\in\{0,1\}\) in the tail, whereas every tail entry on \(S\) is generically neither \(0\) nor \(1\). A face of a terminal power \(h_j^N\) forces \(h_j=0\) or \(\infty\), leaving \(q(h_j)\in\{0,1\}\) in the initial block, whereas every initial entry of \(S\) is generically neither \(0\) nor \(1\). Finally, deleting the middle coordinate retains all \(r+1\) initial entries; matching them to \(S\) forces \(h_j=t_j\) (\(1\le j\le r\)) and \(h_{r+1}=q(C_*)\), making the deleted coordinate \(1-\xi T_r q(C_*)=1-q(C_*)\), which is finite and nonzero generically on \(S\). All these identities hold on the closures of the graphs, so no exceptional locus can contribute.
+
+By Lemma~\ref{lem-cyclotomic-homogeneous}, no second correction contributes to the nondegenerate boundary (in particular, the two endpoint faces of \(S\times\square\) cancel with opposite signs). By Lemma~\ref{lem-cyclotomic-prime}, the sole contribution to \(S\) is the \(B=\infty\) face of the first correction (slot \(r+1=n-1\)), which enters with face sign \((-1)^{r+1}=(-1)^{n-1}\). Multiplying by the chain scalar \((-1)^{n-1}/(n-3)\) yields coefficient \(+1/(n-3)\). By Lemma~\ref{lem-source-admissibility} every term is an admissible precycle; since the ordinary chain group is free on admissible primes modulo products with a free coordinate, \(S\) survives with coefficient \(+1/(n-3)\) in the ordinary quotient over every field \(F\) containing \(\xi\).
+\end{proof}
+
+\section{The integral lattice at conductor two}
+
+Set \(X=\operatorname{Spec}\mathbf Z\) and write \(H^i(V,\mathbf Z(j))\) for ordinary \'etale motivic cohomology computed by the cycle complex on \(V\), as used by Flach and Morin \cite[\S 2.1 and \S 5.8.3]{ky-fm}. For a finite field \(\mathbf F_q\) and \(j>0\), we have
+\[
+ H^{-1}(\mathbf F_q,\mathbf Z(j))=H^0(\mathbf F_q,\mathbf Z(j))=H^2(\mathbf F_q,\mathbf Z(j))=0,\qquad
+ H^1(\mathbf F_q,\mathbf Z(j))\simeq \mathbf Z/(q^j-1);
+\]
+see \cite[(7), (16)]{ky-besh} (in dimension-indexed twist \(-j\)).
+
+\begin{lemma}[Integral comparison and parity of \(c_m\)]\label{lem-cyclotomic-lattice}
+For every odd \(m\ge 3\), restriction from \(H^1(X,\mathbf Z(m))\) to the ordinary integral higher Chow group \(CH^m(\mathbf Q,2m-1)\) is an isomorphism. This group has free rank one and torsion of order two, and \(H^2(X,\mathbf Z(m))\) is finite of odd order.
+\end{lemma}
+\paragraph{Proof outline.}
+Geisser's localization sequence over \(\mathbf Z\) removes no degree-one classes because the residue-field terms vanish in degrees \(-1\) and \(0\), and Levine's ordinary cubical comparison preserves integrality without introducing factorials. The group structure and oddness of \(|H^2(X,\mathbf Z(m))|\) are imported from Kolderup, R\"ondigs, and \O stv\ae r.
+\begin{proof}
+By Geisser's integral comparison and localization theorem over the regular Dedekind base \(\mathbf Z\) \cite[Theorems~1.2(2), 3.2, and Corollary~3.3(a)]{ky-geis}, with the norm-residue isomorphism supplied by Voevodsky \cite[Theorems~6.16--6.18]{ky-voev}, removing finitely many closed points from \(X\) yields an exact sequence whose terms flanking \(H^1(-,\mathbf Z(m))\) are \(H^{-1}\) and \(H^0\) of the residue fields in weight \(m-1>0\). Both vanish, so restriction along every open immersion \(U\hookrightarrow X\) is an isomorphism on \(H^1(-,\mathbf Z(m))\). Passing to the colimit over open \(U\subset X\) gives an isomorphism \(H^1(X,\mathbf Z(m))\xrightarrow{\sim} CH^m(\mathbf Q,2m-1)\), since finitely many cycle equations, admissibility conditions, and boundary relations spread out over some open \(U\). Levine's integral comparison \cite[Theorem~4.7]{ky-lev} identifies the ordinary simplicial and cubical higher Chow groups integrally (as opposed to the rational alternating comparison of \cite[Theorem~4.11]{ky-lev}).
+
+Kolderup, R\"ondigs, and \O stv\ae r compute the ordinary motivic cohomology groups \(H^1(X,\mathbf Z(m))\simeq \mathbf Z\oplus\mathbf Z/2\) and finite odd-order \(H^2(X,\mathbf Z(m))\) for all odd \(m\ge 3\) \cite[Theorem~10.1, pp.~39--40]{ky-kro}. Combining this with the integral comparison proves the lemma.
+\end{proof}
+
+\begin{proposition}[The real regulator in ordinary units]\label{prop-cyclotomic-regulator}
+For odd \(m\ge 3\), put \(c_m=|H^2(X,\mathbf Z(m))|\). In the real coordinate of Kerr and Yang \cite[\S 2D]{ky-original}, the positive generator of \(\rho_m(CH^m(\mathbf Q,2m-1))\) is \((m-1)!\,\zeta(m)/c_m\).
+\end{proposition}
+\paragraph{Proof outline.}
+Flach and Morin's special-value formula at \(1-m\) expresses \(|\zeta'(1-m)|\) in terms of the covolume measured in real Tate-lattice units \((2\pi i)^{m-1}\mathbf Z\). Converting to the ordinary real coordinate of Kerr and Yang and applying the functional equation of \(\zeta(s)\) produces the factor \((m-1)!\) and the exact power of \(2\).
+\begin{proof}
+Let \(g\in CH^m(\mathbf Q,2m-1)\) generate the free part with \(\rho_m(g)>0\). Regulator currents follow Kerr, Lewis, and M\"uller-Stach \cite[\S\S 5.3--5.5, pp.~383--385]{ky-klm} with Li's integral regulator comparison \cite[Theorem~7.2, p.~11]{ky-li} (see also \cite[\S 3, pp.~541--543]{ky-kl}). Kerr and Yang project a Deligne class modulo \((2\pi i)^m\mathbf Q\) to the real Deligne quotient \cite[\S 2D, (2.6)]{ky-original}; in odd weight \(m\), \((2\pi i)^m\mathbf R\) is the imaginary axis, so the projection is the ordinary real part. Over \(\mathbf Q\) there is a single real embedding, so no doubling occurs (the factor in \cite[Lemma~2.8]{ky-original} concerns comparison with the Borel regulator). Beshenov identifies this KLM realization with the number-ring regulator and its target lattice \cite[Remarks~6.2--6.3, Definition~6.5]{ky-besh}. Flach and Morin measure the covolume in units of \((2\pi i)^{m-1}\mathbf Z\) at the real place \cite[pp.~1503--1504]{ky-fm}; since \(m-1\) is even, complex conjugation fixes \((2\pi i)^{m-1}\mathbf Z\), so the covolume in their units is \(R_m=\rho_m(g)/(2\pi)^{m-1}\).
+
+By Flach and Morin's special-value formula at \(1-m\) \cite[(88), p.~1505]{ky-fm}, established for abelian number fields in \cite[Proposition~5.35, p.~1510]{ky-fm} (and matching \cite[(3), (4), (13), and Theorem~1.2]{ky-besh}), with degree-one torsion order \(w_m=2\) from Lemma~\ref{lem-cyclotomic-lattice}, we obtain
+\[
+ |\zeta'(1-m)|=\frac{c_m R_m}{2}.
+\]
+The functional equation \(\zeta(s)=2^s\pi^{s-1}\sin(\pi s/2)\Gamma(1-s)\zeta(1-s)\) differentiated at the negative even integer \(s=1-m\) gives
+\[
+ |\zeta'(1-m)|=2^{1-m}\pi^{-m}\cdot\frac{\pi}{2}\cdot(m-1)!\,\zeta(m)
+ =\frac{(m-1)!\,\zeta(m)}{2(2\pi)^{m-1}}.
+\]
+Comparing the two expressions for \(|\zeta'(1-m)|\) yields \(\rho_m(g)=(m-1)!\,\zeta(m)/c_m\). Since \(CH^m(\mathbf Q,2m-1)\) has rank one and \(\rho_m(g)\ne 0\), \(\rho_m\) is injective on \(H_m\).
+\end{proof}
+
+\paragraph{Proof outline for Theorem~\ref{thm-cyclotomic-class-denominator}.}
+Write the prescribed regulator values as rational multiples of the primitive generator \((m-1)!\,\zeta(m)/c_m\). Because \(c_m\) is odd, no \(2\)-adic cancellation can occur against the factor \((m-1)!\) or \(2^{m-1}\).
+
+\begin{proof}[Proof of Theorem~\ref{thm-cyclotomic-class-denominator}]
+The alternating Dirichlet series gives \(\operatorname{Li}_m(-1)=-(1-2^{1-m})\zeta(m)\). Both prescribed regulator values are nonzero rational multiples of the generator in Proposition~\ref{prop-cyclotomic-regulator}, so unique rational classes \(x_m,y_m\in H_m\) realize them. Their coordinates in units of \(\rho_m(g)\) are
+\[
+ X_m=\frac{(2^{m-1}-1)c_m}{(m-1)!},\qquad
+ Y_m=-\frac{X_m}{2^{m-1}}.
+\]
+A positive integer multiple of a class lies in \(L_m\) if and only if it clears the denominator of its coordinate. Reducing \(X_m\) gives the displayed formula for \(d(x_m)\). Since both \(2^{m-1}-1\) and \(c_m\) are odd (Lemma~\ref{lem-cyclotomic-lattice}), the reduced numerator of \(X_m\) is odd; hence dividing by \(2^{m-1}\) multiplies the denominator by exactly \(2^{m-1}\), giving \(d(y_m)=2^{m-1}d(x_m)\) and \(v_2(d(x_m))=v_2((m-1)!)\). For every odd \(m\ge 5\), both \(m-3\) and \(m-1\) are distinct positive even integers dividing \((m-1)!\), so \(v_2((m-1)!)>v_2(m-3)\). Thus \((m-3)x_m=-(m-3)2^{m-1}y_m\) is not integral.
+
+Finally, an integral ordinary cubical chain whose boundary vanishes after tensoring with \(\mathbf Q\) is already closed integrally, because the group of ordinary cubical chains is free abelian on nondegenerate admissible primes and therefore torsion-free. Hence its class belongs to \(L_m\). The denominator obstruction in \(L_m\) therefore rules out the multiplier \((m-3)2^{m-1}\) of \cite[p.~174]{ky-original} regardless of the chosen support or correction terms. At \(m=5\), \(X_5=15c_5/24=5c_5/8\) with \(c_5\) odd, so \(d(x_5)=8\) and \(d(y_5)=16\cdot 8=128\).
+\end{proof}
+
+\section{Low weights and published specializations}\label{sec:low-weights}
+
+Weight four is the first instance of Theorem~\ref{thm-cyclotomic-surviving-face}. With \(n=4\), \(N=2\), \(\xi=-1\), setting \(t_1=t\) and \(t_2=-1/t\) gives the surviving prime
+\[
+ \left(q(t),\frac{1}{1+t},
+ \frac{(u-t^2)(u-t^{-2})}{(u-1)^2},
+ \frac{t^2}{u},\frac{t^{-2}}{u},u\right).
+\]
+For example, \(t=2,u=3\) gives \((2,1/3,-11/16,4/3,1/12,3)\), avoiding every face and the excluded value \(1\).
+
+There is a sign difference between two weight-four formulas in \cite{ky-original}: the alternative formula on p.~186 takes the unweighted first correction, whereas \S 4D at \(n=4\) multiplies it by \((-1)^3=-1\). In the notation of \cite[p.~186]{ky-original}, the prime above is \(V_2\) (since \(q(t_2)=1/(1-\xi t_1)\) on \(\xi t_1t_2=1\)). The last correction of the alternative formula depends on \((u,v)\) only through \(u/v\) in every coordinate except \(v-1\), as in Lemma~\ref{lem-cyclotomic-homogeneous}, so \(V_2\) survives with coefficient \(-1\) in the alternative formula and \(+1\) in \S 4D. Kerr and Li's degeneracy observation \cite[p.~548, footnote~10]{ky-kl} concerns that alternative second correction, replaced by \cite[(5-5)]{ky-kl}. In weight five, setting \(t_3=(\xi t_1t_2)^{-1}\) recovers the boundary component \(U_5\) of \cite[Appendix, pp.~189--190]{ky-original} with coefficient \(+1/2\).
+
+The two literal weight-four second corrections on p.~186 of \cite{ky-original} behave differently without altering either formula.
+
+\begin{proposition}[The two literal weight-four second corrections]\label{prop-first-w2}
+The first graph called \(W_2\) on p.~186 of Kerr and Yang \cite{ky-original} is nondegenerate, whereas the alternative graph called \(W_2\) on the same page is degenerate (as observed by Kerr and Li \cite[p.~548, footnote~10]{ky-kl}).
+\end{proposition}
+\begin{proof}
+For the first graph \(W_2\), set \(a=t^N\) and \(w=v/u\). Its ordered coordinates become
+\[
+ \left(q(t),(1-\xi t)^{-1},C,D,aw,w/a,1/w\right),
+\]
+where
+\[
+ C=\frac{u(w-a)(w-a^{-1})}{(w-u)(uw-1)},\qquad
+ D=\frac{(u-a)(1-w/a)}{u(1-w)^2}.
+\]
+The first two coordinates each recover \(t\). After omitting any single coordinate, enough of the last three coordinates remain to recover \(w\), and at least one of \(C,D\) remains. Both depend nontrivially on \(u\), as
+\[
+ \frac{\partial C}{\partial u}
+ =\frac{(w-a)(w-a^{-1})w(u^2-1)}{(w-u)^2(uw-1)^2},\qquad
+ \frac{\partial D}{\partial u}=\frac{a-w}{u^2(1-w)^2}
+\]
+show. Hence every single-coordinate omission preserves transcendence degree three, so this graph is not a pullback along any coordinate projection. For the alternative graph \(W_2\), substituting \(u=wv\) leaves every coordinate except \(v-1\) independent of \(v\), giving a degenerate product as in Lemma~\ref{lem-cyclotomic-homogeneous}.
+\end{proof}
+
+\begin{corollary}[Conductor-two regulator and weight-five values]\label{cor-cyclotomic-specializations}
+In odd weight \(m\ge 3\) at conductor two, the real regulator of the normalized class \(\Xi_1\) of Kerr--Yang \cite[Corollary~3.9]{ky-original} is \(-(1-2^{1-m})\zeta(m)\). The denominators \((d(x_m),d(y_m))\) are \((2,8)\) for \(m=3\) and \((8,128)\) for \(m=5\). Neither \(15\zeta(5)\) nor \(30\zeta(5)\) is the real regulator of an ordinary integral weight-five class over \(\mathbf Q\).
+\end{corollary}
+\begin{proof}
+At the unique primitive root \(-1\) of order two, \cite[Theorem~3.8]{ky-original} evaluates the regulator of \(\Xi_1\) as \(\operatorname{Li}_m(-1)=-(1-2^{1-m})\zeta(m)\) in the real projection of \S 2D, correcting the exceptional value printed on p.~184 of \cite{ky-original}. Since this value is nonzero, the rational spanning statement of Corollary~3.10 is unaffected; equivalently, in the negative-cut calculation of \S 3B, the initial cut parameters \(t_i=z_i/(z_i-1)\) lie in \([0,1]\), so a correction supported over \(1+\prod t_i=0\) contributes nothing on simultaneous cuts.
+
+At \(m=3\), \(X_3=3c_3/2\); at \(m=5\), \(X_5=15c_5/24=5c_5/8\). Because \(c_3\) and \(c_5\) are odd (Lemma~\ref{lem-cyclotomic-lattice}), \(d(x_3)=2\) and \(d(x_5)=8\), so Theorem~\ref{thm-cyclotomic-class-denominator} gives \(d(y_3)=8\) and \(d(y_5)=128\). In weight three, twice the unnormalized class has regulator \(6\zeta(3)\), matching the integral example on p.~185 of \cite{ky-original}. In weight five, by Proposition~\ref{prop-cyclotomic-regulator} the value \(15\zeta(5)\) attributed on p.~190 to an integral double is \(5c_5/8\) primitive units, and applying the normalization of \S 3B to twice a valid unscaled class gives \(30\zeta(5)\), or \(5c_5/4\) primitive units; neither is an integer.
+\end{proof}
+
+\subsection*{Weight-three regulator normalization in Kerr--Li}
+There is also a normalization factor missing in the sentence following \cite[(5-4), pp.~547--548]{ky-kl}. Using the regulator currents of \cite[\S\S 5.3--5.5]{ky-klm} and \cite[Theorem~7.2]{ky-li}, the two logarithmic differentials of the power coordinates each contribute a factor of \(\ell\). With the coefficient \(-2\) in (5-4), the double-cut integral evaluates to
+\[
+ (-2)\ell^2\int_0^1\!\int_0^1
+ \log(1-\zeta_\ell st)\,\frac{ds}{s}\frac{dt}{t}
+ =2\ell^2\operatorname{Li}_3(\zeta_\ell)
+ \pmod{(2\pi i)^3\mathbf Z},
+\]
+by termwise integration of the absolutely integrable power series \(-\sum_{k\ge 1}\zeta_\ell^k (st)^k/k\). The correction cycle in (5-4) is
+\[
+ \left(q(t),\frac{1}{1-\zeta_\ell t},
+ \frac{(u-t^\ell)(u-t^{-\ell})}{(u-1)^2},t^\ell u,\frac{u}{t^\ell}\right).
+\]
+On this complex surface, regulator-current terms with three or four holomorphic logarithmic differentials vanish by dimension, and every remaining term requires the first two negative-real cuts simultaneously. The first cut forces \(0<t<1\), on which \((1-\zeta_\ell t)^{-1}\) is nonreal when \(\zeta_\ell\ne\pm 1\) and positive when \(\zeta_\ell=\pm 1\); hence the second cut is empty and the correction contributes zero. In the leading graph, the first two cuts give \(0<t_1,t_2<1\), where \(\Re(1-\zeta_\ell t_1t_2)>0\), leaving only the double-cut integral displayed above. Thus the sentence after \cite[(5-4)]{ky-kl} requires the factor \(\ell^2\), consistent with \cite[Proposition~5.2]{ky-kl}; the case \(\ell=1\) is unchanged.
+
+\subsection*{Rational spanning}
+Kerr and Yang's rational spanning statement remains valid: for \(n\ge 2\) and \(N\ge 2\), their classes indexed by \((\mathbf Z/N\mathbf Z)^\times\) span \(CH^n(\mathbf Q(\zeta_N),2n-1)_{\mathbf Q}\), and their transfers span the corresponding group over every subfield \cite[Corollary~3.10, p.~184]{ky-original}. Their proof selects a generator of \((\mathbf Z/N\mathbf Z)^\times\), which does not exist when the unit group is noncyclic (already at \(N=8\), where it is \(C_2\times C_2\)). Replacing that step by Zagier's full finite-abelian-group character calculation \cite[\S B, pp.~420--422]{ky-zagier}---which handles all characters of the required parity, including imprimitive characters, and establishes nonvanishing of the Gauss-sum, Dirichlet, and conductor factors---together with Borel's rank formula \cite[Proposition~12.2, p.~271]{ky-borel} proves spanning without any cyclicity hypothesis; restriction followed by transfer gives the subfield assertion.
+
+\section{The trace at every conductor}
+
+Recall that in odd weight \(m\), the real regulator takes the real part at each complex embedding, independently of lifts modulo the purely imaginary rational Tate lattice.
+
+\paragraph{Proof outline for Theorem~\ref{thm-cyclotomic-trace}.}
+Transfer is proper pushforward along \(\operatorname{Spec}F\to\operatorname{Spec}\mathbf Q\), so its real regulator sums the regulators over all complex embeddings of \(F\). Summing the polylogarithm series over roots of unity and applying M\"obius inversion isolates the primitive \(N\)th roots; dividing by the primitive integral lattice generator of Proposition~\ref{prop-cyclotomic-regulator} yields \(d(T)\).
+
+\begin{proof}[Proof of Theorem~\ref{thm-cyclotomic-trace}]
+After base change to \(\mathbf C\), \(\operatorname{Spec}F\to\operatorname{Spec}\mathbf Q\) is the disjoint union of one point for each embedding \(\sigma:F\hookrightarrow\mathbf C\). Pushing forward the regulator current along this finite morphism sums the real regulators over all embeddings (in particular, each complex-conjugate pair contributes twice its real part). Because \(\gcd(b,N)=1\), the values \(\sigma(\zeta_N)^b\) run once over all primitive \(N\)th roots of unity, and their sum is real.
+
+For every \(d\mid N\), absolute convergence of the polylogarithm series gives
+\[
+ \sum_{\xi^d=1}\operatorname{Li}_m(\xi)
+ =\sum_{j\ge 1}\frac{1}{j^m}\sum_{\xi^d=1}\xi^j
+ =d^{1-m}\zeta(m),
+\]
+since the inner sum equals \(d\) when \(d\mid j\) and \(0\) otherwise. Partitioning all \(N\)th roots of unity by exact order and applying M\"obius inversion gives
+\[
+\begin{aligned}
+ \rho_m(T)
+ &=\sum_{\substack{\xi\text{ prim.}\\N\text{th root}}}\operatorname{Li}_m(\xi)
+  =\zeta(m)\sum_{d\mid N}\mu(N/d)\,d^{1-m}\\
+ &=N^{1-m}\zeta(m)\sum_{e\mid N}\mu(e)e^{m-1}
+  =N^{1-m}P_m(N)\zeta(m).
+\end{aligned}
+\]
+Dividing by the primitive integral lattice generator \((m-1)!\,\zeta(m)/c_m\) from Proposition~\ref{prop-cyclotomic-regulator} expresses \(T\) as
+\[
+ \frac{c_m P_m(N)}{N^{m-1}(m-1)!}
+\]
+primitive units. Reducing to lowest terms yields the formula for \(d(T)\). Because proper pushforward is defined on integral higher Chow groups and commutes with the cubical boundary, every positive integer clearing the class denominator of \(z\) also clears \(T\), so \(d(T)\) divides it.
+
+When \(N=2^a\) (\(a\ge 1\)), both \(P_m(2^a)=1-2^{m-1}\) and \(c_m\) (Lemma~\ref{lem-cyclotomic-lattice}) are odd, so no \(2\)-adic cancellation occurs and \(v_2(d(T))=a(m-1)+v_2((m-1)!)\). For every odd \(m\ge 5\), both \(m-3\) and \(m-1\) are distinct positive even factors of \((m-1)!\), whence \(v_2((m-1)!)>v_2(m-3)\) and \(v_2(d(T))>v_2((m-3)N^{m-1})\). Thus the multiplier \((m-3)N^{m-1}\) of \cite[p.~174]{ky-original} is insufficient for every \(a\ge 1\) and every odd \(m\ge 5\).
+\end{proof}
+
+For example, at \(N=4\) and \(m=5\), the two embeddings of \(\mathbf Q(i)\) have regulator sum \(\rho_5(T)=-15\zeta(5)/256\), which equals \(-5c_5/2048\) primitive units with odd numerator; thus the rational class over \(\mathbf Q(i)\) requires a multiple of \(2048\), whereas the proposed multiplier \(2\cdot 4^4\) is \(512\).
+
+\section{Open questions}
+
+Deleting the degenerate second-correction terms from \cite[\S 4D]{ky-original} does not yield a closed uniform family in weights \(n\ge 5\), because the nondegenerate ordered face of Theorem~\ref{thm-cyclotomic-surviving-face} still has to be canceled. Constructing an explicit closed uniform family of admissible graphs in weights \(n\ge 5\) remains open, as does determining whether the minimum class denominators of Theorems~\ref{thm-cyclotomic-class-denominator} and~\ref{thm-cyclotomic-trace} are attained by representatives on the supports of \cite[Theorem~3.3]{ky-original} or in real good position. Computing the full integral regulator lattice over general cyclotomic fields \(F=\mathbf Q(\zeta_N)\) (beyond the rational trace direction of Theorem~\ref{thm-cyclotomic-trace}) is likewise open.
+
+\small
+\let\regularbibliography\thebibliography
+\renewcommand{\thebibliography}[1]{\regularbibliography{#1}\setlength{\itemsep}{0pt}}
+\begin{thebibliography}{12}
+
+\bibitem{ky-besh}
+A.~Beshenov,
+\emph{Zeta-values of one-dimensional arithmetic schemes at strictly negative integers},
+Kyushu J. Math. \textbf{78} (2024), 291--317.
+\url{https://doi.org/10.2206/kyushujm.78.291}
+(arXiv:2111.13398).
+
+\bibitem{ky-borel}
+A.~Borel,
+\emph{Stable real cohomology of arithmetic groups},
+Ann. Sci. \'Ecole Norm. Sup. (4) \textbf{7} (1974), 235--272.
+\url{https://www.numdam.org/item/ASENS_1974_4_7_2_235_0/}
+
+\bibitem{ky-fm}
+M.~Flach and B.~Morin,
+\emph{Weil-\'etale cohomology and zeta-values of proper regular arithmetic schemes},
+Doc. Math. \textbf{23} (2018), 1425--1560.
+\url{https://doi.org/10.25537/dm.2018v23.1425-1560}
+(arXiv:1605.01277).
+
+\bibitem{ky-geis}
+T.~Geisser,
+\emph{Motivic cohomology over Dedekind rings},
+Math. Z. \textbf{248} (2004), 773--794.
+\url{https://doi.org/10.1007/s00209-004-0680-x}
+
+\bibitem{ky-klm}
+M.~Kerr, J.~D. Lewis, and S.~M\"uller-Stach,
+\emph{The Abel--Jacobi map for higher Chow groups},
+Compositio Math. \textbf{142} (2006), 374--396.
+\url{https://doi.org/10.1112/S0010437X05001867}
+(arXiv:math/0409116).
+
+\bibitem{ky-kl}
+M.~Kerr and M.~Li,
+\emph{Two applications of the integral regulator},
+Pacific J. Math. \textbf{306} (2020), 539--556.
+\url{https://doi.org/10.2140/pjm.2020.306.539}
+(arXiv:1809.04114).
+
+\bibitem{ky-original}
+M.~Kerr and Y.~Yang,
+\emph{An explicit basis for the rational higher Chow groups of abelian number fields},
+Ann. K-Theory \textbf{3} (2018), 173--191.
+\url{https://doi.org/10.2140/akt.2018.3.173}
+(arXiv:1608.07477).
+
+\bibitem{ky-kro}
+H.~Kolderup, O.~R\"ondigs, and P.~A. \O stv\ae r,
+\emph{Hermitian \(K\)-theory and Milnor--Witt motivic cohomology over \(\mathbf Z\)},
+arXiv:2509.16404 (2025).
+\url{https://arxiv.org/abs/2509.16404}
+
+\bibitem{ky-lev}
+M.~Levine,
+\emph{Bloch's higher Chow groups revisited},
+Ast\'erisque \textbf{226} (1994), 235--320.
+\url{https://www.numdam.org/item/AST_1994__226__235_0/}
+
+\bibitem{ky-li}
+M.~Li,
+\emph{Integral regulators for higher Chow complexes},
+SIGMA \textbf{14} (2018), paper~118, 12~pp.
+\url{https://doi.org/10.3842/SIGMA.2018.118}
+(arXiv:1805.04646).
+
+\bibitem{ky-voev}
+V.~Voevodsky,
+\emph{On motivic cohomology with \(\mathbf Z/l\)-coefficients},
+Ann. of Math. (2) \textbf{174} (2011), 401--438.
+\url{https://doi.org/10.4007/annals.2011.174.1.11}
+(arXiv:0805.4430).
+
+\bibitem{ky-zagier}
+D.~Zagier,
+\emph{Polylogarithms, Dedekind zeta functions and the algebraic \(K\)-theory of fields},
+in G.~van~der~Geer, F.~Oort, and J.~Steenbrink (eds.), \emph{Arithmetic Algebraic Geometry},
+Progr. Math., vol.~89, Birkh\"auser, Boston, 1991, pp.~391--430.
+\url{https://doi.org/10.1007/978-1-4612-0457-2_19}
+
+\end{thebibliography}
+
+\end{document}

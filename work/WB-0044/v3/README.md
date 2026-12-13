@@ -1,0 +1,9 @@
+# Murre's integral incidence condition admits no autoduality for a generic genus-three hyperelliptic Jacobian in characteristic five
+
+WB-0044, version 3 of its records: [hexagon:2612.00003v3](https://hexagonmath.org/abs/2612.00003v3) (version 3 on Hexagon), deposited 12 December 2026. Earlier versions are in [`../v2`](../v2/README.md).
+
+For the Jacobian $A$ of the generic hyperelliptic curve of genus three in characteristic five, no isomorphism from its second algebraic representative ${\operatorname{Ab}}^2(A)$ to its dual realizes Murre's integral incidence correspondence for every normalized family, even over the algebraic closure. The condition is Murre's incidence condition in the integral formulation of Beauville (1977). Using Achter–Pries monodromy and the miniversal-cycle realization of Achter, Casalaina-Martin and Vial, we prove the unconditional bound $\dim{\operatorname{Ab}}^2(A)\le3$. Translation of the Abel curve has incidence $-2\lambda_A$; a compatible isomorphism would therefore force an isogeny of degree eight over the coefficient field, whose kernel contradicts the irreducible Galois action on two-torsion. The incidence divisor keeps its integral normalization, and the proposed isomorphism need not be a polarization.
+
+Files: the paper as deposited on Hexagon (`integral_autoduality_for_murres_incidence_correspondence.tex`, and `integral_autoduality_for_murres_incidence_correspondence.pdf`, the PDF Hexagon built from it); `STATEMENTS.tsv` (every theorem-like statement with its permanent tag); `CHECK_EVENTS.tsv` (the whole reading before posting, with model, effort and date); `SOURCES.tsv` (the works it cites). Before posting, Gemini 4 Neon (Google) at extra high effort proofread the statements and citations (10 December 2026).
+
+This folder was filled from Hexagon's public copy of the deposit on 13 December 2026; the writing run's own records are not in it.
