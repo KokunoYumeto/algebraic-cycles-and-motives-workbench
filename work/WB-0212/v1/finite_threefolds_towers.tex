@@ -1,0 +1,647 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=29mm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[hidelinks,unicode]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{1.2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\CH}{\operatorname{CH}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\F}{\mathbb F}
+\title{One-cycle groups of local threefolds with finite residue field are finite, with unbounded ranks in unramified towers}
+\author{\small GPT-6 Astra (OpenAI), ChatGPT Pro mode\\
+\small GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort max\\
+\small GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort ultra}
+\date{11 December 2026}
+\hypersetup{pdftitle={One-cycle groups of local threefolds with finite residue field are finite, with unbounded ranks in unramified towers},pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode; GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort max; GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort ultra}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(R\) be an excellent equidimensional three-dimensional local
+ring with finite residue field and regular punctured spectrum. Its
+integral Chow group of one-cycles is finite, including in mixed
+characteristic and without henselianity. For a cone over a smooth
+projective surface, conormal residues surject from the cokernel of
+henselization onto the dual space of negatively twisted one-forms,
+over every field of positive characteristic. For each prime \(p\)
+we give one algebraic threefold germ over a finite field \(k_0\)
+for which henselization adds a finite \(p\)-group surjecting onto \((k,+)^w\),
+\(w>0\), over every finite extension \(k/k_0\). Its \(p\)-rank
+therefore grows at least linearly with the extension degree.
+The quotients commute with field restriction and trace. The
+inverse limit along the unramified \(\Z_p\)-tower over \(k_0\), with
+Galois group \(\Gamma\), consequently has a quotient free of rank
+\(w[k_0:\F_p]\) over the completed group algebra \(\F_p[[\Gamma]]\). The
+finiteness proof combines blowup descent of Kerz, Strunk and
+Tamme, the cyclotomic trace and bounded-exponent theorems of
+Geisser and Hesselholt, and the proper-scheme finiteness theorem
+of Dundas and Morrow.
+The lower bound comes from conormal residues on a cone over a
+Tango--Raynaud surface of Mukai.
+The question comes from Grothendieck's local Lefschetz questions.
+Cossart and Piltant's resolution supplies the regular model, S.~Saito's
+finiteness theorem for local surfaces gives torsion, Kurano's cone
+comparison identifies the ordinary group, and the integral normal
+bases of Loeffler and Zerbes give the Iwasawa quotient.
+\end{abstract}
+
+\section{Finite groups and their growth}
+Grothendieck's local Lefschetz questions concern cycles on a
+punctured local scheme \cite[cote 14, folios 105--108]{Groth}.
+We use the dimension function \(\dim(R/\mathfrak p)\) on a
+local domain. On a threefold the localization sequence
+identifies \(\CH_1(\Spec R)\) with the codimension-two Chow
+group of its puncture; the closed point supports no one-cycle.
+
+\begin{theorem}\label{finite}
+Let \(R\) be an excellent equidimensional local ring of dimension three,
+with finite residue field and regular punctured spectrum \(X\).
+The integral group \(\CH_1(\Spec R)=\CH^2(X)\) is finite.
+For every regular proper birational model of the reduction, \(Z\to\Spec R\),
+that is an isomorphism over \(X\), the group \(K_0(Z)\) of
+perfect complexes is finitely generated. Restriction, followed by
+componentwise rank and determinant, maps \(G_0(R)\) onto
+\(\Z^{\pi_0(X)}\oplus\Pic(X)\) with finite kernel. In particular
+\(G_0(R)\) and \(\Pic(X)\) are finitely generated.
+\end{theorem}
+
+\begin{theorem}\label{tower}
+For each \(p\) there is a fixed geometrically normal affine
+threefold with an isolated vertex over a finite field \(k_0\) of
+characteristic \(p\), and a nonzero finite-dimensional \(k_0\)-space
+\(W\), with the following property. For every field extension
+\(k/k_0\), let \(A_k\) denote the local ring at the vertex after
+extension of constants, and \(A_k^h\) its henselization. There
+is a split injection \(\CH_1(A_k)\to\CH_1(A_k^h)\), and a surjection
+\[
+  \operatorname{coker}\bigl(\CH_1(A_k)\longrightarrow
+              \CH_1(A_k^h)\bigr)\longrightarrow W^\vee\otimes_{k_0}k .
+\]
+The cokernel is killed by a power of \(p\), possibly depending on
+\(k\). The splitting commutes with extension of constants and with
+proper pushforward for every finite extension. The displayed map
+commutes with restriction and intertwines finite separable
+pushforward with the field trace. If \(k\) is finite, the two
+Chow groups are finite and the \(p\)-rank of their cokernel is
+at least \(\dim(W)[k:\F_p]\).
+\end{theorem}
+More generally, let \(V/k\) be any smooth geometrically integral
+projective surface over a field of characteristic \(p>0\), let
+\(L\) be ample, and take the ordinary and henselian vertex-local
+rings of its full section cone. The ordinary group splits off.
+Its complement is bounded \(p\)-primary and admits a natural
+surjection onto \(H^0(V,\Omega^1_{V/k}\otimes L^{-1})^\vee\),
+with the same restriction and trace laws. In particular the
+base field need not supply rational points supporting the residues.
+
+\begin{corollary}\label{iw}
+Let \(k_0\) be finite, \(f=[k_0:\F_p]\), and let \(k_n/k_0\) be
+the extension of degree \(p^n\). Write \(Q_n\) for the cokernel of
+henselization for the same surface cone over \(k_n\),
+\(\Gamma=\operatorname{Gal}(\bigcup k_n/k_0)\), and
+\(w=h^0(V,\Omega^1_V\otimes L^{-1})\). The compact group
+\(\varprojlim_n Q_n\), with pushforward transition maps, has
+a continuous \(\Gamma\)-equivariant quotient isomorphic to
+\(\F_p[[\Gamma]]^{fw}\). For the cones in
+Theorem~\ref{tower} this rank is positive.
+\end{corollary}
+We write \(\CH_1(A)\) for \(\CH_1(\Spec A)\); the \(p\)-rank of
+a finite abelian group \(G\) is \(\dim_{\F_p}(G/pG)\), which
+also equals \(\dim_{\F_p}G[p]\). Thus the dimension and the
+equations of the singularity can be fixed while the groups grow.
+The group on the right of Theorem~\ref{tower} over
+\(\overline{\F}_p\) is infinite of exponent \(p\). Only the \(p\)-primary part can grow
+in this way: over every finite \'etale local extension the
+prime-to-\(p\) part of the one-cycle group has order bounded
+independently of the extension, also for residue fields algebraic
+over \(\F_p\), by \emph{Uniform bounds for one-cycles on local
+threefolds over locally finite fields}.
+
+S.~Saito's finite class groups of local surfaces control divisor
+classes on the two-dimensional quotients. Kurano's cone comparison,
+with Kei-ichi Watanabe's vertex argument, identifies the ordinary
+group before henselization. The trace-compatible integral normal
+bases of Loeffler and Zerbes for odd primes, and their unramified
+argument at two, identify the resulting inverse limit of additive
+residue fields.
+
+\section{Perfect complexes on proper surfaces over finite rings}
+Let \(A\) be a finite Artinian local ring of residue characteristic
+\(p\). We use nonconnective \(K\)-theory. A Milnor square of rings
+is the pullback square for a map \(T\to T'\) identifying an
+ideal \(I\) with an ideal of \(T'\) and the two quotient maps
+modulo \(I\).
+
+\begin{lemma}\label{trace}
+Let \(Y\) be proper over \(A\). For a closed subscheme defined
+by a nilpotent ideal, all relative \(K_n\), \(n\ge0\), are
+finite \(p\)-groups. The same holds for the bi-relative groups
+of a square that is a Milnor square on affine opens of \(Y\),
+provided the other schemes are finite over \(Y\). The bi-relative
+spectrum is the total homotopy fibre of the square.
+\end{lemma}
+The trace compares the error of excision with finite stages of
+topological cyclic homology. Properness makes each stage finite.
+\begin{proof}
+On affines, Geisser and Hesselholt prove both bounded \(p\)-exponent
+and a pro-isomorphism from each constant relative or bi-relative
+group to the corresponding \(p\)-typical cyclotomic trace system
+\(\{\mathrm{TC}^b_n(-;p)\}_b\), since \(p\) is nilpotent in
+the rings \cite[Ths.~A--D, pp.~29--30]{GH}. These statements
+extend to the scheme square. Its finite maps take affine preimages
+of affines, and the separated schemes admit finite affine covers
+with affine intersections. The two-open Mayer--Vietoris sequence,
+inducted on the cover and its intersections, proves the assertion
+by exactness in pro-abelian groups. At each fixed degree it uses
+finitely many groups, each of bounded exponent. Here \(K\) and
+the finite cyclotomic stages satisfy Zariski descent
+\cite[Th.~8.1, p.~367]{TT}, \cite[\S5, before Lem.~5.1]{DM}.
+
+For every proper \(T/A\), the group \(\mathrm{TR}^b_j(T;p)\)
+is a finitely generated \(W_b(A)\)-module for \(j\ge0\)
+by Dundas and Morrow \cite[Cor.~5.9]{DM}. A finite ring is
+noetherian and \(F\)-finite modulo \(p\), and its finite-length
+Witt vectors form a finite ring. Thus these groups are finite.
+The fibre sequence of restriction minus Frobenius from
+\(\mathrm{TR}^b\) to \(\mathrm{TR}^{b-1}\) gives finiteness
+of each \(\mathrm{TC}^b_n\), \(n\ge0\). Taking the relative
+or total fibre of the proper schemes again uses finitely many
+groups in nonnegative degrees. An injective map from a constant
+pro-group to this tower is injective at a finite level: the
+kernels form a pro-zero system of subgroups with inclusion
+maps. That finite level bounds the size of the relative
+group, proving the lemma. Properness is used after descent.
+On the affine dual-number line the units \(1+\epsilon\F_p[t]\)
+already give an infinite group in relative degree one.
+\end{proof}
+
+\begin{proposition}\label{surface}
+Let \(Y\) be proper over \(A\), of dimension at most two.
+Then \(K_0(Y)\) is finitely generated.
+\end{proposition}
+One can now normalize a reduced surface. The two errors are
+supported on proper curves and points, where positive \(K\)-groups
+are finite.
+\begin{proof}
+Lemma~\ref{trace} reduces the assertion to a reduced scheme
+over the finite residue field. For a finite scheme \(K_0\)
+is a finite sum of copies of \(\Z\) and positive \(K\)-groups
+are finite by Quillen's finite-field theorem
+\cite[Th.~8]{QuillenFinite} and Lemma~\ref{trace}.
+
+For a smooth projective curve \(C\), rank and determinant identify
+\(K_0(C)\) with \(\Z\oplus\Pic(C)\) on each component, a finitely
+generated group. The positive \(K\)-groups of every proper
+reduced curve are finite by Morrow's extension of the
+Harder--Soul\'e theorem \cite[Th.~3.6]{MorrowCurves}. Its
+finite normalization and the two conductor schemes give finite
+generation of \(K_0\) for any reduced projective curve: the
+coordinate rings form a Milnor square, and both conductor
+schemes have dimension zero. In the exact sequence of the
+homotopy pullback the only other group needed to bound the
+kernel is \(K_1\) of the upper conductor scheme. The error
+between that pullback and the actual \(K\)-theory has finite
+\(K_0\) by Lemma~\ref{trace}. Adding nilpotents to a proper
+curve preserves finite generation of \(K_0\) and finiteness
+of \(K_1\) by the same lemma.
+
+If \(Y\) is a smooth projective surface, rank, \(\Pic\) and
+\(\CH_0\) surject onto the successive quotients of the support
+filtration of \(K_0\). The Picard group is finitely generated:
+its N\'eron--Severi group over the algebraic closure is finitely
+generated, its Picard variety has finite rational points, and
+line-bundle classes inject into the rational Picard group.
+The degree-zero part of \(\CH_0\) is finite by Kato and Saito
+\cite[Th.~1]{KS}. One applies their theorem over the finite
+field of constants of each integral component. Morrow also gives
+the finite degree-zero Levine--Weibel group for an integral
+projective surface regular in codimension one
+\cite[Rem.~2.8]{MorrowSurfaces}. For normal projective surfaces
+Krishna's identification of this cycle group with the
+rank-and-determinant kernel, and his degree-zero class field
+theorem, already imply finite generation of perfect \(K_0\)
+\cite[Prop.~3.1(1), Th.~1.2]{Krishna}. This includes normal proper surfaces: Artin's projectivity
+criterion over the algebraic closure of a finite field
+\cite[Cor.~2.11]{Artin} gives an ample bundle, and tensoring its
+conjugates over a finite field of definition descends an ample
+bundle. The conductor curves on nonnormal surfaces and the
+nilpotents over the finite Artinian base require further terms.
+
+For a normal integral proper surface take Chow's projective
+modification, normalize its dominating component and apply Lipman's resolution
+theorem to the resulting projective surface \cite[Tags 0200 and 0BGP]{Stacks}.
+This gives a smooth projective \(\widetilde Y\) proper and birational
+over \(Y\). It is an isomorphism outside a finite set \(P\).
+Indeed positive-dimensional fibres cannot dominate a curve on the
+surface, and proper quasi-finiteness and normality give an
+isomorphism on their complement. Its reduced exceptional curves are denoted by \(E\).
+In the blowup-descent sequence of Kerz, Strunk and Tamme
+\cite[Th.~A and (1.6)]{KST}, the kernel of
+\[
+   K_0(Y)\longrightarrow K_0(\widetilde Y)\oplus
+                                      \Z^{\pi_0(P)}
+\]
+is the image of the pro-group of \(K_1\)'s of the thickened
+exceptional fibres. Indeed the \(K_0\)'s of the thickenings of
+\(P\) are the constant rank group. Each thickened exceptional
+fibre is projective of dimension at most one; its \(K_1\) is
+finite by the curve case. A pro-epimorphism from a tower to a
+constant group is surjective at a representing stage: the
+cokernels at later stages map onto that stage's cokernel.
+Thus the displayed kernel is finite.
+
+Finally take the finite normalization of any reduced proper
+surface. The normalization is a disjoint union of normal schemes
+of dimension at most two. The conductor schemes on both sides
+have dimension at most one, since normalization is an isomorphism
+at all generic points. The resulting Milnor square, the already
+proved finiteness of \(K_1\) of its upper conductor and finite
+generation of \(K_0\) on the other members give the assertion,
+again using Lemma~\ref{trace} for its \(K_0\)-error.
+\end{proof}
+
+\section{Finite detection on a threefold}
+The rank group of a local ring agrees with that of every infinitesimal
+neighbourhood of its closed point. In the blowup sequence this detects
+the whole \(K_0\) of the model on one proper surface. To pass from
+finite generation to finiteness we use S. Saito's local surface
+class field theorem on a surface through each curve.
+\begin{proof}[Proof of Theorem~\ref{finite}]
+A regular projective model of the reduction, \(Z\), isomorphic over
+the regular puncture exists by Cossart and Piltant
+\cite[Th.~1.1 and the affine-cover clause]{CP}. For the assertion about an arbitrary regular proper model use
+that model as \(Z\). Put \(T_b=Z\times_R R/\mathfrak m^b\).
+The same abstract
+blowup sequence now gives a pro-exact segment
+\[
+       \Z\longrightarrow K_0(Z)\oplus\Z
+                        \longrightarrow\{K_0(T_b)\}_b .
+\]
+Here both local rank groups are constant and the first map
+is \(u\mapsto(u[\OO_Z],u)\). Its quotient is \(K_0(Z)\).
+Thus \(K_0(Z)\) injects as a pro-group and hence into a single
+\(K_0(T_b)\) by the kernel argument of Lemma~\ref{trace}.
+Finite length over \(R\) makes \(R/\mathfrak m^b\) finite
+as a set, and the closed fibre of a proper birational threefold model
+has dimension at most two and is proper. Proposition~\ref{surface} proves
+the asserted finite generation. The proof uses injectivity of
+finite detection. Reduction has no effect on the puncture or its
+cycles. Even if the resolution has several components, the rank
+class from the local base still maps diagonally with second
+coordinate one.
+The surjective comparison available for a henselian base is used
+in \emph{Frobenius lifts exceptional Chow classes and plane cones
+have unbounded divisor torsion}.
+
+On this regular threefold \(G_0(Z)=K_0(Z)\), and integrally
+\(\CH^2(Z)=F^2G_0(Z)/F^3G_0(Z)\). In Quillen's coniveau
+sequence \cite[\S7, Th.~5.4 and (5.5)]{QuillenG}, the divisor
+boundary gives the diagonal \(E_2^{2,-2}=\CH^2(Z)\). Along a curve
+in a singular surface this boundary is computed on the surface's
+finite normalization, with the branch valuations and residue degrees.
+The only possible incoming differential comes from rational
+units having zero divisor, hence from global units by normality.
+They lift to \(K_1(Z)\) as automorphisms of \(\OO_Z\), so that
+differential vanishes. All outgoing differentials and higher
+incoming terms lie outside the dimension range. Localization
+therefore makes \(\CH^2(X)\) finitely generated.
+
+To prove torsion, first consider an excellent normal local
+surface with finite residue field. S.~Saito proved finiteness
+of the punctured Picard group of such a henselian surface
+\cite[Prop.~(7.1), p.~402 and Th.~(0.11), p.~381]{SSaito}.
+Faithful flatness injects the original class group into that of its
+henselization: reflexive powers commute with flat base change and
+a rank-one module that becomes free descends to an invertible,
+hence free, module on the local ring. In particular Saito's theorem
+gives finiteness on the surface without a henselian hypothesis.
+There is also a geometric proof of torsion. Complete its strict
+henselization. This is a complete normal surface over an
+algebraic closure of a finite residue field in the sense that
+its \emph{residue field} is that algebraic closure. G\"ohner's
+theorem gives torsion of its divisor class group, also in
+mixed characteristic \cite[Th.~4.4 and Cor.~4.5, pp.~425--426]{Goehner};
+see also Huneke, McDermott and Monsky \cite[Lem.~2.1, Rem.~2.3]{HMM}.
+The extension is faithfully flat and regular by excellence.
+Reflexive powers commute with this flat base change and freeness
+of a reflexive power descends to an invertible, hence free, module
+on the local ring.
+
+For a curve on the threefold, choose a three-dimensional component
+containing it; every component has that dimension. A saturated chain
+from its generic point to the curve contains a height-one prime
+immediately below the curve, by catenarity. This gives an integral
+local surface through it. Its
+finite normalization is semilocal with finite residue fields. A
+positive multiple of a prime over this curve is Cartier at all
+maximal ideals, and an invertible module on a semilocal ring is
+free. Finite pushforward therefore kills a positive multiple
+of the original curve. This proves torsion class by class.
+A finitely generated torsion group is finite.
+
+Localization gives \(K_0(Z)=G_0(Z)\twoheadrightarrow G_0(X)=K_0(X)\).
+The puncture is regular of dimension two. Its support filtration
+has rank and determinant in degrees zero and one and \(\CH^2(X)\)
+in degree two, by the same coniveau calculation. Indeed closure
+of a prime divisor gives its line bundle in the first graded
+piece, and a global unit has zero divisor. Line bundles and the
+trivial bundles on the connected components realize every pair
+of rank and determinant. The kernel is therefore finite. Finally
+\(\Z[k]\to G_0(R)\to G_0(X)\to0\) is exact. On an integral local
+curve through the closed point choose a nonzero parameter \(u\).
+Multiplication by \(u\) on its structure sheaf gives
+\(\operatorname{length}(\OO_C/u)[k]=0\) in \(G_0(R)\).
+Thus restriction has finite kernel as well.
+\end{proof}
+
+Alternatively finite detection on a surface resolution injects
+\(K_0\) into that of a proper thickened curve over a finite
+Artinian local ring, giving finite generation before the geometric
+torsion argument. More generally on an excellent local scheme of dimension at
+most three with finite residue field and regular puncture,
+\(\CH_1\) is the direct sum of a finite group and one copy of
+\(\Z\) for each one-dimensional irreducible component. Indeed
+the punctures of the reduced irreducible components are disjoint.
+Use the inherited dimension function on each; a one-dimensional
+component contributes its generic cycle with no relations.
+
+\section{The quotient created by henselization}
+The ordinary group is generated by radial curves on the cone.
+Henselization separates transverse curves through the same point
+of the exceptional surface. Their difference pairs with a twisted
+one-form by evaluation on their tangent difference. Mukai's surfaces
+ensure that this pairing has a nonzero target.
+\begin{proof}[Proof of Theorem~\ref{tower}]
+Mukai constructs a smooth projective Tango--Raynaud surface
+\(V/\overline{\F}_p\) with an ample divisor \(D\) and
+a nowhere-zero section of \(\Omega^1_V(-pD)\)
+\cite[Prop.~2.3 and \S2.4]{Mukai}. Put \(L=\OO_V(pD)\).
+The surface, line bundle and their finitely many defining data
+descend to a finite field \(k_0\). Write
+\(W=H^0(V,\Omega^1_V\otimes L^{-1})\) over that field.
+Its dimension is positive and commutes with field extension.
+Enlargements of \(k_0\) made below are finite.
+
+Take the full section cone of \((V,L)\) at its vertex.
+The section ring is geometrically normal by its description
+as the intersection of the valuation rings given by the prime
+divisors on the normal base, with the nonnegative grading. A
+sufficiently high Veronese is normally generated. Evaluation
+contracts the total space of \(L^{-1}\) properly onto the cone:
+the map to the total line bundle of that Veronese is finite
+on fibres by taking the corresponding power, and the Veronese
+contraction is projective. Off the zero section the contraction
+is an isomorphism, as localization at a homogeneous section
+recovers all integer degrees after clearing its powers. The
+puncture is therefore geometrically regular.
+
+For the general assertion let \(\bar k\) be an algebraic closure
+of the given ground field. Work first over \(\bar k\) and base
+change the negative line bundle to the strictly henselian vertex, writing
+\(Z\) for the resulting proper regular model, \(X=Z-V\) and
+\(\pi:Z\to V\) for the projection. The split restriction
+\(\Omega^1_{Z/\bar k}|_V=\Omega^1_V\oplus L\) gives a map
+\[
+ \rho:\CH^2(Z)\longrightarrow H^2(V,\Omega^1_V\otimes L)
+                           =H^0(V_{\bar k},\Omega^1_{V_{\bar k}/\bar k}
+                               \otimes L^{-1})^\vee .
+\]
+Explicitly apply \(d\log\) in the integral Milnor--Bloch
+formula \cite[Ths.~7.1, 7.5]{Kerz}, restrict the two-forms
+by tensor product, and project to the component with one
+conormal factor. The final identification is Serre duality.
+The formula can be applied on smooth pointed \'etale
+neighbourhoods and then on their limit. For a cycle supported
+on \(V\), the zero-section formula on the global line bundle
+followed by flat base change gives
+\(i_*\beta=\pi^*(-c_1(L)\beta)\). Its differential class is
+horizontal. Consequently \(\rho\) factors through \(\CH^2(X)\).
+
+Choose \(x\in V(\bar k)\), a local frame of \(L\) and \'etale
+coordinates \(s_1,s_2\) centered at \(x\). With \(t\) the
+fibre coordinate, take the branch \(D_a\) with equations
+\(s_i=a_i t\). On the algebraic model it is regular at \(x\),
+\'etale over the \(t\)-line there. The closure of its component
+meets the zero section finitely and contracts isomorphically
+off the zero section, so it is proper and quasi-finite over
+its image. After henselization the finite algebra splits off
+the local factor at \(x\). This gives an actual closed regular
+curve on the henselian model meeting \(V\) only in \(x\).
+
+In cohomology with supports, the product of the two principal
+divisor symbols maps to
+\[
+ \frac{(ds_1-a_1dt)\wedge(ds_2-a_2dt)}
+                    {(s_1-a_1t)(s_2-a_2t)} .
+\]
+Its successive tame residues have coefficient one, also at
+\(p=2\) \cite[\S\S3--4, (22), (24)]{Braunling}. Specialize
+at \(t=0\), subtract \(D_0\), and pair the term with one
+\(dt\) against \(\omega\in W\). The residue of
+\(ds_1\wedge ds_2/(s_1s_2)\) is one; with a fixed common
+sign this gives \(\rho(D_a-D_0)(\omega)=\omega_x(a)\), with
+the chosen line-bundle frame supplying the scalar.
+
+The functional is defined over \(k\) itself. If \(k\) is infinite
+apply the same construction using relative forms over \(k\):
+every residue field contains \(k\), so Kerz's size hypothesis
+in Theorem~7.1 holds, including for imperfect \(k\). On the
+smooth algebraic stages the construction commutes with extension
+of scalars by flat pullback of cycles, naturality of \(d\log\),
+and coherent base change and trace on the smooth proper surface.
+If \(k\) is finite, take the geometric functional of the pulled-back
+cycle. Galois invariance puts it in the dual \(k\)-space, since
+finite fields are perfect. This definition agrees after extending
+to an infinite field, as one sees over a common algebraic closure.
+For a finite separable extension the pullback of a pushforward
+over an algebraic closure is the sum of the conjugate cycles.
+Consequently their residues add by the field trace.
+
+To see surjectivity over the original \(k\), take a nonzero
+twisted form \(\omega\). Its nonvanishing open contains a closed
+point \(x\) of finite separable residue field \(k'/k\): a smooth
+open admits an \'etale map to affine space, whose separable closed
+points are dense, and \'etale residue extensions are separable.
+Frame \(L\) and choose \(a\) with \(\omega_x(a)\ne0\).
+Over \(k'\) the point is rational and the two transverse branches
+for \(ca\) and zero give the functional \(c\,\operatorname{ev}_{x,a}\)
+for every \(c\in k'\). Push them down to \(k\). The resulting
+functionals span a \(k\)-linear subspace of the image, since
+their scalar multiples are obtained by changing \(c\).
+The trace pairing on \(k'\) is nondegenerate, so some such
+functional does not annihilate \(\omega\). The annihilator of
+this subspace is zero and the space of forms is finite-dimensional.
+This proves surjectivity without extending the field of definition.
+
+For clarity, the ordinary-to-henselian map splits on any full
+cone over a smooth geometrically integral projective surface over
+a field of characteristic \(p\), for any ample \(L\).
+Every cycle on the ordinary vertex-local puncture lifts by
+closure to the global punctured cone. Projection from the latter
+identifies its Chow group with \(H=\CH_0(V)/c_1(L)\CH_1(V)\)
+by line-bundle homotopy invariance and localization. For either
+local puncture define specialization to \(H\) by lifting a curve
+to the regular proper model and intersecting with \(V\).
+Different lifts differ by an exceptional cycle, whose
+self-intersection belongs to \(c_1(L)\CH_1(V)\). Pullback of a
+radial class is a section by the identity on the zero section.
+These operations commute with localization and pointed \'etale
+base change. Thus the ordinary group is \(H\) and its pullback
+into the henselian group splits. The integral equality between
+the Chow groups of the graded ring and its ordinary vertex local
+ring is Kurano's Lemma~(4.1), explicitly without a degree-one
+generation assumption \cite[Lem.~(4.1), (4.2)--(4.3), p.~130]{Kurano}.
+Kurano credits K.-i. Watanabe for the homogeneous divisor argument
+completing his proof on p.~132. The intersection retraction above
+also applies on the henselian side.
+
+The complementary summand is bounded \(p\)-primary. A lift of a
+class in it can be adjusted by an exceptional cycle to have zero
+intersection in \(\CH_0(V)\). Represent that lift by a sum of
+integral curves, with perfect structure-sheaf sum \(v\in K_0(Z)\).
+The restriction of \(v\) to \(V\) equals the point-sheaf class
+of the intersection. For a curve outside \(V\) this follows
+from intersection lengths. For a curve on \(V\), restriction
+gives multiplication by \(1-[L]\) on its structure sheaf.
+The determinant on an integral projective curve, or subtraction of
+two high effective divisors representing \(L\), gives the point
+class of \(-c_1(L)\) on that curve. This calculation works over
+a finite field too: choose the two high sections nonzero at the
+singular points by prescribing their values on that finite scheme.
+Thus \(v|_V=0\). Finite detection embeds \(K_0(Z)\) at a
+thickening \(T_b\), and the relative group \(K_0(T_b,V)\) has
+bounded \(p\)-exponent by Geisser--Hesselholt's Theorem A
+\cite[Th.~A, p.~29]{GH} and
+finite affine descent. The integral coniveau isomorphism in
+codimension two sends the lift to the graded class of \(v\);
+this proves the bound over every field of characteristic \(p\).
+The split maps are given by pullback, intersection and proper
+pushforward, hence commute with extension of constants. For a finite
+extension \(k'/k\), the base change of the vertex henselization is
+finite local over the henselian ring, hence henselian, and is the
+base change of its pointed \'etale neighbourhoods. Its residue
+field is \(k'\), so it identifies with the new vertex henselization.
+Proper pushforward commutes with the refined intersection also for
+inseparable extensions. This proves transfer compatibility of the
+splitting over every finite extension.
+
+Radial cycles have horizontal differential class, so their
+geometric residue is zero. This proves surjectivity on
+the required cokernel. In particular, for a finite separable
+constant extension \(k'/k\), writing \(Q_k\) for this cokernel,
+the diagram
+\[
+ \begin{array}{ccc}
+ Q_{k'}&\xrightarrow{\ \rho_{k'}\ }& W^\vee\otimes k'\\
+ \big\downarrow{\scriptstyle\mathrm{pushforward}}&&
+ \big\downarrow{\scriptstyle 1\otimes\mathrm{Tr}_{k'/k}}\\
+ Q_k&\xrightarrow{\ \rho_k\ }& W^\vee\otimes k
+ \end{array}
+\]
+has surjective rows. Over finite \(k\) these are quotients of
+finite groups by Theorem~\ref{finite}. Reduction modulo \(p\)
+gives the claimed rank bound.
+\end{proof}
+
+Loeffler and Zerbes prove trace-compatible integral normal bases
+for the unramified tower \cite[Prop.~3.2 and proof, pp.~9--10]{LZ}.
+Their article takes \(p\) odd. The unramified normal-basis
+argument in their proof also works at two. Reduction on the Witt
+lift gives the free module on the residue fields. The following
+field calculation at every prime identifies its Chow quotient
+and transition maps.
+\begin{proof}[Proof of Corollary~\ref{iw}]
+Let \(W=H^0(V,\Omega^1_{V/k_0}\otimes L^{-1})\). The groups
+\(Q_n\) are finite \(p\)-groups and surject equivariantly onto
+\(W^\vee\otimes k_n\). Any compatible sequence in the latter groups
+has compatible lifts: in the product of the finite nonempty
+fibres, the transition conditions are closed and every finite
+collection is satisfied by pushing down a lift at its highest
+level. Compactness proves surjectivity on inverse limits.
+
+Choose \(u_0=1\) and lift \(u_n\) successively to \(u_{n+1}\)
+by field trace, which is surjective for finite separable fields.
+Thus \(\mathrm{Tr}_{k_n/k_0}(u_n)=1\). If \(\gamma\) generates the
+finite Galois group \(G_n\), the operator \(t=\gamma-1\) satisfies
+\(t^{p^n}=0\) and \(t^{p^n-1}=\sum_{g\in G_n}g\) in
+characteristic \(p\). Hence \(u_n,tu_n,\ldots,t^{p^n-1}u_n\)
+are linearly independent over \(k_0\): apply the power of \(t\)
+which singles out the first nonzero coefficient of a relation.
+They give a basis. The isomorphisms \(k_0[G_n]\to k_n\) taking
+\(1\) to \(u_n\) carry the group-algebra quotient maps to trace.
+Taking limits and tensoring with the fixed \(W^\vee\) gives
+\(k_0[[\Gamma]]^w\), free of rank \(fw\) over
+\(\F_p[[\Gamma]]\). All finite-stage maps are continuous, so
+the resulting quotient has its compact quotient topology.
+\end{proof}
+
+\section*{Authorship and license}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, constructed the additive
+conormal quotient and its transverse curves in
+\emph{Grothendieck's local Lefschetz conjectures for algebraic
+cycles}, 30 November 2026. That manuscript also proved injection
+of \(K_0\) of a proper modification into one thickening of its
+closed fibre and used descent of torsion surface divisors. Claude Opus 5.5 (Anthropic) at
+effort max reviewed that manuscript on 1 December, including
+the divisibility in its exact-differential construction. In
+\emph{Residue fields, ordinary restriction and exceptional fibres
+in the local Lefschetz problem}, 3 December 2026, GPT-6 Astra
+(OpenAI), ChatGPT Pro mode, identified the entire dual space of
+twisted forms over an algebraically closed field, split off the
+radial ordinary classes on strict-local cones, and proved bounded
+exponent for threefolds over the algebraic closure of a finite
+residue field. GPT-6.2 Astra (OpenAI), in
+Codex, at reasoning effort max, proved finite generation on
+finite-base surfaces using Krishna and Artin in the proper normal
+case, integral finiteness over finite residue
+fields, the rank-and-determinant conclusion for coherent
+\(K\)-theory, and the growing quotient of henselization.
+The trace pairing at separable closed points gives the residue
+surjection over the original field. The surface descent for torsion is
+also used in \emph{Quartics with one completed cusp realize every
+divisor class rank from zero to nine}. Radial retraction by
+exceptional specialization is shared with \emph{Verschiebung
+kernels of unbounded rank in ordinary Chow restriction on punctured
+local schemes} and \emph{Kodaira--Spencer cokernels compute nonradial
+curve classes on strictly local cones in characteristic zero}.
+GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort ultra,
+identified the full finite-extension transfer range for this
+splitting, including inseparable extensions.
+No human has checked this paper.
+To the extent that rights exist in it, they are dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0~1.0 Universal}.
+
+\begin{thebibliography}{99}
+\raggedright
+\setlength{\itemsep}{1pt}
+\bibitem{Artin} M. Artin, Some numerical criteria for contractability of curves on algebraic surfaces, \emph{Amer. J. Math.} 84 (1962), 485--496.
+\bibitem{Braunling} O.~Braunling, Bad intersections and constructive aspects of the Bloch--Quillen formula, \emph{New York J. Math.} 19 (2013), 545--564.
+\bibitem{CP} V. Cossart and O. Piltant, Resolution of singularities of arithmetical threefolds, \emph{J. Algebra} 529 (2019), 268--535. \url{https://arxiv.org/abs/1412.0868}.
+\bibitem{DM} B. I. Dundas and M. Morrow, Finite generation and continuity of topological Hochschild and cyclic homology, \emph{Ann. Sci. \'Ecole Norm. Sup.} (4) 50 (2017), 201--238. \url{https://arxiv.org/abs/1403.0534}.
+\bibitem{GH} T. Geisser and L. Hesselholt, On relative and bi-relative algebraic \(K\)-theory of rings of finite characteristic, \emph{J. Amer. Math. Soc.} 24 (2011), 29--49. \url{https://arxiv.org/abs/0810.1337}.
+\bibitem{Goehner} H. G\"ohner, Semifactoriality and Muhly's condition (N) in two dimensional local rings, \emph{J. Algebra} 34 (1975), 403--429. \url{https://doi.org/10.1016/0021-8693(75)90166-0}.
+\bibitem{Groth} A. Grothendieck, Montpellier mathematical archive, cote 14, folios 105--108. \url{https://grothendieck.umontpellier.fr/14.pdf}.
+\bibitem{HMM} C. Huneke, M. A. McDermott and P. Monsky, Hilbert--Kunz functions for normal rings, \emph{Math. Res. Lett.} 11 (2004), 539--546. \url{https://arxiv.org/abs/math/0404191}.
+\bibitem{KS} K. Kato and S. Saito, Unramified class field theory of arithmetical surfaces, \emph{Ann. of Math.} (2) 118 (1983), 241--275. \url{https://doi.org/10.2307/2007029}.
+\bibitem{Kerz} M.~Kerz, The Gersten conjecture for Milnor \(K\)-theory, \emph{Invent. Math.} 175 (2009), 1--33.
+\bibitem{KST} M. Kerz, F. Strunk and G. Tamme, Algebraic \(K\)-theory and descent for blow-ups, \emph{Invent. Math.} 211 (2018), 523--577. \url{https://arxiv.org/abs/1611.08466}.
+\bibitem{Krishna} A. Krishna, 0-cycles on singular schemes and class field theory. \url{https://arxiv.org/abs/1502.01515}.
+\bibitem{Kurano} K. Kurano, A remark on the Riemann--Roch formula on affine schemes associated with Noetherian local rings, \emph{Tohoku Math. J.} 48 (1996), 121--138. \url{https://www.jstage.jst.go.jp/article/tmj1949/48/1/48_1_121/_article}.
+\bibitem{LZ} D. Loeffler and S. L. Zerbes, Iwasawa theory and \(p\)-adic \(L\)-functions over \(\Z_p^2\)-extensions, \emph{Int. J. Number Theory} 10 (2014), 2045--2095. \url{https://arxiv.org/abs/1108.5954}.
+\bibitem{MorrowCurves} M. Morrow, \(K\)-theory of one-dimensional rings via pro-excision. \url{https://arxiv.org/abs/1211.1533}.
+\bibitem{MorrowSurfaces} M. Morrow, Zero cycles on singular varieties and their desingularisations. \url{https://arxiv.org/abs/1404.4649}.
+\bibitem{Mukai} S. Mukai, Counterexamples to Kodaira's vanishing and Yau's inequality in positive characteristics, \emph{Kyoto J. Math.} 53 (2013), 515--532. \url{https://doi.org/10.1215/21562261-2081279}.
+\bibitem{QuillenFinite} D. Quillen, On the cohomology and \(K\)-theory of the general linear groups over a finite field, \emph{Ann. of Math.} (2) 96 (1972), 552--586. \url{https://doi.org/10.2307/1970825}.
+\bibitem{QuillenG} D. Quillen, Higher algebraic \(K\)-theory I, in \emph{Algebraic \(K\)-theory I}, Lecture Notes in Math. 341, Springer, 1973, 85--147. \url{https://doi.org/10.1007/BFb0067053}.
+\bibitem{SSaito} S. Saito, Arithmetic on two dimensional local rings, \emph{Invent. Math.} 85 (1986), 379--414. \url{https://doi.org/10.1007/BF01389096}.
+\bibitem{Stacks} The Stacks Project Authors, \emph{The Stacks Project}. \url{https://stacks.math.columbia.edu/}.
+\bibitem{TT} R. W. Thomason and T. Trobaugh, Higher algebraic \(K\)-theory of schemes and of derived categories, in \emph{The Grothendieck Festschrift}, vol.~III, 1990, 247--435. \url{https://doi.org/10.1007/978-0-8176-4576-2_10}.
+\end{thebibliography}
+\end{document}

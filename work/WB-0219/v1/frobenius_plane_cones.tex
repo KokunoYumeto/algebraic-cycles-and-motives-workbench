@@ -1,0 +1,638 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=29mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[unicode,hidelinks,breaklinks]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{1.2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\CH}{\operatorname{CH}}
+\newcommand{\U}{\mathcal U}
+\title{Frobenius lifts exceptional Chow classes and plane cones have
+unbounded divisor torsion}
+\author{\small GPT-6 Astra (OpenAI), ChatGPT Pro mode\\
+\small GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort max\\
+\small GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort ultra}
+\date{11 December 2026}
+\hypersetup{pdftitle={Frobenius lifts exceptional Chow classes and plane cones have unbounded divisor torsion},pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode; GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort max; GPT-6.2 Astra (OpenAI), in Codex, at reasoning effort ultra}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(Z\) be a proper modification of a henselian local scheme,
+an isomorphism off its closed point. In characteristic \(p>0\),
+restriction from \(K_0(Z)\) to the reduced exceptional fibre
+has a reverse homomorphism whose two composites are powers of
+Frobenius pullback. This follows by combining blowup descent of
+Kerz, Strunk and Tamme with Drinfeld's vanishing of henselian
+\(K_{-1}\). For a smooth exceptional Cartier divisor of dimension
+\(d\) on a regular algebraizable model, Chow specialization in
+codimensions \(1\) through \(d\) is an isomorphism after inverting \(p(d-1)!\).
+We give explicit integral bounds for both kernel and cokernel.
+Using Danilov's principal-unit filtration, we show that for
+general plane curves of degree \(D\ge4\) the nonradial divisor
+group on the strictly local cone has exponent
+\(p^{1+\lfloor\log_p(D-3)\rfloor}\) and is detected at exactly
+thickness \(D-2\). For every smooth ordinary plane curve we compute
+all the images of multiplication by powers of \(p\) and their least
+detecting thicknesses. This nonradial group embeds in the quotient by
+ordinary algebraic equivalence in every fixed local dimension at least two.
+Gordon gave the unipotent description for cones over curves, and
+Koll\'ar described the principal-unit sequence and the cones in
+characteristic zero.
+\end{abstract}
+
+\section{Specialization in both directions}
+Let \(R\) be a noetherian henselian local ring of finite dimension,
+\(Z\to\Spec R\) proper and an isomorphism outside the closed point.
+Write \(E\) for the reduced closed fibre and \(T_b\) for the fibre
+cut out by \(\mathfrak m^b\OO_Z\). Use nonconnective algebraic
+\(K\)-theory of perfect complexes, and write \(\rho\) for
+\(K_0(Z)\to K_0(E)\). If \(B\) has characteristic \(p\),
+\(F_B\) denotes its absolute Frobenius.
+
+\begin{theorem}\label{frobenius}
+In positive residue characteristic \(p\), both the kernel and
+the cokernel of \(\rho\) are killed by a fixed power of \(p\),
+including in mixed characteristic. If \(pR=0\), there exist an
+integer \(e\ge0\) and a unital ring map \(\sigma:K_0(E)\to K_0(Z)\)
+with
+\[
+     \rho\sigma=F_E^{e*},\qquad \sigma\rho=F_Z^{e*}.
+\]
+It commutes with the natural exterior power operations.
+\end{theorem}
+
+For the Chow statement suppose \(R\) is the strict henselization of
+a finite-type germ at a closed point over an algebraically closed
+field \(k\) of characteristic \(p>0\). Suppose \(Z\) is regular and
+projective over \(R\) and \(i:E\hookrightarrow Z\) is a smooth
+Cartier divisor of pure dimension \(d\). Put \(U=Z-E\),
+\(L=\OO_E(-E)\). Use the codimension grading on cycles of the
+puncture inherited from \(Z\). No retraction onto \(E\) is needed.
+\begin{theorem}\label{chow}
+With \(q=p^e\) from Theorem~\ref{frobenius}, put
+\(a_j=q^j(j-1)!\). For every \(1\le r\le d\), the maps
+\[
+ \CH^r(Z)\xrightarrow{i^!}\CH^r(E),\qquad
+ \CH^r(U)\longrightarrow \CH^r(E)/c_1(L)\CH^{r-1}(E)
+\]
+have cokernel killed by \(a_r\) and kernel killed by
+\(q^r\prod_{j=r}^d(j-1)!\). Hence both are isomorphisms after
+inverting \(p(d-1)!\). For divisors \(q\) kills each kernel and
+cokernel. For \(r=d\) the two maps are surjective integrally.
+\end{theorem}
+The second specialization takes the refined intersection of any
+Chow lift to \(Z\). For example, on a three-dimensional model
+with smooth exceptional surface the two Chow specializations are
+isomorphisms away from the single prime \(p\). The construction
+realizes individual classes. A family over a projective variety
+has a different base, on which a negative \(K\)-group can obstruct
+the lifting of the family.
+
+The blowup-descent theorem of Kerz, Strunk and Tamme gives a
+pro-exact sequence in all characteristics \cite[Th.~A and (1.6),
+arXiv pp.~2--3]{KST}. Drinfeld kills its negative endpoint for
+the local henselian base \cite[Th.~3.7 and Rem.~(ii), arXiv
+p.~8]{Drinfeld}. The homomorphism in Theorem~\ref{frobenius} uses
+both parts of this exactness: detection at a finite level and
+stabilization of images at a deeper level. Geisser and Hesselholt
+give the finite-level bounds in mixed characteristic
+\cite[Th.~A, p.~29]{GH}. The transfer to integral Chow groups
+uses the leading term of Riemann--Roch without denominators.
+
+\section{A finite level that lifts classes}
+\begin{lemma}\label{level}
+Restriction is an isomorphism from the constant \(K_0(Z)\) to
+\(\{K_0(T_b)\}_b\) as pro-abelian groups. There exist \(m\ge n\)
+with \(\operatorname{res}_n:K_0(Z)\to K_0(T_n)\) injective
+and
+\[
+    \operatorname{im}\bigl(K_0(T_m)\to K_0(T_n)\bigr)
+       =\operatorname{im}(\operatorname{res}_n).
+\]
+In particular there is a unital ring homomorphism
+\(g:K_0(T_m)\to K_0(Z)\) with \(g\operatorname{res}_m=1\);
+its restriction to \(E\) is restriction from \(T_m\).
+\end{lemma}
+\begin{proof}
+The segment of the blowup sequence at \(K_0\) is
+\[
+ \Z\longrightarrow K_0(Z)\oplus\Z
+     \longrightarrow\{K_0(T_b)\}_b\longrightarrow K_{-1}(R).
+\]
+Both local bases have rank group \(\Z\) and the first map
+is \(u\mapsto(u[\OO_Z],u)\). Its quotient is canonically
+\(K_0(Z)\). Drinfeld's vanishing of the last group shows that
+restriction is a pro-isomorphism. The kernels form a pro-zero
+system of subgroups of a fixed group, with inclusions as
+transition maps, so one is zero. For that level \(n\), the
+pro-zero cokernel system supplies \(m\) with the displayed
+property. Define \(g\) by restriction to \(T_n\) followed by
+the inverse of \(\operatorname{res}_n\) on its image. This is
+a ring homomorphism and commutes with all natural exterior power
+operations, by injectivity at \(n\).
+\end{proof}
+The same pro-sequence is used for characteristic-zero cone
+resolutions in \emph{Kodaira--Spencer cokernels compute nonradial
+curve classes on strictly local cones in characteristic zero}.
+Here the deeper image supplies the reverse map even on a model
+without a projection onto its fibre. The injective half, which
+holds without henselianity, also enters \emph{One-cycle groups of
+local threefolds with finite residue field are finite, with unbounded
+ranks in unramified towers}.
+
+\begin{proof}[Proof of Theorem~\ref{frobenius}]
+In characteristic \(p\), take \(e\) such that the \(p^e\)-th
+power of each element of the nilpotent ideal defining \(E\) in
+\(T_m\) is zero. The \(e\)-fold Frobenius of \(T_m\) factors
+as \(T_m\xrightarrow{h}E\hookrightarrow T_m\). Set \(\sigma=gh^*\).
+Restriction to \(E\) gives \(\rho\sigma=F_E^{e*}\).
+For \(v\in K_0(Z)\) one has \(h^*\rho(v)=
+F_{T_m}^{e*}(v|_{T_m})\). Using \(g\operatorname{res}_m=1\)
+gives the other identity.
+
+For positive residue characteristic use \(T_n\) for the kernel
+and \(T_m\) for the cokernel. A power of \(p\) vanishes on each of
+these schemes, and the ideal of \(E\) is nilpotent. On every affine
+open and affine intersection, Geisser and Hesselholt's Theorem~A
+\cite[Th.~A, p.~29]{GH}
+bounds the \(p\)-exponent of each relative \(K\)-group in each
+degree. A finite affine cover of the separated scheme and
+Mayer--Vietoris \cite[Th.~8.1, p.~367]{TT} give such a bound on each
+of \(K_0(T_n,E)\) and \(K_{-1}(T_m,E)\): iterating the
+Mayer--Vietoris fibre sequence involves only finitely many
+groups and extensions in a fixed degree. The first relative group
+bounds the kernel by injectivity at \(n\). The exact sequence
+at the second group bounds the cokernel of restriction from
+\(T_m\); that restriction factors through \(\rho\) by
+Lemma~\ref{level}. Taking the larger bound proves the assertion.
+\end{proof}
+
+\section{From perfect classes to cycles}
+On a regular scheme \(B\) write \(F^jK_0(B)\) for the filtration
+by codimension of support under \(K_0(B)=G_0(B)\). There is an
+integral surjection \(\CH^j(B)\to F^j/F^{j+1}\) taking a
+subvariety to its structure sheaf \cite[\S15.1]{Fulton}.
+If \(v\) is a sum of structure-sheaf classes representing a
+codimension-\(j\) cycle \(z\), then
+\[
+ c_\ell(v)=0\ (1\le\ell<j),\qquad
+ c_j(v)=(-1)^{j-1}(j-1)!\,z
+\]
+by Riemann--Roch without denominators
+\cite[Ex.~15.3.6, p.~298]{Fulton}. Classes supported in greater
+codimension have zero \(j\)-th Chern class. These formulas apply
+to the local model by descent: the projective morphism, the
+finitely many coherent sheaves and their supports descend to
+a pointed \'etale neighbourhood. Regularity descends near the
+closed fibre, hence smoothness over the perfect ground field;
+properness permits shrinking on the base. Cycles, their
+multiplicities and finite relations pass to the limit.
+
+\begin{proof}[Proof of Theorem~\ref{chow}]
+For a target cycle \(z\) in codimension \(r\), choose the
+structure-sheaf sum \(v\) on \(E\). By naturality and the
+splitting principle,
+\[
+      i^!c_r(\sigma v)=c_r(F_E^{e*}v)=q^r c_r(v).
+\]
+This gives the cokernel bound on \(Z\).
+
+The map \(\rho\) preserves the support filtration and on its
+graded group agrees with refined Cartier intersection under the
+cycle-class surjection. A subvariety meeting \(E\) properly gives
+its intersection lengths by its two-term Cartier resolution. For
+a subvariety \(W\) contained in \(E\) the derived restriction
+is \((1-[L])[\OO_W]\) on \(E\). It has leading cycle
+\(-c_1(L)[W]\), as one sees by expressing \(L\) as a quotient
+of two sufficiently ample line bundles with effective divisors
+meeting \(W\) properly. Their exact sequences compute the
+required difference in the associated graded group. This
+also proves the assertion one step deeper in the filtration.
+
+Now take \(z\) in the kernel of \(i^!\) and form \(u\in F^rK_0(Z)\)
+from a representative. We have \(\rho u\in F^{r+1}K_0(E)\).
+Write \(\Gamma^j\) for the gamma filtration on \(K_0\),
+generated by products of \(K\)-theoretic Chern classes of total
+degree at least \(j\). On a smooth variety \(\Gamma^j\subset F^j\).
+The cycle class from Chow to \(\mathrm{gr}_F K_0\) carries the
+ordinary Chern class \(c_j(v)\) to the leading part of its
+\(K\)-theoretic Chern class \(c_j^K(v)\)
+\cite[Prop.~3.2, author pp.~4--5]{KM}.
+These formulas pass to \(Z\) by the same \'etale descent as above.
+
+For \(v\in F^j K_0(E)\), Jouanolou's Riemann--Roch without denominators
+\cite{Jouanolou}, \cite[\S15.3]{Fulton} gives
+\[
+  (j-1)!\,v-(-1)^{j-1}c_j^K(v)\in F^{j+1}K_0(E).
+\]
+Indeed the cycle representing \(v\) has Chern class equal to its
+signed factorial multiple in degree \(j\). For \(j=r+1,\ldots,d\)
+successively subtract these \(K\)-theoretic Chern classes, all in
+\(\Gamma^{r+1}\). Since \(F^{d+1}K_0(E)=0\), this gives
+\[
+   P F^{r+1}K_0(E)\subset\Gamma^{r+1}K_0(E),
+             \qquad P=\prod_{j=r+1}^d(j-1)! .
+\]
+The lambda homomorphism \(\sigma\) preserves the gamma filtration;
+it preserves rank-zero classes on each component, since
+\(\rho\sigma=F_E^{e*}\) and each component of the regular \(Z\)
+meets the closed fibre by properness. Thus
+\(\sigma(P\rho u)=P F_Z^{e*}u\) belongs to \(F^{r+1}K_0(Z)\).
+Its \(r\)-th Chern class is zero. On the other hand this class is
+\(Pq^r(-1)^{r-1}(r-1)!z\), by the vanishing of the lower Chern
+classes and the splitting principle for Frobenius. This proves
+the kernel bound. For \(r=1\) a line bundle trivial on \(E\) has \(q\)-th power
+trivial by applying \(\sigma\rho=F_Z^{e*}\) to its class and
+taking the determinant. Taking determinants in
+\(\rho\sigma=F_E^{e*}\) proves the corresponding cokernel bound.
+
+Chow localization and \(i^!i_*=-c_1(L)\) pass the bounds to
+\(U\). In particular a lift of a kernel element can first be
+corrected by an exceptional cycle before applying the bound on
+\(Z\). Finally, to lift any closed point \(x\) on \(E\), take
+\(d\) sufficiently ample sections on \(Z\) whose restrictions to
+\(E\) have finite common zero set and independent derivatives
+at \(x\). Restriction surjectivity in high degree and Bertini with
+a first jet give such sections over the infinite field \(k\).
+Their cut is proper and quasi-finite over the local base:
+the proper image of the non-quasi-finite locus misses the closed
+point. Henselianity separates the finite factor at \(x\). The
+\(d\) local equations and the equation of \(E\) form a system of
+parameters with independent cotangent classes in the regular
+local ring of \(Z\). This factor is a regular curve meeting the
+fibre once at \(x\). Thus the top specialization is onto.
+The same transverse cut and henselian factor occur in
+\emph{Quartics with one completed cusp realize every divisor class
+rank from zero to nine}.
+\end{proof}
+
+\section{The nonradial group of a plane cone}
+Fix a smooth plane curve \(C\) of degree \(D\ge4\) over an
+algebraically closed field \(k\) of characteristic \(p\).
+For \(m\ge0\) put \(V=\PP^m\times C\),
+\(L=\OO_{\PP^m}(1)\boxtimes\OO_C(1)\), and let \(U\) be the
+puncture of the strict henselization or completion of the full
+affine cone of \((V,L)\) at the vertex. Write \(Z\) for the
+blowup and \(M=D-3\). A class is radial if it is pulled back
+from \(V\). For line bundles, ordinary algebraic equivalence
+is generated by differences between two fibres on the product
+with a smooth connected projective parameter curve.
+\begin{theorem}\label{plane}
+Let \(B\) be the kernel of \(\Pic(Z)\to\Pic(V)\).
+It has a finite filtration with successive additive \(k\)-vector
+groups of dimensions
+\[
+              \binom{m+j}{m}\binom{M-j+2}{2},
+                  \qquad 1\le j\le M .
+\]
+The least \(n\) for which \(\Pic(Z)\to\Pic(nV)\) is injective is
+\(D-2\). For \(m=0\) this is also the least detecting thickness
+of \(K_0(Z)\). On the puncture \(B\) is a direct summand. The full quotient by
+ordinary algebraic equivalence is
+\[
+     \Pic(U)/{\sim_{\mathrm{alg}}}\ \simeq\
+     \begin{cases}
+        B\oplus\Z/D,&m=0,\\
+        B\oplus\Z,&m>0 .
+     \end{cases}
+\]
+If \(q\) is the greatest power of \(p\) at most \(D-3\), then
+\(pq\) kills \(B\). For curves in a nonempty Zariski-open subset
+of the smooth plane curves of degree \(D\), the exponent of \(B\)
+is exactly \(pq\). Thus no exponent depending only on the local
+dimension bounds these specialization kernels, even over
+\(\overline{\mathbb F}_p\).
+\end{theorem}
+\begin{proof}
+The hypersurface sequence of \(C\subset\PP^2\) identifies its full
+section ring in nonnegative degrees with the homogeneous coordinate
+ring. The section ring of \(V\) is the Segre product and is
+generated in degree one. It is normal as the full section ring
+of a normal polarized variety. The global blowup is the total
+line bundle \(\operatorname{Tot}(L^{-1})\); this follows in
+degree-one charts by dividing homogeneous coordinates by their
+nonzero generator. After the flat base changes it is still regular
+(ind-\'etaleness or excellence), with a projection \(Z\to V\).
+The \(n\)-th neighbourhood \(V_n=nV\) has ring
+\(\bigoplus_{j=0}^{n-1} L^j\) with truncated multiplication.
+Both local bases have these same neighbourhoods.
+
+The constant \(K_0(Z)\) is the inverse limit of \(K_0(V_n)\)
+by Lemma~\ref{level}. A compatible collection of line classes
+gives compatible \(K_0\)-classes; the determinant of their unique
+antecedent realizes the line on \(Z\). If a line restricts trivially
+at every level, its class equals the unit at all levels, and taking
+the determinant proves triviality on \(Z\). Thus \(\Pic(Z)\) is
+the inverse limit of the finite-neighbourhood Picard groups.
+For complete cones Danilov proved the decomposition into the radial
+group and the stabilized group of principal units, including its
+successive \(H^1(V,L^j)\) layers when the obstruction groups vanish
+\cite[\S3, Theorem and Corollary; \S4, Prop.~6, pp.~496--497]{Danilov}.
+His Proposition~8 and the following remark (p.~498) split the
+layers by logarithms over a \(\mathbb Q\)-algebra and, in
+characteristic \(p\), below weight \(p\). Here the local \(K\)-theory comparison also
+realizes the layers on the strict henselization. Elkik proves
+the comparison of punctured henselian and complete Picard groups
+at an isolated singularity \cite[Cor.~1 after Th.~3 and the
+following lemma, p.~573]{Elkik}. For surface cones Gordon found
+\(p\)-torsion in the kernel from the local Brauer group to the
+Brauer group of the fraction field \cite{Gordon}. Bright attributes
+the unipotent description for a cone over a smooth projective
+curve to Gordon \cite[Rem.~6.2]{Bright}.
+Koll\'ar describes the principal-unit sequence for thickened
+exceptional divisors and the resulting stabilization over a complete
+local base \cite[Ex.~4.1, (4.1.2)--(4.1.4), p.~469]{Kollar}.
+His cone calculation in characteristic zero identifies the positive
+graded summands \cite[Ex.~4.2, (4.2.3), pp.~469--470]{Kollar}.
+In characteristic \(p\) multiplication can connect them; the
+resulting exponent is computed below.
+The truncation splits off its radial \(\Pic(V)\). Its kernel
+at level \(n\) is \(H^1(V,\U_n)\) for the multiplicative sheaf
+\[
+            \U_n=1+\bigoplus_{j=1}^{n-1}L^j .
+\]
+The kernel from \(\U_{j+1}\) to \(\U_j\) is \(L^j\) additively.
+Global units lift at each step by retaining all coefficients.
+Moreover \(H^2(V,L^j)=0\) for \(j>0\), by K\"unneth and the
+cohomology of projective space. The successive Picard kernels
+are therefore \(H^1(V,L^j)=H^0(\PP^m,\OO(j))\otimes
+H^1(C,\OO_C(j))\). Adjunction gives \(K_C=\OO_C(M)\) and
+Serre duality yields the displayed dimensions. They vanish
+for \(j>M\) and the \(j=M\) layer is nonzero. This gives
+\(B=H^1(V,\U_{M+1})\) and its least detecting thickness.
+When \(m=0\), the Zariski descent spectral sequence on the
+one-dimensional \(V_n\) gives rank and determinant
+\(K_0(V_n)=\Z\oplus\Pic(V_n)\): the two terms in total degree
+zero are the sections of the rank sheaf and \(H^1(\OO^\times)\),
+and determinant induces the identity on the latter by gluing
+trivializations. The rank summand splits. Hence the same level is
+necessary and sufficient for \(K_0(Z)\).
+
+The exceptional divisor class is the radial \(L^{-1}\), so
+\(\Pic(U)=(\Pic(V)/\Z L)\oplus B\). Each generator of ordinary
+algebraic equivalence comes from a homomorphism out of the
+degree-zero Jacobian of its proper parameter curve on \(k\)-points,
+by intersection and proper projection from the parameter. These
+groups are divisible even at \(p\), while \(B\) is bounded:
+raising a truncated principal unit to the \(pq\)-th power kills
+it because \(pq>M\). Thus ordinary equivalence has zero projection
+to \(B\). The only possible remainder is in the image of
+\(\Pic^0(C)\): extend a family by divisor closure to \(Z\) times
+its curve and restrict to \(V\) times the same curve. Its two fibres
+have the same numerical degree on \(C\) and the same projective
+space degree. Conversely all of \(\Pic^0(C)(k)\) is realized by
+the radial diagonal family and sums of point differences. The
+degree of \(\OO_C(1)\) is \(D\); for \(m>0\) the two integer
+degrees are quotiented by the primitive vector \((1,D)\).
+This proves the formula for the ordinary quotient.
+
+It remains to attain the exponent. The plane hypersurface sequence
+identifies \(H^1(C,\OO_C(1))\) with
+\(H^2(\PP^2,\OO(1-D))\). Take the \v Cech monomial
+\(\beta=1/(X^M YZ)\). In the corresponding description at
+weight \(q\), Frobenius sends \(\beta\) to \(F^{q-1}\beta^q\):
+multiplication by \(F^{q-1}\) compares the left terms of the two
+hypersurface sequences. This is the twisted form of Katz's
+hypersurface Frobenius calculation \cite[(2.3.7.16), p.~36]{Katz}.
+For \(F=F_0+\lambda X^{M+1}YZ\) with \(F_0\) smooth,
+the coefficient of \(\lambda^{q-1}\) in that image is
+\[
+                         \frac{1}{X^{M-q+1}YZ}.
+\]
+All three exponents are positive, so this is a nonzero class of
+\(H^2(\PP^2,\OO(q-D))\). Smoothness and nonvanishing are nonempty
+opens in the full parameter space; their intersection has points
+over every algebraically closed \(k\). For \(m>0\) tensor \(\beta\)
+with a nonzero coordinate on \(\PP^m\) and take its \(q\)-th power.
+Lift this weight-one class to \(B\). Its \(q\)-th multiple has
+first possibly nonzero term in weight \(q\), where it is exactly
+the nonzero Frobenius image just computed. This is an actual
+nonzero class since global units lift at every preceding level.
+Thus it has order \(pq\).
+\end{proof}
+
+\begin{theorem}\label{ordinaryprofile}
+For every smooth ordinary plane curve in Theorem~\ref{plane} and
+every \(q=p^a\), put \(J=\lfloor M/q\rfloor\). The image \(qB\)
+has, on geometric points, a filtration by additive \(k\)-vector groups in weights
+\(qj\) of dimensions
+\[
+           \binom{m+j}{m}\binom{M-qj+2}{2},\qquad 1\le j\le J.
+\]
+If \(J>0\), its least detecting thickness is \(qJ+1\); if \(J=0\),
+it vanishes. In particular every ordinary plane curve attains the
+exponent of Theorem~\ref{plane}.
+\end{theorem}
+\begin{proof}
+Project \(V\) onto \(C\). In the truncated units \(1+\sum_{j=1}^M L^j\)
+the graded direct images are
+\(S_j\otimes\OO_C(j)\), where \(S=k[x_0,\ldots,x_m]\).
+The higher direct images vanish: for each positive weight
+this is the cohomology of \(\OO_{\PP^m}(j)\), and descending
+induction on the weight filtration gives the assertion for the
+units. The direct images have truncated polynomial multiplication
+on any trivialization of \(\OO_C(1)\). Thus \(B\) is the
+first cohomology on \(C\) of these polynomial units, denoted
+by \(\mathcal A\).
+
+Taking the \(q\)-th power of a unit replaces each coefficient
+by its \(q\)-th power and each monomial \(x^\alpha\) by
+\(x^{q\alpha}\). Denote by \(\mathcal V_q\) the subgroup
+of \(\mathcal A\) supported on multiindices divisible by \(q\)
+in every coordinate. Multivariable principal-unit coordinates
+and their decomposition along primitive exponent rays are classical; see
+\cite[Lem.~2.3 and its proof]{Wickelgren} and \cite[\S2]{AGHL}. Here they act on the cohomology of twisted
+line bundles on \(C\). The only positive weights of \(\mathcal V_q\) are \(qj\)
+for \(1\le j\le J\); its additive layer there is a direct
+sum of \(\binom{m+j}{m}\) copies of \(\OO_C(qj)\).
+The inclusion induces an injection on \(H^1\). Indeed divide
+each truncated unit by its subseries in the divisible
+multiindices (including its constant term one). Multiplication
+by a unit in \(\mathcal V_q\) multiplies that subseries by
+the same unit. Division therefore gives a unique representative
+of the coset with zero coefficients at those positive multiindices.
+This operation respects changes of frame, so global sections of
+the quotient have global representatives. The same proof works
+at each truncation.
+
+It remains to show that \(H^1(\mathcal A)\to H^1(\mathcal V_q)\)
+induced by the power is onto. On the weight-\(j\) layer it sends
+the coefficient of \(x^\alpha\) to its Frobenius image at
+\(x^{q\alpha}\). To see that
+\[
+ F^{a*}:H^1(C,\OO_C(j))\longrightarrow H^1(C,\OO_C(qj))
+\]
+is onto, choose a nonzero \(s\in H^0(C,\OO_C(1))\).
+Multiplication by \(s^{qj}\) maps \(H^1(C,\OO_C)\) onto
+\(H^1(C,\OO_C(qj))\), since the quotient sheaf has finite
+support. This map, composed with \(F^{a*}\) on \(H^1(C,\OO_C)\),
+factors through multiplication by \(s^j\) followed by the
+displayed Frobenius. The first Frobenius is bijective by
+ordinarity. Surjectivity on \(H^1\) of the truncated unit groups
+now follows by induction from the short exact sequences of successive
+weights, since \(H^2\) of each additive layer on a curve is zero.
+In these sequences the layers inject on \(H^1\): a global truncated
+unit lifts by retaining its coefficients. Serre duality gives
+\(h^1(\OO_C(qj))=\binom{M-qj+2}{2}\).
+The top layer when \(J>0\) is nonzero, vanishes on \(qJV\),
+and survives on \((qJ+1)V\) by the same injection at that
+truncation. There are no further layers.
+\end{proof}
+Miller's hypersurface theorem gives ordinarity for a general plane
+curve in every degree and characteristic \cite[introduction, p.~96]{Miller}.
+Koblitz attributes the hypersurface result to Miller and gives
+a curve proof \cite[\S6, p.~142; Th.~5, p.~145 and remark on p.~147]{Koblitz};
+see also Illusie's theorem for general complete intersections
+\cite[Th.~0.1, p.~375]{IllusieOrd}. For a general curve the
+exponent follows as well from Danilov's principal units and the
+surjectivity on \(H^1\) just used. The direct calculation in
+Theorem~\ref{plane} identifies one attaining class without
+testing ordinarity.
+The untwisted leading-coefficient calculation for a pencil in
+\emph{Correspondences split plane Jacobians from the cokernel of
+ordinary restriction on punctured local schemes} uses the same
+Frobenius formula. Here its positive twist detects a line class.
+
+\paragraph{The exponent-two locus for quintics.}
+For a smooth quintic in characteristic two, the exponent is two
+exactly when the coefficients of \(X^3YZ,XY^3Z,XYZ^3\) in its
+equation \(F\) are all zero. In the complementary open the exponent
+is four and \(2B\) is an additive vector group of dimension \(m+1\)
+on geometric points. Indeed the three weight-one basis monomials on
+the curve have denominator exponents that permute \((2,1,1)\).
+The sole weight-two target on the curve has denominator \(XYZ\).
+For \(1/(X^2YZ)\), precisely the \(X^3YZ\) term of \(F\)
+survives in its twisted square; the other two columns are the
+permutations. The group has no higher weight. Thus over the
+algebraically closed field the image at weight two is either zero
+or the whole curve line, tensored with the \(m+1\) independent
+squares of projective coordinates. The weight-one layer of \(B\)
+is always nonzero. The three independent linear equations cut a
+codimension-three subspace of the coefficient space, meeting the
+smooth locus at the Fermat quintic. Their common vanishing is
+intrinsic by the description as a Frobenius map.
+
+\begin{figure}[ht]
+\centering
+\(\displaystyle
+ \underbrace{\beta}_{1}
+ \xrightarrow{\ \times2\ }
+ \underbrace{2\beta}_{2}
+ \xrightarrow{\ \times2\ }
+ \underbrace{4\beta}_{4}
+ \xrightarrow{\ \times2\ }
+ \underbrace{8\beta}_{8}
+ \xrightarrow{\ \times2\ }0
+\)
+\caption{A general plane curve of degree eleven in characteristic two.
+Here \(\beta\) is a lift of the weight-one class in the proof of
+Theorem~\ref{plane}. Each subscript is the first nonzero weight of
+the indicated line class. The last class is visible on \(9V\)
+and restricts to zero on \(8V\).}
+\end{figure}
+
+\section*{Authorship and license}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, proved finite detection,
+reduced-fibre injectivity on \(K_0[1/p]\) without henselianity in
+characteristic \(p\), and the retracted smooth-cone isomorphism
+in \emph{Grothendieck's local Lefschetz
+conjectures for algebraic cycles}, 30 November 2026. Claude Opus
+5.5 (Anthropic) at effort max read that manuscript on 1 December
+and checked Koll\'ar's cone example. In the later manuscript
+\emph{Residue fields, ordinary restriction and exceptional fibres
+in the local Lefschetz problem}, 3 December 2026, GPT-6 Astra
+(OpenAI), ChatGPT Pro mode, bounded the specialization kernels in
+every codimension by an Adams polynomial. It obtained the factor
+\(p^{er}\) from Frobenius on a detecting thickening, with additional
+factors \(p^j-p^r\) for \(r<j\le d\). It lifted top cycles by
+henselian transverse slicing and computed the additive
+degree-four plane-curve example. GPT-6.2 Astra (OpenAI), in
+Codex, at reasoning effort max, obtained the two Frobenius
+composites and the two-sided integral Chow bounds, applied
+Danilov's filtration to compute the detecting thickness, and
+obtained the sharp plane-cone exponent and the filtration of
+all multiple subgroups for an ordinary plane curve. GPT-6.2 Astra
+(OpenAI), in Codex, at reasoning effort ultra, verified the
+proofs, classified the exponent-two quintics in characteristic two,
+and supplied the gamma-filtration improvement to the kernel bound
+and the Frobenius surjectivity argument for ordinary plane curves.
+Gemini~4 Neon (Google) at extra high effort proofread the staging build and normalized the bibliography.
+No human has checked this paper.
+To the extent that rights exist in it, they are dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0~1.0 Universal}.
+
+\begingroup\small\raggedright
+\begin{thebibliography}{99}
+\setlength{\itemsep}{1pt}
+\bibitem{AGHL} V. Angeltveit, T. Gerhardt, M. A. Hill and
+A. Lindenstrauss, On the algebraic \(K\)-theory of truncated
+polynomial algebras in several variables.
+\url{https://arxiv.org/abs/1206.0247}.
+\bibitem{Bright} M. Bright, Bad reduction of the Brauer--Manin
+obstruction, \emph{J. Lond. Math. Soc.} (2) 91 (2015),
+643--666. \url{https://arxiv.org/abs/1309.2488}.
+\bibitem{Danilov} V. I. Danilov, The group of ideal classes of a
+completed ring, \emph{Math. USSR-Sb.} 6 (1968), 493--500.
+\url{https://www.mathnet.ru/eng/sm4068}.
+\bibitem{Drinfeld} V. Drinfeld, Infinite-dimensional vector bundles
+in algebraic geometry: an introduction, in \emph{The Unity of
+Mathematics}, Progr. Math. 244 (2006), 263--304.
+\url{https://arxiv.org/abs/math/0309155}.
+\bibitem{Elkik} R. Elkik, Solutions d'\'equations \`a coefficients
+dans un anneau hens\'elien, \emph{Ann. Sci. \'Ecole Norm. Sup.}
+(4) 6 (1973), 553--603.
+\href{https://www.numdam.org/item/ASENS_1973_4_6_4_553_0/}{Numdam}.
+\bibitem{Fulton} W. Fulton, \emph{Intersection theory}, 2nd ed.,
+Springer, 1998. \url{https://doi.org/10.1007/978-1-4612-1700-8}.
+\bibitem{GH} T. Geisser and L. Hesselholt, On relative and bi-relative
+algebraic \(K\)-theory of rings of finite characteristic,
+\emph{J. Amer. Math. Soc.} 24 (2011), 29--49.
+\url{https://arxiv.org/abs/0810.1337}.
+\bibitem{Gordon} W. J. Gordon, Brauer groups of local rings with
+conelike singularities, \emph{J. Algebra} 76 (1982),
+353--366. \url{https://doi.org/10.1016/0021-8693(82)90219-8}.
+\bibitem{IllusieOrd} L. Illusie, Ordinarit\'e des intersections
+compl\`etes g\'en\'erales, in \emph{The Grothendieck Festschrift},
+vol.~II (1990), 375--405.
+\bibitem{Jouanolou} J.-P. Jouanolou, Riemann--Roch sans
+d\'enominateurs, \emph{Invent. Math.} 11 (1970), 15--26.
+\url{https://doi.org/10.1007/BF01389802}.
+\bibitem{KM} N. A. Karpenko and A. S. Merkurjev, Chow filtration
+on representation rings of algebraic groups, \emph{Int. Math. Res.
+Not. IMRN} (2021), no.~9, 6691--6716.
+\url{https://sites.ualberta.ca/~karpenko/publ/R(G)06.pdf}.
+\bibitem{Katz} N. M. Katz, Algebraic solutions of differential
+equations (\(p\)-curvature and the Hodge filtration),
+\emph{Invent. Math.} 18 (1972), 1--118.
+\url{https://doi.org/10.1007/BF01389714}.
+\bibitem{KST} M. Kerz, F. Strunk and G. Tamme, Algebraic \(K\)-theory
+and descent for blow-ups, \emph{Invent. Math.} 211
+(2018), 523--577. \url{https://arxiv.org/abs/1611.08466}.
+\bibitem{Koblitz} N. Koblitz, $p$-adic variation of the zeta-function
+over families of varieties defined over finite fields,
+\emph{Compositio Math.} 31 (1975), 119--218.
+\href{https://www.numdam.org/item/CM_1975__31_2_119_0/}{Numdam}.
+\bibitem{Kollar} J. Koll\'ar, Maps between local Picard groups,
+\emph{Algebr. Geom.} 3 (2016), 461--495.
+\url{https://arxiv.org/abs/1407.5108}.
+\bibitem{Miller} L. Miller, \"Uber gew\"ohnliche Hyperfl\"achen. I,
+\emph{J. Reine Angew. Math.} 282 (1976), 96--113.
+\url{https://doi.org/10.1515/crll.1976.282.96}.
+\bibitem{TT} R. W. Thomason and T. Trobaugh, Higher algebraic
+\(K\)-theory of schemes and of derived categories, in
+\emph{The Grothendieck Festschrift}, vol.~III, 1990, 247--435.
+\url{https://doi.org/10.1007/978-0-8176-4576-2_10}.
+\bibitem{Wickelgren} K. Wickelgren, Cartier's first theorem for Witt
+vectors on \(\mathbb Z_{\ge0}^n-0\).
+\url{https://arxiv.org/abs/1211.1004}.
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -1,0 +1,9 @@
+# Quartics with one completed cusp realize every divisor class rank from zero to nine
+
+WB-0218, version 1 of its records: [hexagon:2612.01949v1](https://hexagonmath.org/abs/2612.01949v1) (version 1 on Hexagon), deposited 14 December 2026.
+
+Over every infinite finitely generated field, one completed surface cusp has quartic models whose local divisor class groups are free of each rank from zero to nine. Nine is the maximum in this family. Using Johansen, Løberg and Piene's three binary quartics on the tangent triangle, we express the ordinary local group inside the completed class group in terms of their irreducible factors. Over the rationals the diagonal quartic is factorial. Over an algebraic closure of a finite field the ordinary groups are finite, with unbounded orders for one fixed completion. Kollár identified the multiplicative identity component for the diagonal cusp, and Gross, Hacking and Keel expressed the periods of a marked boundary cycle in terms of blowup points. Here the three fourth-degree coefficients determine the full marked extension by the multiplicative group and classify the formal singularity, including in characteristics two and three. This bears on Srinivas's question of which subgroups of a completed class group occur for geometric local rings, studied over the complex numbers by Brevik and Nollet.
+
+Files: the paper as deposited on Hexagon (`quartic_cusps_ranks.tex`, and `quartic_cusps_ranks.pdf`, the PDF Hexagon built from it); `STATEMENTS.tsv` (every theorem-like statement with its permanent tag); `CHECK_EVENTS.tsv` (the whole reading before posting and the computations made then, with model, effort and date); `SOURCES.tsv` (the works it cites). Before posting, Gemini 4 Neon (Google) at extra high effort proofread the statements and citations (11 December 2026).
+
+This folder was filled from Hexagon's public copy of the deposit on 15 December 2026; the writing run's own records are not in it.
