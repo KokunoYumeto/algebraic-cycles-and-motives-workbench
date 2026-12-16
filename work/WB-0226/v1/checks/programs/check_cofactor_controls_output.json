@@ -1,0 +1,181 @@
+{
+  "credit": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "timestamp_utc": "2026-12-16T04:42:29.911366+00:00",
+  "scope": "Finite algebraic checks of examples and identities used in Section 12; the general statements and bounds are proved in the paper.",
+  "cofactor_line_and_scalar": [
+    {
+      "p": 2,
+      "unknowns": 9,
+      "nullity": 1,
+      "scalar": 0
+    },
+    {
+      "p": 7,
+      "unknowns": 9,
+      "nullity": 1,
+      "scalar": 6
+    }
+  ],
+  "cartier_projection_identities": 192,
+  "whole_power_output_growth": {
+    "fixed_dimension": [
+      {
+        "r": 1,
+        "original_cofactor_terms": 3,
+        "input_power_terms": 3
+      },
+      {
+        "r": 2,
+        "original_cofactor_terms": 9,
+        "input_power_terms": 3
+      },
+      {
+        "r": 3,
+        "original_cofactor_terms": 27,
+        "input_power_terms": 3
+      },
+      {
+        "r": 4,
+        "original_cofactor_terms": 81,
+        "input_power_terms": 3
+      },
+      {
+        "r": 5,
+        "original_cofactor_terms": 243,
+        "input_power_terms": 3
+      },
+      {
+        "r": 6,
+        "original_cofactor_terms": 729,
+        "input_power_terms": 3
+      },
+      {
+        "r": 7,
+        "original_cofactor_terms": 2187,
+        "input_power_terms": 3
+      }
+    ],
+    "varying_dimension": [
+      {
+        "r": 1,
+        "N": 2,
+        "original_b": 3,
+        "input_terms": 6,
+        "residual_R": 1,
+        "original_cofactor_terms": 3
+      },
+      {
+        "r": 2,
+        "N": 4,
+        "original_b": 15,
+        "input_terms": 10,
+        "residual_R": 1,
+        "original_cofactor_terms": 25
+      },
+      {
+        "r": 3,
+        "N": 8,
+        "original_b": 63,
+        "input_terms": 18,
+        "residual_R": 1,
+        "original_cofactor_terms": 729
+      }
+    ]
+  },
+  "fixed_multiplier_obstruction_and_variable_marker": [
+    {
+      "p": 2,
+      "exponents": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "unmarked_y_degree": 4,
+      "fixed_multiplier_coefficients": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "variable_marker_u_y_exponents": [
+        [
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        [
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "p": 7,
+      "exponents": [
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "unmarked_y_degree": 5,
+      "fixed_multiplier_coefficients": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "variable_marker_u_y_exponents": [
+        [
+          [
+            1,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            5
+          ]
+        ]
+      ]
+    }
+  ],
+  "status": "all assertions passed",
+  "program_sha256": "41b8f15d6a073bb3c4eaa1e2b22731bab725fddbec47e8625f3e8748fafe1731"
+}
