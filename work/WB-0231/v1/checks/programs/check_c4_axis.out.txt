@@ -1,0 +1,83 @@
+{
+  "finding_id": "A40",
+  "scope": "Exact finite character and squarefree intersection calculations only",
+  "character_order": [
+    "1",
+    "i",
+    "-1",
+    "-i"
+  ],
+  "ambient_exterior_rows_0_to_4": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      0,
+      6
+    ],
+    [
+      36,
+      0,
+      30,
+      0
+    ],
+    [
+      0,
+      110,
+      0,
+      110
+    ],
+    [
+      255,
+      0,
+      240,
+      0
+    ]
+  ],
+  "lower_alternating_multiplicities": [
+    37,
+    -116,
+    30,
+    -116
+  ],
+  "variable_rank_constants_after_900c": [
+    -329,
+    232,
+    -300,
+    232
+  ],
+  "residual_rank_constants_after_900c": [
+    -330,
+    231,
+    -301,
+    231
+  ],
+  "h_squared_alpha_at_a1": {
+    "60": "1"
+  },
+  "alpha_times_surface_at_a1": "1/4",
+  "self_surface_intersection": "6*a^2",
+  "four_centre_gram": "6*a^2*I_4 - J_4/(4*a^2)",
+  "gram_eigenvalues": [
+    "6*a^2 (multiplicity 3)",
+    "6*a^2 - 1/a^2"
+  ],
+  "cubic_values_over_F3": [
+    2,
+    2,
+    2
+  ],
+  "explicit_centre_point": "theta^3-theta-1=0, P=(theta,1) in E(F27)",
+  "not_certified_by_computation": [
+    "smoothness",
+    "monodromy",
+    "Chebotarev",
+    "cycle algebraicity",
+    "positivity theorem"
+  ]
+}

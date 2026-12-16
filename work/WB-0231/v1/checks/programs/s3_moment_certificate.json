@@ -1,0 +1,132 @@
+{
+  "scope": "Exact arithmetic only; no geometric existence or monodromy theorem certified by this script.",
+  "irreducible_character_inner_products": [
+    [
+      "1",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "1",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "1"
+    ]
+  ],
+  "four_idempotents_self_adjoint_orthogonal_sum_one": true,
+  "H4_ambient_multiplicities": [
+    74,
+    91,
+    165
+  ],
+  "alternating_low_degree_character": [
+    -165,
+    -5,
+    -3
+  ],
+  "variable_multiplicities": "[5d/6-8c-12, 5d/6+8c-39, 5d/3-57], d=int_X h^6, c=int_FixComponent h^2",
+  "variable_parities": [
+    0,
+    1,
+    1
+  ],
+  "residual_after_regular6_parities": [
+    1,
+    0,
+    1
+  ],
+  "residual_minimum_potential_tate": 3,
+  "enumerated_moment_checks": [
+    {
+      "v": "1/4",
+      "weights": [
+        2,
+        -1,
+        0
+      ],
+      "moment": "573/256"
+    },
+    {
+      "v": "1/4",
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "moment": "51/32"
+    },
+    {
+      "v": "1/4",
+      "weights": [
+        2,
+        0,
+        -1,
+        -1
+      ],
+      "moment": "27/8"
+    },
+    {
+      "v": "1/9",
+      "weights": [
+        2,
+        -1,
+        0
+      ],
+      "moment": "344/243"
+    },
+    {
+      "v": "1/9",
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "moment": "1376/2187"
+    },
+    {
+      "v": "1/9",
+      "weights": [
+        2,
+        0,
+        -1,
+        -1
+      ],
+      "moment": "16/9"
+    },
+    {
+      "v": "1/25",
+      "weights": [
+        2,
+        -1,
+        0
+      ],
+      "moment": "239448/390625"
+    },
+    {
+      "v": "1/25",
+      "weights": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "moment": "73824/390625"
+    },
+    {
+      "v": "1/25",
+      "weights": [
+        2,
+        0,
+        -1,
+        -1
+      ],
+      "moment": "432/625"
+    }
+  ]
+}

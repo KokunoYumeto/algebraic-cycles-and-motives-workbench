@@ -1,0 +1,442 @@
+{
+  "field": "F2[T]/(T^3+T+1)",
+  "primitive_element_powers": [
+    1,
+    2,
+    4,
+    3,
+    6,
+    7,
+    5
+  ],
+  "frobenius_subgroup_mod7": [
+    1,
+    2,
+    4
+  ],
+  "alpha": {
+    "tuple": [
+      1,
+      1,
+      1,
+      3,
+      3,
+      5
+    ],
+    "orbit": [
+      {
+        "multiplier": 1,
+        "residues": [
+          1,
+          1,
+          1,
+          3,
+          3,
+          5
+        ],
+        "sum": 14,
+        "hodge_type": [
+          3,
+          1
+        ],
+        "jacobi_coefficients": [
+          64,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "raw_counts": [
+          355,
+          291,
+          291,
+          291,
+          291,
+          291,
+          291
+        ]
+      },
+      {
+        "multiplier": 2,
+        "residues": [
+          2,
+          2,
+          2,
+          6,
+          6,
+          3
+        ],
+        "sum": 21,
+        "hodge_type": [
+          2,
+          2
+        ],
+        "jacobi_coefficients": [
+          64,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "raw_counts": [
+          355,
+          291,
+          291,
+          291,
+          291,
+          291,
+          291
+        ]
+      },
+      {
+        "multiplier": 3,
+        "residues": [
+          3,
+          3,
+          3,
+          2,
+          2,
+          1
+        ],
+        "sum": 14,
+        "hodge_type": [
+          3,
+          1
+        ],
+        "jacobi_coefficients": [
+          64,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "raw_counts": [
+          355,
+          291,
+          291,
+          291,
+          291,
+          291,
+          291
+        ]
+      },
+      {
+        "multiplier": 4,
+        "residues": [
+          4,
+          4,
+          4,
+          5,
+          5,
+          6
+        ],
+        "sum": 28,
+        "hodge_type": [
+          1,
+          3
+        ],
+        "jacobi_coefficients": [
+          64,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "raw_counts": [
+          355,
+          291,
+          291,
+          291,
+          291,
+          291,
+          291
+        ]
+      },
+      {
+        "multiplier": 5,
+        "residues": [
+          5,
+          5,
+          5,
+          1,
+          1,
+          4
+        ],
+        "sum": 21,
+        "hodge_type": [
+          2,
+          2
+        ],
+        "jacobi_coefficients": [
+          64,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "raw_counts": [
+          355,
+          291,
+          291,
+          291,
+          291,
+          291,
+          291
+        ]
+      },
+      {
+        "multiplier": 6,
+        "residues": [
+          6,
+          6,
+          6,
+          4,
+          4,
+          2
+        ],
+        "sum": 28,
+        "hodge_type": [
+          1,
+          3
+        ],
+        "jacobi_coefficients": [
+          64,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "raw_counts": [
+          355,
+          291,
+          291,
+          291,
+          291,
+          291,
+          291
+        ]
+      }
+    ]
+  },
+  "beta": {
+    "tuple": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "orbit": [
+      {
+        "multiplier": 1,
+        "residues": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "sum": 7,
+        "hodge_type": [
+          4,
+          0
+        ],
+        "jacobi_coefficients": [
+          16,
+          -40,
+          -40,
+          0,
+          -40,
+          0
+        ],
+        "raw_counts": [
+          331,
+          275,
+          275,
+          315,
+          275,
+          315,
+          315
+        ]
+      },
+      {
+        "multiplier": 2,
+        "residues": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          4
+        ],
+        "sum": 14,
+        "hodge_type": [
+          3,
+          1
+        ],
+        "jacobi_coefficients": [
+          16,
+          -40,
+          -40,
+          0,
+          -40,
+          0
+        ],
+        "raw_counts": [
+          331,
+          275,
+          275,
+          315,
+          275,
+          315,
+          315
+        ]
+      },
+      {
+        "multiplier": 3,
+        "residues": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          6
+        ],
+        "sum": 21,
+        "hodge_type": [
+          2,
+          2
+        ],
+        "jacobi_coefficients": [
+          56,
+          40,
+          40,
+          0,
+          40,
+          0
+        ],
+        "raw_counts": [
+          331,
+          315,
+          315,
+          275,
+          315,
+          275,
+          275
+        ]
+      },
+      {
+        "multiplier": 4,
+        "residues": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          1
+        ],
+        "sum": 21,
+        "hodge_type": [
+          2,
+          2
+        ],
+        "jacobi_coefficients": [
+          16,
+          -40,
+          -40,
+          0,
+          -40,
+          0
+        ],
+        "raw_counts": [
+          331,
+          275,
+          275,
+          315,
+          275,
+          315,
+          315
+        ]
+      },
+      {
+        "multiplier": 5,
+        "residues": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          3
+        ],
+        "sum": 28,
+        "hodge_type": [
+          1,
+          3
+        ],
+        "jacobi_coefficients": [
+          56,
+          40,
+          40,
+          0,
+          40,
+          0
+        ],
+        "raw_counts": [
+          331,
+          315,
+          315,
+          275,
+          315,
+          275,
+          275
+        ]
+      },
+      {
+        "multiplier": 6,
+        "residues": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          5
+        ],
+        "sum": 35,
+        "hodge_type": [
+          0,
+          4
+        ],
+        "jacobi_coefficients": [
+          56,
+          40,
+          40,
+          0,
+          40,
+          0
+        ],
+        "raw_counts": [
+          331,
+          315,
+          315,
+          275,
+          315,
+          275,
+          275
+        ]
+      }
+    ],
+    "normalized_crystalline_slopes": [
+      1,
+      3
+    ]
+  },
+  "scope": "Finite character and Jacobi-sum checks only; algebraicity is proved separately by the geometric construction F13, not by this computation."
+}

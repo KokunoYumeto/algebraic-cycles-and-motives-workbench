@@ -1,0 +1,3 @@
+# Check records
+
+`CHECK_EVENTS.tsv` (`run_CHECK_EVENTS.tsv` if renamed) is the check-event table of the run that wrote the manuscript (GPT-6 Astra (OpenAI), ChatGPT Pro mode, 21-22 November 2026; its final package of 22 November 2026): its events on the manuscript's results and on the sources it read. The manuscript is longer than this paper: about a quarter of it is proved again in Tome II.B (hexagon:2612.02985v1), which this paper cites, and some of its other sections are in hexagon:2612.02991v1 and hexagon:2612.02995v1; so many of these records concern statements that are not in this paper. `programs/` holds the run's thirteen programs with their outputs, nine certificates and a README.

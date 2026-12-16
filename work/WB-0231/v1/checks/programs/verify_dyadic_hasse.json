@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "scope": "Exact Q2 squareclass normalization checks only; not a proof.",
+  "explicit_checks": [
+    {
+      "basic_unit": 1,
+      "ordinary_bilinear_hasse_ratio": -1
+    },
+    {
+      "basic_unit": 3,
+      "ordinary_bilinear_hasse_ratio": -1
+    },
+    {
+      "basic_unit": 5,
+      "ordinary_bilinear_hasse_ratio": -1
+    },
+    {
+      "basic_unit": 7,
+      "ordinary_bilinear_hasse_ratio": -1
+    },
+    {
+      "hyperbolic_planes": 0,
+      "hasse": 1
+    },
+    {
+      "hyperbolic_planes": 2,
+      "hasse": -1
+    },
+    {
+      "hyperbolic_planes": 4,
+      "hasse": 1
+    },
+    {
+      "hyperbolic_planes": 6,
+      "hasse": -1
+    },
+    {
+      "hyperbolic_planes": 8,
+      "hasse": 1
+    },
+    {
+      "hyperbolic_planes": 10,
+      "hasse": -1
+    }
+  ],
+  "scalar_packet_checks": 560
+}

@@ -1,0 +1,25 @@
+{
+  "checks": {
+    "primitive_product_class": true,
+    "product_square_coefficient": true,
+    "three_surfaces_chern_identity": true,
+    "normal_bundle_second_chern": true,
+    "node_form_both_parities": true,
+    "quadric_plane_norm_first_twelve": true,
+    "quadric_two_local_terms": true,
+    "generic_conic_parametrization": true,
+    "three_surface_gram_correction": true,
+    "cover_negative_height": true,
+    "cover_positive_height": true,
+    "cover_mixed_height": true,
+    "full_incidence_opposite_signs": true,
+    "cubic_gradient_char5_all_charts": true,
+    "cubic_ruling_normal_degree": true,
+    "elliptic_threefold_incidence_coefficients": true,
+    "vanishing_dimension_catalan_identity": true,
+    "catalan_ratio_bound_first_hundred": true,
+    "two_centres_surface_axis_leading_determinant": true
+  },
+  "passed": true,
+  "scope": "exact polynomial identities, characteristic-five ambient-gradient unit ideals, a symbolic Catalan identity, and explicitly finite coefficient/inequality checks; geometric and uniform proofs are printed in the paper"
+}

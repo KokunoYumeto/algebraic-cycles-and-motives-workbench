@@ -1,0 +1,37 @@
+{
+  "scope": "Exact character arithmetic; geometry and trace hypotheses are inputs.",
+  "cases": [
+    {
+      "H1_trivial": 2,
+      "H1_each_nontrivial": 5,
+      "fixed_Euler_input": 0,
+      "traces_H0_H4": [
+        1,
+        -3,
+        6,
+        -5,
+        0
+      ],
+      "trace_V_g": -30,
+      "rank_invariant": "1200*c - 75",
+      "rank_each_character": "1200*c - 45",
+      "invariant_rank_after_one_fixed_center": "1200*c - 76"
+    },
+    {
+      "H1_trivial": 0,
+      "H1_each_nontrivial": 6,
+      "fixed_Euler_input": 729,
+      "traces_H0_H4": [
+        1,
+        -6,
+        21,
+        -50,
+        90
+      ],
+      "trace_V_g": 483,
+      "rank_invariant": "1200*c + 267",
+      "rank_each_character": "1200*c - 216",
+      "invariant_rank_after_one_fixed_center": "1200*c + 266"
+    }
+  ]
+}

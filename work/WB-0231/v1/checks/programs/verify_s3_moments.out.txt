@@ -1,0 +1,1 @@
+{"certificate": "s3_moment_certificate.json", "H4_multiplicities": [74, 91, 165], "moment_checks": 9, "pass": true}

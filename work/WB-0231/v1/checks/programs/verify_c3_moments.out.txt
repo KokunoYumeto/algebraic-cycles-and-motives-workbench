@@ -1,0 +1,67 @@
+{
+  "scope": "Finite exact algebra checks; no geometry or monodromy assertion.",
+  "complex_fourth_moment_cases": [
+    {
+      "Q": 2,
+      "weights": [
+        0
+      ],
+      "exact_fourth_moment": "21/256",
+      "pass": true
+    },
+    {
+      "Q": 2,
+      "weights": [
+        0,
+        1
+      ],
+      "exact_fourth_moment": "69/256",
+      "pass": true
+    },
+    {
+      "Q": 3,
+      "weights": [
+        0,
+        1,
+        2
+      ],
+      "exact_fourth_moment": "8/27",
+      "pass": true
+    },
+    {
+      "Q": 5,
+      "weights": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "exact_fourth_moment": "65184/390625",
+      "pass": true
+    },
+    {
+      "Q": 7,
+      "weights": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "exact_fourth_moment": "516288/5764801",
+      "pass": true
+    },
+    {
+      "Q": 11,
+      "weights": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "exact_fourth_moment": "7200480/214358881",
+      "pass": true
+    }
+  ],
+  "lefschetz_inverse_identity": true,
+  "ambient_self_correction": "1/4"
+}

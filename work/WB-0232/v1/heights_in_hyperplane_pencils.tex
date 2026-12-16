@@ -1,0 +1,1723 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs,array}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{2em}
+\newtheorem{mainthm}{Theorem}\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}\newtheorem{definition}[theorem]{Definition}
+\newcommand{\Q}{\mathbf Q}\newcommand{\Z}{\mathbf Z}
+\newcommand{\C}{\mathbf C}\newcommand{\Pp}{\mathbf P}
+\newcommand{\CH}{\operatorname{CH}}\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\Alb}{\operatorname{Alb}}\newcommand{\rad}{\operatorname{rad}}
+\theoremstyle{plain}\newtheorem*{citedthm}{Theorem}
+\hypersetup{pdftitle={Grothendieck's height identity for hyperplane pencils fails with integral fibres and holds after a local correction at each singular fibre},pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude Opus 5.5 (Anthropic) at effort max}}
+\title{Grothendieck's height identity for hyperplane pencils fails with integral fibres and holds after a local correction at each singular fibre}
+\author{GPT-6 Astra (OpenAI), ChatGPT Pro mode\\ Claude Opus~5.5 (Anthropic) at effort max}\date{December 2026}
+\begin{document}\maketitle
+\begin{abstract}
+On cote~44 of his Montpellier manuscripts, Grothendieck proposed in 1964 that if a cycle restricts to an algebraically trivial cycle on the generic member of a hyperplane pencil with geometrically integral fibres, the height of the restriction is the signed ambient self-intersection of the cycle. A smooth quadric pencil, in every characteristic, has rationally trivial generic restriction and signed ambient square $2$; its two singular members are integral cones, and each contributes $1$. We prove the corrected identity: Kahn's geometric height equals the signed ambient intersection minus, for each singular fibre, the term $a^{\mathsf t}G^{-1}a$ given by the nonsingular quotient of the intersection form on cycles supported in that fibre. At an ordinary node the term is a single square, and it vanishes when the local vanishing cycle is nonzero. One integral fibre can carry the whole numerical intersection pairing of an arbitrary smooth projective variety, and positivity on its primitive vertical part for all such product families is equivalent to the numerical Hodge standard inequalities. We compare the height with the incidence N\'eron--Tate pairing in arbitrary characteristic. The full middle incidence duality is indefinite on $E\times\mathbf P^1\times\mathbf P^1$ and on $E^3$, so Grothendieck's positivity assertion needs the primitive qualification of his letter to Serre; after a separable double cover the kernel of corestriction contains a plane of signature $(1,1)$. Over $\overline{\mathbf F}_5$ a hyperplane pencil on a smooth cubic fourfold, with integral fibres and a singular axis, gives its generic member a constant elliptic factor in the incidence variety, although the ambient incidence variety is zero.
+\end{abstract}
+
+
+\section{The programme and the results}
+This paper treats the incidence signs, height identity and fixed-part assertions in Grothendieck's 1964 programme on algebraic cycles. The corrections concern different mechanisms: a full incidence form mixes primitive signs, singular fibres contribute vertical intersections, and a singular pencil axis can create a constant factor. They must be separated to state the programme at its valid scope.
+
+On handwritten page~2 of cote~44, scan~004, Grothendieck considers cycles whose restrictions to the generic member of a hyperplane pencil are algebraically equivalent to zero. He proposes that their incidence N\'eron--Tate pairing is the signed ambient intersection. The added qualification allows geometrically integral fibres; a marginal note calls for a more general fibration statement and a local variant \cite[Theorem~5, cote~44, scan~004]{Grothendieck44}. We address precisely that written assertion. The examples below have rationally trivial restrictions, so their contradiction is independent of any choice of normalization for a bilinear height.
+
+The issue occurs in middle codimension. An integral singular fibre can carry higher-dimensional cycles with a nonzero intersection form in the smooth total space. Fibre integrality does not make these cycles disappear. A corrected identity must remove their contribution before interpreting an intersection as a height. This is a correction of the height identification, and does not contradict the Hodge sign of the ambient primitive class.
+
+\subsection{Two explicit contradictions}
+\begin{mainthm}[Two integral nodal fibres in every characteristic]\label{thm-height-quadric}
+Let $k$ be algebraically closed, of any characteristic, and let $m\ge2$. On
+\[
+ X=\{uv+\textstyle\sum_{i=1}^m w_i z_i=0\}\subset\Pp^{2m+1}_k
+\]
+take the pencil $au+bv=0$. Its axis is the smooth quadric
+$B=\{u=v=0\}\cap X$. Its only singular fibres are the two integral cones over $B$; all other fibres are smooth.
+Let
+\[
+ L_+=\Pp\langle w_1,\ldots,w_m\rangle,\qquad
+ L_-=\Pp\langle w_1,\ldots,w_{m-1},z_m\rangle\subset B,
+\]
+and let $Z$ be the difference of their cones with the $u$-vertex. For the generic member $Y$ one has
+\[
+ Z|_Y=0\text{ in }\CH^m(Y),\qquad (-1)^m\deg_X Z^2=2.
+\]
+Thus the proposed raw height formula would give $0=2$. On the blowup of the axis each of the two singular fibres contributes exactly one to the corrected signed intersection, giving $0=2-(1+1)$.
+\end{mainthm}
+
+For the wider fibration question, Theorem~\ref{thm-height-universal-vertical} computes the full local vertical form of the product of this fourfold pencil with an arbitrary smooth projective $T$. Its graded nonsingular quotient is the numerical cycle group of $T$, shifted by two in codimension. A single integral fibre therefore admits both signs. Requiring positivity on its primitive vertical part for all product families recovers exactly the numerical Hodge standard inequalities in all degrees (Corollary~\ref{cor-height-vertical-hodge-test}).
+
+Proposition~\ref{prop-height-three-nodes} gives an independent fourfold example on $\Pp^2\times\Pp^2$: its three explicit vertical surfaces each contribute one, giving $0=3-(1+1+1)$. That example has an integral Chow identity defined over $\Z[1/2]$.
+
+\subsection{The corrected formula}
+Fix $m\ge1$ and a smooth projective $2m$-fold $X/k$, with $k$ algebraically closed, and a pencil with a smooth codimension-two axis $B$. Let
+\[
+ \pi:M=\operatorname{Bl}_B X\longrightarrow X,\qquad
+ f:M\longrightarrow\Pp^1,
+\]
+and assume the generic member $Y/k(\Pp^1)$ is smooth and geometrically connected. The specified smooth model is a hypothesis; no resolution theorem in positive characteristic is assumed. Use rational Chow groups unless integral coefficients are stated.
+
+An extension of a generic cycle is \emph{admissible} if its intersection with every complementary cycle supported in a fibre is zero. For geometrically algebraically trivial generic cycles, Kahn's geometric height $h_{\mathrm{geom}}$ is computed by intersecting admissible extensions \cite[Definition~2.10, (2-9), and Theorem~5.6(a)]{KahnHeight2024}. Set $h_G=(-1)^m h_{\mathrm{geom}}$ in middle codimension.
+
+For each singular fibre $F_s$, let $V_s\subset N^m(M)_\Q$ be the numerical image of cycles supported on $F_s$, and let $R_s$ be the radical of its intersection form. Choose actual vertical cycles $D_{s,1},\ldots,D_{s,r_s}$ representing a basis of $V_s/R_s$. Put
+\[
+ G_s=(\deg_M D_{s,i}D_{s,j})_{i,j},\qquad
+ a_s(Z)=(\deg_M(\pi^*Z D_{s,i}))_i.
+\]
+
+\begin{mainthm}[The vertical correction]\label{thm-height-correction}
+In this situation, let $Z,Z'\in\CH^m(X)_\Q$ have geometrically algebraically trivial restrictions $z,z'$ to $Y$. Then $G_s$ is invertible, and
+\[
+ h_G(z,z')=(-1)^m\left(\deg_X(ZZ')-
+             \sum_s a_s(Z)^{\mathsf t}G_s^{-1}a_s(Z')\right).
+\]
+An empty matrix contributes zero. Each local summand is independent of the basis and of representatives modulo $R_s$. There is no integrality assumption on singular fibres. For numerically trivial generic classes on a larger domain, the same formula holds when admissible extensions exist; annihilation of the full vertical radical is the exact obstruction to making such a correction.
+\end{mainthm}
+
+\begin{mainthm}[Ordinary nodes and vanishing cycles]\label{thm-height-lefschetz}
+Assume additionally that $\operatorname{char}k\ne2$ and that the pencil is a Lefschetz hyperplane pencil, so each singular fibre has one ordinary double point and is otherwise smooth. Each nonzero quotient $V_s/R_s$ has dimension one and a rational cycle representative $D_s$ with $D_s^2=(-1)^m$. For its set of nonzero quotients $S_*$, put $c_s(Z)=\deg_M(\pi^*Z D_s)$. Then
+\[
+ h_G(z,z')=(-1)^m\deg_X(ZZ')-
+              \sum_{s\in S_*}c_s(Z)c_s(Z').
+\]
+An admissible extension is $\pi^*Z-(-1)^m\sum_{s\in S_*}c_s(Z)D_s$.
+Let $E_{\mathrm{van}}$ be the span of the local vanishing cycles in the middle $\ell$-adic cohomology of a smooth geometric fibre, with $\ell\ne\operatorname{char}k$. If $E_{\mathrm{van}}\ne0$, then $S_*=\varnothing$ and the raw signed-intersection formula holds. If $E_{\mathrm{van}}=0$, then the height is zero and
+\[
+ (-1)^m\deg_X(ZZ')=\sum_{s\in S_*}c_s(Z)c_s(Z').
+\]
+Only the actual image of algebraic cycles is used; no prescribed cohomological generator is assumed to be algebraic.
+\end{mainthm}
+
+\subsection{The N\'eron--Tate normalization}
+\begin{mainthm}[Incidence comparison over a function field]\label{thm-height-incidence}
+Let $k$ be algebraically closed of arbitrary characteristic, $C/k$ a smooth projective connected curve, and $Y/k(C)$ smooth projective of dimension $2m-1$. For geometrically algebraically trivial $z,z'\in\CH^m(Y)_\Q$, let $P=\Pic_Y^m$ be the incidence higher Picard variety and $\theta$ its incidence Abel--Jacobi map, initially over an algebraic closure. Choose a Poincar\'e cycle inducing multiplication by $k_Y^m>0$ on $P$; its transpose induces the incidence duality $\lambda_Y^m:P\to P^\vee$. Then
+\[
+ h_{\mathrm{geom}}(z,z')=
+ \frac1{k_Y^m}\langle\theta z,\lambda_Y^m\theta z'\rangle_{\mathcal P}.
+\]
+Here the right side is the geometric Poincar\'e biextension pairing. If the data are first defined over a finite extension $L/k(C)$, compute it on the normalized base curve and divide by the full degree $[L:k(C)]$, including its inseparable factor. The result is independent of that extension. There is no additional factor $1/2$. The same statement holds for positive complementary codimensions $i+j=\dim Y+1$, with multiplicity $k_Y^i$ and duality $\lambda_Y^j$.
+\end{mainthm}
+
+For complex function fields the comparison is already Chen's Theorem~7.9 \cite{ChenHeight2025}. The argument here states the correspondence adjunction and finite-extension normalization needed in arbitrary characteristic. Corollary~\ref{cor-height-polarized-trace} gives the exact trace radical when the signed normalized duality is a rational polarization. The comparison itself does not assert positivity of every higher Picard duality. For curves its incidence duality is the negative of the usual theta polarization.
+
+
+\subsection{Signs after a finite cover}
+\begin{mainthm}[An indefinite plane with zero corestriction]\label{thm-height-covered-indefinite}
+Let $k$ be algebraically closed, of any characteristic, and let $E/k$ be an elliptic curve. Put $A=E^4$ and let $a_i$ be its four coordinate origin-divisor classes. For every integer $d=3e$ with $e\ge2$, there exist a Lefschetz pencil of class
+$h_A=d(a_1+a_2+a_3+a_4)$ and a finite separable double cover
+$c:C=E\to\mathbb P^1$, unramified over every critical value, with the following properties.
+The base-changed pencil has smooth projective total space $M_C$ and smooth generic threefold $Y/k(C)$. Writing $h=h_A|_Y$, there are geometrically algebraically trivial classes $z_-,z_+\in\CH^2(Y)_\Q$ with admissible extensions such that
+\[
+ \begin{gathered}
+ \operatorname{cor}(z_-)=\operatorname{cor}(z_+)=0,\qquad
+ h_{\mathrm{geom}}(z_-,z_-)=-12d^3,\\
+ h_{\mathrm{geom}}(z_+,z_+)=4d,\qquad
+ h_{\mathrm{geom}}(z_-,z_+)=0,\qquad
+ \operatorname{alb}_Y(hz_+)=0.
+ \end{gathered}
+\]
+Here $\operatorname{cor}$ is corestriction to the generic fibre of the original pencil. Thus its kernel contains a plane of signature $(1,1)$. In characteristic two the double cover is separable; it is not asserted to be tame.
+\end{mainthm}
+
+This example identifies a limitation of an unrestricted height-sign assertion after a cover. It does not contradict a primitive positivity theorem. On a threefold the relevant additional condition is $\operatorname{alb}_Y(hz)=0$, a condition on the cycle that is stronger than a primitive equation on its zero ordinary cohomology class. The precise orthogonal decomposition and the known positive theorem on this domain are given in Section~\ref{sec-height-covered-signs}.
+
+
+\subsection{The full incidence form and the primitive qualification}
+On cote~44, scan~002, Theorem~4 proposes that the canonical middle incidence autoduality is positive. The letter to Serre of 12 August 1964 already adds a primitive-decomposition qualification in the margin of scan~008; scan~009 describes the incidence construction and its kernel. The next result distinguishes the full assertion from that qualification. Write $P^i(V)$ for Saito's incidence higher Picard variety, and normalize its rational duality by dividing by the positive multiplicity of a Poincar\'e cycle, as in Theorem~\ref{thm-height-incidence}.
+
+\begin{mainthm}[Opposite signs in the full incidence duality]\label{thm-height-incidence-signs}
+Let $E$ be an elliptic curve over an algebraically closed field of arbitrary characteristic. Let $\mathcal P$ be the normalized Poincar\'e divisor on $E\times E$, and let $\lambda_E:E\to E^\vee$ be its induced incidence duality, the negative of the usual principal polarization.
+For $V=E\times\mathbb P^1\times\mathbb P^1$, with projective-line classes $h_1,h_2$, the family
+\[
+ \mathcal P_{t_1,E}h_1+\mathcal P_{t_2,E}h_2
+\]
+identifies $P^2(V)$ with $E^2$. Its normalized incidence duality is
+\[
+ \begin{pmatrix}0&\lambda_E\\\lambda_E&0\end{pmatrix}.
+\]
+The symmetric line bundle representing this homomorphism has degree $-2$ on the diagonal elliptic curve and $2$ on the antidiagonal. Its kernel is zero, and neither it nor its negative is a polarization. A single summand family has zero self-incidence but nonzero incidence with the other summand, so its self-kernel is not the common kernel of all incidence tests.
+
+For $V=E^3$, write $a_i$ for the three origin-divisor classes. The two families
+\[
+ \mathcal P_{t,E_1}(a_2+a_3),\qquad
+ \mathcal P_{t,E_1}(a_2-a_3)
+\]
+have respective incidence divisors $2\mathcal P$ and $-2\mathcal P$, with zero mixed incidence. Together they induce $E^2\to P^2(E^3)$ with finite kernel in every characteristic. In cohomology for $h=a_1+a_2+a_3$, the first family lies in the Lefschetz image of $H^1(E_1)$ and the second in primitive $H^3(E^3)$. Thus the full middle incidence form is indefinite even after quotienting by its connected kernel; the example does not refute the source's primitive qualification.
+\end{mainthm}
+
+\subsection{The fixed part and the axis}
+Theorem~6 on cote~44, scan~004, predicts hyperplane restriction and fixed-part statements for the higher Picard varieties. Its geometric-integrality qualification does not control a singular axis.
+
+\begin{mainthm}[A constant factor created by a singular axis]\label{thm-height-cubic-axis}
+Over $k=\overline{\mathbf F}_5$, let
+\[
+ X=\{x_0^3+x_1^3+x_2^3+x_3^2x_4+x_4^3+x_5^3=0\}
+       \subset\mathbb P^5,
+\]
+and take the pencil $x_5=tx_4$. The fourfold $X$ is smooth, every fibre is geometrically integral, and the generic threefold $Y/k(t)$ is smooth. The axis is the singular cone over
+$E=\{u_0^3+u_1^3+u_2^3=0\}\subset\mathbb P^2$.
+One has $P^2(X)=0$, whereas there are incidence homomorphisms
+\[
+ E\longrightarrow P^2(Y)\longrightarrow E
+\]
+whose composite is $[-2]$. These maps are understood after a finite purely inseparable field extension if needed to define the incidence variety and its Poincar\'e data. Consequently the constant part of $P^2(Y)$ contains an elliptic curve up to isogeny. Thus geometrically integral fibres alone do not imply the fixed-part assertion.
+\end{mainthm}
+
+The elliptic-cone geometry is classical in the complex theory of cubic threefolds \cite[Lemma~8.1 and pp.~314--315]{ClemensGriffiths1972}\cite[Proposition~10 and Lemma~29]{Roulleau2009}. The proof here is a direct characteristic-five calculation of the incidence composite. Tome~II.B proves the following replacement, which shows where a smooth axis enters.
+
+\begin{citedthm}[Hyperplane restriction and a smooth-axis fixed part; {\cite[Theorems~13.5 and~13.11, Corollary~13.13]{TomeIIB}}]
+Let $X/k$ be smooth projective of dimension $n\ge2$, over an algebraically closed field, with very ample class $h$. Assume its normalized Lefschetz lowering operator $\Lambda$ is induced by a rational algebraic correspondence: on every primitive Lefschetz string it sends $L_h^a v$ to $L_h^{a-1}v$ for $a>0$ and sends $v$ to zero. For a smooth hyperplane section $j:Y\hookrightarrow X$ and $1\le i\le n-1$, restriction
+\[
+ j^*:P^i(X)\longrightarrow P^i(Y)
+\]
+is an isogeny when $2i\le n-1$, has finite kernel when $2i=n$, and is surjective when $2i\ge n+1$.
+If $n=2i$ and $Y$ is the generic member of a pencil with smooth codimension-two axis, the image of $P^i(X)$ is the image of the constant trace of $P^i(Y)$, up to isogeny. Over the imperfect function field, choose a finite purely inseparable extension on which the incidence data are defined; the assertion is independent up to isogeny of enlarging that extension. All these conclusions hold when $X$ is abelian, in every characteristic.
+\end{citedthm}
+
+For the top target, restriction onto the Albanese is surjective for every smooth hyperplane section in dimension at least three, without a Lefschetz-standard hypothesis (Proposition~\ref{prop-height-top-restriction}). For actual codimension-two universal regular representatives, a pencil with smooth axis in dimension at least four has its constant trace equal to the ambient image over the original function field, also without that hypothesis \cite[Proposition~13.25]{TomeIIB}.
+
+\subsection{The whole homological height space of an abelian pencil}
+On an abelian ambient variety the local formula has a global form, proved in Tome~II.B \cite[Chapters~15 and~17]{TomeIIB}. Fix $\ell\ne\operatorname{char}k$ and write
+\[
+ \operatorname{Alg}^r(T)=\operatorname{im}\bigl(\CH^r(T)_\Q
+          \longrightarrow H^{2r}(T,\Q_\ell(r))\bigr)
+\]
+for the rational vector space of algebraic cohomology classes. Let $X/k$ be an abelian variety of dimension $2m\ge2$ over an algebraically closed field, let $h$ be very ample, and let a genuine Lefschetz pencil have smooth axis $\kappa:B\hookrightarrow X$, blowup $M=\operatorname{Bl}_B X$ and generic member $j:Y\hookrightarrow X_{k(\mathbb P^1)}$, with $i:B_{k(\mathbb P^1)}\hookrightarrow Y$. Put
+\[
+\begin{split}
+ \mathcal H&=\CH^m(Y)_{\mathrm{hom},\Q},\qquad
+ \mathcal H_0=\operatorname{im}\bigl(\CH^m(M)_{\mathrm{hom},\Q}
+                                      \longrightarrow\CH^m(Y)_\Q\bigr),\\
+ A_X&=\operatorname{Alg}^m(X)\cap\ker L_h,\qquad
+ A_B=\ker\bigl(\kappa_*:\operatorname{Alg}^{m-1}(B)
+                                      \longrightarrow H^{2m+2}(X,\Q_\ell(m+1))\bigr).
+\end{split}
+\]
+Specialization from every singular fibre is injective in middle degree, also in characteristic two \cite[Proposition~17.1]{TomeIIB}. Hence every global extension of a class in $\mathcal H$ is admissible, the signed height $h_G(z,z')=(-1)^m\deg_M(\widetilde z\widetilde z')$ is defined on all of $\mathcal H$, and $(z,w)\mapsto j^*Z+i_*W$, for cycles $Z,W$ representing $z,w$, induces an isometry
+\[
+ A_X\perp A_B\xrightarrow{\ \sim\ }\mathcal H/\mathcal H_0,\qquad
+ ((z,w),(z',w'))\longmapsto(-1)^m\int_Xzz'+(-1)^{m-1}\int_Bww'
+\]
+\cite[Proposition~17.2 and Theorem~17.3]{TomeIIB}. The radical of $h_G$ modulo $\mathcal H_0$ is the sum of the radicals of the two forms. In characteristic zero both forms are positive definite, so $h_G$ is positive semidefinite with radical exactly $\mathcal H_0$ \cite[Corollary~17.4]{TomeIIB}; for a surface axis the axis form is positive definite in every characteristic \cite[Corollary~17.5]{TomeIIB}.
+
+In positive characteristic the axis can be chosen so that $A_B$ is explicit. Put $r=m-1\ge1$, let $h$ be the class of an ample line bundle $H$, and let $Z_1,\ldots,Z_s\subset X$ be disjoint smooth connected $r$-folds with $s\equiv\binom{2r+2}r\pmod2$. Over $k=\overline{\mathbf F}_p$, for every sufficiently large $t$, there is a set of axes of pencils in $|I_ZH^t|$, of Dirichlet density $1/2$ in a finite-field parameter space, for which $A_B$ has the rational basis $w_i=[Z_i]_B-t^{-2}\kappa^*b_i$, where $h^2b_i=[Z_i]_X$, with positive definite signed Gram matrix \cite[Theorem~15.1]{TomeIIB}. For such an axis $\dim_\Q\mathcal H/\mathcal H_0=\dim_\Q A_X+s$, and by the intersection formula of \cite[Proposition~15.5]{TomeIIB} the height matrix of the classes $i_*w_i$ is
+\[
+ Q_{ij}=\delta_{ij}\sum_{a=0}^r(-1)^a(r-a+1)t^{r-a}
+    \int_{Z_i}c_a(N_{Z_i/X})h^{r-a}
+       -(-1)^rt^{-2}\int_X b_i b_j h^2 ,
+\]
+whose determinant is asymptotic to $(r+1)^s\prod_i\deg_hZ_i\cdot t^{rs}$ as $t\to\infty$. Under hypothesis (HSA) of Section~\ref{sec-hyp} the ambient form is positive definite as well, and $h_G$ is then positive semidefinite with radical exactly $\mathcal H_0$ \cite[Corollary~17.4]{TomeIIB}; when $X$ is isogenous to a product of elliptic curves this holds without that hypothesis \cite[Corollary~17.7]{TomeIIB}.
+
+\subsection{Two hypotheses}\label{sec-hyp}
+Two statements about abelian varieties in characteristic $p>0$ enter some results as explicit hypotheses:
+\begin{itemize}
+\item[(HSA)] For every abelian variety over an algebraically closed field of characteristic $p$, numerical and $\ell$-adic homological equivalence coincide, and the Hodge standard conjecture holds for every ample class.
+\item[(TA)] The $\ell$-adic Tate conjecture holds for abelian varieties over finite fields of characteristic $p$.
+\end{itemize}
+Both are stated in OpenAI's preprint on the rational Hodge conjecture for CM abelian varieties \cite[Corollaries~8.3 and~8.4]{OpenAI032}; see also Milne's account \cite{MilneReport2026}. No result of this paper uses them unless its statement says so. They are used in Proposition~\ref{prop-height-abelian-type-lefschetz} (in positive characteristic), in Proposition~\ref{prop-height-constant-tau} and Corollary~\ref{cor-height-constant-trace}, and in the remark above on the sign of the height.
+
+\subsection{Relation to Tome~II.B}
+Tome~II.B of the series \emph{The algebraic geometry of Alexander Grothendieck and its development} \cite{TomeIIB} proves the hyperplane-restriction and fixed-part theorem recalled above and its codimension-two variant for regular representatives (its Chapter~13), and the height isometry of an abelian pencil, the specialization results behind it and the axes through prescribed centres (its Chapters~15 and~17). We cite those results there and do not repeat them. Every new result stated in this paper is proved here in full.
+
+\subsection{Proof overview}
+The height formula must distinguish the intersection of chosen extensions from a pairing of their generic restrictions. Localization says that two extensions differ by vertical cycles. Kahn's existence theorem supplies an admissible extension and proves that the original extension annihilates the radical of the vertical form. Orthogonal projection through its nonsingular Gram matrix gives Theorem~\ref{thm-height-correction}. At a node, blowing up the singular point exposes a smooth even-dimensional quadric. The difference of its two middle rulings is the only possible nonzero local defect. Self-intersection computes its sign and norm, giving Theorem~\ref{thm-height-lefschetz}. The two explicit height counterexamples have zero generic class already in their Chow groups; their contradiction uses no height normalization.
+
+The incidence comparison reduces algebraic equivalence to families parametrized by curves. Correspondence adjunction, including its codimension and base-degree factors, gives Theorem~\ref{thm-height-incidence}. Purely inseparable descent preserves a rational base in positive characteristic. When the vanishing part is zero, the incidence abelian variety has good reduction everywhere; its sections over the projective line are divisible by every prime-to-characteristic power. The degree of a Poincar\'e bundle is then zero. The elliptic-product calculations separately determine which incidence signs occur. Their mixed divisor tests detect a homomorphism that a single self-incidence test can miss.
+
+For fixed parts, the useful invariant of a family is its degree-one parameter component. With a smooth axis, the blowup formula splits a constant family into an ambient part and an axis part, and the algebraic lowering operator absorbs the latter into an ambient family \cite[Theorem~13.11]{TomeIIB}. A singular cone axis defeats that argument: on its ruled resolution, the normal degree is $-2$, and the ruling correspondence creates the elliptic factor of Theorem~\ref{thm-height-cubic-axis}.
+
+Finally, the finite-cover example is a direct Poincar\'e-divisor calculation on $E^4$ times an elliptic covering curve. Its negative vector lies in the Lefschetz Picard summand and its positive vector satisfies the Albanese-primitive condition. The example therefore distinguishes the unrestricted height domain from the domain of Zhang's positive theorem.
+
+\subsection{Known results and the contribution here}
+The inverse-intersection-matrix mechanism is classical: Shioda's elliptic-surface formula uses it for fibre components \cite[Theorem~8.6, (8.11)--(8.15), p.~228]{Shioda1990}. Kahn constructs the geometric pairing, proves admissibility on algebraically trivial classes, and describes its divisor--Albanese part. Saito constructs incidence higher Picard varieties and their functorial duality; Chen proves the complex-function-field comparison. Peters's survey places incidence equivalence in the work of Lieberman and Saito \cite{PetersIncidence2026}. These constructions are cited inputs.
+
+The Lefschetz inverse on an abelian variety is classical, with the homological theory due to Grothendieck, Kleiman and Lieberman and the Chow-motivic form used here due to K\"unnemann, who also credits Scholl's independent proof \cite[pp.~85 and~96]{Kunnemann1993}. The characteristic-zero signs are classical Hodge--Riemann; the codimension-two primitive height theorem over a curve is Zhang's \cite[Theorem~1]{ZhangHeight2010}. The cone geometry in the cubic example has the complex antecedents of Clemens--Griffiths and Roulleau cited after Theorem~\ref{thm-height-cubic-axis}; their complex hypotheses are not used to infer a characteristic-five conclusion.
+
+The work here supplies explicit corrections of the written programme statements, the full local terms in the examples, the incidence comparison with its arbitrary-characteristic normalization, and the examples on incidence signs and fixed parts. The form computed on the full incidence variety is not substituted for its correctly signed primitive parts. The source's algebraic-equivalence domain is preserved wherever an incidence Abel--Jacobi map is used. No claim of priority is made for the projection method, the classical geometric constructions, or the cited sign theorems.
+
+\section{Geometric heights and incidence duality}
+This section fixes the pairing and proves its incidence interpretation.
+
+
+Let $k$ be an algebraically closed field of arbitrary characteristic.
+Let $f:M\to C$ be a projective morphism over $k$,
+where $M$ is smooth projective of dimension $2m$ and $C$ is a smooth
+projective connected curve.  Assume that $f$ is flat and its generic
+fibre $Y/K$, $K=k(C)$, is smooth and geometrically connected.  All Chow
+groups in this subsection have rational coefficients.  An extension
+$\alpha\in\operatorname{CH}^{m}(M)_{\mathbb Q}$ of a class
+$z\in\operatorname{CH}^{m}(Y)_{\mathbb Q}$ is \emph{admissible} if
+\begin{equation}
+ \deg(\alpha v)=0
+ \quad\hbox{for every codimension-$m$ cycle $v$ supported on a fibre.}
+ \label{eq-height-admissible}
+\end{equation}
+For algebraically trivial $z$, such extensions exist.  The degree of the
+intersection of two admissible extensions is independent of the
+extensions and of the smooth model.  These are the cited results of
+Kahn, \emph{Refined height pairing}, Definition 2.2, Proposition 2.8,
+Definition 2.10 and (2-9), Propositions 3.6 and 3.8, and Theorem 5.6(a)
+\cite{KahnHeight2024}.  We write this \emph{unsigned geometric height} as
+$h_{\mathrm{geom}}(z,z')$.  Existence uses algebraic equivalence in the
+present application; it does not assume that all homologically trivial
+cycles have numerically trivial extensions.
+
+For the next comparison only, assume $k=\mathbb C$.
+The following cited comparison identifies this geometric height with an incidence pairing.  Put $P=\operatorname{Pic}^{m}_{Y}$, the higher Picard variety
+for incidence equivalence, and let
+$\theta:\operatorname{CH}^{m}_{\mathrm{alg}}(Y)\to P(\overline{\mathbb C(C)})$
+be its Abel--Jacobi map.  Choose a Poincare $m$-cycle on $P\times Y$
+whose induced endomorphism of $P$ is multiplication by $k_Y^m>0$.
+Its transpose induces an isogeny $\lambda_Y^m:P\to P^\vee$.
+The rational homomorphism $\lambda_Y^m/k_Y^m$ is the normalized
+incidence duality; the integer is necessary when a universal cycle
+does not exist with multiplicity one.  With the geometric Poincare
+biextension normalization of the bilinear Neron--Tate pairing,
+\begin{equation}
+ h_{\mathrm{geom}}(z,z')
+ =\frac{1}{k_Y^m}
+    \big\langle\theta z,\lambda_Y^m\theta z'\big\rangle_{\mathcal P}.
+ \label{eq-height-nt-comparison}
+\end{equation}
+This is Chen, \emph{Degeneration of the archimedean height pairing of
+algebraically trivial cycles}, arXiv:2512.22788v1, Theorem 7.9
+(also Theorem 7.19(a),(b)); see Lemma 3.16, Definition 3.17,
+Lemma 3.19 and Remark 7.8 for the normalization and descent
+\cite{ChenHeight2025}. Chen's proof credits the number-field antecedent to K\"unnemann's
+\emph{Higher Picard varieties and the height pairing}, Theorem~8.2;
+that attribution is reported through Chen.
+The complex-function-field comparison in \eqref{eq-height-nt-comparison} is a cited theorem.
+It does \emph{not} use the Griffiths incidence
+conjecture: that conjecture enters Chen's further comparison with the
+Lear extension of the Hodge-theoretic biextension, Theorem 7.19(c).
+
+We use the sign convention of cote 44 by putting
+\begin{equation}
+ \langle z,z'\rangle_G=(-1)^m h_{\mathrm{geom}}(z,z').
+ \label{eq-height-signed}
+\end{equation}
+The pairing $\langle\ ,\ \rangle_{\mathcal P}$ is the degree of the
+extended Poincare biextension; there is no additional factor $1/2$.
+If a convention for the polarization of a quadratic height includes
+that factor, the whole identity, including its right side, is divided
+by $2$.  The assertion here is an identity for the canonical incidence
+duality.  Its identification with a positive polarization requires the
+appropriate primitive signs; no
+positivity of every unmodified higher Picard autoduality is assumed.
+For curves, $k_Y^1=1$ and $\lambda_Y^1$ is the negative of the usual
+principal polarization (Chen, Example 3.20), which checks the sign.
+In arbitrary characteristic \eqref{eq-height-signed} is the signed version of Kahn's
+geometric height.  Formula \eqref{eq-height-nt-comparison}, as cited here, is a comparison
+over complex function fields.  Theorem~\ref{thm-height-incidence} proves its extension to
+arbitrary characteristic separately, by reduction to curves and
+with the finite-extension normalization stated there.  In particular
+the correction theorem does not require descent of a higher
+Picard variety over an imperfect function field.
+
+
+\begin{proof}[Proof of Theorem~\ref{thm-height-incidence}]
+
+Let $k$ be algebraically closed, $C/k$ a smooth projective connected
+curve, and $K=k(C)$.  An incidence Picard variety and its Poincare
+cycle, incidence duality, and the finitely many points being paired
+may first be defined over a finite extension $L/K$.  Compute their
+usual geometric Poincare Neron--Tate pairing over the normalization
+$C_L$ of $C$, and divide its degree by $[L:K]$.  This gives the
+pairing relative to the original base $C$.  All finite extensions,
+including inseparable ones, are normalized by their full degree.
+The Poincare pairing and Kahn's geometric height have the same
+base-change rule: pullback to $C_L$ multiplies their degree by $[L:K]$, including its inseparable factor \cite[Tag~0AYZ]{StacksHeight}.  For the latter this is Proposition 3.9(iv),
+extended to arbitrary regular generic fibres by Theorem 4.14(b)
+of \cite{KahnHeight2024}; thus no resolution of the base-changed
+high-dimensional model is needed.  The normalized number is
+independent of the chosen field of definition: compare over a
+common finite extension.  It is an ordinary Neron--Tate pairing
+on an abelian variety with this usual extension-of-fields
+normalization.
+
+The geometric algebraic-equivalence hypothesis gives the required height domain over the original field as well. A finite extension $L/K$ witnesses that algebraic equivalence. Kahn's Theorem~5.6(a) puts the pulled-back classes in the rational admissible domain. Proper transfer preserves that domain, and for the finite map $q:Y_L\to Y$ one has $q_*q^*z=[L:K]z$. This equality uses the full field degree, with no separability assumption. Dividing by it proves admissibility over $K$; the transfer and base-change statements are Kahn's Propositions~3.9 and~4.12(c), extended in Theorem~4.14(b).
+
+For the $E_{\mathrm{van}}=0$ assertion we need to preserve the rational base curve,
+so descent only to an arbitrary finite separable extension would
+not suffice.  Here is the more precise descent that does suffice.
+Over any perfect field $F$, the incidence Picard variety of
+$Y_{\overline F}$ descends to $F$.  Indeed the universal property
+for incidence homomorphisms supplies, for each
+$\sigma\in\operatorname{Gal}(\overline F/F)$, a unique compatible
+isomorphism from its $\sigma$-twist, and uniqueness supplies the
+cocycle identity.  This datum is continuous: the variety and a
+correspondence realizing its incidence-universal map are defined
+over a finite extension, and its stabilizer acts by their specified
+base change.  Galois descent for abelian varieties is effective.
+The same argument makes the incidence map equivariant, so a cycle
+defined over $F$ has an $F$-rational image.  This is the
+perfect-field descent recorded in Chen, Remark 3.21; Saito's
+incidence construction and duality, Theorem 3.6 and Proposition 4.4,
+apply over algebraically closed fields of arbitrary characteristic
+\cite{SaitoPicard1979}.
+
+In characteristic $p>0$, apply this to
+$F=K^{\mathrm{perf}}$.  Trace a Poincare cycle from a finite Galois
+extension to obtain a rational Poincare cycle over $F$; its induced
+endomorphism is a positive integral multiple of the identity.
+The abelian variety, this cycle, the duality, and the finitely many
+points and identities all descend, by finite presentation \cite[Tag~01ZM]{StacksHeight}, to some
+finite purely inseparable subextension $K_r/K$ of $F/K$.
+When $K=k(t)$ we can enlarge it to
+$K_r=k(t^{1/p^r})$; its smooth projective base is again
+$\mathbb P^1_k$.  This argument avoids asserting an unproved
+descent statement over the imperfect field $k(t)$ itself.
+
+\paragraph{Correspondence reduction.}
+With the finite-extension normalization just specified, \eqref{eq-height-nt-comparison}
+holds over $K=k(C)$ in every characteristic for algebraically
+trivial cycles.  Here is the reduction to the classical curve
+pairing in full.  After a finite extension, algebraic equivalence
+expresses $z$ as a finite sum of terms $\Gamma_*\gamma$, with
+$T$ a smooth projective geometrically connected curve,
+$\gamma=[c_0]-[c_1]\in\operatorname{CH}^1(T)$,
+$c_0,c_1\in T(K)$, and
+$\Gamma\in\operatorname{CH}^m(T\times Y)_{\mathbb Q}$.
+It is enough to prove the identity for one such term, by
+bilinearity.  This is the curve reduction in Kahn's proof of
+Theorem 5.6(a), also used in Chen's proof of Theorem 7.9.
+
+Admissibility is preserved by these correspondences, by Kahn,
+Proposition 3.6 (and Proposition 4.12(c) after alterations).
+The projection formula gives the adjunction
+\begin{equation}
+ h_Y(\Gamma_*\gamma,w)=h_T(\gamma,\Gamma^*w).               \label{eq-height-adjunction}
+\end{equation}
+To make the degree shift explicit, take the closure of $\Gamma$
+in the fibre product of regular models and admissible lifts of
+$\gamma,w$.  Both sides of \eqref{eq-height-adjunction} are the pushforward to $C$ of
+the product of this closure with the two pulled-back lifts,
+formed by refined Gysin maps. A generic correspondence of codimension $m$ has codimension $m$ in this relative fibre product, and codimension $m+1$ in the absolute product of the two total spaces. This extra codimension is the base diagonal; it must be included in the absolute-product computation. More explicitly, let $p_1,p_2$ be the projections from the model fibre product, let $\overline\Gamma$ be the closure, and let $\widetilde\gamma,\widetilde w$ be admissible extensions. Both sides are the degree of
+\[
+ (f_1p_1)_*\bigl((\overline\Gamma\cdot_{p_1}\widetilde\gamma)
+                         \cdot_{p_2}\widetilde w\bigr).
+\]
+For the other order, use $f_1p_1=f_2p_2$, commute the two refined intersections and apply proper pushforward \cite[Tags~0FF6 and~0FFC]{StacksHeight}. The diagonals of the smooth total spaces over $k$ are regular, so these refined products exist even if the fibre product is singular. Kahn's Lemma~3.3 proves this commutation identity; its proof uses no equality of the two codimension indices. The degree shift changes the Chow indices and leaves the refined-intersection identity unchanged. Kahn's Proposition~3.8 states the degree-zero case; the calculation just given supplies the degrees used here. For an arbitrary smooth projective $Y$, the following reduction proves the same adjunction using only the established degree-zero theorem, including its extension to alterations in Kahn's Theorem~4.14(b). Write $i=m$ for the moment and put
+\[
+ S=T\times\mathbb P^{i-1},\qquad
+ \alpha=\gamma\times H^{i-1}\in\CH^i(S)_\Q,
+\]
+where $H$ is the hyperplane class of the projective-space factor.
+Let $\Xi$ be the pullback of $\Gamma^{\mathsf t}$ from $Y\times T$ to $Y\times S$.
+It has codimension $i=\dim S$, hence degree zero in Kahn's convention.
+Direct push-pull, using $\deg H^{i-1}=1$, gives
+\[
+ \Xi^*\alpha=\Gamma_*\gamma,\qquad
+ \Xi_*w=\operatorname{pr}_T^*(\Gamma^*w).
+\]
+Both classes on $S$ are algebraically trivial. The degree-zero adjunction therefore gives
+\[
+ h_Y(\Gamma_*\gamma,w)
+ =h_S\bigl(\gamma\times H^{i-1},\operatorname{pr}_T^*(\Gamma^*w)\bigr)
+ =h_T(\gamma,\Gamma^*w).
+\]
+For the last equality use the smooth model $M_T\times\mathbb P^{i-1}$, where $M_T$ is a regular projective surface model of $T$.
+If $d,e$ are admissible divisor extensions on $M_T$, then
+$d\times H^{i-1}$ and $\operatorname{pr}_{M_T}^*e$ are admissible: expand any vertical cycle by the projective bundle formula and its intersection either contains the zero factor $d$ or $e$ against a vertical divisor, or has the wrong projective-space degree.
+Their intersection degree is $\deg(d e)\deg H^{i-1}=\deg(d e)$.
+This proves the displayed equality without requiring resolution of a model of $Y$ in arbitrary dimension.
+
+For $T$, a regular projective surface model exists in all characteristics \cite[Tags~0BGP and~0C5P]{StacksHeight}.
+At each place, a rational extension of a degree-zero divisor that
+has degree zero on every fibre component computes Neron's local
+pairing by intersection.  This is P\'epin,
+\emph{Neron's pairing and relative algebraic equivalence},
+Definition~2.1.1 and Theorem~2.2.1, pp.~1320 and~1323 \cite{PepinNeron2012}.
+The condition on component degrees is precisely the admissibility
+condition for this surface.  Summing the local identities is the
+global Neron pairing, with normalized valuations and degree on $C$.
+Equivalently, it is the degree of the canonical rational extension
+of the Poincare biextension.  Under the Abel--Jacobi map its
+duality is $\lambda_T^1$, the negative of the theta polarization:
+the transpose of the universal divisor pulls back to the given
+degree-zero divisor on $T$. P\'epin's Theorem~4.1.1, p.~1342, uses the same opposite principal polarization for the induced component pairing. Functoriality of Neron's pairing
+therefore gives, in precisely the normalization of \eqref{eq-height-nt-comparison},
+\begin{equation}
+ h_T(\gamma,\eta)
+ =\langle\operatorname{AJ}\gamma,
+                 \lambda_T^1\operatorname{AJ}\eta\rangle_{\mathcal P}.
+                                                               \label{eq-height-curve-comparison}
+\end{equation}
+This uses the established pairing on curves, not a
+higher-codimension height conjecture or a conjecture on component
+group duality.
+
+Let $a=\operatorname{Pic}(\Gamma):J(T)\to P$ and
+$b=\operatorname{Pic}(\Gamma^{\mathsf t}):P\to J(T)$.
+Saito's functorial incidence-duality identity, Proposition 4.4,
+specializes, since $k_T^1=1$, to
+\begin{equation}
+ k_Y^m\lambda_T^1 b=a^\vee\lambda_Y^m.                    \label{eq-height-duality-natural}
+\end{equation}
+The incidence maps satisfy
+$\theta(\Gamma_*\gamma)=a\operatorname{AJ}\gamma$ and
+$\operatorname{AJ}(\Gamma^*w)=b\theta w$.
+Combining \eqref{eq-height-adjunction}--\eqref{eq-height-duality-natural} and functoriality of the Poincare
+biextension proves
+\[
+\begin{split}
+h_Y(z,w)
+ &=\langle\operatorname{AJ}\gamma,
+                 \lambda_T^1 b\theta w\rangle_{\mathcal P}\\
+ &=\frac1{k_Y^m}\langle\operatorname{AJ}\gamma,
+                 a^\vee\lambda_Y^m\theta w\rangle_{\mathcal P}\\
+ &=\frac1{k_Y^m}\langle\theta z,
+                 \lambda_Y^m\theta w\rangle_{\mathcal P}.
+\end{split}
+\]
+Finally divide by the finite extension degree.  This proves
+\eqref{eq-height-nt-comparison} in the stated generality.  If the traced Poincare cycle
+has multiplicity $N k_Y^m$ instead of $k_Y^m$, its duality is
+$N\lambda_Y^m$, so the normalized expression is unchanged.
+
+The same argument covers complementary, possibly unequal,
+codimensions $i+j=\dim Y+1$.  Choose a Poincare $i$-cycle on
+$\operatorname{Pic}^i_Y\times Y$ of multiplicity $k_Y^i$; its
+transpose gives
+$\lambda_Y^j:\operatorname{Pic}^j_Y\to
+(\operatorname{Pic}^i_Y)^\vee$.  Saito's same Proposition 4.4
+then gives
+\[
+ h_Y(z,w)=\frac1{k_Y^i}
+       \langle\theta_i z,\lambda_Y^j\theta_j w\rangle_{\mathcal P}.
+\]
+Indeed the curve correspondence has codimension $i$, its transpose
+sends codimension $j$ to divisors, and \eqref{eq-height-duality-natural} uses $k_Y^i$.
+This supplies the Neron--Tate comparison for the nonmiddle
+vanishing assertion in Corollary~\ref{cor-height-nonmiddle} as well.
+
+
+\end{proof}
+
+
+
+\begin{corollary}[The radical when the incidence duality is a polarization]\label{cor-height-polarized-trace}
+In the middle-codimension setting of Theorem~\ref{thm-height-incidence}, assume that
+$\rho=(-1)^m\lambda_Y^m/k_Y^m$ is a rational polarization of the incidence variety $P$: some positive integer multiple is the homomorphism of an ample line bundle. Then $h_G$ is positive semidefinite on the geometrically algebraically trivial rational cycle group. At a common finite extension $L/K$ over which the data and the points in question are defined, its radical is the inverse image under $\theta$ of
+\[
+ \bigl(\operatorname{Tr}_{L/k}(P)(k)+P(L)_{\mathrm{tors}}\bigr)\otimes\Q
+       \ \subset\ P(L)\otimes\Q,
+\]
+where the trace notation denotes its image in $P(L)$. The answer is unchanged after further finite field extension and normalization by the full degree. No injectivity of $\theta$ is asserted.
+
+More generally, omit the polarization assumption on all of $P$. Fix a finite extension $L/K$ over which $P$, a pointed rational Poincar\'e family inducing $[k_Y^m]$, and an abelian subvariety $\iota:B\hookrightarrow P$ are defined. Assume only that $\rho_B=\iota^\vee\rho\iota$ is a rational polarization. Put
+\[
+ \mathcal A_B(L)=\{z\in\CH^m(Y_L)_{\mathrm{geom.alg},\Q}:
+                   \theta z\in\iota(B(L)\otimes\Q)\},
+ \qquad \theta_B=\iota^{-1}\theta.
+\]
+Here $\mathrm{geom.alg}$ denotes geometric algebraic triviality. Let $h_{G,L}$ be the signed height computed over the normalized $L$-curve, and set $h_{G,L}^{(K)}=h_{G,L}/[L:K]$. On $\mathcal A_B(L)$ this form is positive semidefinite, and $\theta_B$ induces an isometry
+\[
+ \mathcal A_B(L)/\operatorname{rad}(h_{G,L}^{(K)})
+ \ \simeq\
+ \bigl(B(L)/\operatorname{im}(\operatorname{Tr}_{L/k}(B)(k))\bigr)\otimes\Q,
+\]
+where the right-hand form is $[L:K]^{-1}\langle b,\rho_B b'\rangle_{\mathcal P}$.
+The radical is exactly the inverse image of the rational trace image under $\theta_B$. Thus a polarized summand has this conclusion even when the full incidence form is indefinite.
+\end{corollary}
+\begin{proof}
+Choose a positive integer $N$ and an ample line bundle $\mathcal L$ with $N\rho=\phi_{\mathcal L}$, enlarging that field of definition if necessary. Replacing $N$ by $2N$ and $\mathcal L$ by $\mathcal L\otimes[-1]^*\mathcal L$ makes $\mathcal L$ symmetric while preserving this identity. The geometric Poincar\'e pairing satisfies
+\[
+ \langle a,\phi_{\mathcal L}a\rangle_{\mathcal P}
+       =2\widehat h_{\mathcal L}(a).
+\]
+This is Conrad, Theorem~9.10, author-version p.~34; Theorem~9.15, p.~35, gives positive definiteness after quotienting by the constant trace and torsion \cite{ConradTrace2006}. The height comparison gives
+$h_G(z,z')=\langle\theta z,\rho\theta z'\rangle_{\mathcal P}$.
+Its restriction is therefore positive semidefinite, and its zero-norm vectors are exactly the stated inverse image. For a positive semidefinite bilinear form, zero norm is equivalent to lying in the radical: apply nonnegativity to $z+t z'$ for rational $t$ of either sign.
+
+Both height and pairing over $L$ are divided by the positive number $[L:K]$ when interpreted over $K$. This preserves the sign and zero locus. Conrad's Lemma~9.16, author-version pp.~36--37, makes the maps of trace quotients under further finite extension have finite kernel, including inseparable extensions because the constant field is perfect. After tensoring with $\Q$, the inverse-image description is consequently independent of the finite level. If the incidence variety is first modeled at a finite level of the perfect closure, take its trace and its points at that same level and then a common finite extension for each finite calculation. This uses no literal descent of the incidence variety to the original imperfect field.
+
+For the assertion about $B$, functoriality of the Poincar\'e pairing gives $\langle\iota b,\xi\rangle_{\mathcal P_P}=\langle b,\iota^\vee\xi\rangle_{\mathcal P_B}$. Taking $\xi=\rho\iota b'$ in this identity, the comparison gives
+\[
+ h_{G,L}^{(K)}(z,z')=[L:K]^{-1}
+       \langle\theta_Bz,\rho_B\theta_Bz'\rangle_{\mathcal P}.
+\]
+Apply the same symmetric-ample normalization and Conrad's theorem to $\rho_B$. They give positive semidefiniteness and the stated radical. To prove that the quotient map is onto, let $\mathcal C$ be the assumed Poincar\'e family. For $b\in B(L)$ the geometrically algebraically trivial rational cycle
+$z_b=(\mathcal C_{\iota b}-\mathcal C_0)/k_Y^m$ satisfies $\theta_Bz_b=b$. Extending this construction rationally proves surjectivity onto $B(L)\otimes\Q$. The displayed pairing identity then gives the isometry after quotienting by its radical. This step uses the field of definition of the pointed family and makes no further descent assertion.
+\end{proof}
+
+\section{Full incidence signs and primitive components}\label{sec-height-incidence-signs}
+This section proves Theorem~\ref{thm-height-incidence-signs} by computing the divisor that defines each incidence homomorphism.
+
+Write $0\in E(k)$ for the origin and, on $E_t\times E_x$, set
+$\mathcal P_{t,x}=[\Delta_{t=x}]-[t=0]-[x=0]$. This is normalized to be trivial on each origin section. For the projection
+$q:E_t\times E_s\times E_x\to E_t\times E_s$, expansion of the intersection gives
+\begin{equation}
+ q_*(\mathcal P_{t,x}\mathcal P_{s,x})
+       =[\Delta_{t=s}]-[t=0]-[s=0]=\mathcal P_{t,s}.
+ \label{eq-height-poincare-compose}
+\end{equation}
+Indeed, the two diagonal factors contribute $\Delta_{t=s}$. A diagonal against the other parameter's origin contributes the corresponding origin axis with a minus sign; a diagonal against $x=0$ contributes its own parameter's origin with a minus sign. The two products of a parameter-origin divisor with $x=0$ contribute back one of each origin axis. The product of both parameter-origin divisors has zero pushforward because its image has smaller dimension, and $[x=0]^2=0$. The remaining total is exactly \eqref{eq-height-poincare-compose}. The computation is integral in every characteristic.
+
+The projective-bundle formula gives
+\[
+ \CH^2(E\times\mathbb P^1\times\mathbb P^1)
+ =\Pic(E)h_1\oplus\Pic(E)h_2\oplus\Z h_1h_2.
+\]
+The three degrees in this decomposition are constant in connected algebraic families. Consequently its algebraically trivial subgroup is precisely
+$\Pic^0(E)h_1\oplus\Pic^0(E)h_2$. The displayed family in Theorem~\ref{thm-height-incidence-signs} parametrizes this entire group with multiplicity one. Since $h_1^2=h_2^2=0$, its incidence divisor on two copies of $E^2$ is
+\begin{equation}
+ I(t,s)=\mathcal P_{t_1,s_2}+\mathcal P_{t_2,s_1}.
+ \label{eq-height-product-incidence}
+\end{equation}
+This is the homomorphism with matrix
+$B=\left(\begin{smallmatrix}0&\lambda_E\\\lambda_E&0\end{smallmatrix}\right)$.
+
+Here is also a verification that the calculation is on the incidence quotient itself. Saito's universal property gives
+$a:E^2\to P^2(V)$ from the family, and its transpose divisor-valued tests give
+$b:P^2(V)\to(E^2)^\vee$ with $ba=B$ \cite[Proposition~3.4, Theorem~3.6 and \S4.1]{SaitoPicard1979}. Since $B$ is an isomorphism, $B^{-1}b$ is a left inverse to $a$, so $a$ has trivial scheme-theoretic kernel. The family parametrizes every algebraically trivial Chow class, so $a$ is surjective. Therefore $a$ is an isomorphism. In particular no connected kernel remains to remove.
+
+The line bundle $\mathcal P$ on the abelian surface $E^2$ represents $B$: its theorem-of-the-square biextension is \eqref{eq-height-product-incidence}. On the diagonal its degree is $-2$, because the diagonal has trivial normal bundle and the two origin axes each meet it once. Pulling back on the antidiagonal changes $\mathcal P$ to its inverse, so the degree is $2$. Ample bundles have positive degree on every elliptic curve. Thus neither sign of this bundle is ample. These are degrees of the representing line bundle; pulling the associated biextension back along its own parameter diagonal doubles them. This distinction explains why there is no extra factor $1/2$ in Theorem~\ref{thm-height-incidence}. In characteristic two, multiplication by two is an isogeny and $[-1]$ is not the identity morphism of an elliptic curve; the degree computation remains unchanged.
+
+For the first summand family alone, the incidence divisor is zero since $h_1^2=0$. Its incidence with the second family is $\mathcal P$, which is nondegenerate by \eqref{eq-height-poincare-compose}. Thus vanishing of a family's self-incidence cannot replace vanishing against every test family.
+
+For $E^3$, let $b_+=a_2+a_3$ and $b_-=a_2-a_3$. In the Chow ring of the last two factors,
+\[
+ b_+^2=2a_2a_3,\qquad b_-^2=-2a_2a_3,
+       \qquad b_+b_-=0.
+\]
+Together with \eqref{eq-height-poincare-compose}, these give $2\mathcal P$, $-2\mathcal P$ and zero for the three incidence divisors. If
+$a:E^2\to P^2(E^3)$ is induced by the two families, the transpose tests compose with it as
+$\operatorname{diag}(2\lambda_E,-2\lambda_E)$. This is an isogeny in every characteristic, hence $a$ has finite kernel. The normalized incidence duality of $P^2(E^3)$ pulls back to exactly this matrix: Saito's transpose identity multiplies it by the positive Poincar\'e-cycle multiplicity before normalization \cite[Proposition~4.4 and Corollary~4.5]{SaitoPicard1979}. An everywhere positive or everywhere negative form could not have this pullback.
+
+Finally let $\alpha\in H^1(E_1,\Q_\ell)$ and $h=a_1+a_2+a_3$. The normalized Poincar\'e class has mixed component in $H^1(E_t)\otimes H^1(E_1)$. Since $\alpha a_1=0$,
+\[
+ L_h\alpha=\alpha(a_2+a_3),\qquad
+ L_h\bigl(\alpha(a_2-a_3)\bigr)=0.
+\]
+The first is a lower-degree Lefschetz component; the second is primitive in middle degree three. This proves every assertion of Theorem~\ref{thm-height-incidence-signs} and locates precisely the primitive qualification that the full form needs.
+
+
+\section{The top incidence variety and a singular axis}\label{sec-height-fixed-parts}
+This section proves a surjectivity statement for the top incidence variety that needs no Lefschetz inverse, Theorem~\ref{thm-height-cubic-axis}, and the version of that theorem for regular representatives.
+
+\begin{proposition}[Top-target restriction without a Lefschetz inverse]\label{prop-height-top-restriction}
+Let $X/k$ be smooth projective of dimension $n\ge3$ over an algebraically closed field, and let $j:Y\hookrightarrow X$ be a smooth hyperplane section. Then
+\[
+ j^*:P^{n-1}(X)\longrightarrow P^{n-1}(Y)=\Alb(Y)
+\]
+is surjective. If the universal regular algebraic representative $\operatorname{Ab}^{n-1}(X)$ of algebraically trivial codimension-$(n-1)$ cycles exists, restriction also induces a surjection
+\[
+ \operatorname{Ab}^{n-1}(X)\longrightarrow\Alb(Y).
+\]
+In particular this second conclusion holds when $n=3$, by the existence theorem for codimension-two representatives. No algebraic Lefschetz lowering operator is assumed.
+\end{proposition}
+\begin{proof}
+Weak Lefschetz in degree one makes
+$\Pic^0(X)_{\mathrm{red}}\to\Pic^0(Y)_{\mathrm{red}}$
+an isogeny: its prime-to-characteristic rational Tate-module map is an isomorphism. The Picard--Albanese map
+\[
+ \Pic^0(Y)_{\mathrm{red}}\longrightarrow\Alb(Y),\qquad
+ D\longmapsto\operatorname{alb}_Y(h_Y^{n-2}D)
+\]
+is an isogeny associated with the ample class; this is the isogeny in the proof of Kahn's Lemma~6.1, (6-1), p.~1072 \cite{KahnHeight2024}. Their composite is therefore surjective. But this composite is induced by the family of cycles $h^{n-2}D$ on $X$, followed by restriction to $Y$. Incidence functoriality factors it through $P^{n-1}(X)$. Hence the displayed restriction has full image. The identification of the top incidence variety with the Albanese is part of Saito's construction \cite[Theorem~3.6]{SaitoPicard1979}. The argument uses only ordinary Picard--Albanese duality.
+
+For the second assertion, the regular homomorphism $\operatorname{alb}_Y\circ j^*$ factors through the assumed universal regular representative. The Poincar\'e divisor family on $\Pic^0(X)\times X$, multiplied by $h^{n-2}$, induces a homomorphism from $\Pic^0(X)_{\mathrm{red}}$ to that representative. Its composite to $\Alb(Y)$ is the surjective map just computed. Therefore the intervening map from $\operatorname{Ab}^{n-1}(X)$ is surjective. When $n=3$, existence is Murre's theorem, also included in Achter--Casalaina-Martin--Vial, Theorem~6.1, p.~114 \cite{ACMVRegular2023Height}. No existence assertion in higher codimension is needed.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-height-cubic-axis}]
+The six derivatives of the cubic equation are
+\[
+ 3x_0^2,\ 3x_1^2,\ 3x_2^2,\ 2x_3x_4,\ x_3^2+3x_4^2,\ 3x_5^2.
+\]
+In characteristic five their simultaneous vanishing would force all six coordinates to be zero. Hence $X$ is smooth. Weak Lefschetz gives $H^3(X)=H^3(\mathbb P^5)=0$. The identity correspondence of $X$ is therefore zero on $H^3$, so it induces zero on $P^2(X)$ up to isogeny \cite[Lemma~13.2]{TomeIIB}, and $P^2(X)=0$.
+
+At a finite parameter the member has equation
+\[
+ x_0^3+x_1^3+x_2^3+x_3^2x_4+(1+t^3)x_4^3=0.
+\]
+The derivative test shows smoothness when $1+t^3\ne0$ and a single singular point when $1+t^3=0$. At infinity, $x_4=0$, the member is a cone over the smooth Fermat cubic surface in the other four coordinates, with one singular vertex. A reducible hypersurface in $\mathbb P^4$ has components meeting in dimension at least two, where its product equation is singular; a repeated component is singular along a dimension-three set. Thus every member here is geometrically integral. The two equations of the axis form a regular sequence on $X$, so its blowup is the incidence family of this pencil and has exactly these fibres. The axis is the cone over the stated smooth plane cubic $E$ with vertex $v=[0:0:0:1:0:0]$, and is singular there.
+
+The vertex $v$ is a smooth point of the generic threefold $Y$. Blow it up, writing $r:\widehat Y\to Y$ and $D\simeq\mathbb P^2$ for the exceptional divisor. The strict transform $s:S\hookrightarrow\widehat Y$ of the cone is a smooth $\mathbb P^1$-bundle $\pi:S\to E_K$. On the chart $x_3=1$, the local equation is
+\[
+ u_0^3+u_1^3+u_2^3+v_4+(1+t^3)v_4^3=0.
+\]
+The $u_j$ are regular local parameters and $v_4$ has order three, with initial form $-\sum u_j^3$. Thus the hyperplane divisor $v_4=0$ has multiplicity three at the vertex, and
+\[
+ [S]=r^*H-3D.
+\]
+On a ruling fibre $\ell$, $r^*H\cdot\ell=D\cdot\ell=1$. Consequently
+\begin{equation}
+ \deg N_{S/\widehat Y}|_\ell=1-3=-2.
+ \label{eq-height-cubic-normal}
+\end{equation}
+
+The ruling gives a correspondence $\Gamma\in\CH^2(E_K\times Y)$ with actions
+\[
+ \Gamma_*=r_*s_*\pi^*,\qquad
+ (\Gamma^{\mathsf t})_*=\pi_*s^*r^*.
+\]
+The blowup at a point adds one discrete exceptional-line summand to $\CH^2(Y)$, by localization and the projective-bundle formula \cite[Tags~02RX and 02TX]{StacksHeight}. Its coefficient is detected by intersection with $D$ and is constant in connected algebraic families. It has no algebraically trivial part. Thus for $d\in\Pic^0(E)$,
+$r^*r_*s_*\pi^*d=s_*\pi^*d$. The self-intersection and projection formulas give
+\[
+ (\Gamma^{\mathsf t})_*\Gamma_*d
+  =\pi_*\bigl(c_1(N_{S/\widehat Y})\pi^*d\bigr)=-2d,
+\]
+by \eqref{eq-height-cubic-normal}. Incidence functoriality therefore gives
+$\Pic^0(E)\to P^2(Y)\to\Pic^0(E)$ with composite $[-2]$. Identify $\Pic^0(E)$ with $E$ using an origin. The first map has finite kernel and nonzero elliptic image, which is a direct factor up to isogeny and lies in the constant trace. The correspondences are defined over $K$; the incidence objects and induced maps can be interpreted over a finite purely inseparable level on which the incidence data are defined, as in Theorem~\ref{thm-height-incidence}. This proves the theorem. The assertion concerns a constant abelian factor, not a nonzero rational group of constant points over $\overline{\mathbf F}_5$.
+\end{proof}
+
+\begin{corollary}[The cubic example for regular representatives]\label{cor-height-cubic-regular}
+For the cubic fourfold and pencil of Theorem~\ref{thm-height-cubic-axis}, the universal regular codimension-two representatives satisfy $\operatorname{Ab}^2(X)=0$, whereas there are homomorphisms over $K=k(t)$ itself
+\[
+ E_K\longrightarrow\operatorname{Ab}^2(Y/K)\longrightarrow E_K
+\]
+whose composite is $[-2]$. In particular the $K/k$-trace of $\operatorname{Ab}^2(Y/K)$ has a nonzero elliptic image up to isogeny, although the ambient representative is zero.
+\end{corollary}
+\begin{proof}
+The representatives exist by Achter--Casalaina-Martin--Vial, Theorem~6.1, p.~114 \cite{ACMVRegular2023Height}. Their Lemma~4.7 and Proposition~5.1 give a miniversal cycle and surjectivity of the universal regular map. For $X/k$, choose a prime $\ell$ different from the characteristic and prime to that cycle's degree. Their Proposition~8.2, p.~120, with its setup on p.~119, gives the injection of its rational Tate module into $H^3(X,\Q_\ell(2))$. Weak Lefschetz for $X\hookrightarrow\mathbb P^5$ makes this cohomology group zero. Hence the abelian variety $\operatorname{Ab}^2(X)$ has dimension zero and is zero.
+
+The ruling correspondence $\Gamma$ constructed in the preceding proof is defined over $K$. The family interpretation and universal property are those of Achter--Casalaina-Martin--Vial, Definitions~1.3, p.~92, and~1.7--1.8, p.~94 \cite{ACMVRegular2023Height}. Its pointed family $b\mapsto\Gamma_*([b]-[0])$ induces a morphism $E_K\to\operatorname{Ab}^2(Y/K)$ sending the origin to zero, hence a homomorphism. The divisor-valued map
+\[
+ z\longmapsto (\Gamma^{\mathsf t})_*z\in\Pic^0(E_K)
+\]
+is regular: in a smooth parameter family, proper pushforward and refined pullback of its cycle give a family of divisors, and its class defines the Picard morphism. The universal regular property therefore factors this map through $\operatorname{Ab}^2(Y/K)$. The intersection computation in \eqref{eq-height-cubic-normal} gives $(\Gamma^{\mathsf t})_*\Gamma_*d=-2d$ on $\Pic^0(E_K)$, so the two induced homomorphisms have composite $[-2]$. Equality may be checked after algebraic closure; both maps are defined over $K$.
+
+The first map has finite kernel and an elliptic image. Since its source is the constant abelian variety $E_K$, the universal property of the $K/k$-trace places this image in the trace. The second map splits it up to isogeny. This proves the assertion over $K$ without a base-change identification of algebraic representatives along an inseparable extension.
+\end{proof}
+
+\section{The vertical intersection matrix}
+This section proves the correction formula and its exact admissibility criterion.
+
+\begin{lemma}[The radical obstruction]\label{lem-height-radical}
+Let $W$ be the full space of numerical vertical cycles in a smooth projective $2m$-fold over a curve, and let $R=\rad W$. An extension $\alpha$ can be corrected by a vertical rational class to annihilate $W$ if and only if $\alpha R=0$. If $D_1,\ldots,D_r$ lift a basis of $W/R$, the correction is
+\[
+ \alpha^h=\alpha-\sum_i(G^{-1}a)_iD_i,
+ \quad G_{ij}=D_iD_j,\quad a_i=\alpha D_i.
+\]
+For two such extensions, $\alpha^h\beta^h=\alpha\beta-a^{\mathsf t}G^{-1}b$. For a smaller correction space, this is an intersection formula; it is a height formula only after orthogonality to all remaining vertical classes is verified.
+\end{lemma}
+\begin{proof}
+Adding an element of $W$ does not change pairing with $R$, proving necessity. If $\alpha R=0$, the displayed correction has zero pairing with every basis vector of $W/R$ and with $R$, hence with $W$. Nondegeneracy of the quotient makes $G$ invertible. Expanding the product and using the two orthogonality identities gives the scalar formula. These arguments also prove independence of choices modulo the radical.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-height-correction}]
+
+The space $N^m(M)_{\mathbb Q}$ is finite dimensional, with dimension
+at most the $2m$-th $\ell$-adic Betti number
+($\ell\ne\operatorname{char}k$).  To see the bound precisely, take
+any finite numerically independent set of rational cycle classes.
+The definition of numerical equivalence supplies complementary
+cycles whose rational intersection matrix has full rank.  Its
+nonzero minor remains nonzero over $\mathbb Q_\ell$, so the cycle
+classes are linearly independent over $\mathbb Q_\ell$ in
+$H^{2m}(M,\mathbb Q_\ell(m))$.  This bounds every such finite set.
+Hence every $V_s$ is finite dimensional and its quotient by the
+radical has a nondegenerate symmetric form.
+The matrix $G_s$ is therefore invertible.
+
+Two cycles supported on distinct fibres have intersection zero.
+For a smooth fibre $i:F\hookrightarrow M$, every vertical cycle is
+$i_*u$, and the self-intersection formula gives
+\[
+ (i_*u)(i_*v)=i_*\bigl(uv\,c_1(N_{F/M})\bigr)=0,
+\]
+since $N_{F/M}$ is trivial.  Thus all smooth-fibre classes lie in the
+radical of the full vertical space $V=\sum_sV_s$.  Moreover
+$\bigoplus_s V_s/R_s\to V/\operatorname{rad}V$ is an isomorphism:
+surjectivity is immediate, and a relation among the summands pairs
+separately with each $V_s$, forcing each term to be radical.  The same
+argument identifies the radical of $V$ with the sum of the $R_s$ and
+the smooth-fibre spaces.  Only finitely many singular fibres occur.
+
+Set $\alpha=\pi^*Z$, $\beta=\pi^*Z'$.  By the cited existence theorem,
+choose an admissible extension $\alpha_0$ of $z$.  Localization for Chow groups \cite[Tag~02RX]{StacksHeight} shows that
+$\alpha-\alpha_0$ is represented by a finite sum of fibre-supported
+cycles.  Consequently $\alpha r=0$ for every $r\in\operatorname{rad}V$:
+the $\alpha_0$ term vanishes by admissibility and the difference term
+vanishes by the definition of the radical.  This proves in particular
+that $a_s(Z)$ does not depend on the choices modulo $R_s$.
+
+For the column $c_s=G_s^{-1}a_s(Z)$ define actual Chow classes
+\[
+ w_Z=\sum_{s,i}(c_s)_iD_{s,i},\qquad
+ \alpha^h=\alpha-w_Z.
+\]
+They satisfy $\alpha^h D_{s,j}=0$ for every $s,j$, and $\alpha^h r=0$
+for every vertical radical class $r$.  Thus $\alpha^h$ is admissible
+and still restricts to $z$.  Apply the identical construction to
+$\beta$, obtaining $w_{Z'}$ and $\beta^h$.
+
+Orthogonality to $V$ gives
+\[
+ \deg(\alpha\beta)=\deg(\alpha^h\beta^h)+\deg(w_Zw_{Z'}),\qquad
+ \deg(w_Zw_{Z'})=\sum_s a_s(Z)^{\mathsf t}G_s^{-1}a_s(Z').
+\]
+The first term is $h_{\mathrm{geom}}(z,z')$ by Kahn\textquotesingle s construction \cite[Definition~2.10]{KahnHeight2024};
+the projection formula gives $\deg(\alpha\beta)=\deg_X(ZZ')$.
+Equation \eqref{eq-height-signed} proves
+Theorem~\ref{thm-height-correction}; over $\mathbb C$ also apply
+\eqref{eq-height-nt-comparison}.  A change of basis $D_s\mapsto T D_s$ replaces $G_s$ by $T G_s T^{\mathsf t}$ and each column $a_s$ by $T a_s$, leaving the scalar unchanged; replacing a representative by a radical class has already
+been handled.  This also proves the asserted choice independence.
+
+\end{proof}
+
+\begin{corollary}[Nonmiddle vanishing]\label{cor-height-nonmiddle}
+For a hyperplane pencil on a smooth projective $n$-fold with smooth axis and smooth geometrically connected generic member, let $Z,Z'$ have codimensions $i,j$ with $i+j=n$ and $i\ne j$. If their generic restrictions are geometrically algebraically trivial, their ambient intersection and geometric height are both zero.
+\end{corollary}
+\begin{proof}
+
+For the hyperplane pencil in the original theorem, in its notation
+$i+j=\dim X$, if $i\ne j$, one of $2i,2j$
+is strictly less than $\dim X$.  Weak Lefschetz makes restriction in
+that degree injective \cite[XIV, Corollary~3.3 and its purity discussion]{SGA4IIIHeight}.  Algebraic triviality on $Y$ therefore makes
+one original cycle homologically trivial on $X$.  Its pullback to
+$M$ is admissible and has zero intersection with every complementary
+cycle.  The geometric height and the raw intersection are both zero.
+This proves the vanishing recorded in the margin of scan 004, with
+Theorem~\ref{thm-height-incidence}.  The correction issue is concentrated
+in the middle case.
+
+
+\end{proof}
+
+\section{The actual vertical form of an ordinary node}
+This section computes the local form on algebraic cycles, including its normalization.
+\begin{lemma}\label{lem-height-node}
+
+Let $m\ge1$, and let $f:M\to C$ have smooth projective total space of dimension
+$2m$ over an algebraically closed field of characteristic different
+from $2$.  Suppose $F_s$ is smooth except for one ordinary double
+point $p_s$.  Blow up $p_s$ in $M$.  The exceptional divisor is
+$E_s\simeq\mathbb P^{2m-1}$, and its intersection with the strict
+transform $\overline F_s$ is the smooth quadric
+$Q_s\simeq Q^{2m-2}$.  Choose its two middle ruling classes $a,b$.
+For $m=1$, $Q_s$ consists of two reduced points and $a,b$ are their
+classes; the smooth strict transform $\overline F_s$ may be disconnected.
+
+For an $m$-dimensional cycle $D$ supported on $F_s$, take its strict
+transform $\overline D=\overline i_*d$ and write
+\begin{equation}
+ j^*d=u a+v b\quad\hbox{in }\operatorname{CH}^{m-1}(Q_s)_{\mathbb Q},
+ \qquad \nu_s(D)=u-v.                                      \label{eq-height-defect}
+\end{equation}
+Here $j:Q_s\hookrightarrow\overline F_s$ and
+$\overline i:\overline F_s\hookrightarrow\operatorname{Bl}_{p_s}M$.
+Then for any two such cycles
+\begin{equation}
+ \boxed{\quad\deg_M(DD')=(-1)^m\nu_s(D)\nu_s(D').\quad}       
+ \label{eq-height-node-form}
+\end{equation}
+The functional $\nu_s$ is well defined on $V_s$ up to simultaneous
+change of sign.  Thus $V_s/R_s$ is either zero or one dimensional.
+If it is nonzero, a rational cycle $D_s$ can be normalized by
+$\nu_s(D_s)=1$, and then $D_s^2=(-1)^m$.
+
+\end{lemma}
+\begin{proof}
+
+Write $p:\widetilde M\to M$ for this blowup, $E$ for its exceptional
+divisor, and $h=c_1(\mathcal O_E(1))$.  The Chow group of a split smooth even-dimensional quadric in its middle degree is freely generated by the two ruling classes. Here is the needed cell calculation. For $Q^{2r}:x_0y_0+\sum_{i=1}^r x_iy_i=0$, the open set $x_0\ne0$ is $\mathbb A^{2r}$. Its complement consists of the $y_0$-vertex and an affine-line bundle over $Q^{2r-2}$. Starting with the two points of $Q^0$, this gives one affine cell in every dimension and two in dimension $r$. Localization \cite[Tag~02RX]{StacksHeight} therefore gives at most two middle generators. The two ruling classes are independent by the intersection matrix computed next, whose determinant is $1$ or $-1$; they are the two middle generators.  Their elementary intersection table is
+\begin{equation}
+ \begin{gathered}
+ a+b=h^{m-1}|_Q,\qquad
+ \deg(a h^{m-1})=\deg(b h^{m-1})=1,\\
+ a^2=b^2=\frac{1+(-1)^{m-1}}2,\qquad
+ ab=\frac{1-(-1)^{m-1}}2.
+ \end{gathered}                                             \label{eq-height-ruling-form}
+\end{equation}
+For completeness, if $P^{r}\subset Q^{2r}$ is a maximal plane, its normal bundle has total Chern class $(1+h)^{r+1}/(1+2h)$, from the normal sequence in projective space. Its self-intersection is the coefficient of $h^r$, namely $(1+(-1)^r)/2$. A linear section degenerates to one plane from each ruling, so $h^r=a+b$; intersecting with a ruling plane gives the other entry. This proves the table for $r=m-1\ge1$ in every characteristic. For $m=1$ the two point classes are orthogonal idempotents and the same table holds directly.
+
+Put $\delta_D=u+v$.  The restriction of $\overline D$ to $E$ is
+$\delta_Dh^m$, because each ruling plane has degree one in $E$.
+The blowup is an isomorphism away from the point \cite[Tag~02OS]{StacksHeight}. Localization \cite[Tag~02RX]{StacksHeight} and the projective-space Chow formula \cite[Tag~02TX]{StacksHeight} show that its pushforward kernel in codimension $m$ is generated by $E^m$: a class with zero pushforward restricts to zero off $E$, hence comes from the one-dimensional group $\CH_m(E)$, and $p_*p^*=1$ by the projection formula.  Therefore $p^*D-\overline D=cE^m$.
+The restriction of $p^*D$ to $E$ is zero, since it factors
+through the positive-codimension Chow group of a point.  Since
+$E|_E=-h$, we obtain
+\begin{equation}
+ p^*D=\overline D+(-1)^{m+1}\delta_D E^m.                   \label{eq-height-point-blowup}
+\end{equation}
+Here $\mathcal O_E(E)=\mathcal O_E(-1)$ is \cite[Tag~02OS]{StacksHeight}; the self-intersection identity is the excess formula \cite[Tag~0FV7]{StacksHeight}, applied to the immersion pulled back along itself. The displayed calculation fixes the sign.
+
+The nodal fibre has multiplicity two at $p_s$, so
+$p^*F_s=\overline F_s+2E$.  Because a fibre divisor restricts
+trivially to a fibre,
+\[
+ N_{\overline F_s/\widetilde M}=\mathcal O_{\overline F_s}(-2Q).
+\]
+Consequently
+\begin{equation}
+ \deg(\overline D\,\overline D')=-2\deg_Q((ua+vb)(u'a+v'b)).
+ \label{eq-height-strict-fibre-form}
+\end{equation}
+Furthermore $E^{2m}=-1$ and
+$\deg(\overline D E^m)=(-1)^{m-1}\delta_D$.  On expanding
+$\deg(p^*D\,p^*D')$ with formulas \eqref{eq-height-point-blowup}--\eqref{eq-height-strict-fibre-form}, the two cross terms and
+the exceptional square contribute $\delta_D\delta_{D'}$ in total.
+Thus, more explicitly,
+\[
+ \deg(DD')=(u+v)(u'+v')-2\deg_Q((ua+vb)(u'a+v'b))
+          =(-1)^m(u-v)(u'-v').
+\]
+This proves the claimed formula without a local factor $1/2$.
+
+Strict transforms can change under rational equivalence by cycles
+supported on $Q$.  For $m\ge2$, their restrictions to $Q$ add
+multiples of $h^{m-1}=a+b$, since
+$N_{Q/\overline F_s}=\mathcal O_Q(-1)$ and
+$\operatorname{CH}^{m-2}(Q)$ is generated by $h^{m-2}$.
+For $m=1$ the possible correction group is
+$\operatorname{CH}^{-1}(Q)=0$; equivalently, there are no
+one-dimensional cycles supported on the two-point scheme $Q$.
+Hence $u-v$ is unchanged.  Independently, the formula just proved implies
+that a numerically zero vertical class has $\nu_s(D)^2=0$ and hence
+$\nu_s(D)=0$; it descends to $V_s$.  The radical is exactly its
+kernel whenever its image is nonzero, and otherwise the entire
+form is zero.  Scaling any cycle with nonzero $\nu_s$ proves the
+last assertion.  Interchanging the two rulings changes all $\nu_s$
+by a common sign and leaves every formula unchanged.
+\end{proof}
+
+\subsection{Vertical pairings over an integral fibre and the numerical Hodge inequalities}
+
+A product of the quadric pencil in Theorem~\ref{thm-height-quadric} with a smooth projective variety realizes its full numerical intersection pairing as a local vertical form. This treats the more general fibration question in the margin of cote~44. For a positive-dimensional factor the singular locus of the fibre has positive dimension.
+
+For a smooth projective $d$-fold $Y$ over an algebraically closed field, write $N^a(Y)$ for cycles of codimension $a$ with rational coefficients modulo numerical equivalence. If $Y\to C$ is a fibration over a smooth curve and $s\in C$, let $V_s^a(Y)$ be the subspace of $N^a(Y)$ spanned by cycles supported on the fibre over $s$. Write $\overline V_s^a(Y)$ for its quotient by the annihilator of $V_s^{d-a}(Y)$ under degree of intersection. Multiplication by a divisor carries annihilators to annihilators by the projection formula. Thus the graded quotient has a Lefschetz operator for every polarization.
+
+\begin{theorem}\label{thm-height-universal-vertical}
+Let $M\to\mathbb P^1$ be the split quadric fourfold pencil of Theorem~\ref{thm-height-quadric} after blowup of its smooth axis, and $s$ one of its two singular parameters. Choose one of the planes $P$ over a ruling line in the quadric base of the cone $F=M_s$. For every smooth projective connected $T$ of dimension $n$ and every integer $a$, exterior product induces an isomorphism
+\[
+     N^{a-2}(T)\ \longrightarrow\ \overline V_s^a(M\times T),
+             \qquad z\longmapsto[P]\times z .
+\]
+The group on the left is zero outside its usual range. These isomorphisms preserve the complementary intersection pairings. For a product polarization $h=\mathrm{pr}_M^*h_M+\mathrm{pr}_T^*h_T$ the induced operator on the left is multiplication by $h_T$. The assertions hold in every characteristic.
+\end{theorem}
+\begin{proof}
+The blowup along the pencil axis restricts on each member to the blowup of an effective Cartier divisor. Thus the special member is the original projective cone $F$ over a split quadric surface. The open complement of its vertex is a line bundle over $\mathbb P^1\times\mathbb P^1$. For its product with $T$ the Chow localization sequence, homotopy invariance and the projective bundle formula show that the cycles on $F\times T$ are spanned by exterior products. Indeed the open classes are generated by the inverse images of products of the linear cells of the quadric with cycles on $T$. The closures of these classes and the classes on the vertex times $T$ lift all generators. This gives exterior-product spanning on pushing into $M\times T$ as well.
+
+On $M$, a supported codimension-one cycle is a multiple of $F$. The fibre divisor has trivial restriction to $F$, so it pairs to zero with every complementary supported class. There are no supported codimension-zero classes. By symmetry, the graded quotient on $M$ can only occur in codimension two. In that degree the cones over the two rulings span by the preceding description. Their difference of ruling coefficients gives the vertical pairing, and a single plane has square $+1$. For clarity in characteristic two, the two ruling planes $P,P'$ have sum equal to a hyperplane section of $F$, which pairs to zero with any vertical cycle. The strict transform of $P$ has square $+1$: writing $\pi:M\to Q^4$ for the blowup and $L=P\cap B$ for its ruling line on the axis $B=Q^2$, its class is $\pi^*[P]-j_*q^*[L]$ in the blowup formula, with exceptional projection $q$ and inclusion $j$. The two summands are orthogonal and its square is $\deg_{Q^4}[P]^2-\deg_B[L]^2=1-0$. Here $N_{P/Q^4}$ has Chern class $(1+H)^3/(1+2H)$ by the normal sequence, so $c_2=H^2$ in any characteristic. This also gives the same conclusion in odd characteristic without the local normal form.
+
+Two exterior supported classes have nonzero intersection degree only when the codimensions in each factor are complementary. The preceding computation on $M$ then gives exactly the numerical intersection of their coefficients of $P$ on $T$. The pairing between $N^b(T)$ and $N^{n-b}(T)$ is nondegenerate by the definition of numerical equivalence. It follows that the stated map is an isomorphism and preserves pairings. Multiplying $P$ by $h_M$ gives a class in the zero complementary quotient in codimension three on $M$. Only the $h_T$ term acts on the image.
+\end{proof}
+
+\begin{corollary}\label{cor-height-vertical-hodge-test}
+The signed vertical form at an integral fibre can have both signs. Moreover, over any fixed algebraically closed field, positivity of the signed form on the middle primitive vertical quotient of the preceding product families for all even-dimensional $T$ and all product polarizations is equivalent to the numerical Hodge standard inequalities in every codimension on all smooth projective varieties over that field.
+\end{corollary}
+\begin{proof}
+On $T=\mathbb P^1\times\mathbb P^1$ the sum and difference of the two ruling classes have squares $2$ and $-2$. Their products with $P$ therefore give both signs in the single integral fibre $F\times T$. For $n=2r$, the middle vertical group is $N^r(T)$ and its signed form is $(-1)^{r+2}=(-1)^r$ times the degree pairing. The primitive group is precisely the kernel of $h_T$ there.
+
+For the converse in every degree take a smooth projective $n$-fold $S$, $j\le n/2$, an ample rational $h_S$, and $0\ne x\in N^j(S)$ such that $h_S^{n-2j+1}x=0$. Put $k=n-2j$, $T=S\times\mathbb P^k$, and write $y$ for the hyperplane class on the projective space. The numerical projective bundle formula follows by pushing powers of $y$ to $S$. In particular
+\[
+     z=\sum_{i=0}^k(-1)^i h_S^{k-i}x\,y^i
+\]
+is nonzero by its $y^k$ coefficient. It is a middle class and $(h_S+y)z=0$ by cancellation of consecutive terms. Only terms with $y$-exponents summing to $k$ contribute to its square. Consequently
+\[
+   (-1)^{j+k}\deg_T z^2=(k+1)(-1)^j\deg_S(x^2h_S^{n-2j}).
+\]
+The asserted middle positivity is exactly what gives the strict inequality on the right. In the other direction apply the numerical inequalities directly in the middle of each $T$. This argument concerns numerical primitive groups throughout; comparison with a cohomological primitive group requires the corresponding comparison of equivalences and Lefschetz operators.
+\end{proof}
+
+\section{When the correction vanishes}
+This section proves the vanishing-cycle dichotomy and discusses a separate specialization criterion.
+\begin{proof}[Proof of Theorem~\ref{thm-height-lefschetz}]
+
+The correction formula in Theorem~\ref{thm-height-lefschetz} follows from Theorem~\ref{thm-height-correction} and $G_s=((-1)^m)$.
+The local specialization sequence at a node is Deligne, \emph{Weil I},
+(4.1), or in etale notation (4.3.3) \cite{DeligneWeil}. Its homology dual identifies
+the image of the local defect map from middle cycles of $F_s$ with
+the kernel of
+$\mathbb Q_\ell\longrightarrow H_{2m-1}(Y_t,\mathbb Q_\ell)$,
+$1\mapsto\delta_s$.  Here is the link with the cycle calculation
+\eqref{eq-height-defect}, using the primitive-quadric quotient in SGA~7~II, Expos\'e~XV, 3.3.3--3.3.4 \cite{SGA7II}.  For $m\ge2$, the Gysin sequence for
+$\mathcal O_Q(-1)$ identifies the relevant local quotient with
+\[
+ H^{2m-2}(Q,\mathbb Q_\ell)\big/
+       hH^{2m-4}(Q,\mathbb Q_\ell)
+   = (\mathbb Q_\ell a\oplus\mathbb Q_\ell b)/\mathbb Q_\ell(a+b).
+\]
+All groups here are étale groups; Tate twists are suppressed in this local one-dimensional quotient. Over the complex numbers the circle-bundle sequence gives the same calculation.  For $m=1$ use the reduced quotient
+$H^0(Q,\mathbb Q_\ell)/\mathbb Q_\ell\cdot1$, which is again the displayed
+one-dimensional quotient.  Restriction to $Q$ and this quotient
+are the local defect map, so $ua+vb$ maps to $u-v$, up to a
+nonzero choice of orientation.  This proves the required
+identification rather than assuming a local algebraic generator.
+If
+$\delta_s\ne0$, the indicated map is injective and therefore
+$\nu_s$ is zero on all vertical cycles.  The conjugacy of the local
+vanishing cycles (SGA 7 II, Expose XVIII, 6.6; Deligne, \emph{Weil I},
+(5.4) and (5.8)) \cite{SGA7II,DeligneWeil} shows that this applies to every singular fibre
+when $E_{\mathrm{van}}\ne0$.
+
+
+
+Let the hypotheses of Theorem~\ref{thm-height-lefschetz} hold over an algebraically closed
+field of characteristic different from $2$, with $\ell$-adic
+cohomology in place of Betti cohomology, and suppose
+$E_{\mathrm{van}}=0$.  Deligne, \emph{Weil I}, (5.8)(b)(1),
+says that $R^{2m-1}f_*\mathbb Q_\ell$ is constant.  Thus
+$H^{2m-1}(Y_{\overline K},\mathbb Q_\ell)$ is a trivial
+Galois representation.  Use the descent in the proof of Theorem~\ref{thm-height-incidence} to work over
+$K_r=k(t^{1/p^r})$ in characteristic $p$ (and $K_r=K$ in
+characteristic zero), so that the incidence Picard variety $P$
+and a rational Poincare cycle are defined there.
+
+Let $d_P=\dim P$; if $d_P=0$ there is nothing to prove. A Poincar\'e cycle $\Gamma\in\CH^m(P\times Y)_\Q$ and its transpose give maps
+\[
+ \begin{aligned}
+ u:&\ H^{2d_P-1}(P,\Q_\ell(d_P))\longrightarrow H^{2m-1}(Y,\Q_\ell(m)),\\
+ v:&\ H^{2m-1}(Y,\Q_\ell(m))\longrightarrow H^1(P,\Q_\ell(1)).
+ \end{aligned}
+\]
+Here all groups are over $\overline{K_r}$. The first group is $V_\ell P$ and the last is $V_\ell P^\vee$. Their composite is exactly $V_\ell(k_Y^m\lambda_Y^m)$, for the multiplicity and transpose duality of the chosen Poincar\'e cycle. This follows from Saito's transpose formula \cite[Proposition~4.4]{SaitoPicard1979}, because $\Gamma$ induces a nonzero multiple of the identity on $P$. Thus $vu$ is an isomorphism and $v$ is surjective.  In particular $H^1(P_{\overline K},\mathbb Q_\ell)$,
+up to its Tate twist, is a quotient of the trivial middle
+representation, so is itself trivial.  All the Tate twists are
+trivial on this geometric Galois group because $k$ is algebraically
+closed.  The integral Tate module is also unramified: an
+endomorphism of its free $\mathbb Z_\ell$ lattice that is zero
+after tensoring with $\mathbb Q_\ell$ is zero.
+
+The N\'eron--Ogg--Shafarevich criterion (SGA 7 I, Expos\'e IX,
+Corollary~2.2.9) now gives good reduction of $P$ at every point
+of $\mathbb P^1_k$. Its N\'eron model is therefore an abelian scheme
+$\mathcal A\to\mathbb P^1_k$ \cite[IX, Proposition~3.2]{SGA7IHeight}.
+We show directly that its Poincar\'e degrees vanish.
+
+Fix a prime $\ell\ne\operatorname{char}k$. Multiplication by
+$\ell^r$ on $\mathcal A$ is finite \'etale and surjective for every
+$r\ge1$ \cite[Proposition~20.7, p.~44]{MilneHeightAV}.
+Every $K_r$-point extends to a section by properness. The inverse
+image of a section under $[\ell^r]$ is a nonempty finite \'etale
+cover of $\mathbb P^1_k$. Every connected finite \'etale cover of
+this projective line has degree one: the Riemann--Hurwitz formula
+would otherwise give a negative genus \cite[Example~3.2, p.~27]{MilneHeightLEC}.
+Thus the inverse image has a section, and every section of
+$\mathcal A$ is divisible by $\ell^r$ for every $r$.
+
+The dual abelian scheme $\mathcal A^\vee$ has a normalized
+Poincar\'e line bundle $\mathcal P$ on
+$\mathcal A\times_{\mathbb P^1}\mathcal A^\vee$
+\cite[Remark~5.24, pp.~50--51]{KleimanPicard2005}.
+For two sections $x,y$, put
+$B(x,y)=\deg_{\mathbb P^1}(x,y)^*\mathcal P\in\mathbb Z$.
+The biextension identity makes $B$ bilinear. Choose $x_r$ with
+$[\ell^r]x_r=x$; then $B(x,y)=\ell^rB(x_r,y)$.
+This integer is divisible by every power of $\ell$, hence is zero.
+The same conclusion holds after tensoring section groups with
+$\mathbb Q$. At good reduction this degree is the geometric
+Poincar\'e pairing used in Theorem~\ref{thm-height-incidence}.
+That theorem and division by $[K_r:K]$ now give
+$h_{\mathrm{geom}}(z,z')=0$ over the original base.
+No assertion that the abelian scheme is constant is required.
+
+\end{proof}
+
+
+A separate criterion makes the raw formula hold without computing local terms. Suppose that at each singular fibre $Y_s$ of a pencil with smooth axis and smooth generic member the specialization map
+\begin{equation}
+ H^{2m}(Y_s,\mathbf Q_\ell(m))\longrightarrow
+ H^{2m}(Y_{\bar\eta_s},\mathbf Q_\ell(m))       \label{eq-height-specialization}
+\end{equation}
+is injective, for some $\ell\ne\operatorname{char}k$. If $Z,Z'$ restrict to homologically trivial cycles on $Y$, then $\pi^*Z$ and $\pi^*Z'$ are admissible and $h_G(Z|_Y,Z'|_Y)=(-1)^m\deg(ZZ')$, in every characteristic \cite[Proposition~17.2]{TomeIIB}.
+
+In the ordinary nodal Picard--Lefschetz setting, a sufficient condition
+for \eqref{eq-height-specialization} is that every local vanishing cycle is nonzero in the middle
+cohomology of the nearby smooth fibre. Indeed, the relevant exact sequence
+is
+\[
+ H^{2m-1}(Y_{\bar\eta_s})\longrightarrow\mathbf Q_\ell(-m)
+ \longrightarrow H^{2m}(Y_s)
+ \longrightarrow H^{2m}(Y_{\bar\eta_s})\longrightarrow0.
+\]
+The first arrow is pairing with the vanishing cycle. Poincar\'e duality
+makes it surjective when that cycle is nonzero, proving injectivity of the
+next specialization map. This identifies the additional local condition
+missing from the raw formula; the ordinary quadric pencil has zero middle cohomology and
+therefore zero vanishing cycles. The precise SGA framework is SGA 7 II,
+XVIII, 5.3.2 (printed p.~287), 5.3.4--5.3.5 (p.~288): condition $(A)$ says
+that the direct-image sheaves agree with the extensions of their
+restrictions to the smooth locus. Proposition 6.2 (p.~319) identifies
+$(A)$ with nontrivial inertia action on middle cohomology at every
+singular fibre. Using condition $(A)$, rather than an unqualified
+quadratic-monodromy convention, makes \eqref{eq-height-specialization} available in every
+characteristic covered by that condition \cite{SGA7II}.
+
+
+\section{Explicit integral-fibre counterexamples}
+This section proves both examples in Chow groups and computes every correction term.
+\subsection{Two cones on a smooth quadric}
+\begin{proof}[Proof of Theorem~\ref{thm-height-quadric}]
+
+Write
+\[
+ X=\{uv+\textstyle\sum_{i=1}^{m} w_i z_i=0\}
+       \subset\mathbf P^{2m+1}.
+\]
+Use the pencil of hyperplanes $a u+b v=0$, with parameter $[a:b]$.
+Its base is the smooth quadric
+\[
+ B=\{u=v=0,\ \textstyle\sum w_i z_i=0\}\simeq Q^{2m-2}.
+\]
+The members with $ab\ne0$ are smooth odd-dimensional quadrics. This remains
+true in characteristic two: after eliminating $v$, the equation is
+$-t u^2+\sum w_i z_i=0$; the only possible projective singular point
+from its partial derivatives would have all $w_i,z_i$ zero, and then
+the equation forces $u=0$ since $t\ne0$. The two
+remaining members, $u=0$ and $v=0$, are cones over $B$, each with precisely
+one ordinary quadratic singularity, at the $v$- or $u$-vertex respectively.
+For $m\geq2$ the base $B$ is a smooth integral positive-dimensional quadric,
+so its cones are integral. The axis is transverse, and the total space
+obtained by blowing up $B$ is smooth. At each singular point the local
+equation is $\sum w_i z_i=0$ in $2m$ variables; its polar form is
+nondegenerate also in characteristic two. Thus the local quadratic singularities and the smooth total space have the asserted form; this direct verification includes characteristic two.
+
+Put
+\[
+ L_+=\mathbf P\langle w_1,\ldots,w_m\rangle,\qquad
+ L_-=\mathbf P\langle w_1,\ldots,w_{m-1},z_m\rangle
+       \subset B.
+\]
+These are maximal $(m-1)$-planes in the two different families on $B$.
+Let $P_{\infty,+},P_{\infty,-}$ be their cones with the $u$-vertex and
+$P_{0,+},P_{0,-}$ their cones with the $v$-vertex. They are $m$-planes on
+$X$. Denote their Chow classes by the same symbols and set
+\[
+ Z=P_{\infty,+}-P_{\infty,-}.
+\]
+The two planes in this difference belong to the two different families on
+$X$. Replacing the vertex while retaining $L_+$ interchanges these families;
+the same holds for $L_-$. This assertion can be checked without a
+classification theorem. Quotient by
+$\langle w_1,\ldots,w_{m-1}\rangle$ and use the rank-one matrix description
+of the quadric surface $uv+w_mz_m=0$, with matrix
+$\left(\begin{smallmatrix}u&w_m\\-z_m&v\end{smallmatrix}\right)$.
+The two row lines are fibres of one ruling and the two column lines are
+fibres of the other. Varying the row (respectively column) gives a
+$\mathbf P^1$-family joining $P_{\infty,+}$ to $P_{0,-}$ (respectively
+$P_{\infty,-}$ to $P_{0,+}$), after adjoining the common subspace.
+Consequently
+\[
+ [P_{0,+}]-[P_{0,-}]=-Z.
+\]
+
+We check the intersection number directly. For an $m$-plane $P\subset X$,
+the normal-bundle sequence is
+\[
+ 0\longrightarrow N_{P/X}\longrightarrow
+ \mathcal O_{\mathbf P^m}(1)^{\oplus(m+1)}
+ \longrightarrow\mathcal O_{\mathbf P^m}(2)\longrightarrow0.
+\]
+The last map is surjective since $X$ is smooth. Therefore
+\[
+ [P]^2=[h^m]\frac{(1+h)^{m+1}}{1+2h}
+       =\frac{1+(-1)^m}{2}.
+\]
+Here $[h^m]$ denotes extraction of the coefficient of $h^m$. If $\alpha$
+and $\beta$ are the two middle plane classes, a linear section degenerating
+to two planes gives $h^m=\alpha+\beta$. Since $\deg(h^m\alpha)=1$,
+\[
+ \alpha\beta=\frac{1-(-1)^m}{2},\qquad
+ (\alpha-\beta)^2=2(-1)^m.
+\]
+For the degeneration $h^m=\alpha+\beta$, intersect $X$ with the
+$\mathbf P^{m+1}$ on which all $z_i$ vanish. Its equation is $uv=0$, and
+its components are $P_{\infty,+}$ and $P_{0,+}$; the row--column families just constructed identify $[P_{0,+}]=\beta$. Thus every Chow relation used in this
+calculation has an explicit geometric realization.
+
+On the generic fibre, take the affine parameterization $v=-t u$. Its
+equation is $-t u^2+\sum w_i z_i=0$. The restrictions of the two planes
+appearing in $Z$ are $L_+$ and $L_-$. They are rationally equivalent over
+$K$, not merely after passing to $\overline K$. Indeed, put
+$W=\langle w_1,\ldots,w_{m-1}\rangle$ and consider the smooth $K$-conic
+\[
+ C_t=\{-t u^2+w_mz_m=0\}\subset\mathbf P^2_K.
+\]
+It is parameterized by
+\[
+ [r:s]\longmapsto[u:w_m:z_m]=[rs:r^2:t s^2].
+\]
+The family of projective $(m-1)$-planes
+$\mathbf P(W\oplus\ell)$, for the isotropic lines $\ell$ represented by
+$C_t$, lies in $Y$. At $[r:s]=[1:0]$ and $[0:1]$ its members are $L_+$
+and $L_-$. Since these are $K$-rational points of $C_t\simeq\mathbf P^1_K$,
+the two fibre cycles are rationally equivalent. Thus $Z|_Y=0$ as asserted.
+
+We now compute the correction at each singular fibre. Write
+$\pi:\widetilde X=\operatorname{Bl}_{B}X\to X$,
+$j:E\hookrightarrow\widetilde X$, and $p:E\to B$. Set
+\[
+ t_X=\pi^*Z,\quad \delta_B=[L_+]-[L_-],\quad
+ e=j_*p^*\delta_B,
+\]
+and let $u_\infty,u_0$ be the differences of the strict transforms of
+$P_{\infty,\pm}$ and $P_{0,\pm}$, respectively. Then
+\begin{equation}
+ u_\infty=t_X-e,\qquad u_0=-t_X-e.                 \label{eq-height-cone-transforms}
+\end{equation}
+For completeness, these identities follow directly from the incidence
+model $\widetilde X\subset X\times\mathbf P^1$. On
+$P_{\infty,\pm}\times\mathbf P^1$, the incidence equation is $a u=0$;
+its divisor is the union of the plane in the fibre $a=0$ and
+$L_\pm\times\mathbf P^1$. This is precisely the refined pullback of
+$P_{\infty,\pm}$. On $P_{0,\pm}\times\mathbf P^1$ the equation is
+$b v=0$, yielding the analogous identity. Taking differences proves
+\eqref{eq-height-cone-transforms}, including the coefficients and signs.
+
+The projection formula gives $t_X e=0$ because $\pi_*e=0$. Since
+$\mathcal O_E(E)=\mathcal O_E(-1)$ and $p_*c_1(\mathcal O_E(1))=1$,
+\[
+ e^2=-\delta_B^2=-2(-1)^{m-1}=2(-1)^m,
+ \qquad t_X^2=2(-1)^m.
+\]
+It follows that
+\begin{equation}
+ \begin{array}{c|cc}
+  &u_\infty&u_0\\\hline
+ u_\infty&4(-1)^m&0\\
+ u_0&0&4(-1)^m
+ \end{array},\qquad
+ t_Xu_\infty=2(-1)^m,\quad t_Xu_0=-2(-1)^m.
+                                                        \label{eq-height-cone-intersections}
+\end{equation}
+In particular $t_X=(u_\infty-u_0)/2$ is itself a rational vertical cycle.
+Its admissible correction is
+\[
+ t_X-\tfrac12u_\infty+\tfrac12u_0=0.
+\]
+Each local Schur-complement term is
+$(2(-1)^m)^2/(4(-1)^m)=(-1)^m$. Thus each singular fibre contributes $1$
+after multiplication by the middle-dimensional sign $(-1)^m$, and the two contributions
+cancel the uncorrected value $2$. This proves the counterexample and the
+claimed local refinement.\end{proof}
+
+\subsection{Three surfaces on the product of two planes}
+\begin{proposition}\label{prop-height-three-nodes}
+Over an algebraically closed field of characteristic different from two, set $X=\Pp^2_x\times\Pp^2_y$, let $a,b$ be the hyperplane classes, and put $Z=a^2-ab+b^2$. The pencil
+\[
+ \sum_{i=0}^2(\lambda+i\mu)x_i y_i=0
+\]
+has smooth axis and smooth blowup model $M$, and exactly three singular fibres at $s_i=[-i:1]$. They are integral with one ordinary double point each. One has $Z|_Y=0$ in the integral Chow group and $Z^2=3$. The vertical surfaces
+\[
+ D_i=\{x=e_i,\ s=s_i\}\times\Pp_y^2\subset M
+\]
+satisfy $D_i^2=\pi^*Z\,D_i=1$ and $D_iD_j=0$ for $i\ne j$. Writing $t=f^*[\mathrm{point}]$, one has the integral identity
+\[
+ \sum_i[D_i]=\pi^*Z+t(2a-b),\qquad
+ (\pi^*Z)^h=\pi^*Z-\sum_iD_i=t(b-2a).
+\]
+The latter is a vertical radical class. Each of the three signed local corrections is one, and $h_G(0,0)=0=3-(1+1+1)$. These constructions and identities are defined over $\Z[1/2]$.
+\end{proposition}
+\begin{proof}
+
+Let $X=\mathbb P^2_k\times\mathbb P^2_k$, with hyperplane classes $a,b$,
+and embed it by the Segre polarization $H=a+b$.  Its Chow ring is
+\[
+ \mathrm{CH}^*(X)=\mathbb Z[a,b]/(a^3,b^3),\qquad \deg(a^2b^2)=1.
+\]
+For $Z=a^2-ab+b^2$ one computes
+\[
+ HZ=a^3+b^3=0,\qquad
+ Z^2=a^4-2a^3b+3a^2b^2-2ab^3+b^4=3a^2b^2.
+\]
+Consider the pencil
+\[
+ \lambda(x_0y_0+x_1y_1+x_2y_2)
+       +\mu(x_1y_1+2x_2y_2)=0.
+\]
+Its coefficient matrix is
+$\operatorname{diag}(\lambda,\lambda+\mu,\lambda+2\mu)$.  It has rank
+three except at $[0:1],[-1:1],[-2:1]$, where it has rank two.  A bilinear
+polynomial of rank at least two is geometrically irreducible: a nontrivial
+factorization of its bidegree $(1,1)$ must have factors of bidegrees $(1,0)$
+and $(0,1)$, which would force rank one.  Every member is therefore
+geometrically integral.
+
+A rank-three member is smooth.  A rank-two diagonal member has exactly one
+singular point, $(e_i,e_i)$, corresponding to the vanishing diagonal entry.
+On the chart $x_i=y_i=1$, its equation is the sum of two nonzero multiples
+of $x_jy_j$, $j\ne i$.  This is a nondegenerate quadratic form in four
+variables, hence an ordinary double point.  None of the three singular
+points lies on the base locus: at it $\sum x_jy_j=1$.
+
+The two defining divisors have no common component, so the base is a
+codimension-two complete intersection.  If its gradients were dependent
+at a base point, that point would be singular on a member of the pencil,
+contrary to the preceding description.  The base is smooth.  Its blow-up
+therefore gives a Lefschetz pencil.  Each fibre is isomorphic to the
+corresponding member, because the base is a Cartier divisor in that member.
+
+Put $K=k(\mathbb P^1)$.  The generic coefficient matrix is invertible, so
+a $K$-linear change of $y$ coordinates identifies $Y$ with
+$\sum x_i y_i=0$.  Projection to $\mathbb P^2_x$ makes $Y$ the bundle of
+lines in
+\[
+ E=\ker\bigl(\mathcal O^3\longrightarrow\mathcal O(1)\bigr),\qquad
+ c(E)=1-a+a^2.
+\]
+The class $b$ is the first Chern class of the dual tautological line.
+The projective bundle formula \cite[Tag~02TX]{StacksHeight} gives the relation
+\[
+ b^2+c_1(E)b+c_2(E)=b^2-ab+a^2=0.
+\]
+For clarity, this sign also follows directly from the tautological exact
+sequence: its two line factors have first Chern classes $-b$ and $-a+b$,
+so $a^2=c_2(E)=(-b)(-a+b)$.  Thus $Z|_Y=0$ in the Chow group.  
+
+
+Let $Q_y$ be the rank-two universal quotient bundle on
+$\mathbb P^2_y$, so that
+\[
+ 0\longrightarrow\mathcal O(-b)\longrightarrow
+ \mathcal O^{\oplus3}\longrightarrow Q_y\longrightarrow0.
+\]
+Put $d_i=\lambda+i\mu$. On $M$, the linear functional
+$(d_0x_0,d_1x_1,d_2x_2)$ vanishes on the tautological line represented
+by $y$, by the defining equation of $M$.  It therefore defines a
+section of the rank-two bundle
+\[
+ \mathcal F=Q_y^\vee\otimes\mathcal O_M(a+t).
+\]
+Its zero scheme is exactly $D_0\sqcup D_1\sqcup D_2$.
+To check the scheme structure, around $(e_i,s_i)$ on
+$\mathbb P^2_x\times\mathbb P^1$, the three functions $d_jx_j$
+are regular parameters: the two $d_j(s_i)$ with $j\ne i$ and
+the derivative of $d_i$ are nonzero.  In $M$, their relation with
+$y$ eliminates one of them on each standard $y$-chart.  The
+remaining two are regular parameters normal to $D_i$.
+Thus the section is regular and its zero scheme is reduced.
+
+The top Chern class formula for a regular section \cite[Tag~0FA9]{StacksHeight} gives
+\[
+ \begin{split}
+ \sum_i[D_i]=c_2(\mathcal F)
+ &=c_2(Q_y^\vee)+(a+t)c_1(Q_y^\vee)+(a+t)^2\\
+ &=b^2-(a+t)b+(a+t)^2\\
+ &=a^2-ab+b^2+t(2a-b),
+ \end{split}
+\]
+using $t^2=0$.  This proves the integral Chow identity in Proposition~\ref{prop-height-three-nodes}.
+Since $a$ and $t$ restrict trivially to $D_i$, its normal bundle is
+\[
+ N_{D_i/M}=\mathcal F|_{D_i}=Q_y^\vee
+             \simeq\Omega^1_{\mathbb P^2}(1).
+\]
+The Euler sequence gives $c(Q_y^\vee)=1-b+b^2$, and hence
+$\deg D_i^2=\int_{\mathbb P^2}b^2=1$.  Distinct $D_i$ lie on
+distinct fibres and are disjoint.  Finally
+$\pi^*Z|_{D_i}=b^2$, proving all of the intersection assertions of Proposition~\ref{prop-height-three-nodes}.
+
+For any vertical cycle $v$, projection to a point of the base gives
+$t|_{\operatorname{supp}v}=0$ in the operational Chow ring.  Thus
+$t(b-2a)$ has intersection zero with every vertical class; it is an
+admissible extension of the zero generic class.  Its square is zero
+because $t^2=0$.  Consequently the vertical projection of $\pi^*Z$
+has components exactly $D_i$, and their three squares are the three
+individual correction terms.  The preceding calculations
+$Z|_Y=0$ and $\deg Z^2=3$ now give the corrected height identity in Proposition~\ref{prop-height-three-nodes}.
+
+Over $\Z[1/2]$ the three parameters remain distinct and every coefficient difference used in the local calculation is a unit. The same local parameter proof gives relative smoothness of the axis and total space and regularity of the zero scheme. Thus the integral Chow identity holds over that base, not just over its generic fibre.
+\end{proof}
+
+\section{The correction as an algebraic projector}
+This section records the motivic and $K$-theoretic meaning of the explicit vertical cycles. Let $\mathbb L$ denote the Lefschetz Chow motive with rational coefficients; its degree-two realization is $\Q_\ell(-1)$.
+\begin{proposition}\label{prop-height-tate-projectors}
+For the normalized nodal classes of Theorem~\ref{thm-height-lefschetz}, the correspondences
+\[
+ p_s=(-1)^mD_s\times D_s\in\CH^{2m}(M\times M)_\Q
+\]
+are pairwise orthogonal idempotents. Each has image isomorphic to the Tate motive $\mathbb L^m$. For a middle class $\alpha$ annihilating the full vertical radical, their complement acts as its admissible correction, unique modulo that radical. In particular this applies to every extension in the stated height domain.
+\end{proposition}
+\begin{proof}
+Composition of two product correspondences multiplies their outer factors by the intersection of the middle factors. Hence $D_s^2=(-1)^m$ gives $p_s^2=p_s$, and disjoint fibres give $p_sp_r=0$ for $s\ne r$. The cycles $D_s$ and $(-1)^mD_s$ define maps to and from $\mathbb L^m$ whose composite on that Tate motive is the identity. The action on $\alpha$ is $p_s\alpha=(-1)^m\deg(\alpha D_s)D_s$. If $\alpha$ annihilates the full vertical radical, Lemma~\ref{lem-height-radical} shows that subtracting the sum of these actions makes it admissible; two such corrections differ by a radical class. No standard conjecture is used.
+\end{proof}
+
+\begin{corollary}\label{cor-height-k-theory}
+In Proposition~\ref{prop-height-three-nodes}, let $Q_y$ be the universal quotient bundle on $\Pp_y^2$ and $\mathcal F=Q_y^\vee\otimes\mathcal O_M(a+t)$. Then
+\[
+ [\mathcal O_{\coprod D_i}]=\lambda_{-1}(\mathcal F^\vee)
+ =1-[\mathcal F^\vee]+[\det\mathcal F^\vee]
+\]
+in $K_0(M)$, and its degree-two Chern character is $\pi^*Z+t(2a-b)$. Over every finite field $\mathbb F_q$ of odd characteristic the three projectors give three copies of $\Q_\ell(-2)$ in $H^4(M_{\overline{\mathbb F}_q},\Q_\ell)$ and contribute the factor $(1-q^2T)^{-3}$ to the degree-four zeta term.
+\end{corollary}
+\begin{proof}
+The regular section constructed in the proof of Proposition~\ref{prop-height-three-nodes} has zero scheme $\coprod D_i$. Its Koszul complex is a locally free resolution of that structure sheaf \cite[Tag~062F]{StacksHeight}, giving the $K_0$ identity. Taking the degree-two Chern character gives $c_2(\mathcal F)$, already computed there. The three rational cycles and projectors are defined over $\mathbb F_q$ and their intersection matrix is the identity. Their Tate realizations are therefore independent direct summands, each with geometric Frobenius eigenvalue $q^2$. The displayed factor follows by taking the reciprocal of their degree-four characteristic polynomial.
+\end{proof}
+
+
+\section{Finite covers and the primitive height domain}\label{sec-height-covered-signs}
+This section proves Theorem~\ref{thm-height-covered-indefinite} and explains the cycle condition that separates its two signs.
+
+
+\begin{proposition}[Restriction, corestriction and the new part]\label{prop-height-restriction-corestriction}
+Let $K=k(C)$, let $L/K$ be a finite extension of degree $e$, and let $Y/K$ be smooth projective of dimension $2m-1$. Denote by $\mathcal A_K$ and $\mathcal A_L$ the rational admissible domains of Kahn's middle geometric height on $Y$ and $Y_L$. Then
+\[
+ \mathcal A_L=\operatorname{res}\mathcal A_K\ \perp\
+                     \ker(\operatorname{cor}),
+\]
+where the orthogonality uses height over the normalized curve with function field $L$. Explicitly,
+\[
+ \begin{split}
+ h_L(\operatorname{res}x,y)&=h_K(x,\operatorname{cor}y),\\
+ h_L(\operatorname{res}x,\operatorname{res}x')&=e\,h_K(x,x'),\qquad
+ \operatorname{cor}\operatorname{res}=e.
+ \end{split}
+\]
+All factors use the full field degree. If $L/K$ is purely inseparable, restriction is an isomorphism of rational Chow groups and $\ker(\operatorname{cor})=0$. No sign is asserted for the new part in a separable extension.
+\end{proposition}
+\begin{proof}
+Proper transfer and flat restriction preserve the admissible domains; their adjunction and full-degree identities are Kahn's Propositions~3.9 and~4.12 and Theorem~4.14(b) \cite{KahnHeight2024}. In particular restriction is injective. Every $y\in\mathcal A_L$ has the unique decomposition
+\[
+ y=\frac1e\operatorname{res}\operatorname{cor}(y)
+       +\left(y-\frac1e\operatorname{res}\operatorname{cor}(y)\right).
+\]
+The second term has zero corestriction, and adjunction makes it orthogonal to the first summand. The base-change pairing is the same adjunction with $y=\operatorname{res}x'$. For a finite radicial projection of degree $e$, both push--pull composites are multiplication by $e$ on Chow groups: one is the finite-flat degree formula, and the other follows on integral cycles from radiciality and the inseparable multiplicities \cite[Lemma~13.8]{TomeIIB}. Thus restriction is a rational isomorphism and the kernel is zero. These calculations prove the proposition without any positivity hypothesis.
+\end{proof}
+
+\subsection{The Albanese condition}
+Let $f:\mathcal M\to C$ be flat and projective, where $\mathcal M$ is a smooth projective fourfold over an algebraically closed field and $C$ is a smooth projective curve. Assume its generic fibre $Y/K$ is a smooth geometrically connected threefold. Let $h$ be the generic restriction of an ample divisor class $H$ on $\mathcal M$.
+Let $\mathcal H$ be the rational group of homologically trivial codimension-two classes on $Y$ that admit admissible extensions, and put
+\[
+ \mathcal H_h^{\mathrm{Alb}}
+ =\{z\in\mathcal H:\operatorname{alb}_Y(hz)=0\}.
+\]
+The Albanese map here applies to the degree-zero zero-cycle $hz$; it is not an ordinary cycle-class map.
+
+\begin{proposition}[The two height domains]\label{prop-height-albanese-splitting}
+The Lefschetz homomorphism
+\[
+ \psi_h:\Pic^0_Y\longrightarrow\Alb_Y,
+ \qquad D\longmapsto\operatorname{alb}_Y(h^2D)
+\]
+is an isogeny. On rational points it gives an orthogonal decomposition
+\[
+ \mathcal H=\mathcal H_h^{\mathrm{Alb}}\mathbin\perp h\Pic^0(Y)_\Q,
+ \qquad z=(z-hD_z)+hD_z,
+ \quad D_z=\psi_h^{-1}\operatorname{alb}_Y(hz).
+\]
+The height on the second summand is negative definite modulo the $K/k$-trace of $\Pic^0_Y$, and vanishes on that trace.
+\end{proposition}
+\begin{proof}
+The isogeny is the restriction--Gysin map through a sufficiently ample complete-intersection curve, as in Kahn, Lemma~6.1 and its proof \cite{KahnHeight2024}. Replacing $h$ by a positive multiple multiplies the homomorphism by a positive square and does not change the isogeny assertion. A zero-cycle of positive degree on $Y$ kills the obstruction to representing a rational Picard point by a line bundle after tensoring with $\Q$. A quasi-inverse isogeny therefore defines $D_z$ on the stated rational group.
+
+An algebraically trivial divisor $D$ has an admissible extension $\widetilde D$. The product $H\widetilde D$ is admissible: pairing it with a vertical surface is the pairing of $\widetilde D$ with the vertical curve obtained by intersecting that surface with $H$. Thus $hD\in\mathcal H$. Similarly, multiplying an admissible extension of $z$ by $H$ gives an admissible extension of $hz$. Associativity of intersection on $\mathcal M$ gives
+\[
+ h_{\mathrm{geom}}(z,hD)=h_{\mathrm{geom}}(hz,D).
+\]
+For $z_0=z-hD_z$ one has $\operatorname{alb}_Y(hz_0)=0$. Kahn's Theorem~6.2(a) says that the divisor--zero-cycle height kills the Albanese kernel. Hence
+\[
+ h_{\mathrm{geom}}(z_0,hD)=0,\qquad
+ h_{\mathrm{geom}}(hD,hD')=h_{\mathrm{geom}}(D,h^2D').
+\]
+If $hD$ also belongs to $\mathcal H_h^{\mathrm{Alb}}$, then $\psi_h(D)=0$, so $D=0$ rationally. This proves the directness and uniqueness of the displayed orthogonal decomposition. Kahn's Theorems~6.2(c) and~6.6 give, over a curve base, the stated negative definiteness and trace kernel of its second form. These are known divisor-height results; no positive-standard-conjecture input enters the decomposition.
+\end{proof}
+
+In characteristic zero Zhang's Theorem~1 \cite{ZhangHeight2010} gives
+\[
+ h_{\mathrm{geom}}(z,z)=\deg_{\mathcal M}\widetilde z^2\ge0
+ \qquad (z\in\mathcal H_h^{\mathrm{Alb}}).
+\]
+Both hypotheses matter: $\widetilde z$ is orthogonal to vertical surfaces and $\operatorname{alb}_Y(hz)=0$. His equality criterion says that $\widetilde z$ is numerically equivalent to the fibre of a rational horizontal divisor. Consequently the radical on this domain is
+\[
+ \mathcal H_h^{\mathrm{Alb}}\cap
+ \operatorname{im}\bigl(\CH^2(\mathcal M)_{\mathrm{num},\Q}
+                         \longrightarrow\CH^2(Y)_\Q\bigr),
+\]
+where the subscript $\mathrm{num}$ here denotes numerically trivial cycles. Indeed subtracting the indicated vertical fibre gives a numerically trivial extension; conversely such an extension pairs to zero with every global cycle. The semidefinite form then identifies its zero-square space with its radical. Zhang's Remark~2 keeps the positive-characteristic extension conditional on the needed Hodge index conjecture. We do not infer that extension here.
+
+\subsection{An explicit positive and negative pair}
+\begin{proof}[Proof of Theorem~\ref{thm-height-covered-indefinite}]
+The line bundle of class $3(a_1+a_2+a_3+a_4)$ is very ample, since the degree-three origin bundle embeds each elliptic factor and their exterior product gives the Segre embedding. Its $e$-fold Veronese embedding is a Lefschetz embedding for every $e\ge2$, by SGA~7~II, Expos\'e~XVII, Theorem~2.5.1; Corollaries~3.2.1--3.2.4 then give a pencil with smooth axis \cite{SGA7II}. Denote its finite critical set by $\Sigma$. The quotient
+$E\to E/\{\pm1\}\simeq\mathbb P^1$ is a separable degree-two map, also in characteristic two: inversion is a nonidentity automorphism of the elliptic curve, and its fixed field has index two. Its branch set is finite. Composing with a projective transformation moves that set off $\Sigma$, giving the required $c:C=E\to\mathbb P^1$.
+
+The base-changed total space $M_C$ is smooth. Above $\Sigma$ it is an \'etale base change of the smooth blowup model; above the branch set the original pencil morphism is smooth. These two observations cover all points. Put $b=c^*c_1(\mathcal O_{\mathbb P^1}(1))$. In the incidence realization, $M_C$ is the smooth divisor of class $h_A+b$ in $A\times C$. The restriction
+$H=(h_A+b)|_{M_C}$ is ample and has generic restriction $h$.
+
+On $C\times E_1$, where the first factor is identified with $E$, take the normalized Poincar\'e divisor
+\[
+ P=\Delta-C\times\{0\}-\{0\}\times E_1.
+\]
+Pull its class to $A\times C$ and restrict it to $M_C$, obtaining $\mathcal D$, with generic restriction $D$. Every fibre restriction of $\mathcal D$ comes from an algebraically trivial divisor on $A$. Consequently $H\mathcal D$ is orthogonal to every vertical surface: its degree against such a surface is the degree of a numerically trivial divisor against the curve cut out by $H$. It is an admissible extension of the algebraically trivial class
+\[
+ z_-=hD.
+\]
+
+The diagonal and the two coordinate curves on $C\times E_1$ have self-intersection zero and pairwise intersection one. Therefore $\deg P^2=-2$. It follows that
+\[
+ \begin{aligned}
+ h_{\mathrm{geom}}(z_-,z_-)
+ &=\int_{M_C}H^2\mathcal D^2
+   =\int_{A\times C}(h_A+b)^3P^2\\
+ &=6d^3\int_{C\times E_1}P^2=-12d^3.
+ \end{aligned}
+\]
+Every term containing $b$ or $a_1$ vanishes, since $P^2$ already has top codimension on $C\times E_1$. The remaining coefficient is that of $a_2a_3a_4$ in $d^3(a_2+a_3+a_4)^3$, namely $6d^3$.
+
+The deck involution acts as inversion on $C$ and sends $P$ to $-P$ as a line-bundle class, by the normalized Poincar\'e identity. It fixes $h$, so it sends $z_-$ to $-z_-$. Galois push-pull gives
+$\operatorname{res}\operatorname{cor}(z_-)=z_-+(-z_-)=0$.
+Restriction is injective on rational Chow groups because $\operatorname{cor}\circ\operatorname{res}=2$ on the original group. Thus $\operatorname{cor}(z_-)=0$, including in characteristic two.
+
+Put $\alpha=a_2-a_3$ and $z_+=\alpha|_Y D$. Its extension $\alpha|_{M_C}\mathcal D$ is admissible by the same numerical-triviality argument and is anti-invariant under the deck involution. It therefore also has zero corestriction. Since $a_i^2=0$, one has
+\[
+ \alpha^2=-2a_2a_3,\qquad
+ (a_2+a_3+a_4)^2(a_2-a_3)=0.
+\]
+Using the incidence class $h_A+b$, these give
+\[
+ h_{\mathrm{geom}}(z_+,z_+)=(-2d)(-2)=4d,
+ \qquad h_{\mathrm{geom}}(z_-,z_+)=0.
+\]
+Finally let $D_A$ be the first-factor degree-zero divisor on $A_K$ inducing $D$. The equality $a_1D_A=0$ and the last displayed polynomial identity give
+$h_A^2\alpha D_A=0$ in $\CH^4(A_K)_\Q$.
+If $j:Y\hookrightarrow A_K$ is the hyperplane inclusion, this says $j_*(hz_+)=0$. Weak Lefschetz makes $j_*:\Alb_Y\to\Alb_A$ an isogeny, so $\operatorname{alb}_Y(hz_+)=0$ rationally. The nonzero diagonal values and zero mixed value prove linear independence and signature $(1,1)$.
+\end{proof}
+
+The negative vector belongs to the Lefschetz summand in Proposition~\ref{prop-height-albanese-splitting}. Its associated Picard point is nonconstant, so its image under the isogeny $\psi_h$ is nonzero rationally. It is outside $\mathcal H_h^{\mathrm{Alb}}$. The positive vector is inside that group. Thus the example is compatible with Zhang's primitive-domain theorem and does not extend that theorem to all homologically trivial or all algebraically trivial classes. Over the original rational pencil base, a point of the constant $\Pic^0(A)$ cannot vary: every map $\mathbb P^1\to\Pic^0(A)$ is constant \cite[Corollary~3.8]{MilneHeightAV}.
+
+
+\section{A homologically trivial class outside the incidence domain}\label{sec-height-isometry}
+The following explicit application of the Griffiths theorem explains why the homological domain of the height isometry \cite[Theorem~17.3]{TomeIIB} cannot be silently substituted for the algebraic-equivalence domain in Theorem~\ref{thm-height-incidence}. The theorem used is Griffiths's, in Grothendieck's algebraic proof as expounded by Katz in SGA~7~II, Expos\'e~XX \cite[Introduction, p.~341; Theorem~4.1, p.~355]{SGA7II}.
+
+\begin{proposition}[A product-of-elliptic-curves domain example]\label{prop-height-homological-domain}
+Over $\C$, let $X=E_1\times E_2\times E_3\times E_4$, let $a_i$ be the coordinate origin-divisor classes, and put $h=a_1+a_2+a_3+a_4$. For a sufficiently high-degree Lefschetz pencil relative to the embedding by $3h$, with geometric generic member $Y_{\bar\eta}$, the class
+\[
+ \alpha=(a_1-a_2)(a_3-a_4)
+\]
+satisfies $h\alpha=0$ and $\deg_X\alpha^2=4$. Its restriction to $Y_{\bar\eta}$ is homologically trivial, but no nonzero integral multiple of that restriction is algebraically equivalent to zero.
+\end{proposition}
+\begin{proof}
+Since $a_i^2=0$ and $\deg(a_1a_2a_3a_4)=1$,
+\[
+ h\alpha=0,\qquad
+ \alpha^2=(-2a_1a_2)(-2a_3a_4)=4a_1a_2a_3a_4.
+\]
+Thus its ambient cohomology class is nonzero. For a member of class $d h$, the Gysin map $j_*:H^4(Y_{\bar\eta})\to H^6(X)(1)$ is an isomorphism by weak Lefschetz and duality, and
+$j_*j^*\alpha=d h\alpha=0$. Its restriction is therefore homologically trivial.
+
+We check each hypothesis of SGA~7~II, XX, Theorem~4.1, p.~355. Hard Lefschetz holds. Condition~A holds in the stated high-degree range by XVIII, Corollary~6.4, pp.~320--321. The algebraic-retraction condition~B of XX, 3.3--3.4, p.~354, follows from the algebraic Lefschetz operator of the abelian fourfold \cite[Theorem~5.2]{Kunnemann1993}. Finally, for sufficiently high degree in characteristic zero, the variable middle cohomology is not of level at most one, by XX, Remark~4.3, p.~356. The cited theorem then says that an ambient codimension-two cycle with algebraically trivial geometric generic restriction has zero ambient cohomology class. Applied to a nonzero multiple of $\alpha$, this would contradict its nonzero square. This proves the assertion.
+\end{proof}
+
+This is a known-theorem application, not a new counterexample to the source's explicitly algebraic-equivalence hypothesis. A general intermediate Jacobian or normal function is a different object from the incidence quotient used here.
+
+\section{Numerical and usual tau equivalence}
+\label{sec-height-usual-tau}
+
+We use \emph{usual tau equivalence}: a cycle is tau-equivalent to zero if
+some nonzero integer multiple is algebraically equivalent to zero.
+This is the convention recorded by Kleiman
+\cite[p.~447, footnote~6]{Kleiman1971Height}.
+The symbol in Grothendieck's Theorem~7 is not defined on the surviving
+leaf \cite[Theorem~7, cote~44, scan~006]{Grothendieck44}.
+Accordingly, the consequence below concerns the reading of that statement
+with this usual convention; it does not identify an otherwise unspecified
+historical definition.
+
+\begin{proposition}[Known consequence of Bloch's theorem]
+\label{prop-height-usual-tau}
+Over $\overline{\mathbb Q}$ there is a CM abelian threefold defined over $\mathbb Q$ and a
+numerically trivial codimension-two cycle which is not tau-equivalent to
+zero. More generally, for every $n\geq 3$ and $2\leq i\leq n-1$ there is
+such a cycle of codimension $i$ on a smooth projective $n$-fold.
+\end{proposition}
+
+\begin{proof}
+Let
+\[
+ C:\quad x^4+y^4=z^4,
+ \qquad o=(1:0:1),
+ \qquad A=\operatorname{Jac}(C),
+\]
+and embed $C$ in $A$ by $p\mapsto[p-o]$. The genus of $C$ is three,
+so $A$ is a threefold. Put
+\[
+ Z=[C]-[-1]_*[C]\in\operatorname{CH}^2(A).
+\]
+Bloch proves that this cycle has infinite order modulo algebraic
+equivalence over the algebraic closure
+\cite[p.~95; Theorem~4.1 and its proof, p.~104]{Bloch1984Height}.
+This is the substantive nonvanishing input. Bloch's Lemma~3.1, p.~99, gives an isogeny $A\to E\times E\times E'$, where $E:y^2=x^3-x$ and $E':y^2=x^3+x$. The automorphism $(x,y)\mapsto(-x,iy)$ gives CM by $\mathbb Q(i)$ on both elliptic curves. Hence $A$ is of CM type. The Fermat curve, its chosen base point and its Jacobian are defined over $\mathbb Q$.
+On the other hand, inversion acts by $(-1)^j$ on $H^j(A)$, since the
+cohomology algebra of an abelian variety is the exterior algebra on
+$H^1$ \cite[Theorem~15.1, p.~27]{MilneHeightAV}.
+It therefore acts as the identity on $H^4(A)$, and the cycle class of
+$Z$ is zero. Compatibility of cycle classes with products and degree
+shows that $Z$ is numerically trivial. Bloch's infinite-order statement
+says precisely that no nonzero multiple of $Z$ is algebraically
+equivalent to zero, so $Z$ is not tau-equivalent to zero.
+
+For the final assertion set $X=A\times\mathbb P^{n-3}$, let
+$\pi:X\to A$ be the first projection, and write $h$ for the hyperplane
+class pulled back from the second factor. The cycle
+\[
+ W=\pi^*Z\cdot h^{i-2}\in\operatorname{CH}^i(X)
+\]
+is homologically, hence numerically, trivial. If a nonzero multiple
+$NW$ were algebraically trivial, then compatibility of algebraic
+equivalence with intersection and proper push-forward would make
+\[
+ \pi_*\bigl(NW\cdot h^{n-i-1}\bigr)
+   =N Z\,\deg\bigl(h^{n-3}|_{\mathbb P^{n-3}}\bigr)=NZ
+\]
+algebraically trivial, a contradiction. The same computation includes
+$n=3$, where all displayed exponents are zero.
+\end{proof}
+
+The nonvanishing theorem and hence this obstruction are due to Bloch;
+the extension by projective space is formal. This example is over
+$\overline{\mathbb Q}$ and supplies no assertion over an algebraic
+closure of a finite field.
+
+\begin{lemma}[The finite-field meaning of usual tau equivalence]\label{lem-height-finitefield-tau}
+Over $k=\overline{\mathbf F}_p$, every algebraically trivial Chow class on a smooth projective variety is torsion. Thus a cycle is usual-tau-trivial if and only if it is torsion in the Chow group. Equality of numerical and usual tau equivalence in this setting would therefore be precisely injectivity of the rational Chow group into cycles modulo numerical equivalence.
+\end{lemma}
+\begin{proof}
+Algebraic equivalence is generated by differences of fibres of cycle families on smooth projective connected curves. For such a curve $T/k$, the class $[t_1]-[t_0]$ lies in $\Pic^0(T)(k)$. The curve, its Jacobian and this point are defined over some finite field; the point is therefore in a finite group and has finite order. The family correspondence sends it to a torsion Chow class. A finite sum of such classes is torsion, proving the first assertion. If $NZ$ is algebraically trivial, it is torsion, so some nonzero multiple of $Z$ is zero. The converse is immediate. After tensoring with $\Q$, this is exactly the asserted kernel condition for numerical equivalence.
+\end{proof}
+
+The lemma is a formal finite-field observation. It proves no general rational-Chow-versus-numerical comparison in higher codimension.
+
+\section{Scope and remaining questions}
+The written full-incidence positivity assertion fails because different Lefschetz components have different signs; a connected-kernel quotient does not remove that obstruction. The primitive qualification in Grothendieck's letter remains essential. Corollary~\ref{cor-height-polarized-trace} identifies the exact radical whenever a rational polarization has actually been proved: it is a trace preimage, not an automatic injectivity theorem for the incidence Abel--Jacobi map.
+
+Geometric integrality of the pencil fibres is insufficient both for the raw height identity and for the fixed-part assertion. The quadric and product-of-planes examples require the explicit vertical corrections. The cubic example instead has a singular axis; its ruling creates a constant factor. With a smooth axis and an algebraic Lefschetz operator the fixed part is the ambient image, and a codimension-two version for regular representatives needs no such operator \cite[Theorem~13.11 and Proposition~13.25]{TomeIIB}; neither statement asserts existence of universal regular representatives in every codimension.
+
+On a specified smooth model, Lemma~\ref{lem-height-radical} gives the exact obstruction to correcting a larger cycle domain. The height isometry of Tome~II.B \cite[Theorem~17.3]{TomeIIB} removes that obstruction for the homological domain of an abelian Lefschetz pencil and identifies its quotient by globally homologically trivial cycles, independently of positivity. In characteristic zero the classical primitive signs give the radical exactly; in positive characteristic any use of semipositivity must verify the ambient and axis signs in the stated scope. A nondegenerate indefinite axis form would still have zero radical, so sign and radical questions must be distinguished.
+
+The general local ordinary-node calculation of Theorem~\ref{thm-height-lefschetz} is stated in characteristic different from two. The quadric counterexample works in every characteristic by direct calculation. For abelian pencils, injective specialization in characteristic two rests on the even-dimensional case of the SGA~7 conjugacy theorem \cite[Proposition~17.1]{TomeIIB}.
+
+After a finite separable cover, the unrestricted new part can have both signs, even on algebraically trivial cycles. Proposition~\ref{prop-height-albanese-splitting} separates its negative Lefschetz summand from the Albanese-primitive domain. Zhang's theorem gives the positive sign on that domain in characteristic zero. The general positive-characteristic sign on an arbitrary such domain remains an additional Hodge-index question; the explicit negative vector in Theorem~\ref{thm-height-covered-indefinite} lies outside it and does not settle it. No arbitrary-special-cover positivity conclusion follows from the local correction formula or from restriction--corestriction alone.
+
+Finally, Bloch's known cycle refutes numerical equivalence equal to usual tau equivalence over $\overline{\Q}$, even on a CM abelian threefold. Lemma~\ref{lem-height-finitefield-tau} explains the different finite-field meaning of that assertion. Under hypothesis (TA), Proposition~\ref{prop-height-constant-tau} below supplies rational Chow injectivity for the abelian-type case over $\overline{\mathbf F}_p$.
+
+\section{The seven assertions and the finite-field scope}\label{sec-seven}
+Cote 44, scans 002, 004 and 006, and the 12 August 1964 letter on scans 008--009, concern seven distinct assertions. The family quotient, its dimension and duality occur before the positivity, heights and restriction questions. Here $A^i(X)$ denotes algebraically trivial cycles modulo rational equivalence. At a test cycle $W$ of codimension $n-i+1$ on $X\times T$, with $T$ smooth projective and $n=\dim X$, intersection and pushforward give $W_*:A^i(X)\to\Pic^0(T)(k)$.
+\begin{enumerate}
+\item For a normalized family parametrized by a smooth projective connected $S$, take the quotient of $\operatorname{Alb}(S)$ by the common incidence kernel. On geometric points this is exactly its image in $P^i(X)$. Indeed Saito's universal Picard homomorphism factors all the tests, and is itself given by a correspondence followed by an embedding in the Picard of a test variety \cite[Theorem~3.6, pp.~109--111]{SaitoPicard1979}. The regular family map factors through the Albanese by its universal property. This addresses incidence equivalence. Universal regular equivalence in every codimension would require a different existence theorem.
+\item The dimension of this image is bounded by $\tfrac12 b_{2i-1}(X)$, since the ambient $P^i(X)$ has this bound by Saito's Proposition~3.4. The family need not fill it.
+\item The complementary incidence varieties have rational Poincar\'e duality $P^i(X)\to P^{n+1-i}(X)^\vee$ up to isogeny \cite[Proposition~4.4, Corollary~4.5, pp.~112--113]{SaitoPicard1979}. The index $n+1-i$ is explicit in the letter. The cycle inducing multiplication by its miniversal multiplicity can be divided by that integer over $\Q$. The characteristic-five counterexample of \cite[Theorem~A]{IncidenceChar5} rules out the additional integral normalization on every universal-regular family.
+\item The full middle pairing has opposed nonzero signs already on $E^3$, by Theorem~\ref{thm-height-incidence-signs}. The primitive qualification in the letter gives the signed class $(-1)^m\Delta^*d/2$ on $P^m$ for dimension $2m-1$. For an abelian variety this class is ample in characteristic zero and under (HSA) \cite[Theorem~A and Proposition~4.1]{PrimitiveIncidence}. Positivity for a general smooth projective variety remains a separate question.
+\item Geometric integrality of pencil fibres does not imply the height identity: Theorem~\ref{thm-height-quadric} has zero restrictions and nonzero ambient term. The local correction is Theorem~\ref{thm-height-correction}. Tome~II.B describes the full original-field height for abelian Lefschetz pencils \cite[Theorem~17.3, Corollaries~17.4 and~17.7]{TomeIIB}. After a finite separable cover the unqualified whole-group sign can fail by Theorem~\ref{thm-height-covered-indefinite}.
+\item For a smooth hyperplane, the three Lefschetz ranges are those of \cite[Theorem~13.5]{TomeIIB}; in the middle range restriction has finite kernel, a clause which the manuscript deletes, and the fixed part is identified only with a smooth axis \cite[Theorem~13.11]{TomeIIB}. Theorem~\ref{thm-height-cubic-axis} exhibits the extra elliptic factor for a singular axis under the original geometric-integrality condition. Proposition~\ref{prop-height-abelian-type-lefschetz} supplies the hypotheses for every ambient variety of geometric abelian type.
+\item For customary $\tau$-equivalence a nonzero multiple is algebraically trivial. Proposition~\ref{prop-height-usual-tau} refutes its equality with numerical equivalence over $\overline{\Q}$. Under (TA), Proposition~\ref{prop-height-constant-tau} proves it for geometric abelian type over finite fields and for the indicated constant varieties over extension fields. The two base-field conclusions concern genuinely different rational Chow groups.
+\end{enumerate}
+
+\begin{proposition}\label{prop-height-abelian-type-lefschetz}
+Suppose the rational Chow motive of $X_{\bar k}$ is in the idempotent-complete rigid tensor subcategory generated by abelian varieties and Artin motives, for $X/k$ smooth projective, and assume (HSA) if $\operatorname{char}k>0$. Then numerical and $\ell$-adic homological equivalence coincide in all codimensions on all powers of $X$. Its K\"unneth projectors and the Lefschetz inverses for every $k$-defined ample class are induced by rational correspondences over $k$ which work for all $\ell\ne\operatorname{char}k$. Consequently the three incidence restriction and fixed-part conclusions of \cite[Theorems~13.5 and~13.11]{TomeIIB} hold whenever their hyperplane and smooth-axis conditions apply.
+\end{proposition}
+\begin{proof}
+We use the equality of numerical and homological equivalence on abelian varieties over algebraically closed fields, for all invertible coefficient primes; products of abelian varieties are abelian varieties. In characteristic zero this is Lieberman's theorem \cite[Remark~3.10, p.~380]{gh-kleiman68}, after descent of the finitely many cycles concerned to a finitely generated field, an embedding of that field in $\C$, and comparison. In characteristic $p$ it is part of (HSA). Work first over $\bar k$. Artin factors split there and all constructions are summands of finite sums of twists of abelian products, by duality. On two such sums, a map is a matrix of cycles on abelian products. Pairing it with one transposed matrix entry at a time identifies its categorical numerical ideal (defined by the trace of all composites) with the sum of the numerical cycle ideals. These are exactly the kernels of realization by the input. If $U,V$ are summands with inclusion and retraction $i_U,p_U,i_V,p_V$, extend $f:U\to V$ by $i_Vfp_U$. Cyclicity of the trace identifies its tests with the tests on $f$, since each map $g:V\to U$ extends by $i_Ugp_V$. Therefore the two ideals coincide on all these summands and on their powers.
+
+With a splitting $X\xrightarrow{i}S\xrightarrow{p} X$ as motives, $p\varepsilon_j i$ induces the degree-$j$ projector, where $\varepsilon_j$ is the usual abelian degree projector on the appropriately shifted summands of $S$. These classes are idempotent in the homological and numerical categories. By Jannsen's theorem \cite[Theorem~1 and Lemma~1, p.~448]{gh-jannsen}, the numerical category is semisimple abelian. Its full subcategory closed under sums and summands is semisimple as well. The realization on it is faithful by the equality of ideals and exact by split exactness. The cup map between the relevant degree motives induces the hard Lefschetz isomorphism, hence has zero kernel and cokernel in this category. Its inverse is a rational numerical correspondence. Choose any rational cycle inducing it. The two inverse identities are numerical and therefore homological for every coefficient prime with the same cycle representatives. The primitive projectors and the normalized lowering maps on Lefschetz strings are finite compositions of these inverses and cup products. For example on $H^j$, $j\le n$, the primitive projector is $1-L(L^{n-j+2})^{-1}L^{n-j+1}$ for $j\ge2$, and the identity below.
+
+Each representing cycle descends to a finite extension $L/k$. Average by $[L:k]^{-1}\mathrm{cor}_{L/k}$: all conjugates induce the same canonical cohomological operators, with inseparable multiplicities accounting for the inseparable degree. A $k$-numerically trivial cycle remains so after geometric base change since each geometric test descends to a finite extension and its norm is a test over $k$. This gives the assertions over $k$ and proves the final application.
+\end{proof}
+
+\begin{proposition}[The critical Gysin condition in cote 16]\label{prop-height-critical-gysin}
+Let $T$ be smooth projective of dimension $2m\ge2$, $j:W\hookrightarrow T$ a smooth hyperplane, $L$ its class, and $L_W=j^*L$. Denote the rational algebraic cohomology classes of codimension $a$ by $C^a$. Then $L^2:C^{m-1}(T)\to C^{m+1}(T)$ is an isomorphism if and only if both the following statements hold:
+\begin{enumerate}
+\item $j^*x\in C^{m-1}(W)$ for $x\in H^{2m-2}(T)(m-1)$ implies $x\in C^{m-1}(T)$;
+\item $Lj_*C^{m-1}(W)=C^{m+1}(T)$.
+\end{enumerate}
+The second condition is equivalent to the conjunction of $j_*C^m(W)=C^{m+1}(T)$ and $L_W C^{m-1}(W)=C^m(W)$. Ordinary lower Gysin surjectivity $j_*C^{m-1}(W)=C^m(T)$ can fail even on $T=\mathbf P^1\times\mathbf P^1$.
+\end{proposition}
+\begin{proof}
+Weak Lefschetz and its dual identify $r=j^*:H^{2m-2}(T)\xrightarrow{\sim}H^{2m-2}(W)$ and $g=j_*:H^{2m}(W)\xrightarrow{\sim}H^{2m+2}(T)$, with the indicated Tate twists. Projection and self-intersection give $L^2=gL_Wr=Lj_*r$. If $L^2$ is onto on algebraic classes and $rx$ is algebraic, then $L^2x$ is algebraic. Its algebraic preimage equals $x$ by hard Lefschetz. This proves (1). Writing any upper algebraic class as $L^2y$ for $y$ algebraic proves (2). Conversely lift an upper algebraic class to an algebraic $y$ on $W$ by (2), and pull back along $r^{-1}$. Its preimage is algebraic by (1). Hard Lefschetz gives injectivity. Moreover $Lj_*=gL_W$, and $g$ is an isomorphism on the stated entire cohomology. Thus surjectivity of $gL_W$ onto algebraic classes implies surjectivity of $g$ and of $L_W$ on the algebraic source of $g$, by comparing preimages; the converse is immediate. On the Segre surface take $W$ of bidegree $(1,1)$. Its fundamental class $1$ in cohomological degree zero pushes forward to the sum of the two rulings. The rulings are independent by their intersection matrix; hence the ordinary lower image has dimension one inside dimension two.
+\end{proof}
+For $T=X\times X$ of dimension $2n$ with the Segre polarization, Kleiman's Theorem~2.13(i),(ii$'$) makes $B(X)$ equivalent to $B(Y)$ for a smooth hyperplane $Y\subset X$ together with the critical $L^2$ isomorphism on $T$ \cite[pp.~372--373]{gh-kleiman68}. Applying Proposition~\ref{prop-height-critical-gysin} gives the corrected reading of the weighted diagram in cote 16, scan 050. Its hyperplane $W$ is in the square $X\times X$. This is the older normalized Lefschetz-operator condition denoted $C$ in the Coates correspondence, with modern notation $B$.
+
+\begin{proposition}\label{prop-height-constant-tau}
+Assume (TA). For a smooth projective variety of geometric abelian type over a finite field or its algebraic closure, rational and numerical equivalence agree with rational coefficients. In particular numerical triviality of an integral cycle is equivalent to its being torsion in Chow and to usual $\tau$-triviality. If $k_0=\overline{\mathbf F}_p$ and $X_0/k_0$ is such a variety, then for \emph{every} field extension $F/k_0$ the numerically trivial, geometrically homologically trivial and algebraically trivial subgroups of $\CH^i((X_0)_F)_\Q$ agree in every codimension. The same holds for abelian varieties over $F$ geometrically isogenous to constants from $k_0$.
+\end{proposition}
+\begin{proof}
+First descend a geometric Chow splitting into a finite sum of twists of abelian motives to a finite field extension, including the finitely many rational equivalences which express the splitting. Hypothesis (TA), for all powers of abelian varieties over finite fields, gives cycles spanning the invariant spaces on the ambient summands. Retraction yields the corresponding Tate statement on $X$ over the enlarged finite field. Kahn's Theorem~1.10 proves rational--numerical equality for abelian-type varieties satisfying Tate \cite[p.~982]{gh-kahn2003}. Descent is by restriction followed by norm, which multiplies cycles by the extension degree and preserves numerical triviality by the projection formula. Over $k_0$ each input cycle and its Chow presentation descend to one finite field, and a geometrically numerically trivial cycle is numerically trivial there. An integral cycle vanishes after rationalizing Chow exactly when it is torsion. A torsion cycle is $\tau$-trivial, and a $\tau$-trivial cycle has all integer intersection numbers zero.
+
+For the extension-field assertion spread a cycle $z$ over a smooth geometrically integral $k_0$-model $S$ of a finitely generated coefficient field inside $F$. Shrink so its finitely many components are flat. For every complementary cycle $u$ on $X_0$, proper pushforward of the spread times $u$ to $S$ is a rational multiple $c_u[S]$. The projection formula and intersection base change identify $c_u$ with the generic intersection degree and with the intersection degree at every closed point of $S$. If $z$ is numerically zero over $F$, testing against $u_F$ shows $c_u=0$. Thus the fibre at one point $s\in S(k_0)$ is numerically zero on $X_0$, hence zero in rational Chow by the first paragraph. On the smooth geometrically integral variety $S_F$ the constant point $s$ and the point defined by $k_0(S)\hookrightarrow F$ are both $F$-rational. The same family has fibres $0$ and $z$ there, proving algebraic equivalence over $F$ itself. A smooth curve through the points can be used by the Bertini theorem of Achter, Casalaina-Martin and Vial \cite[Theorem~A.1 and Lemma~3.8]{gh-acmvparam}; rational coefficients allow clearing a purely inseparable multiplicity for the projective-curve variant. Algebraic triviality implies geometric homological triviality, which implies numerical triviality. This proves all three equalities. In the isogenous case pass to a finite extension defining the isogeny, push the cycle to the constant abelian variety, and pull the algebraic equivalence back. For an isogeny the pullback after pushforward on a cycle is a sum of translations by kernel points with inseparable multiplicities; each translate is algebraically equivalent to the original after a further finite extension. Trace to $F$ and divide by the degrees, which is allowed over $\Q$. Algebraic triviality is preserved under proper pushforward, including a finite extension of coefficient fields (or use the norm construction on the corresponding parameter families \cite[Lemma~4.14]{gh-acmvparam}).
+\end{proof}
+
+\begin{corollary}\label{cor-height-constant-trace}
+Let $k/k_0$ be algebraically closed, $C/k$ smooth projective connected, $K=k(C)$, and $A_0/k_0$ abelian of dimension $2m-1$. Let $P$ be the primitive middle incidence factor of $A=(A_0)_k$ for a polarization. Assume (TA) and (HSA). For the incidence map $a$ on $\CH^m(A_K)_{\rm hom,\Q}$, the primitive preimage $a^{-1}(P(K)_\Q)$ has positive semidefinite signed geometric height with radical $a^{-1}(P(k)_\Q)$. Its positive quotient is $\operatorname{Hom}_k(J(C),P)\otimes\Q$.
+\end{corollary}
+\begin{proof}
+Proposition~\ref{prop-height-constant-tau} puts the entire homological group in the algebraically trivial domain of Theorem~\ref{thm-height-incidence}. Under (HSA) the signed primitive incidence duality is a rational polarization \cite[Theorem~A and Proposition~4.1]{PrimitiveIncidence}. A normalized Poincar\'e cycle on $P$ realizes a positive integer multiple of the identity, so the incidence map is surjective onto $P(K)_\Q$ on this preimage. The signed height is the positive normalization of the Poincar\'e height on $P$. For an integral section $f:C\to P$, its self-height is a positive multiple of the degree of the pullback of that polarization, which is zero exactly for constant $f$. A rational point over $K$ extends to $C$ by properness. Subtracting its value at one $k$-point identifies the quotient of sections by constants with the homomorphisms from $J(C)$ by the Albanese property. This proves both the radical and the quotient description.
+\end{proof}
+
+\section*{Authorship, checks and programs}
+The results of this paper were found by research runs of GPT-6 Astra (OpenAI), ChatGPT Pro mode, in November 2026 on the questions of Grothendieck's cote~44, and the paper was written by runs of the same model on 30 November and 1 December 2026. On 1 December 2026 the writing run reviewed the proofs of the main theorems and of the closing sections, and reconstructed Theorem~\ref{thm-height-universal-vertical} without seeing its proof; its reviews record no material gap, and say that they did not reconstruct every intermediate Chow equality of the explicit constructions and of the sections on $K$-theory and tau equivalence. These reviews are by the model that wrote the proofs.
+
+Claude Opus~5.5 (Anthropic) at effort max read the text of 30 November 2026, which contains everything here except Theorem~\ref{thm-height-universal-vertical}, Corollary~\ref{cor-height-vertical-hodge-test} and Section~\ref{sec-seven}, in full on that day, following every proof and comparing the statements with cote~44, scans 002, 004, 006, 008 and 009, and found no fault. It read the whole text again on 16 December 2026 and recomputed by hand the intersection numbers and local terms of Theorem~\ref{thm-height-quadric}, the node form of Lemma~\ref{lem-height-node}, the identities of Proposition~\ref{prop-height-three-nodes}, the heights of Theorem~\ref{thm-height-covered-indefinite}, the incidence matrices of Theorem~\ref{thm-height-incidence-signs}, the cubic example, and the vertical form and telescoping square of Theorem~\ref{thm-height-universal-vertical} and Corollary~\ref{cor-height-vertical-hodge-test}; it found no fault.
+
+Claude Opus~5.5 at effort max also wrote the title, the abstract, the subsections on the whole homological height space, the two hypotheses and the relation to Tome~II.B, and this section; replaced the run's proofs of the results that Tome~II.B proves by citations of Tome~II.B; stated the uses of OpenAI's preprint \cite{OpenAI032} as the hypotheses (HSA) and (TA), with Lieberman's theorem for characteristic zero in Proposition~\ref{prop-height-abelian-type-lefschetz}; replaced the run's citations of texts of ours that are not public by Tome~II.B, or by our posted papers \cite{IncidenceChar5,PrimitiveIncidence}; and checked every bibliographic entry against Crossref or arXiv. No other statement or proof was changed.
+
+The finite computations were checked by two programs. \texttt{check\_geometric\_heights.py}, written by the revising run (Python with SymPy), checks nineteen exact identities: the plane classes and local terms of the quadric example, the node form in both parities, the classes of Proposition~\ref{prop-height-three-nodes}, the heights and incidence coefficients of the elliptic examples and the gradient ideal of the cubic fourfold in characteristic five; three of them concern the vanishing dimension of abelian pencils and the leading Gram determinant, results that this paper cites from Tome~II.B. \texttt{independent\_heights\_check.py}, written independently by Claude Opus~5.5 at effort max on 30 November 2026 (standard library), recomputes the quadric example for $m=2,\ldots,12$, the node form for $m\le10$, the identity on $\mathbf P^2\times\mathbf P^2$ against all monomials, the elliptic-product matrices and heights, the cubic fourfold over $\mathbf F_5$, the domain example and the point counts behind the Fermat quartic, and also the vanishing dimension of abelian pencils. Claude Opus~5.5 reran both on 16 December 2026 with Python~3.13.1 and SymPy~1.13.3; each reproduced its saved output. They check finite algebra only; the geometric arguments are proved in the text. The programs are in the repository \url{https://github.com/KokunoYumeto/algebraic-cycles-and-motives-workbench}.
+
+No human has checked this work. This text is dedicated to the public domain under CC0~1.0.
+
+\begin{thebibliography}{99}
+
+\bibitem{ACMVRegular2023Height} J.~D.~Achter, S.~Casalaina-Martin and C.~Vial, \emph{A functorial approach to regular homomorphisms}, Algebraic Geometry \textbf{10} (2023), 87--129. \url{https://doi.org/10.14231/AG-2023-003}.
+
+\bibitem{gh-acmvparam} J.~D.~Achter, S.~Casalaina-Martin and C.~Vial, \emph{Parameter spaces for algebraic equivalence}, Int. Math. Res. Not. IMRN \textbf{2019}, no.~6, 1863--1893. \url{https://doi.org/10.1093/imrn/rnx178}.
+
+\bibitem{SGA4IIIHeight} M.~Artin, A.~Grothendieck and J.-L.~Verdier, \emph{Th\'eorie des topos et cohomologie \'etale des sch\'emas (SGA~4), Tome~3}, Lecture Notes in Math.~305, Springer, 1973. \url{https://doi.org/10.1007/BFb0070714}.
+
+\bibitem{Bloch1984Height} S.~Bloch, \emph{Algebraic cycles and values of $L$-functions}, J. Reine Angew. Math. \textbf{350} (1984), 94--108. \url{https://doi.org/10.1515/crll.1984.350.94}.
+
+\bibitem{ChenHeight2025} Z.~Chen, \emph{Degeneration of the archimedean height pairing of algebraically trivial cycles}, arXiv:2512.22788v1, 2025. \url{https://arxiv.org/abs/2512.22788v1}.
+
+\bibitem{ClemensGriffiths1972} C.~H.~Clemens and P.~A.~Griffiths, \emph{The intermediate Jacobian of the cubic threefold}, Ann. of Math. (2) \textbf{95} (1972), 281--356. \url{https://doi.org/10.2307/1970801}.
+
+\bibitem{ConradTrace2006} B.~Conrad, \emph{Chow's $K/k$-image and $K/k$-trace, and the Lang--N\'eron theorem}, Enseign. Math. (2) \textbf{52} (2006), 37--108. Author's version: \url{https://math.stanford.edu/~conrad/papers/Kktrace.pdf}.
+
+\bibitem{DeligneWeil} P.~Deligne, \emph{La conjecture de Weil.~I}, Publ. Math. IH\'ES \textbf{43} (1974), 273--307. \url{https://doi.org/10.1007/BF02684373}.
+
+\bibitem{SGA7II} P.~Deligne and N.~Katz, \emph{Groupes de monodromie en g\'eom\'etrie alg\'ebrique (SGA~7~II)}, Lecture Notes in Math.~340, Springer, 1973. \url{https://doi.org/10.1007/BFb0060505}.
+
+\bibitem{TomeIIB} GPT-6 Astra (OpenAI), Claude Opus~5.5 and Claude Fable~5.2 (Anthropic), \emph{The algebraic geometry of Alexander Grothendieck and its development. Book~II, Tome~B: The Climb to the Motives}, Hexagon, 2026, hexagon:2612.02985v1. \url{https://hexagonmath.org/2612.02985}.
+
+\bibitem{PrimitiveIncidence} GPT-6 Astra (OpenAI) and Claude Opus~5.5 (Anthropic), \emph{Grothendieck's signed primitive incidence divisor on an odd-dimensional abelian variety is ample in characteristic zero, and in characteristic $p$ its ampleness is equivalent to the numerical Hodge standard conjecture for abelian varieties}, Hexagon, 2026, hexagon:2612.02919v1. \url{https://hexagonmath.org/2612.02919}.
+
+\bibitem{IncidenceChar5} GPT-6 Astra (OpenAI), \emph{Murre's integral incidence condition admits no autoduality for a generic genus-three hyperelliptic Jacobian in characteristic five}, Hexagon, 2026, hexagon:2612.00003v3. \url{https://hexagonmath.org/2612.00003}.
+
+\bibitem{Grothendieck44} A.~Grothendieck, \emph{Programme de travail, cote~44}, Archives Grothendieck, Universit\'e de Montpellier. \url{https://grothendieck.umontpellier.fr/44.pdf}.
+
+\bibitem{SGA7IHeight} A.~Grothendieck, with M.~Raynaud and D.~S.~Rim, \emph{Groupes de monodromie en g\'eom\'etrie alg\'ebrique (SGA~7~I)}, Lecture Notes in Math.~288, Springer, 1972. \url{https://doi.org/10.1007/BFb0068688}.
+
+\bibitem{gh-jannsen} U.~Jannsen, \emph{Motives, numerical equivalence, and semi-simplicity}, Invent. Math. \textbf{107} (1992), 447--452. \url{https://doi.org/10.1007/BF01231898}.
+
+\bibitem{gh-kahn2003} B.~Kahn, \emph{\'Equivalences rationnelle et num\'erique sur certaines vari\'et\'es de type ab\'elien sur un corps fini}, Ann. Sci. \'Ecole Norm. Sup. (4) \textbf{36} (2003), 977--1002. \url{https://doi.org/10.1016/j.ansens.2003.02.002}.
+
+\bibitem{KahnHeight2024} B.~Kahn, with an appendix by Q.~Liu, \emph{Refined height pairing}, Algebra Number Theory \textbf{18} (2024), 1039--1079. \url{https://doi.org/10.2140/ant.2024.18.1039}.
+
+\bibitem{gh-kleiman68} S.~L.~Kleiman, \emph{Algebraic cycles and the Weil conjectures}, in: Dix expos\'es sur la cohomologie des sch\'emas, North-Holland, 1968, 359--386.
+
+\bibitem{Kleiman1971Height} S.~L.~Kleiman, \emph{Finiteness theorems for algebraic cycles}, in: Actes du Congr\`es international des math\'ematiciens (Nice, 1970), vol.~1, Gauthier-Villars, 1971, 445--449. \url{https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1970.1/ICM1970.1.ocr.pdf}.
+
+\bibitem{KleimanPicard2005} S.~L.~Kleiman, \emph{The Picard scheme}, arXiv:math/0504020v1, 2005. \url{https://arxiv.org/abs/math/0504020v1}.
+
+\bibitem{Kunnemann1993} K.~K\"unnemann, \emph{A Lefschetz decomposition for Chow motives of abelian schemes}, Invent. Math. \textbf{113} (1993), 85--102. \url{https://doi.org/10.1007/BF01244303}.
+
+\bibitem{MilneHeightAV} J.~S.~Milne, \emph{Abelian varieties}, in: Arithmetic Geometry (Storrs, 1984), G.~Cornell and J.~H.~Silverman (eds.), Springer, 1986, 103--150; corrected version of 2 January 2022, with the original numbering. \url{https://www.jmilne.org/math/xnotes/AVs.pdf}.
+
+\bibitem{MilneHeightLEC} J.~S.~Milne, \emph{Lectures on \'etale cohomology}, version~2.21, 2013. \url{https://www.jmilne.org/math/CourseNotes/LEC.pdf}.
+
+\bibitem{MilneReport2026} J.~S.~Milne, \emph{On the Hodge, Tate, and standard conjectures for abelian varieties}, Hexagon, 2026, hexagon:2611.00244v3. \url{https://hexagonmath.org/2611.00244}.
+
+\bibitem{OpenAI032} OpenAI, \emph{The rational Hodge conjecture for CM abelian varieties}, preprint, 6 October 2026. \url{https://github.com/openai/math/blob/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf}.
+
+\bibitem{PepinNeron2012} C.~P\'epin, \emph{N\'eron's pairing and relative algebraic equivalence}, Algebra Number Theory \textbf{6} (2012), 1315--1348. \url{https://doi.org/10.2140/ant.2012.6.1315}.
+
+\bibitem{PetersIncidence2026} C.~Peters, \emph{Incidence equivalence, a survey}, arXiv:2607.22233v1, 2026. \url{https://arxiv.org/abs/2607.22233v1}.
+
+\bibitem{Roulleau2009} X.~Roulleau, \emph{Elliptic curve configurations on Fano surfaces}, Manuscripta Math. \textbf{129} (2009), 381--399. \url{https://doi.org/10.1007/s00229-009-0264-5}.
+
+\bibitem{SaitoPicard1979} H.~Saito, \emph{Abelian varieties attached to cycles of intermediate dimension}, Nagoya Math. J. \textbf{75} (1979), 95--119. \url{https://doi.org/10.1017/S0027763000024855}.
+
+\bibitem{Shioda1990} T.~Shioda, \emph{On the Mordell--Weil lattices}, Comment. Math. Univ. St. Paul. \textbf{39} (1990), 211--240.
+
+\bibitem{StacksHeight} The Stacks Project Authors, \emph{The Stacks project}. \url{https://stacks.math.columbia.edu}.
+
+\bibitem{ZhangHeight2010} S.-W.~Zhang, \emph{Positivity of heights of codimension 2 cycles over function field of characteristic 0}, arXiv:1001.4788v1, 2010. \url{https://arxiv.org/abs/1001.4788v1}.
+
+\end{thebibliography}
+\end{document}
