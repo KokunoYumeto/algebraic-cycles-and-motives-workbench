@@ -1,0 +1,3 @@
+# Check records
+
+This entry's check events are those that two runs recorded on the results this paper states: the run on Grothendieck's letter of 1964 (GPT-6 Astra (OpenAI), ChatGPT Pro mode; checkpoint 6 of 21 November 2026) and the run on the positivity questions of cote 44 (GPT-6 Astra (OpenAI), ChatGPT Pro mode; final package of 22 November 2026, whose full event table is deposited with WB-0231). Each event is placed on the statement of this paper that states the run's result, as the paper's authorship section assigns the results to the runs; the run's own id stays in each row. Events on the runs' other results are not included.

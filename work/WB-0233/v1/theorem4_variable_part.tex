@@ -1,0 +1,332 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage{mathrsfs}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage{enumitem}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{xurl}
+\setlength{\emergencystretch}{2em}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{maincor}[mainthm]{Corollary}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Q}{\mathbf Q}\newcommand{\Z}{\mathbf Z}\newcommand{\C}{\mathbf C}
+\newcommand{\F}{\mathbf F}\newcommand{\PP}{\mathbf P}
+\newcommand{\CH}{\mathrm{CH}}\newcommand{\NS}{\mathrm{NS}}
+\newcommand{\End}{\operatorname{End}}\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\pr}{\operatorname{pr}}
+\newcommand{\prim}{\mathrm{prim}}
+\hypersetup{pdftitle={Grothendieck's signed incidence divisor polarizes, in every characteristic, the variable part of a generic hyperplane section of an even-dimensional variety with an algebraic Lefschetz inverse, and all of it for complete intersections},pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude Opus 5.5 (Anthropic) at effort max}}
+\title{Grothendieck's signed incidence divisor polarizes, in every characteristic, the variable part of a generic hyperplane section of an even-dimensional variety with an algebraic Lefschetz inverse, and all of it for complete intersections}
+\author{GPT-6 Astra (OpenAI), ChatGPT Pro mode\\ Claude Opus~5.5 (Anthropic) at effort max}
+\date{December 2026}
+
+\begin{document}\maketitle
+\begin{abstract}
+In 1964 Grothendieck asked whether intersecting two copies of a family of middle-dimensional cycles on a smooth projective variety $Y$ of odd dimension $2m-1$ gives, after a sign and passage to the primitive part, a polarization of the parameter abelian variety (Theorem 4 of his programme). In characteristic zero the Hodge-Riemann relations give the required positivity. Let $X$ be smooth and projective of even dimension $2m$ over an algebraically closed field of any characteristic, such that the inverse of the Lefschetz isomorphism $H^{2m-1}(X)\to H^{2m+1}(X)$ is induced by an algebraic correspondence, and let $Y$ be the geometric generic member of a Lefschetz pencil of hyperplane sections of $X$. We prove, with no further hypothesis, that the signed incidence divisor is a polarization on the variable part of Saito's abelian variety $P^m(Y)$. The proof compares the Picard-Lefschetz formula at a nodal member with Grothendieck's integral monodromy pairing: the comparison yields a rational number that is a square in $\mathbf{Q}_\ell$ for every $\ell$, hence positive. For a generic odd-dimensional complete intersection in projective space this proves Theorem 4 for all of $P^m(Y)$. Assuming, in characteristic $p$, the Hodge standard conjecture for abelian varieties with numerical equal to homological equivalence, which Milne derived from the Hodge conjecture for CM abelian varieties, we also prove Theorem 4 for generic odd-dimensional complete intersections in an abelian variety and for every smooth member of such a pencil whose generic variable part is nonzero, for varieties with a finite surjective morphism from an abelian variety, and, by a lifting criterion, for odd-dimensional Fermat hypersurfaces and products of Fermat varieties over $\overline{\mathbf{F}}_p$.
+\end{abstract}
+
+\section{Introduction}
+In a letter to Serre of 12 August 1964, Grothendieck proposed to intersect two copies of a family of middle-dimensional cycles on a smooth projective variety, push the intersection down to the product of the two parameter varieties, and asked whether the resulting divisor, after passage to the primitive part, defines a polarization; this is Theorem~4 of the programme in that letter \cite{archive44}. In characteristic zero the Hodge--Riemann bilinear relations give the required positivity whenever the primitive part is cut out by an algebraic correspondence (Remark~\ref{rem-char0}). In characteristic $p$ the companion paper \cite{PI} proves it for odd-dimensional abelian varieties under the hypothesis (HSA) below, and shows that for abelian varieties it is equivalent to the numerical Hodge standard conjecture. The present paper treats varieties that are not abelian. Its main result, Theorem~\ref{thm-A}, needs no hypothesis beyond an algebraic Lefschetz inverse on the ambient variety, which holds for instance when the relevant odd cohomology vanishes.
+
+\paragraph{Conventions.} Throughout, $k$ is an algebraically closed field of characteristic $p\ge0$ and $\ell$ a prime invertible in $k$; $H^i$ is $\ell$-adic cohomology with $\Q_\ell$ coefficients, and twists are suppressed in intersection formulas. Let $V$ be smooth, projective and connected of odd dimension $n=2m-1$, with an ample class $h$, and put $P^n_h(V)=\ker(h:H^n(V)\to H^{n+2}(V)(1))$. Saito's abelian variety $P^m(V)$ has as geometric points the algebraically trivial cycles of codimension $m$ modulo those that every correspondence from $V$ to a smooth projective variety $S$ sends to zero in $\operatorname{Pic}^0(S)$ \cite[Theorem~3.6]{Saito}; it is functorial for correspondences. A family $z\in\CH^m(T\times V)_\Q$ parametrized by an abelian variety $T$ induces a rational homomorphism $T\to P^m(V)$, by differences of fibres. Its incidence divisor is $(p_{12})_*(p_{13}^*z\cdot p_{23}^*z)$ on $T\times T$; removing its restrictions to the two axes leaves the mixed divisor $d_z$, and the \emph{signed incidence class} of $z$ is
+\[
+ \ell_z=\tfrac{(-1)^m}{2}\,\Delta_T^*d_z\in\NS(T)_\Q
+\]
+\cite[(1)]{PI}. If $W\subset P^n_h(V)$ is the image of an algebraic correspondence acting on $H^n(V)$ as the orthogonal projector onto $W$, Proposition~\ref{prop-factor} gives an abelian subvariety $B_W$ of $P^m(V)$, defined up to isogeny, and a signed incidence class $\ell_W\in\NS(B_W)_\Q$ that does not depend on the family used to define it. We say that \emph{Theorem~4 holds for $W$} if $\ell_W$ is ample, and that \emph{Theorem~4 holds for $V$} if it holds for $W=P^n_h(V)$; we then write $P^m(V)_\prim=B_W$.
+
+\paragraph{The variable part of a generic hyperplane section.}
+Let $X$ be smooth, projective and connected of even dimension $2m$, with a projective embedding of hyperplane class $h$, and let $Y$ be the geometric generic member of a Lefschetz pencil of hyperplane sections \cite[Exp.~XVII, 2.2, p.~215]{SGA7II}. Weak Lefschetz \cite[Exp.~VII, Th\'eor\`eme~7.1 and Corollaire~7.2, pp.~318--320]{SGA5} and hard Lefschetz \cite[Th\'eor\`eme~4.1.1]{WeilII} split $H^{2m-1}(Y)$ orthogonally into the image of $H^{2m-1}(X)$ and the \emph{variable cohomology} $E=\ker(H^{2m-1}(Y)\to H^{2m+1}(X))$, which is primitive (Section~\ref{sec-variable}).
+
+\begin{mainthm}[Theorem 4 for the variable part]\label{thm-A}
+Suppose that the inverse of the Lefschetz isomorphism $h:H^{2m-1}(X)\to H^{2m+1}(X)(1)$ is induced by an algebraic correspondence. Then the signed incidence class of the factor $B_E$ of $P^m(Y)$ cut out by the variable cohomology is a rational polarization. The characteristic of $k$ is arbitrary.
+\end{mainthm}
+
+The hypothesis holds trivially when $H^{2m-1}(X)=0$, and for abelian varieties by K\"unnemann's theorem \cite[Theorems~5.1--5.2]{Kuenn}. The proof (Section~\ref{sec-variable}) uses that the monodromy of a Lefschetz pencil acts irreducibly on $E$, so that $B_E$ has no endomorphisms beyond $\Q$ and its signed incidence class is a rational multiple $c$ of any polarization. At a nodal member, the Picard--Lefschetz formula \cite[Exp.~XV]{SGA7II} expresses the monodromy through the vanishing cycle and the cup product, and Grothendieck's theorem on the monodromy pairing \cite[Exp.~IX, Th\'eor\`eme~10.4]{SGA7I} expresses it through any polarization with a positive rational coefficient. The comparison shows that a fixed rational number, equal to $c$ up to a positive factor, is a square in $\Q_\ell$ for every $\ell$; hence it is a square in $\Q$, and $c>0$.
+
+\begin{maincor}\label{cor-B}
+Let $X\subset\PP^N$ be a smooth complete intersection of even dimension $2m$, and $Y$ the geometric generic member of a Lefschetz pencil of hyperplane sections of $X$ for some projective embedding. Then Theorem~4 holds for $Y$, and $P^m(Y)_\prim=P^m(Y)$. Such pencils exist for the $d$-th multiple of every projective embedding of $X$, $d\ge2$, in every characteristic; so $Y$ may be the intersection of $X$ with a generic hypersurface of any degree $d\ge2$.
+\end{maincor}
+
+\paragraph{Varieties related to abelian varieties.} In positive characteristic $p$ the following hypothesis enters, as in \cite{PI}.
+\begin{itemize}
+\item[(HSA)] For every abelian variety over an algebraically closed field of characteristic $p$, numerical and $\ell$-adic homological equivalence coincide for every prime $\ell\ne p$, and the Hodge standard conjecture holds for every ample class.
+\end{itemize}
+Milne proved that (HSA) follows from the Hodge conjecture for complex abelian varieties of CM type \cite[Theorem~3.3]{Milne2002}; his notes \cite{MilneNotes} expand the proof of Theorem~2.1 there and correct the choice of auxiliary CM fields in the argument of his 1999 paper on which it rests. The Hodge conjecture for CM abelian varieties is proved by OpenAI \cite[Theorem~1.1]{OpenAICM}, whose Corollary~8.4 states (HSA), and by van Hoften and Sempliner \cite[Theorem~I and \S1.1.2]{vHS}; see also Milne's account \cite{MilneReport2026}. These proofs are recent, and the results that use (HSA) name it in their statements. In characteristic zero the corresponding statements hold by Remark~\ref{rem-char0}.
+
+\begin{mainthm}[Complete intersections in an abelian variety]\label{thm-C}
+Let $A$ be an abelian variety of dimension $2m+c-1$ over $k$, with $c\ge1$, and $h$ an ample class on $A$. If $p>0$, assume (HSA).
+\begin{enumerate}[label=\textup{(\roman*)},leftmargin=*]
+\item Let $Y\subset A$ be a smooth complete intersection of $c$ divisors of class $h$. Then $P^m(Y)_\prim$ is isogenous to the product of the factors $B_F$ and $B_E$ cut out by the primitive classes restricted from $A$ and by the classes with zero image in the cohomology of $A$; the signed incidence class is a rational polarization on $B_F$; and Theorem~4 holds for $Y$ if and only if the signed incidence class is ample on $B_E$.
+\item Let $X\subset A$ be a smooth complete intersection of $c-1$ divisors of class $h$, with $X=A$ if $c=1$, and $Y$ the geometric generic member of a Lefschetz pencil of hyperplane sections of $X$ for a projective embedding of $A$ with hyperplane class $h$. Then Theorem~4 holds for $Y$.
+\item In \textup{(ii)}, Theorem~4 holds for every smooth member $Y_s$ of the pencil with $\dim P^m(Y_s)_\prim=\dim P^m(Y)_\prim$, and for every smooth member if the variable factor $B_E$ of $P^m(Y)$ is nonzero.
+\end{enumerate}
+For a projective embedding of $A$ with hyperplane class $h_0$, its $d$-th multiple, $d\ge2$, has hyperplane class $dh_0$ and provides the pencils of \textup{(ii)} in every characteristic.
+\end{mainthm}
+
+\begin{mainthm}[Finite abelian covers]\label{thm-D}
+If $p>0$, assume (HSA). Let $X$ be smooth and projective of odd dimension $2m-1$, and $f:A\to X$ a finite surjective morphism of degree $e$ from an abelian variety. Then Theorem~4 holds for $X$ with every ample class $h$. More precisely, pullback induces a homomorphism $i_f:P^m(X)_\prim\to P^m(A)_\prim$ with finite kernel, and $i_f^*\ell_A=e\,\ell_X$ for the signed incidence classes taken with respect to $f^*h$ and $h$.
+\end{mainthm}
+There are such $X$ that are not abelian varieties in every characteristic (Example~\ref{ex-covers}).
+
+\begin{mainthm}[A lifting criterion; Fermat varieties]\label{thm-E}
+Let $R$ be a complete discrete valuation ring of mixed characteristic $(0,p)$ with algebraically closed residue field $k$ and fraction field embeddable in $\C$, and let $\mathscr X/R$ be smooth and projective of relative dimension $2m-1$ with a relatively ample class $h$. Suppose that relative algebraic correspondences over $R$ induce the projector that is the orthogonal projector onto $P^{2m-1}_h$ in degree $2m-1$ and zero in the other degrees, and, on every geometric fibre, an injection of $P^{2m-1}_h$ into a direct sum of groups $H^{2s_\nu-1}(\mathscr A_\nu)(s_\nu-m)$ of abelian schemes $\mathscr A_\nu/R$. Assume (HSA). Then Theorem~4 holds for the special fibre $\mathscr X_k$.
+
+In particular, assuming (HSA), Theorem~4 holds over $\overline{\F}_p$ for every smooth Fermat hypersurface of odd dimension and of degree prime to $p$, with every ample class, and for every product of Fermat hypersurfaces of one degree prime to $p$ and of odd total dimension, with every positive rational combination of the hyperplane classes of the factors, and with every ample class if all factors have dimension at least three.
+\end{mainthm}
+
+Section~\ref{sec-factors} collects the facts on incidence factors cut out by algebraic correspondences that \cite{PI} proves for abelian varieties. Section~\ref{sec-variable} proves Theorem~\ref{thm-A} and Corollary~\ref{cor-B}, Section~\ref{sec-abelian} Theorem~\ref{thm-C}, Section~\ref{sec-covers} Theorem~\ref{thm-D}, and Section~\ref{sec-lifting} Theorem~\ref{thm-E}. Section~\ref{sec-scope} states what remains open. Further results of the research run from which Theorems~\ref{thm-D} and~\ref{thm-E} come are in \cite{M08}.
+
+\section{Incidence factors cut out by algebraic correspondences}\label{sec-factors}
+Let $V$ be smooth, projective and connected of dimension $n=2m-1$ over $k$, with an ample class $h$, and let $Q$ denote the cup-product pairing on $H^n(V)$.
+
+\begin{proposition}\label{prop-factor}
+Let $e\in\CH^n(V\times V)_\Q$ be a correspondence whose action on $H^n(V)$ is the projector, orthogonal for $Q$, onto a subspace $W\subset P^n_h(V)$.
+\begin{enumerate}[label=\textup{(\alph*)},leftmargin=*]
+\item The correspondence $e$ induces an idempotent of $P^m(V)$ in the isogeny category, which depends only on $W$; let $B_W$ be its image. There are a symmetric rational isogeny $\rho_W:B_W\to B_W^\vee$ and a family $z_W\in\CH^m(B_W\times V)_\Q$ inducing the inclusion of $B_W$, whose component in $H^1(B_W)\otimes H^n(V)(m)$ lies in $H^1(B_W)\otimes W(m)$.
+\item If a family $Z$ on $T\times V$ induces a homomorphism $T\to P^m(V)$ that factors as $y:T\to B_W$, then the homomorphism of its mixed divisor is $y^\vee\rho_Wy$ and $\ell_Z=y^*\ell_W$, where $\ell_W=\ell_{z_W}$; moreover $\phi_{\ell_W}=(-1)^m\rho_W$.
+\item For every $\ell$, the component of the class of $z_W$ in $H^1(B_W)\otimes H^n(V)(m)$ defines an injective map $f_\ell:V_\ell B_W\to W(m)$, and the alternating form of $\Delta^*d_{z_W}/2$ on $V_\ell B_W$ is $-f_\ell^*Q$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+For $V$ abelian and $W=P^n_h(V)$ this is \cite[Proposition~4.1 and its proof]{PI}. That proof uses Saito's theorems \cite[\S4.1 and Proposition~4.4]{Saito}, which hold for every smooth projective variety, and of the projector only that it is a correspondence and that its transpose induces the same endomorphism of $P^m(V)$. Both hold here: two correspondences with the same action on $H^n(V)$ induce the same endomorphism of $P^m(V)$, as is shown in that proof, and the transpose of $e$ acts on $H^n(V)$ as the adjoint of $e$ for $Q$, which is $e$. This proves (a) and the first assertion of (b). By \cite[Lemma~3.1]{PI}, for a symmetric mixed divisor $d$ the class $\Delta^*d/2$ has the homomorphism of $d$ as its $\phi$; hence $\phi_{\ell_Z}=(-1)^my^\vee\rho_Wy=\phi_{y^*\ell_W}$ and $\phi_{\ell_W}=(-1)^m\rho_W$, and $\ell_Z=y^*\ell_W$ since a class in $\NS_\Q$ of an abelian variety is determined by its $\phi$.
+
+For (c), write the component of the class of $z_W$ in $H^1(B_W)\otimes H^n(V)(m)$ as $\sum_ie_i\otimes u_i$, with $u_i\in W(m)$. A component of the class of $z_W$ in $H^a(B_W)\otimes H^{2m-a}(V)$ and one in $H^b(B_W)\otimes H^{2m-b}(V)$ contribute to the pushforward along $V$ of $p_{13}^*z_W\cdot p_{23}^*z_W$ only if $a+b=2$; the terms with $\{a,b\}=\{0,2\}$ give the classes on the axes, which were removed. In the product the odd class $u_i$ crosses the degree-one class $e_j$, so the class of $d_{z_W}$ is
+\begin{equation}\label{eq-mixed}
+ -\sum_{i,j}Q(u_i,u_j)\,e_i\boxtimes e_j .
+\end{equation}
+Restricting to the diagonal and dividing by two gives the alternating form $-f_\ell^*Q$. It is nondegenerate because $\rho_W$ is an isogeny, so $f_\ell$ is injective.
+\end{proof}
+
+\begin{lemma}\label{lem-curve-degree}
+In Proposition~\ref{prop-factor}, let $g:C\to B_W$ be a morphism from a smooth projective connected curve, and let $\xi\in H^1(C)\otimes W(m)$ be the image under $g^*\otimes1$ of the component of the class of $z_W$ in $H^1(B_W)\otimes H^n(V)(m)$. Then
+\[
+ \deg_Cg^*\ell_W=\tfrac{(-1)^m}{2}\int_{C\times V}\xi^2 .
+\]
+\end{lemma}
+\begin{proof}
+By \eqref{eq-mixed}, $\deg_Cg^*\Delta^*d_{z_W}=-\sum_{i,j}Q(u_i,u_j)\int_Cg^*e_i\,g^*e_j$. Since $\xi=\sum_ig^*e_i\otimes u_i$ and $u_i$ crosses $g^*e_j$ in $\xi^2$, the integral $\int_{C\times V}\xi^2$ is the same number. Multiply by $(-1)^m/2$.
+\end{proof}
+
+\begin{lemma}\label{lem-ample}
+Let $S$ be an abelian variety and $L\in\NS(S)_\Q$. If $\phi_L$ is an isogeny and $\deg_Cg^*L\ge0$ for every morphism $g$ from a smooth projective curve $C$ to $S$, then $L$ is ample.
+\end{lemma}
+\begin{proof}
+Let $\theta$ be an ample class on $S$, $\dagger$ its Rosati involution, $d=\dim S$ and $a=\phi_\theta^{-1}\phi_L\in\End^0(S)$, which is invertible. For $x\in\End^0(S)$ one has $\phi_{x^*L}=x^\vee\phi_Lx$, so comparing the linear terms in the identity $\det(1+t\phi_\theta^{-1}\phi_M)=\bigl(\deg((\theta+tM)^d)/\deg\theta^d\bigr)^2$ of the proof of \cite[(6)]{PI}, for $M=x^*L$, gives
+\begin{equation}\label{eq-trace}
+ \Tr(x^\dagger ax)=\frac{2d}{\deg\theta^d}\,\deg\bigl(x^*L\cdot\theta^{d-1}\bigr),
+\end{equation}
+the trace being taken on $V_\ell S$. By homogeneity it suffices to take $x\in\End(S)$. For a curve $C'\subset S$, the degree of $x^*L$ on $C'$ is that of $L$ under the composite of the normalization of $C'$ with $x$, which is nonnegative; and $\theta^{d-1}$ is a positive multiple of the class of a curve cut out by general members of a very ample multiple of $\theta$. So the right side of \eqref{eq-trace} is nonnegative for every $x$, and $L$ is ample by \cite[Lemma~3.2]{PI}.
+\end{proof}
+
+\begin{remark}[Characteristic zero]\label{rem-char0}
+If $p=0$, Theorem~4 holds for every $W$ as in Proposition~\ref{prop-factor}. Let $g:C\to B_W$ and $\xi$ be as in Lemma~\ref{lem-curve-degree}. The class $\xi$ is the class of an algebraic cycle, since the K\"unneth projectors of a curve are algebraic, so $\int_{C\times V}\xi^2$ is the degree of an intersection of cycles, and by the Lefschetz principle we may compute it for $k=\C$ in Betti cohomology. There $\xi$ is a rational Hodge class of type $(m,m)$ on the $2m$-dimensional variety $C\times V$, primitive for the ample class $u+h$, where $u$ is the class of a point of $C$: indeed $u\cdot H^1(C)=0$ and $h\cdot W=0$. The Hodge--Riemann bilinear relations give $(-1)^m\int_{C\times V}\xi^2\ge0$, so $\deg_Cg^*\ell_W\ge0$ by Lemma~\ref{lem-curve-degree}, and $\ell_W$ is ample by Proposition~\ref{prop-factor} and Lemma~\ref{lem-ample}.
+\end{remark}
+
+\section{The variable part}\label{sec-variable}
+\subsection{Setting}\label{sec-setting}
+Let $X$ be smooth, projective and connected of dimension $2m$ over $k$, with a projective embedding of hyperplane class $h$, and let $D\simeq\PP^1$ be a Lefschetz pencil of hyperplane sections \cite[Exp.~XVII, 2.2, p.~215]{SGA7II}. Let $U\subset D$ be the open set of smooth members, $K=k(D)$, $Y$ the generic member and $\bar Y$ its base change to an algebraic closure $\overline K$. Put $n=2m-1$ and let $j:\bar Y\to X_{\overline K}$ be the inclusion. By weak Lefschetz \cite[Exp.~VII, Th\'eor\`eme~7.1 and Corollaire~7.2, pp.~318--320]{SGA5}, $j^*:H^n(X)\to H^n(\bar Y)$ is injective and $j_*:H^{n+2}(\bar Y)\to H^{n+4}(X)$ is bijective. By hard Lefschetz for $X$ \cite[Th\'eor\`eme~4.1.1]{WeilII} the restriction of the cup-product pairing of $\bar Y$ to $j^*H^n(X)$, which is $(j^*u,j^*v)\mapsto\int_Xuvh$, is nondegenerate. Its orthogonal complement is
+\[
+ E=\ker\bigl(j_*:H^n(\bar Y)\to H^{n+2}(X)\bigr),
+\]
+the variable cohomology. Every class $v\in E$ is primitive: $j_*(hv)=h\,j_*v=0$, and $j_*$ is injective on $H^{n+2}(\bar Y)$.
+
+\emph{In this section we assume that some correspondence acts on $H^n(\bar Y)$ as the orthogonal projector onto $E$.} Proposition~\ref{prop-factor} then gives the \emph{variable factor} $B=B_E$ of $P^m(\bar Y)$, its family $z_E$ and the injection $f_\ell:V_\ell B\to E(m)$. These are finitely many data, defined over a finite extension of $K$; we fix one such extension $K'$ and a polarization $L_0$ of $B$ defined over it. For each $\ell$, $E_\ell=E$ is the stalk of a lisse sheaf on $U$, the variable part of the middle cohomology of the universal smooth member, and the fundamental group of $U$ acts on it.
+
+\subsection{Two lemmas}
+\begin{lemma}\label{lem-square}
+If $r\in\Q^*$ is a square in $\Q_\ell$ for all but finitely many primes $\ell$, then $r$ is a square in $\Q$; in particular $r>0$.
+\end{lemma}
+\begin{proof}
+Otherwise $\Q(\sqrt r)$ is a quadratic field, with nonprincipal quadratic Dirichlet character $\chi$. For primes $\ell$ outside a finite set, $r$ is a square in $\Q_\ell$, so $\chi(\ell)=1$. Then $L(s,\chi)/\zeta(s)$ is a finite product of ratios of Euler factors and has a finite nonzero limit as $s\downarrow1$. But $L(s,\chi)$ stays bounded as $s\downarrow1$, since the partial sums of a nonprincipal periodic character are bounded, whereas $\zeta(s)\to+\infty$. This is a contradiction.
+\end{proof}
+
+\begin{lemma}\label{lem-toric}
+Let $S$ be a strictly henselian trait and $B$ an abelian variety over its fraction field with semistable reduction whose toric part has rank one. Let $L_0$ be a polarization of $B$, $E_0$ the alternating form of $c_1(L_0)$ on $V_\ell B$, and $v_0\in V_\ell B$ a generator of the toric line. Fix a generator of $\Z_\ell(1)$; use it to define the logarithm $N_\ell$ of the tame monodromy and to regard $E_0$ as $\Q_\ell$-valued. Then
+\[
+ N_\ell(x)=-q_0\,E_0(x,v_0)\,v_0\qquad(x\in V_\ell B)
+\]
+for a rational number $q_0>0$ that does not depend on $\ell$.
+\end{lemma}
+\begin{proof}
+Let $\underline M'$ and $\underline M$ be the character groups of the tori of the reductions of $B$ and of its dual \cite[Exp.~IX, (5.5.1)--(5.5.2)]{SGA7I}. By \cite[Exp.~IX, 9.2, pp.~419--421]{SGA7I}, $N_\ell$ is the scalar extension of the monodromy pairing between these lattices (in 9.2 the letters $M$ and $M'$ are used in the opposite order), and by \cite[Exp.~IX, Th\'eor\`eme~10.4, p.~444]{SGA7I} this pairing is $u\otimes\Z_\ell$ for a pairing $u:\underline M\otimes\underline M'\to\Z$ that does not depend on $\ell$, and for a polarization $\xi$, with $\xi_t:\underline M\to\underline M'$, the form $u(x,\xi_t(y))$ on $\underline M$ is symmetric, positive and nondegenerate. In rank one choose generators $a$ of $\underline M$ and $b$ of $\underline M'$, let $v_0$ correspond to the dual toric cocharacter, and write $u(a,b)=u$ and $\xi_t(a)=sb$ for the polarization of $L_0$; positivity is $us>0$. For a rational lift $y$ of the generator of the quotient, the canonical identifications give $N_\ell(y)=uv_0$ and $E_0(v_0,y)=s$, so $q_0=u/s=us/s^2>0$; the minus sign comes from alternating the arguments of $E_0$. Here $E_0$ is the form of the biextension $m^*L_0\otimes\pr_1^*L_0^{-1}\otimes\pr_2^*L_0^{-1}$ \cite[Exp.~VIII, (4.12.1), p.~275]{SGA7I}, whose comparison with the pairing defined by Cartier duality is anticommutative \cite[Exp.~VIII, Proposition~2.3.11, p.~243]{SGA7I}. In the curve case this normalization gives $N_\ell(y)=v_0$ and $E_0(v_0,y)=1$ for a Jacobian acquiring one node, and its compatibility with the monodromy pairing is \cite[Exp.~IX, 12.5--12.7]{SGA7I}. Remark~\ref{rem-signs} checks the resulting sign independently.
+\end{proof}
+
+\subsection{The sign of the variable incidence class}
+\begin{theorem}\label{thm-monodromy}
+In the setting of Section~\ref{sec-setting}, assume that for every prime $\ell$ invertible in $k$ every finite-index subgroup of the fundamental group of $U$ acts absolutely irreducibly on $E_\ell$, and that at one singular member the vanishing cycle in $E_\ell$ is nonzero. Then the signed incidence class $\ell_m=\ell_E$ of the variable factor $B$ is a rational polarization of $B$.
+\end{theorem}
+\begin{proof}
+If $B=0$ there is nothing to prove; suppose $B\ne0$. The map $f_\ell:V_\ell B\to E_\ell(m)$ is injective and commutes with the action of the Galois group of $K'$, whose image in the fundamental group of $U$ has finite index. By irreducibility, $f_\ell$ is an isomorphism for every $\ell$.
+
+Every geometric endomorphism of $B$ is defined over a finite extension of $K'$, and $\End^0(B_{\overline K})\otimes\Q_\ell$ embeds into the endomorphisms of $V_\ell B$ commuting with a finite-index subgroup of the monodromy; by absolute irreducibility these are the scalars. Hence $\End^0(B_{\overline K})=\Q$, the Rosati-symmetric elements form a line, and
+\begin{equation}\label{eq-c}
+ \ell_m=c\,L_0\quad\text{in }\NS(B_{\overline K})_\Q,\qquad c\in\Q^*.
+\end{equation}
+Let $Q_\ell$ be the cup-product pairing on $E_\ell(m)$, with values in $\Q_\ell(1)$. By Proposition~\ref{prop-factor}(c), the alternating form of $\ell_m$ is $(-1)^m$ times that of $\Delta^*d_{z_E}/2$, so
+\begin{equation}\label{eq-incidence-form}
+ E_{\ell_m}=(-1)^{m-1}f_\ell^*Q_\ell=c\,E_0 .
+\end{equation}
+
+At the chosen singular member take a finite extension of the strictly henselian trait over which $B$ has semistable reduction \cite[Exp.~IX, Th\'eor\`eme~3.6, p.~351]{SGA7I}, and let $e>0$ be its ramification index over the parameter of the pencil. The singular point is a nondegenerate quadratic point, since $\dim X$ is even \cite[Exp.~XVII, p.~219]{SGA7II}; its local equation is $Q-b$ with $b$ of valuation $e$ on the extended trait, and the Picard--Lefschetz formula \cite[Exp.~XV, 3.3.3--3.3.6, pp.~191--192]{SGA7II}, in relative dimension $2m-1$, gives a vanishing generator $\delta_\ell$, determined up to sign, with
+\begin{equation}\label{eq-PL}
+ N_\ell(x)=e(-1)^mQ_\ell(x,\delta_\ell)\,\delta_\ell
+\end{equation}
+on $E_\ell(m)$, with the generator of $\Z_\ell(1)$ of Lemma~\ref{lem-toric}; the factor $e$ is the ratio of the tame character attached to $b$ to that of the extended trait. Since $\delta_\ell\ne0$, the monodromy on $V_\ell B$ has rank one, so by \cite[Exp.~IX, 9.2 and 10.4]{SGA7I} the toric rank of $B$ is one. Put $v_\ell=f_\ell^{-1}\delta_\ell$. As $f_\ell$ commutes with monodromy, $v_\ell$ spans the toric line: $v_\ell=a_\ell v_0$ with $a_\ell\in\Q_\ell^*$. Combining \eqref{eq-incidence-form} and \eqref{eq-PL},
+\[
+ N_\ell(x)=e(-1)^m(f_\ell^*Q_\ell)(x,v_\ell)\,v_\ell=-e\,c\,a_\ell^2\,E_0(x,v_0)\,v_0 .
+\]
+Comparison with Lemma~\ref{lem-toric}, as $E_0$ is nondegenerate, gives
+\begin{equation}\label{eq-square}
+ a_\ell^2=\frac{q_0}{e\,c}\qquad\text{for every }\ell\ne p .
+\end{equation}
+The right-hand side is one nonzero rational number. By Lemma~\ref{lem-square} it is positive; as $q_0>0$ and $e>0$, $c>0$, and \eqref{eq-c} shows that $\ell_m$ is a rational polarization.
+\end{proof}
+
+\begin{remark}[A check of the signs]\label{rem-signs}
+The only signs in this proof that depend on $m$ are $(-1)^{m-1}$ in \eqref{eq-incidence-form}, which is the factor $(-1)^m$ of $\ell_m$ times the sign of an odd class crossing a degree-one class, and $(-1)^m$ in \eqref{eq-PL}, the Picard--Lefschetz sign in relative dimension $2m-1$. Their product is $-1$ for every $m$, so \eqref{eq-square} has the same form for all $m$. The case $m=1$ therefore checks the combined sign of \eqref{eq-PL} and Lemma~\ref{lem-toric} independently of the identifications made in that lemma. Take for $X$ the projective plane, embedded by cubics, and for $Y$ the generic plane cubic. Then $B=P^1(\bar Y)$ is an elliptic curve, a singular member has one node, and $\ell_1$ is ample: for $g:C\to B$, Lemma~\ref{lem-curve-degree} gives $\deg_Cg^*\ell_1=-\frac12\int_{C\times\bar Y}\xi^2$, where $\xi$ is the class of a divisor on the surface $C\times\bar Y$ with zero intersection with $C\times\mathrm{pt}$ and $\mathrm{pt}\times\bar Y$, so that $\int\xi^2\le0$ by the Hodge index theorem \cite[V, Theorem~1.9]{Hartshorne}; Lemma~\ref{lem-ample} applies. So $c>0$ there, and with the opposite combined sign \eqref{eq-square} would make the negative rational number $-q_0/(ec)$ a square in every $\Q_\ell$, contrary to Lemma~\ref{lem-square}.
+\end{remark}
+
+\begin{corollary}\label{cor-variable}
+In the setting of Section~\ref{sec-setting}, the signed incidence class of the variable factor $B_E$ is a rational polarization.
+\end{corollary}
+\begin{proof}
+We verify the hypotheses of Theorem~\ref{thm-monodromy} when $B\ne0$. Theorem~6.6 of \cite[Exp.~XVIII, pp.~323--324]{SGA7II} assumes that $\dim X$ is even or that the characteristic is not two; here $\dim X=2m$. Its condition (LV) \cite[Exp.~XVIII, 5.2.2, p.~281]{SGA7II} is hard Lefschetz for $X$ \cite[Th\'eor\`eme~4.1.1]{WeilII}. Since $f_\ell$ is injective, $E_\ell\ne0$ for every $\ell$. By Theorem~6.6 the local vanishing cycles span $E_\ell$ and are conjugate up to sign; so there is a singular member, and every local vanishing cycle is nonzero, for every $\ell$. By \cite[Exp.~XVIII, Corollaire~6.7.2, p.~326]{SGA7II} every finite-index subgroup of the fundamental group of $U$ acts absolutely irreducibly on $E_\ell$. Theorem~\ref{thm-monodromy} applies.
+\end{proof}
+
+\subsection{Proofs of Theorem~\ref{thm-A} and Corollary~\ref{cor-B}}
+\begin{proof}[Proof of Theorem~\ref{thm-A}]
+Let $\beta$ be a correspondence inducing the inverse of $h:H^n(X)\to H^{n+2}(X)(1)$. Then $1-j^*\beta j_*$ acts on $H^n(\bar Y)$ as the projector onto $E$ along $j^*H^n(X)$, which is the orthogonal projector since $E$ is the orthogonal complement of $j^*H^n(X)$. Corollary~\ref{cor-variable} applies.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor-B}]
+By weak Lefschetz \cite[Exp.~VII, Corollaire~7.2(i)]{SGA5} for $X\subset\PP^N$ and for $\bar Y\subset X$, the groups $H^{2m-1}(X)$ and $H^{2m-3}(\bar Y)$ are those of projective space, hence zero; by Poincar\'e duality so are $H^{2m+1}(X)$ and $H^{2m+1}(\bar Y)$. So the hypothesis of Theorem~\ref{thm-A} holds with $\beta=0$, the variable cohomology is all of $H^{2m-1}(\bar Y)$, every class is primitive, and the diagonal is the projector; thus $B_E=P^m(\bar Y)=P^m(\bar Y)_\prim$ and Theorem~\ref{thm-A} gives the first assertion. Every $d$-th multiple of a projective embedding with $d\ge2$ is a Lefschetz embedding \cite[Exp.~XVII, 2.3 and Th\'eor\`eme~2.5.1, pp.~216--217]{SGA7II}, in every characteristic, and its hyperplane sections are the intersections with hypersurfaces of degree $d$.
+\end{proof}
+
+\section{Complete intersections in an abelian variety}\label{sec-abelian}
+Let $A$ be an abelian variety of dimension $N=2m+c-1$, with $m,c\ge1$, $h$ an ample class on $A$, and $\kappa:Y\hookrightarrow A$ a smooth complete intersection of $c$ divisors of class $h$, of dimension $n=2m-1$; thus $\kappa_*1=h^c$ in cohomology. By weak Lefschetz \cite[Exp.~VII, Th\'eor\`eme~7.1 and Corollaire~7.2, pp.~318--320]{SGA5}, $\kappa^*:H^i(A)\to H^i(Y)$ is bijective for $i<n$ and injective for $i=n$, and $\kappa_*:H^i(Y)\to H^{i+2c}(A)$ is bijective for $i>n$. By hard Lefschetz on $A$, $h^c:H^n(A)\to H^{n+2c}(A)$ is an isomorphism; its inverse is induced by a correspondence, which we compose with the algebraic K\"unneth projector of $A$ onto degree $n+2c$ \cite[Theorems~5.1--5.2]{Kuenn}. Put
+\[
+ r=(h^c)^{-1}\kappa_*:H^n(Y)\to H^n(A),\qquad\text{so that }r\kappa^*=1\text{ on }H^n(A).
+\]
+Let $e_A$ be the algebraic projector of $H^*(A)$ onto the primitive subspace $\ker(h^{c+1})$ of $H^n(A)$, zero in the other degrees \cite[Theorem~5.1]{Kuenn}.
+
+\begin{proposition}\label{prop-fixed-variable}
+The correspondences $\Pi_F=\kappa^*e_Ar$ and $\Pi_E=1-\kappa^*r$ act on $H^n(Y)$ as the orthogonal projectors onto
+\[
+ F=\kappa^*\ker\bigl(h^{c+1}:H^n(A)\to H^{n+2c+2}(A)\bigr)\qquad\text{and}\qquad E=\ker\bigl(\kappa_*:H^n(Y)\to H^{n+2c}(A)\bigr),
+\]
+and $P^n_h(Y)=F\perp E$. Consequently $P^m(Y)_\prim$ is isogenous to $B_F\times B_E$, its signed incidence class pulls back to $\pr_1^*\ell_F+\pr_2^*\ell_E$, and Theorem~4 holds for $Y$ if and only if $\ell_F$ and $\ell_E$ are ample.
+\end{proposition}
+\begin{proof}
+Since $r\kappa^*=1$, $\kappa^*r$ is a projector of $H^n(Y)$ onto $\kappa^*H^n(A)$ with kernel $E$. On $\kappa^*H^n(A)$ the cup-product pairing of $Y$ is $(\kappa^*u,\kappa^*v)\mapsto\int_Auvh^c$, which is nondegenerate by hard Lefschetz on $A$, and $\int_Y\kappa^*u\cdot v=\int_Au\,\kappa_*v=0$ for $v\in E$. So $H^n(Y)=\kappa^*H^n(A)\perp E$, and $\kappa^*r$ and $\Pi_E$ are the orthogonal projectors. In $H^n(A)=\ker h^{c+1}\oplus hH^{n-2}(A)$ the summands are orthogonal for $\int_Auvh^c$: if $h^{c+1}u=0$ and $v=hw$, then $\int_Auvh^c=\int_A(h^{c+1}u)w=0$. So $\Pi_F$ is the orthogonal projector onto $F$. A class $v\in H^n(Y)$ is primitive if and only if $h\,\kappa_*v=\kappa_*(h_Yv)$ vanishes, since $\kappa_*$ is injective on $H^{n+2}(Y)$. For $v=\kappa^*u+w$ with $w\in E$ one has $h\kappa_*v=h^{c+1}u$; so $P^n_h(Y)=F\oplus E$.
+
+The correspondence $\Pi_F+\Pi_E$ acts as the orthogonal projector onto $P^n_h(Y)$, and Proposition~\ref{prop-factor} applies to $F$, $E$ and $F\oplus E$. The idempotents of $P^m(Y)$ induced by $\Pi_F$ and $\Pi_E$ are orthogonal, since $\Pi_F\Pi_E$ and $\Pi_E\Pi_F$ act as zero on $H^n(Y)$, and their sum is the idempotent of $\Pi_F+\Pi_E$; so the sum of the inclusions $B_F\times B_E\to P^m(Y)_\prim$ is an isogeny. By \eqref{eq-mixed} the mixed divisor of the sum of the two families has no cross terms, as $F\perp E$; so by Proposition~\ref{prop-factor}(b) the signed incidence class pulls back to $\pr_1^*\ell_F+\pr_2^*\ell_E$. Such a class is ample if and only if $\ell_F$ and $\ell_E$ are, and ampleness is preserved by pullback along, and descends along \cite[Tag~0B5V]{Stacks}, a finite surjective morphism.
+\end{proof}
+
+\begin{proposition}\label{prop-fixed}
+If $p>0$, assume (HSA). For every smooth complete intersection $Y$ as above, the signed incidence class of $B_F$ is a rational polarization.
+\end{proposition}
+\begin{proof}
+If $p=0$ this is Remark~\ref{rem-char0}. Let $p>0$. By Proposition~\ref{prop-factor} and Lemma~\ref{lem-ample} it suffices to show that $\deg_Cg^*\ell_F\ge0$ for every morphism $g$ from a smooth projective connected curve $C$ to $B_F$; a curve of genus zero maps to a point, so let $C$ have genus $b\ge1$, and choose a base point for the Abel map $a:C\to J(C)$. Let $\xi\in H^1(C)\otimes F(m)$ be as in Lemma~\ref{lem-curve-degree}, and put $\eta=(1\otimes r)\xi\in H^1(C)\otimes H^n(A)(m)$. It is algebraic, $\kappa^*\eta=\xi$, and $h^{c+1}\eta=0$. The algebraic inverse $(b-1)!\,(\theta^{b-1})^{-1}a_*$ of $a^*$ on $H^1$ \cite[Lemma~4.4]{PI}, where $\theta$ is the canonical principal polarization of $J(C)$, lifts $\eta$ to an algebraic class $w\in H^1(J(C))\otimes H^n(A)(m)$ with $(a\times1)^*w=\eta$ and $h^{c+1}w=0$. It has codimension $m$ on the abelian variety $J(C)\times A$ of dimension $b+2m+c-1$. For $H=\theta+h$ one has $H^{b+c}w=0$: every term with $h$-exponent at least $c+1$ vanishes, and every other term has $\theta$-exponent at least $b$ and so exceeds the top degree of $J(C)$ after multiplication by the degree-one component of $w$. Thus $w$ is primitive for $H$, the primitive exponent being $(b+2m+c-1)-2m+1=b+c$. In the quadratic form, degree on the two factors leaves only the term with $h$-exponent $c$ and $\theta$-exponent $b-1$, and $a_*[C]=\theta^{b-1}/(b-1)!$ \cite[Lemma~4.4]{PI} gives
+\begin{equation}\label{eq-transfer}
+\begin{aligned}
+ \int_{J(C)\times A}w^2H^{b+c-1}
+ &=\binom{b+c-1}{c}\int_{J(C)\times A}w^2\theta^{b-1}h^c\\
+ &=\frac{(b+c-1)!}{c!}\int_{C\times A}\eta^2h^c
+ =\frac{(b+c-1)!}{c!}\int_{C\times Y}\xi^2 ;
+\end{aligned}
+\end{equation}
+the last step is the projection formula, as $\kappa_*1=h^c$ and $\kappa^*\eta=\xi$. By (HSA) for $J(C)\times A$ the left-hand side times $(-1)^m$ is nonnegative. Hence $(-1)^m\int_{C\times Y}\xi^2\ge0$, and Lemma~\ref{lem-curve-degree} gives $\deg_Cg^*\ell_F\ge0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-C}\textup{(i)}]
+Combine Propositions~\ref{prop-fixed-variable} and~\ref{prop-fixed}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-C}\textup{(ii)}]
+Let $i:X\hookrightarrow A$ be the inclusion. By weak Lefschetz \cite[Exp.~VII, Corollaire~7.2]{SGA5}, $i^*:H^n(A)\to H^n(X)$ and $i_*:H^{n+2}(X)\to H^{n+2c}(A)$ are bijective. So the image of $H^n(X)$ in $H^n(\bar Y)$ is $\kappa^*H^n(A)$, and the variable cohomology of the pencil on $X$ is the space $E$ of Proposition~\ref{prop-fixed-variable}, with the correspondence $\Pi_E$. The setting of Section~\ref{sec-setting} therefore holds for $X$, which has even dimension $2m$, and Corollary~\ref{cor-variable} polarizes $B_E$. Proposition~\ref{prop-fixed} polarizes $B_F$, and Proposition~\ref{prop-fixed-variable} combines the two. For the last assertion of Theorem~\ref{thm-C}, successive Bertini sections give the smooth complete intersection $X$ of $c-1$ members of $|dh_0|$, and the $d$-th multiple of the induced embedding is a Lefschetz embedding of $X$ \cite[Exp.~XVII, Th\'eor\`eme~2.5.1, p.~217]{SGA7II}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-C}\textup{(iii)}]
+Let $s$ be a geometric point of $U$, $S$ the strict henselization of $D$ at $s$, and $S'$ the normalization of $S$ in a finite extension of its fraction field over which $B=P^m(\bar Y)_\prim$ and the family $z$ of Proposition~\ref{prop-factor} are defined. The map $f_\ell:V_\ell B\to P^n_h(\bar Y)(m)$ is injective and equivariant, and its target is unramified at $s$ by smooth and proper base change; so $V_\ell B$ is unramified, and $B$ extends to an abelian scheme $\mathscr B$ over $S'$ \cite[Exp.~IX, Corollaire~2.2.9, p.~335]{SGA7I}. Write $z=\sum_ia_i[Z_i]$ with $Z_i$ integral, let $\mathscr Z_i$ be the closure of $Z_i$ in $\mathscr B\times_{S'}\mathscr Y_{S'}$, which is flat over $S'$, and put $Z_s=\sum_ia_i[(\mathscr Z_i)_s]$ on $\mathscr B_s\times Y_s$. By \cite[Cycle, Th\'eor\`eme~2.3.8(ii), p.~148]{SGA4half}, the cycle class of $Z_s$ is the specialization of that of $z$ under the isomorphisms of smooth and proper base change. Primitivity is the kernel of a map of lisse sheaves, so the component of the class of $Z_s$ in $H^1(\mathscr B_s)\otimes H^n(Y_s)(m)$ lies in $H^1(\mathscr B_s)\otimes P^n_h(Y_s)(m)$. The projector of Proposition~\ref{prop-fixed-variable} for $Y_s$ fixes this component, and two families with the same component in $H^1\otimes H^n$ induce the same homomorphism, by the argument of \cite[proof of Proposition~4.1]{PI} used in Proposition~\ref{prop-factor}; so $Z_s$ induces a homomorphism $u:\mathscr B_s\to P^m(Y_s)_\prim$. By Proposition~\ref{prop-factor}(b), $u^*\ell_{Y_s}=\ell_{Z_s}$, and by \eqref{eq-mixed} its cohomology class is the specialization of that of $\ell_B=\ell_z$.
+
+Since $\ell_B$ is ample by Theorem~\ref{thm-C}(ii), there is an integer $N\ge1$ such that $N\ell_B$ is the class of a very ample line bundle on $\mathscr B_\eta$; let $D_\eta$ be an effective divisor in its linear system. The scheme $\mathscr B$ is regular, being smooth over $S'$, so the closure $D$ of $D_\eta$ is an effective Cartier divisor, flat over $S'$, and $D_s$ is an effective divisor on $\mathscr B_s$. The Chern class of $\mathcal O(D)$ restricts to those of $\mathcal O(D_\eta)$ and $\mathcal O(D_s)$, so the classes of $\mathcal O(D_s)$ and $N\ell_{Z_s}$ in $H^2(\mathscr B_s)(1)$ coincide. The homomorphism $\phi_L$ of a class $L$ is determined on $V_\ell$ by the cohomology class of $L$ and the Weil pairing, and a class in $\NS_\Q$ of an abelian variety is determined by its $\phi$; hence $\mathcal O(D_s)=N\ell_{Z_s}$ in $\NS(\mathscr B_s)_\Q$, and $\phi_{\mathcal O(D_s)}$ is an isogeny, as it corresponds to $N\phi_{\ell_B}$ under the specialization isomorphism $V_\ell\mathscr B_{\bar\eta}\simeq V_\ell\mathscr B_s$. Let $g:C\to\mathscr B_s$ be a morphism from a smooth projective curve and $c\in C$. For a point $x$ of $\mathscr B_s$ with translation $t_x$, the degree of $(t_x\circ g)^*\mathcal O(D_s)$ does not depend on $x$, since these line bundles are the restrictions of one line bundle on $C\times\mathscr B_s$ to the fibres over the connected variety $\mathscr B_s$; for $x$ outside the proper closed subset $D_s-g(c)$, the curve $t_x(g(C))$ is not contained in $D_s$, and the degree is nonnegative. By Lemma~\ref{lem-ample}, $\mathcal O(D_s)$ is ample, and so is $\ell_{Z_s}$. Therefore $u$ has finite kernel, as an ample class does not restrict to zero on a positive-dimensional abelian subvariety. If $\dim P^m(Y_s)_\prim=\dim B$, then $u$ is an isogeny, and $\ell_{Y_s}$ is ample \cite[Tag~0B5V]{Stacks}.
+
+Suppose finally that the variable factor $B_E$ of $P^m(\bar Y)$ is nonzero. By the proof of Theorem~\ref{thm-monodromy}, $f_\ell:V_\ell B_E\to E_\ell(m)$ is an isomorphism, and the rank of $E_\ell$ is the same at $s$. The same construction applied to $B_E$ and $z_E$ gives a homomorphism $u_E$ with finite kernel from the special fibre of the abelian scheme extending $B_E$ to the variable factor of $P^m(Y_s)$, which injects into $E_{\ell,s}(m)$ by Proposition~\ref{prop-factor}(c). So that factor has dimension at most $\operatorname{rank}E_\ell/2=\dim B_E$, while the image of $u_E$ already has dimension $\dim B_E$; thus $u_E$ is an isogeny onto it, and its signed incidence class is ample. The fixed factor of $Y_s$ is polarized by Proposition~\ref{prop-fixed}, as $Y_s$ is a smooth complete intersection of $c$ divisors of class $h$ in $A$, and Proposition~\ref{prop-fixed-variable} combines the two.
+\end{proof}
+
+\section{Finite abelian covers}\label{sec-covers}
+\begin{proof}[Proof of Theorem~\ref{thm-D}]
+A finite surjective morphism between smooth varieties of the same dimension is flat \cite[Tag~00R4]{Stacks}; its degree $e$ includes the inseparable multiplicity, and $f_*f^*=e$ on Chow groups and on cohomology. The class $h_A=f^*h$ is ample, and $f^*$ commutes with the Lefschetz operators. In degree $i\le n$ an inverse of $h^{n-i}$ on $X$ is $\frac1ef_*(h_A^{n-i})^{-1}f^*$, by the projection formula; it is algebraic because the inverse on $A$ is \cite[Theorems~5.1--5.2]{Kuenn}, and the same push-pull applied to the K\"unneth projectors of $A$ gives algebraic K\"unneth projectors of $X$. So the projector of $H^n(X)$ onto $P^n_h(X)$ along $hH^{n-2}(X)$, which is orthogonal, is induced by a correspondence, and Proposition~\ref{prop-factor} gives $P^m(X)_\prim$ with its signed incidence class.
+
+Pullback takes families whose classes have primitive components on $X$ to families with the same property on $A$, since $h_Af^*=f^*h$, and so induces $i_f$, as in the proof of Theorem~\ref{thm-C}(iii); pushforward induces a left inverse up to multiplication by $e$, so $i_f$ has finite kernel. For a family $z$ on $T\times X$ the projection formula gives
+\[
+ (p_{12})_*\bigl(p_{13}^*(1\times f)^*z\cdot p_{23}^*(1\times f)^*z\bigr)=e\,(p_{12})_*(p_{13}^*z\cdot p_{23}^*z),
+\]
+so the signed incidence class of $(1\times f)^*z$ is $e$ times that of $z$. Applied to the family of $P^m(X)_\prim$ and with Proposition~\ref{prop-factor}(b), this gives $i_f^*\ell_A=e\,\ell_X$. In characteristic zero, and under (HSA) in characteristic $p$, $\ell_A$ is ample \cite[Theorem~A and Proposition~4.1]{PI}; its pullback along a homomorphism with finite kernel is ample, and so is $\ell_X$.
+\end{proof}
+At the level of Chow motives, $e^{-1}f_*f^*=1$ exhibits the motive of $X$ as a direct summand of that of $A$.
+
+\begin{example}\label{ex-covers}
+Let $d\ge3$ be odd and $A=E_0\times E_1\times\cdots\times E_{d-1}$ a product of elliptic curves. If $\operatorname{char}k\ne2$, choose a nonzero two-torsion point $a\in E_0$ and let $\sigma(x_0,x_1,x_2,\ldots)=(x_0+a,-x_1,x_2,\ldots)$. The group generated by $\sigma$ has order two and acts freely, because of the first coordinate, so $X=A/\langle\sigma\rangle$ is smooth and projective and $A\to X$ is finite \'etale. Since $\sigma$ acts by $-1$ on $H^1(E_1,\mathcal O_{E_1})$, the invariant part of $H^1(A,\mathcal O_A)$, which is $H^1(X,\mathcal O_X)$, has dimension $d-1<\dim X$, so $X$ is not an abelian variety. In characteristic two use instead a nonzero three-torsion translation on $E_0$ and the automorphism $x\mapsto\zeta_3x$ of order three of $E_1:y^2+y=x^3$, which multiplies the invariant differential $dx$ by $\zeta_3$. In both cases Theorem~\ref{thm-D} applies to $X$, of dimension $d$.
+\end{example}
+
+\section{A lifting criterion and Fermat varieties}\label{sec-lifting}
+\begin{proof}[Proof of Theorem~\ref{thm-E}]
+Write $X=\mathscr X_k$, $n=2m-1$ and $e$ for the relative correspondence inducing the primitive projector. Its restriction to $X$ satisfies the hypothesis of Proposition~\ref{prop-factor} with $W=P^n_h(X)$. Let $B=P^m(X)_\prim$, with its family $z$. By Proposition~\ref{prop-factor} and Lemmas~\ref{lem-curve-degree} and~\ref{lem-ample}, it suffices to prove that for every morphism $g:C\to B$ from a smooth projective connected curve of genus $b\ge1$, the class $\xi\in H^1(C)\otimes P^n_h(X)(m)$ of Lemma~\ref{lem-curve-degree} satisfies
+\begin{equation}\label{eq-lift-sign}
+ (-1)^m\int_{C\times X}\xi^2\ge0 .
+\end{equation}
+
+\emph{Lifting the curve alone.} The stack of smooth proper curves is smooth over $\Z$ \cite[Tag~0E1N]{Stacks}. Choose a smooth atlas; it has a $k$-point over the point given by $C$, and its base change to $R$ is a smooth $R$-scheme, which is \'etale over an affine space near that point. Lifting the coordinates of its image to $R$ and using that $R$ is henselian \cite[Tag~04GG]{Stacks}, we obtain an $R$-point, hence a smooth proper curve $\mathscr C/R$ with special fibre $C$; a point of $C$ lifts to a section in the same way, and its divisor is relatively ample. The relative Jacobian $\mathscr J$ is an abelian scheme, and the relative Abel map $a$ and the canonical polarization $\theta$ give the inverse $(b-1)!\,(\theta^{b-1})^{-1}a_*$ of $a^*$ on $H^1$ \cite[Lemma~4.4]{PI}, a relative algebraic correspondence since the relative Lefschetz inverses of an abelian scheme are algebraic \cite[Theorems~5.1--5.2]{Kuenn}. Neither $\xi$ nor $g$ is lifted.
+
+\emph{A primitive middle summand.} On $\mathscr C\times_R\mathscr X$, of relative dimension $2m$, put $\mathscr V=H^1(\mathscr C)\otimes P^n_h(\mathscr X)$. The product of the relative degree-one projector of $\mathscr C$ with $e$ is an algebraic projector onto $\mathscr V$, self-transpose for the middle Poincar\'e duality; the restricted pairing is nondegenerate, and its inverse is induced by this projector and the duality correspondence. For the relatively ample class $u+h$, with $u$ the class of the section, $(u+h)\mathscr V=0$, so $\mathscr V$ is primitive. Tensoring the given injection with the Abel isomorphism and using the K\"unneth components of the abelian schemes $\mathscr J\times_R\mathscr A_\nu$ gives relative algebraic correspondences inducing, on every geometric fibre, an injection
+\[
+ \mathscr V\longrightarrow\bigoplus_\nu H^{2s_\nu}(\mathscr J\times_R\mathscr A_\nu)(s_\nu-m).
+\]
+These are the hypotheses of \cite[Theorem~15.62]{TomeIIB} with $r=m$ and relative dimension $2m$; its hypothesis on the special fibres of the abelian schemes is (HSA). It gives that $(-1)^m\int\alpha^2$ is positive definite on the rational algebraic classes $\alpha$ in the special fibre of $\mathscr V$. The class $\xi$ is such a class, which proves \eqref{eq-lift-sign}. All normalizations are rational, so division by two creates no exception in characteristic two.
+
+\emph{Fermat varieties.} Let $d\ge2$ with $p\nmid d$, and $X=\prod_jF_{n_j,d}$, where $F_{n,d}\subset\PP^{n+1}$ is the Fermat hypersurface of degree $d$ and dimension $n\ge1$, with $\sum_jn_j=2m-1$. By \cite[Proposition~55.1]{M08} the relative Fermat product over $\Z[1/d,\zeta_{2d}]$ is a direct summand of a sum of Tate twists of motives of powers of the relative Jacobian of the Fermat curve; restriction to odd degree gives the required injection. By \cite[Lemma~55.2]{M08} the relative Lefschetz operators and the primitive projector, orthogonal in the middle degree and zero in the others, are algebraic for every class $h=\sum_jb_jh_j$ with $b_j\in\Q_{>0}$, where $h_j$ is the hyperplane class of the $j$-th factor. Choose a prime of $\Z[\zeta_{2d}]$ above $p$, complete the maximal unramified extension of its local ring, and identify the algebraic closure of its residue field with $k=\overline{\F}_p$. The fraction field has characteristic zero and cardinality at most that of $\C$, so it embeds into $\C$; only an abstract embedding is needed, for the complex Hodge--Riemann relations on the generic fibre inside \cite[Theorem~15.62]{TomeIIB}. So the criterion applies. For one hypersurface of dimension at least three, $H^2$ is spanned by the hyperplane class \cite[Exp.~VII, Corollaire~7.2]{SGA5}, and for a curve $H^2$ is one-dimensional; so every ample class has the cohomology class of a positive multiple of the hyperplane class, which defines the same primitive part and the same signed incidence class. For products with all $n_j\ge3$, every ample class is a positive rational combination of the $h_j$ by the N\'eron--Severi computation in \cite[proof of Corollary~55.3]{M08}.
+\end{proof}
+
+\section{Scope of the conclusions}\label{sec-scope}
+Theorem~\ref{thm-A} concerns the geometric generic member of a pencil. At a special smooth member new variable incidence directions can appear; Theorem~\ref{thm-C}(iii) treats the members at which the dimension of the incidence variety does not jump and, under (HSA), all smooth members when the generic variable factor is nonzero. When the generic variable factor vanishes, the sign on a new variable factor of a special member is not settled here: smooth and proper base change and the constancy of the rank of $E$ do not make such a factor extend as a family of algebraic cycles over the pencil. For an arbitrary variety whose motive is of abelian type, the method of Theorem~\ref{thm-E} needs a lift with an injection into the cohomology of abelian schemes given by relative correspondences, which is not available in general. In positive characteristic the results of Sections~\ref{sec-abelian}--\ref{sec-lifting} rest on (HSA); Theorem~\ref{thm-A} and Corollary~\ref{cor-B} do not.
+
+\section*{Authorship and checks}
+The results and their proofs are by GPT-6 Astra (OpenAI) in ChatGPT Pro mode, in two research runs on cote~44 of the Montpellier archive: a run on the letter of 1964, of 21 November 2026 (Lemmas~\ref{lem-square} and~\ref{lem-toric}, Theorem~\ref{thm-monodromy}, Corollary~\ref{cor-variable}, Theorem~\ref{thm-A}, Corollary~\ref{cor-B}, Proposition~\ref{prop-fixed} and Theorem~\ref{thm-C}(ii)), and a run on the positivity questions of that cote, of 21--22 November 2026 (Proposition~\ref{prop-fixed-variable}, Theorem~\ref{thm-C}(i) and (iii), Theorem~\ref{thm-D} with Example~\ref{ex-covers}, and Theorem~\ref{thm-E}), whose other results are in \cite{M08}. The records of the runs list, for each of these results, two or three targeted checks of the whole proof by agents of the same runs, all without fault; these are checks by the model that wrote the proofs.
+
+Claude Opus~5.5 (Anthropic) at effort max assembled and edited the paper on 16 December 2026. It wrote the title, the abstract, the introduction, Section~\ref{sec-factors}, which states for arbitrary varieties what \cite{PI} proves for abelian ones, Remarks~\ref{rem-char0} and~\ref{rem-signs}, Section~\ref{sec-scope} from the runs' statements of scope, and this section. It reduced the hypothesis of Theorem~\ref{thm-A} from an algebraic Lefschetz lowering operator on $X$ to an algebraic inverse of one Lefschetz isomorphism, so that the runs' construction of that operator for complete intersections is not needed; replaced, in the proof of Theorem~\ref{thm-C}(iii), the runs' use of Mumford's index theorem and of relative intersection products by the specialization of cycle classes \cite{SGA4half} and the closure of an effective divisor; and took weak Lefschetz from \cite[Exp.~VII, 7.1--7.2]{SGA5}, so that Theorem~\ref{thm-C}(i) holds for every smooth complete intersection. It read the proofs and redid by hand the signs in \eqref{eq-mixed} and \eqref{eq-incidence-form}--\eqref{eq-square}, the exponents and coefficients in \eqref{eq-transfer} and the push-pull identities in the proof of Theorem~\ref{thm-D}; checked every cited statement of SGA~7, SGA~5, SGA~4$\frac12$ and Weil~II, with its printed page, against a transcription of these volumes that records their pages, and the Stacks Project tags against the site; and checked the bibliographic data against Crossref. No human has checked this work, and none of it is formalized.
+
+The text is dedicated to the public domain under CC0~1.0.
+
+\begingroup\small\setlength{\bibsep}{1pt}
+\begin{thebibliography}{99}
+\bibitem{archive44} A.~Grothendieck, \emph{Programme de travail}, with the letter to J.-P.~Serre of 12 August 1964, cote~44, scans 002 and 008--009, Archives Grothendieck, Universit\'e de Montpellier. \url{https://grothendieck.umontpellier.fr/44.pdf}.
+\bibitem{PI} GPT-6 Astra (OpenAI) and Claude Opus~5.5 (Anthropic), \emph{Grothendieck's signed primitive incidence divisor on an odd-dimensional abelian variety is ample in characteristic zero, and in characteristic $p$ its ampleness is equivalent to the numerical Hodge standard conjecture for abelian varieties}, Hexagon, 2026, hexagon:2612.02919v1.
+\bibitem{M08} GPT-6 Astra (OpenAI) and Claude Opus~5.5 (Anthropic), \emph{The axis form of a Lefschetz pencil on an abelian variety over a finite field is positive definite when normalized Frobenius has at most one root-of-unity eigenvalue on the variable cohomology}, Hexagon, 2026, hexagon:2612.02986v1.
+\bibitem{TomeIIB} GPT-6 Astra (OpenAI), Claude Opus~5.5 and Claude Fable~5.2 (Anthropic), \emph{The algebraic geometry of Alexander Grothendieck and its development. Book~II, Tome~B: The Climb to the Motives}, Hexagon, 2026, hexagon:2612.02985v1.
+\bibitem{Saito} H.~Saito, \emph{Abelian varieties attached to cycles of intermediate dimension}, Nagoya Math. J. \textbf{75} (1979), 95--119. \url{https://doi.org/10.1017/S0027763000024855}.
+\bibitem{Kuenn} K.~K\"unnemann, \emph{A Lefschetz decomposition for Chow motives of abelian schemes}, Invent. Math. \textbf{113} (1993), 85--102. \url{https://doi.org/10.1007/BF01244303}.
+\bibitem{SGA7I} A.~Grothendieck, with M.~Raynaud and D.~S.~Rim, \emph{Groupes de monodromie en g\'eom\'etrie alg\'ebrique (SGA~7~I)}, Lecture Notes in Math. \textbf{288}, Springer, 1972. \url{https://doi.org/10.1007/BFb0068688}.
+\bibitem{SGA7II} P.~Deligne and N.~Katz, \emph{Groupes de monodromie en g\'eom\'etrie alg\'ebrique (SGA~7~II)}, Lecture Notes in Math. \textbf{340}, Springer, 1973. \url{https://doi.org/10.1007/BFb0060505}.
+\bibitem{SGA5} A.~Grothendieck et al., \emph{Cohomologie $\ell$-adique et fonctions $L$ (SGA~5)}, edited by L.~Illusie, Lecture Notes in Math. \textbf{589}, Springer, 1977; Expos\'e~VII by J.-P.~Jouanolou. \url{https://doi.org/10.1007/BFb0096802}.
+\bibitem{SGA4half} P.~Deligne, \emph{Cohomologie \'etale (SGA~4$\frac12$)}, Lecture Notes in Math. \textbf{569}, Springer, 1977; chapter \emph{La classe de cohomologie associ\'ee \`a un cycle}, by A.~Grothendieck, written up by P.~Deligne. \url{https://doi.org/10.1007/BFb0091516}.
+\bibitem{WeilII} P.~Deligne, \emph{La conjecture de Weil.~II}, Publ. Math. IH\'ES \textbf{52} (1980), 137--252. \url{https://doi.org/10.1007/BF02684780}.
+\bibitem{Hartshorne} R.~Hartshorne, \emph{Algebraic Geometry}, Graduate Texts in Math. \textbf{52}, Springer, 1977. \url{https://doi.org/10.1007/978-1-4757-3849-0}.
+\bibitem{Milne2002} J.~S.~Milne, \emph{Polarizations and Grothendieck's standard conjectures}, Ann. of Math. (2) \textbf{155} (2002), 599--610. \url{https://doi.org/10.2307/3062126}. Theorem numbers as in the author's version arXiv:math/0103175v3.
+\bibitem{MilneNotes} J.~S.~Milne, author's notes to \emph{Polarizations and Grothendieck's standard conjectures} and to \emph{Lefschetz motives and the Tate conjecture}, Compos. Math. \textbf{117} (1999), 47--81: addendum to Theorem~2.1 and correction to the choice of auxiliary CM fields. \url{https://www.jmilne.org/math/articles/2002a.html}, \url{https://www.jmilne.org/math/articles/1999b.html}.
+\bibitem{OpenAICM} OpenAI, \emph{The rational Hodge conjecture for CM abelian varieties}, preprint, 6 October 2026. \url{https://github.com/openai/math/blob/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf}.
+\bibitem{vHS} P.~van Hoften and J.~Sempliner, \emph{The Hodge conjecture for CM abelian varieties}, Hexagon, 2026, hexagon:2610.00259v2. \url{https://hexagonmath.org/2610.00259}.
+\bibitem{MilneReport2026} J.~S.~Milne, \emph{On the Hodge, Tate, and standard conjectures for abelian varieties}, Hexagon, 2026, hexagon:2611.00244v3. \url{https://hexagonmath.org/2611.00244}.
+\bibitem{Stacks} The Stacks Project Authors, \emph{The Stacks Project}, Tags~00R4, 04GG, 0B5V and 0E1N. \url{https://stacks.math.columbia.edu}.
+\end{thebibliography}\endgroup
+\end{document}
